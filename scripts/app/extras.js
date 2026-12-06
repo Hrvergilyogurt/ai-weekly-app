@@ -1,7 +1,10 @@
 /* App 外壳：离线缓存（Service Worker）、「添加到主屏幕」引导、新简报提示。 */
 (function () {
+  // 离线缓存：页面能看了以后再注册。不等「加载完成」，因为网络里某个请求挂着时它可能永远等不到
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
-    window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+    var reg = function () { navigator.serviceWorker.register("sw.js").catch(function () {}); };
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { setTimeout(reg, 2000); });
+    else setTimeout(reg, 2000);
   }
   var store = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };

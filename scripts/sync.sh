@@ -10,6 +10,7 @@ COLLECTIONS="briefs weekly issues specials sitedata charts dcharts votes dvotes"
 grep -q 'window.__aiwStore' "$SITE_HTML" || { echo "错误：$SITE_HTML 不像是 AI商业周刊网站页面" >&2; exit 1; }
 [ -n "$(find "$EXPORT_DIR/briefs" -maxdepth 1 -name '*.json' 2>/dev/null | head -1)" ] || { echo "错误：$EXPORT_DIR/briefs 里没有简报" >&2; exit 1; }
 [ "$(realpath "$SITE_HTML")" = "$(realpath source/site.html)" ] || cp "$SITE_HTML" source/site.html
+[ "$(realpath "$EXPORT_DIR")" != "$(realpath data)" ] || { echo "错误：导出目录不能是仓库里的 data/，请先导出到别的空目录" >&2; exit 1; }
 for c in $COLLECTIONS; do
   # 没导出的集合保留上次的数据，免得某次导出失败把内容清空
   [ -d "$EXPORT_DIR/$c" ] || { echo "提示：没有 $c 的导出，沿用上次的数据"; continue; }
@@ -21,11 +22,13 @@ left=$(python3 scripts/blobs.py missing source/site.html data | wc -l)
 python3 scripts/build.py
 python3 -I - <<'PY'
 import json
-feed = json.load(open("docs/feed.json", encoding="utf-8"))
-assert feed["briefs"], "feed.json 里没有简报"
+index = json.load(open("docs/feed.json", encoding="utf-8"))
+briefs = json.load(open("docs/" + index["files"]["briefs"], encoding="utf-8"))
+assert briefs and index["latest"], "没有简报数据"
 html = open("docs/index.html", encoding="utf-8").read()
-assert "window.__aiwFeedInit=" in html and "manifest.webmanifest" in html and "window.__aiwBlobs=" in html, "index.html 缺少 App 外壳"
-print("自检通过：最新简报", feed["latest"])
+assert "manifest.webmanifest" in html and "window.__aiwBlobs=" in html and "@font-face" in html, "index.html 缺少 App 外壳"
+assert "fonts.googleapis.com" not in html, "index.html 里还有 Google Fonts"
+print("自检通过：最新简报", index["latest"])
 PY
 git add -A
 if git diff --cached --quiet; then echo "没有变化，不提交"; exit 0; fi

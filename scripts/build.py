@@ -4,6 +4,7 @@
   source/site.html            网站页面（Artifact read 下载的完整 HTML，原样保存）
   data/<集合>/<doc_id>.json    网站数据库导出（ArtifactData list 的 out_dir 格式），集合见 COLLECTIONS
   assets/blob/<编号>.<扩展名>   网站里 /_blob/<编号> 指向的图片、PDF 等文件
+  assets/fonts/               标题、数据字体（scripts/fetch_fonts.py 下载），App 不再连 Google Fonts
   app.config.json             baseUrl：App 的公开网址（用于分享卡片），可留空
 
 用法：python3 scripts/build.py
@@ -23,17 +24,18 @@ NAME = "AI商业周刊"
 DESC = "AI商业周刊：算力 · Token · 资本 · 企业。每天早上更新每日简报，周六出刊。"
 LIGHT, DARK = "#f1f4f1", "#0d1316"
 
-# 集合名: (排序字段, 最多保留几条, 首屏内置几条)。排序字段为 None 时按文档编号排；首屏 0 条表示不内置，等 feed.json。
+# 集合名: (排序字段, 最多保留几条)。排序字段为 None 时按文档编号排。
+# 每个集合单独一个数据文件，文件名带内容指纹：没变的集合读者不用重新下载。
 COLLECTIONS = {
-    "briefs": ("day", 60, 10),
-    "weekly": ("day", 12, 2),
-    "issues": ("day", 60, 60),
-    "dcharts": ("day", 60, 10),
-    "charts": (None, 20, 20),
-    "specials": (None, 30, 0),
-    "sitedata": (None, 10, 0),
-    "votes": (None, None, None),   # 投票：只留票数，去掉用户编号和时间
-    "dvotes": (None, None, None),
+    "briefs": ("day", 60),
+    "weekly": ("day", 12),
+    "issues": ("day", 60),
+    "dcharts": ("day", 60),
+    "charts": (None, 20),
+    "specials": (None, 30),
+    "sitedata": (None, 10),
+    "votes": (None, None),   # 投票：只留票数，去掉用户编号和时间
+    "dvotes": (None, None),
 }
 PRIVATE = {"votes", "dvotes"}
 
@@ -73,27 +75,29 @@ def anonymize_votes(docs):
 
 def build_feed():
     feed = {}
-    for name, (order, limit, _) in COLLECTIONS.items():
+    for name, (order, limit) in COLLECTIONS.items():
         docs = load(name)
         if name in PRIVATE: docs = anonymize_votes(docs)
         elif order: docs.sort(key=lambda d: str(d["data"].get(order, "")), reverse=True)
         feed[name] = docs[:limit] if limit else docs
-    body = json.dumps(feed, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return feed
+
+
+def feed_files(feed):
+    """返回 (目录, {文件路径: 内容})。目录 feed.json 很小，每次打开都检查；数据文件按内容命名，可以一直缓存。"""
+    files, names = {}, {}
+    for name, docs in feed.items():
+        body = json.dumps(docs, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+        path = f"feed/{name}.{hashlib.sha256(body.encode()).hexdigest()[:12]}.json"
+        files[path] = body; names[name] = path
     latest = feed["briefs"][0]["data"].get("day", "") if feed["briefs"] else ""
-    return {"rev": hashlib.sha256(body.encode()).hexdigest()[:16], "latest": latest, **feed}
+    rev = hashlib.sha256(json.dumps(names, sort_keys=True).encode()).hexdigest()[:16]
+    return {"rev": rev, "latest": latest, "files": names}, files
 
 
 def script_json(obj):
     js = json.dumps(obj, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
     return js.replace("</", "<\\/").replace("<!--", "<\\!--").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
-
-
-def inline_feed(feed):
-    part = {"rev": "inline-" + feed["rev"], "latest": feed["latest"]}
-    for name, (_, _, first) in COLLECTIONS.items():
-        if first is None: part[name] = feed[name]
-        elif first: part[name] = feed[name][:first]
-    return f"<script>window.__aiwFeedInit={script_json(part)}</script>"
 
 
 def blob_map():
@@ -115,9 +119,9 @@ def replace_all(html, old, new, what):
     return html.replace(old, new)
 
 
-def build_html(config, feed_tag, blobs):
-    """feed_tag 为空时生成的是不含数据的页面模板，用来算 Service Worker 版本号。"""
+def build_html(config, blobs):
     html = SRC.read_text("utf-8")
+    fonts_css = (ASSETS / "fonts" / "fonts.css").read_text("utf-8")
     shim = (APP / "shim.js").read_text("utf-8"); extras_js = (APP / "extras.js").read_text("utf-8"); extras_css = (APP / "extras.css").read_text("utf-8")
     base = (config.get("baseUrl") or "").rstrip("/")
     og = ""
@@ -134,15 +138,16 @@ def build_html(config, feed_tag, blobs):
         f'<meta name="apple-mobile-web-app-title" content="{NAME}">'
         '<meta name="apple-mobile-web-app-status-bar-style" content="default">'
         '<meta name="format-detection" content="telephone=no">'
-        f"<script>window.__aiwBlobs={script_json(blobs)}</script>{feed_tag}<script>{shim}</script>")
+        f"<style>{fonts_css}</style><script>window.__aiwBlobs={script_json(blobs)}</script><script>{shim}</script>")
     html = re.sub(r"<html(?=[\s>])", '<html lang="zh-CN"', html, count=1)
     # 外壳脚本必须在网站代码之前运行：网站的脚本都在 <body> 里，所以放在 </head> 前
     i = html.find("</head>")
     if i < 0 or html.find("<script") < i: warn("网站页面结构变了，外壳脚本可能晚于网站代码运行")
     html = html[:i] + head + html[i:] if i >= 0 else head + html
-    html, n = re.subn(r'<link rel="stylesheet" href="(https://fonts\.googleapis\.com/[^"]+)">',
-                      "<link rel=\"stylesheet\" media=\"print\" onload=\"this.media='all'\" href=\"\\1\">", html)
-    if not n: warn("没找到 Google Fonts 样式表")
+    # 去掉 Google Fonts：大陆经常连不上，请求挂着会拖住页面。字体改用 App 自带的（见 fonts.css）
+    html, n = re.subn(r'<link rel="(?:stylesheet|preconnect)" href="https://fonts\.(?:googleapis|gstatic)\.com[^"]*"(?: crossorigin)?>\n?', "", html)
+    if n < 3: warn(f"Google Fonts 的引用只去掉了 {n} 处，网站可能换了写法")
+    if "fonts.googleapis.com" in html or "fonts.gstatic.com" in html: warn("页面里还有 Google Fonts 地址")
     for old, new in TEXT_FIXES:
         if old in html: html = html.replace(old, new)
     if VOTE_TIP not in html: warn("没找到投票提示文案，App 里可能显示「去 claude.ai 登录」")
@@ -170,20 +175,24 @@ def main():
     cfg_path = ROOT / "app.config.json"
     config = json.loads(cfg_path.read_text("utf-8")) if cfg_path.exists() else {}
     feed = build_feed(); blobs = blob_map()
-    html = build_html(config, inline_feed(feed), blobs); man = json.dumps(manifest(), ensure_ascii=False, indent=2)
+    index, files = feed_files(feed)
+    html = build_html(config, blobs); man = json.dumps(manifest(), ensure_ascii=False, indent=2)
     missing = sorted(referenced_blobs(SRC.read_text("utf-8"), feed) - set(blobs))
     if missing: warn(f"有 {len(missing)} 个网站文件还没下载，App 里会显示不出来：{' '.join(missing)}")
     if OUT.exists(): shutil.rmtree(OUT)
-    shutil.copytree(ASSETS / "icons", OUT / "icons"); (OUT / "fonts").mkdir(parents=True)
+    shutil.copytree(ASSETS / "icons", OUT / "icons")
     shutil.copytree(ASSETS / "blob", OUT / "_blob")
+    shutil.copytree(ASSETS / "fonts", OUT / "fonts", ignore=shutil.ignore_patterns("*.css"))
     shutil.copy(ASSETS / "mast-subset.woff2", OUT / "fonts" / "mast.woff2")
-    write(OUT / "index.html", html); write(OUT / "feed.json", json.dumps(feed, ensure_ascii=False, separators=(",", ":")))
-    write(OUT / "manifest.webmanifest", man)
+    write(OUT / "index.html", html); write(OUT / "manifest.webmanifest", man)
+    write(OUT / "feed.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
+    for path, body in files.items(): write(OUT / path, body)
     icons = b"".join(p.read_bytes() for p in sorted((ASSETS / "icons").glob("*.png")))
-    version = hashlib.sha256((build_html(config, "", blobs) + man).encode() + icons).hexdigest()[:12]
-    write(OUT / "sw.js", (APP / "sw.js").read_text("utf-8").replace("__VERSION__", version)); write(OUT / ".nojekyll", "")
+    sw = (APP / "sw.js").read_text("utf-8")
+    version = hashlib.sha256((html + man + sw).encode() + icons).hexdigest()[:12]
+    write(OUT / "sw.js", sw.replace("__VERSION__", version)); write(OUT / ".nojekyll", "")
     counts = "，".join(f"{k} {len(feed[k])}" for k in COLLECTIONS)
-    print(f"docs/ 已生成：最新简报 {feed['latest'] or '无'}；{counts}；文件 {len(blobs)} 个；数据版本 {feed['rev']}，页面版本 {version}")
+    print(f"docs/ 已生成：最新简报 {index['latest'] or '无'}；{counts}；文件 {len(blobs)} 个；数据版本 {index['rev']}，页面版本 {version}")
 
 
 if __name__ == "__main__": main()

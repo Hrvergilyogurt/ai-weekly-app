@@ -1,5 +1,5 @@
 @font-face{font-family:"AIW Mast";src:url(fonts/mast.woff2) format("woff2");font-display:swap}
-:root:root{--f-mast:"AIW Mast","ZCOOL QingKe HuangYou","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+:root:root{--f-mast:"AIW Mast","ZCOOL QingKe HuangYou","PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;--f-body:"PingFang SC","Noto Sans SC","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei","Hiragino Sans GB",sans-serif}
 .aiw-dock{position:fixed;left:var(--gutter-l,16px);right:var(--gutter-r,16px);bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:50;max-width:560px;margin:0 auto;display:grid;gap:8px;pointer-events:none}
 .aiw-bar{pointer-events:auto;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:12px 14px;background:var(--band);color:var(--band-fg);border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.22);font-size:14px;line-height:1.6}
 .aiw-bar b{flex-basis:100%;font-size:15px}
