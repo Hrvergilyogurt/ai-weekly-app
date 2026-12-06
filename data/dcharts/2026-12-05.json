@@ -1,0 +1,78 @@
+{
+  "alt": "分组柱状图：Salesforce与Snowflake同比增速对比。第三财季总收入：Salesforce 13%，Snowflake 43%；剩余履约义务：Salesforce 10%，Snowflake 21%；第四财季收入指引上限：Salesforce 10%，Snowflake 41%（产品收入）。",
+  "asOf": "北京时间 12 月 5 日 09:00",
+  "caption": "来源：Salesforce：2027财年第三季度业绩新闻稿（美国证交会8-K附件，2026-12-02）〔企业披露〕；Snowflake：2027财年第三季度财务业绩（2026-12-02）〔企业披露〕。Snowflake第四财季指引为产品收入口径。",
+  "checks": [
+    "43%",
+    "13%",
+    "21%",
+    "41%"
+  ],
+  "date": "2026年12月5日",
+  "day": "2026-12-05",
+  "file": "d20261205-crm-snow-growth.svg",
+  "generated": {
+    "at": "2026-12-05T08:45:24+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "link": {
+    "anchor": "sec-apps",
+    "label": "行业分析 06 · 应用与入口",
+    "view": "industry"
+  },
+  "read": [
+    "两家公司12月2日发布第三财季业绩。Snowflake总收入17.4亿美元，同比增长43%；Salesforce总收入116亿美元，同比增长13%，其中4.7亿美元来自新收购的Informatica。已签约未确认的收入（剩余履约义务）增速分别为21%和10%。第四财季指引的差距更大：Snowflake预计产品收入增长40%至41%，Salesforce预计收入增长8%至10%。",
+    "按用量计费、承接企业AI数据处理的平台收入加速，按席位收费的应用软件增速仍在放缓。这关系到应用层能否成为AI投资的回款来源。Snowflake的增长有多少来自AI负载，财报没有拆分。",
+    "下一个检验点是2月底的第四财季财报：若Salesforce剩余履约义务增速回到两位数以上，说明其智能体业务开始拉动收入。"
+  ],
+  "spec": {
+    "alt": "分组柱状图：Salesforce与Snowflake同比增速对比。第三财季总收入：Salesforce 13%，Snowflake 43%；剩余履约义务：Salesforce 10%，Snowflake 21%；第四财季收入指引上限：Salesforce 10%，Snowflake 41%（产品收入）。",
+    "decimals": 0,
+    "file": "d20261205-crm-snow-growth.svg",
+    "note": "两家公司第三财季均截至2026年10月31日，12月2日发布。Salesforce收入含收购Informatica贡献的4.7亿美元；Snowflake第四财季指引为产品收入口径，Salesforce为总收入。",
+    "series": [
+      {
+        "color": "ink",
+        "name": "Salesforce",
+        "values": [
+          13,
+          10,
+          10
+        ]
+      },
+      {
+        "color": "alert",
+        "name": "Snowflake",
+        "values": [
+          43,
+          21,
+          41
+        ]
+      }
+    ],
+    "type": "column",
+    "unit": "同比增速（%）",
+    "width": "wide",
+    "x": [
+      "第三财季总收入",
+      "剩余履约义务",
+      "第四财季收入指引（上限）"
+    ]
+  },
+  "srcs": [
+    {
+      "label": "Salesforce：2027财年第三季度业绩新闻稿（美国证交会8-K附件，2026-12-02）",
+      "level": "企业披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "label": "Snowflake：2027财年第三季度财务业绩（2026-12-02）",
+      "level": "企业披露",
+      "url": "https://investors.snowflake.com/news/news-details/2026/Snowflake-Reports-Financial-Results-for-the-Third-Quarter-of-Fiscal-2027/default.aspx"
+    }
+  ],
+  "tag": "应用与软件",
+  "title": "数据平台收入增速43%，席位软件仅13%",
+  "url": "/_blob/8abbccf62cbea7d797a66b2c7e9d76e9",
+  "weekday": "周六"
+}

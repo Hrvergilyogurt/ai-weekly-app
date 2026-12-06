@@ -1,0 +1,633 @@
+{
+  "asOf": "2026年12月4日",
+  "changelog": [
+    {
+      "date": "2026-12-04",
+      "text": "新增 1 家（Method Security：美国 AI 网络攻防演练平台，12/3 宣布 B 轮 1.4 亿美元、估值 14 亿美元，Elad Gil、Thrive Capital 领投）；估值更新 2 家（Cognition 由 2026.9 的 480 亿美元更新为 12/3 公司宣布超过 30 亿美元新一轮后的 780 亿美元；Baseten 由 2026.6 的 130 亿美元更新为 12/3 公司宣布 G 轮 30 亿美元后的 300 亿美元，两档估值 260 亿/300 亿美元，按较高一档计，进入前 20）；毕业 0 家；核查旧榜单估值 10 家（Figure AI、Abnormal Security、Zyphra Technologies、Dataiku、Poolside、Runway、特斯联、爱笔智能、Standard AI、Aaru 未见新的定价一轮或上市新进展，估值不变）；另：Waymo 补记据彭博 12/3 洽谈约 5 亿美元员工老股要约、估值约 1400 亿美元，不计入排序；Aikido Security（应用安全平台，12/3 据报估值 40 亿美元）是否以 AI 为核心业务待主编定，暂记入未列入；Antidote Health（AI 健康保险）、Chaos Industries（国防雷达与拦截无人机硬件）AI 非核心，记入未列入；week 范围改为 11月27日—12月3日，Cognition、Baseten、Method Security 替换 Marlowe、至简动力、ElevenLabs"
+    },
+    {
+      "date": "2026-12-03",
+      "text": "新增 1 家（Discovery Loop：前谷歌首席科学家杰夫·迪恩 8 月创办的 AI 科研自动化实验室，12/2 宣布种子轮融资 12 亿美元，Radical Ventures、Khosla Ventures 联合领投；公司未披露估值，单轮融资额已超过 10 亿美元，收录但不参与排序）；估值更新 1 家（Upscale AI 由 2026.1 的 10 亿美元更新为 2026.6 A 轮扩展 1.9 亿美元后的 20 亿美元，Premji Invest 领投）；毕业 0 家；核查旧榜单估值 10 家（Safe Superintelligence、Perplexity、Glean、零一万物、镁伽科技、卓驭科技、清微智能、CHAI、光羽芯辰 未见新的定价一轮或上市新进展；Thinking Machines Lab 据报投前 400 亿美元的一轮仍未见交割；估值均不变）；另：地瓜机器人 补记 2026.9 C 轮 4 亿美元（未来资产领投，估值未披露），估值不变；Databricks 补记据彭博 12/2 洽谈融资 20 亿—30 亿美元、投前约 2320 亿美元，不计入排序；Riverlane（量子纠错，AI 非核心）记入未列入；week 范围改为 11月26日—12月2日，Discovery Loop、Databricks（洽谈中）替换 Pragmatik Labs、Sierra"
+    },
+    {
+      "date": "2026-12-02",
+      "text": "新增 0 家；估值更新 1 家（智元机器人 由 2026.10 据报投后约 500 亿元更新为 12/1 据 21 世纪经济报道等新一轮数十亿元后的超过 600 亿元（约 89.5 亿美元），公司未回应）；毕业 0 家；核查旧榜单估值 10 家（Augury、Avathon、Immunai、Rebellion Defense、Gatik、引望智能、高仙机器人、西井科技、松鼠AI、小冰 未见新的定价一轮或上市新进展，估值不变）；另：OpenAI 补记据《金融时报》12/1 本轮融资目标由 300 亿美元降至最多 200 亿美元、认购期延长，上市推迟至 2027 年上半年，估值仍按 1.25 万亿美元；Eon（以云数据备份起家、主打 AI 可用数据与智能体回滚，12/1 融资 2.5 亿美元、估值 70 亿美元）是否以 AI 为核心业务待主编定，暂记入未列入；Genesis AI、Model ML 进入名录满 14 天，由新晋转为在册；week 范围改为 11月25日—12月1日，智元机器人 替换 Cognition"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "新增 1 家（Nuvacore：美国面向 AI 数据中心的高性能 CPU 芯片公司，11/30 公司称正在敲定 Coatue 领投、Arm 战略投资的超过 2 亿美元 A 轮，交割后估值超过 22 亿美元；主编定：算 AI 芯片）；估值更新 1 家（哩布哩布（LiblibAI）由 2026.6 的 20 亿美元更新为 11/27 据智通财经、IT桔子新一轮近 2 亿美元后的投后 32 亿美元）；毕业 0 家；核查旧榜单估值 10 家（You.com、Gecko Robotics、Viz、Preferred Networks、Reka AI、非夕科技、Nimble Robotics、依图科技、Mashgin、SpreeAI 未见新的定价一轮，估值不变）；另：按月更新汇率（人民币用中国外汇交易中心 12 月 1 日中间价 6.7069，欧元、英镑、加元、日元、韩元、印度卢比、港元按欧洲央行 11 月 27 日参考汇率折算），以人民币等非美元计价的公司折算估值相应微调；Corma 进入名录满 14 天，由新晋转为在册；week 范围改为 11月24日—11月30日，哩布哩布（LiblibAI）、Nuvacore 替换 Databricks、原力无限"
+    },
+    {
+      "date": "2026-11-30",
+      "text": "新增 0 家；估值更新 0 家；毕业 0 家；移出 1 家（Afiniti：2024 年在百慕大进入临时清算并在美国申请第 15 章破产承认，估值报告称资产明显少于约 5.8 亿美元负债，重组后美国资产转入由担保债权人控股的新公司，2018 年的 16 亿美元估值已不适用，记入未列入）；核查旧榜单估值 10 家（Afiniti 见上；Locus Robotics 补记 2026.9 获现有投资人 4160 万美元 G 轮、估值未披露，估值不变；Krutrim 补记 2026 年转向 AI 云服务，估值不变；Seekr、DevRev、Adept、Shift Technology、ASAPP、People.ai、Owkin 未见新的定价一轮）；另：周一核对 Dealroom 11 月新独角兽名单，名录未漏收 AI 公司，Echodyne（雷达硬件，已宣布被 Shield AI 收购）、Sagar Defence Engineering（印度国防无人系统整机制造商，投前估值约 22 亿美元，暂不列入，待主编定）记入未列入；至简动力补记英文名 Simplexity Robotics；Arda、Labelbox、SignSplit 进入名录满 14 天，由新晋转为在册；week 范围改为 11月23日—11月29日，条目不变"
+    },
+    {
+      "date": "2026-11-29",
+      "text": "新增 0 家；估值更新 1 家（苏度科技 由 2026.4 Pre-A 轮后的约 136 亿元更新为 2026.9.30 超 10 亿元新一轮后据报的超过 200 亿元（约 29.8 亿美元），上海国投先导、国泰海通领投）；毕业 0 家；核查旧榜单估值 10 家（昆仑芯 由胡润榜来源换为 2025.7 D 轮投后约 210 亿元（募资约 2.83 亿美元），补记百度称仍处港股保密申报阶段、否认推迟上市传闻，估值不变；旷视科技 补记 2026.10 公司回应上市传闻称没有具体 IPO 计划，估值不变；Atoms 的 102 亿美元仍只见 Dealroom，公司和投资方未披露估值，估值不变；Applied Intuition 据彭博投前约 300 亿美元的一轮仍在洽谈，未见完成；The Bot Co. 2025.10 据报洽谈的 40 亿美元以上一轮仍未见交割，估值不变；小度科技、滴滴自动驾驶、Feedzai、Jasper、Instabase 未见新的定价一轮）；week 范围改为 11月22日—11月28日，条目不变"
+    },
+    {
+      "date": "2026-11-28",
+      "text": "新增 0 家；估值更新 1 家（思谋科技 由榜单 16 亿美元更正为 2026.3 递表时媒体援引招股书的 IPO 前最后一轮融资后 12.3 亿美元）；毕业 1 家（Ada：11/4 与 Dialpad 宣布全股票合并，据《环球邮报》作价约 6 亿加元、约 4.3 亿美元，移入已毕业）；核查旧榜单估值 10 家（思谋科技、Ada 见上；Verbit 补记 2026.5 Notice.co 二级市场估算约 7 亿美元、并非融资，估值不变；Domyn、Stability AI 仍只有未披露估值的融资，估值不变；海柔创新、Typeface、H2O.ai、Tractable、毫末智行未见新的定价一轮或新进展）；另：DeepSeek 补记 11 月工商变更完成，注册资本增约 21.1%，新股东杭州程砚持股约 17.27%，融资金额和估值公司仍未确认，估值不变；week 范围改为 11月21日—11月27日，条目不变"
+    },
+    {
+      "date": "2026-11-27",
+      "text": "新增 0 家；估值更新 0 家；毕业 0 家；核查旧榜单估值 10 家（元戎启行 补记 2024.11 C1 轮约 1 亿美元、据 36氪 2025 年底已向港交所秘密递交上市材料，仍用榜单估值；Periodic Labs 据报 75 亿美元一轮仍未见交割；Xaira Therapeutics、AI21 Labs、NextSilicon、Dexterity、Eightfold.ai、insitro、Hive、Exotec 未见新的定价一轮）；另：Decart 补记亚马逊 11/23 宣布签约买下其 AI 优化技术并接收三位联合创始人和研发团队，据 Calcalist、彭博作价约 75 亿美元，待监管审批，公司实体如何处置未披露，主编定：等收购完成交割后再移入已毕业，暂留名录、估值不变；Yimu Technology 核实中文名为一目科技（投资界称 7 月超 10 亿元 E 轮后估值突破 100 亿元），估值不变；零次方机器人（数亿元新一轮，估值未披露）、Neo（智能体安全，2026.7 种子轮加 A 轮共 1 亿美元，估值未披露）记入未列入；week 范围改为 11月20日—11月26日，条目不变"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "新增 0 家；估值更新 0 家；毕业 0 家；核查旧榜单估值 10 家（Dataminr 由榜单来源换为 TechCrunch，41 亿美元为 2021.3 F 轮投后估值，补记 2025.3 不设估值的 8500 万美元可转债融资与 Forge 二级参考价，估值不变；DeepL 换为公司新闻稿来源，估值不变；Eve 补记 2025 年 B 轮 1.03 亿美元、Spark Capital 领投，估值不变；Augment Code 见 Dealroom 新闻标题称以 14 亿美元估值融资 2 亿美元，原文未能打开，仍用榜单估值；Gong、Sourcegraph、Uniphore、EvenUp、WEKA、Fireflies.ai 未见新的定价一轮）；另：ElevenLabs 补记据彭博就 2027 年融资初步洽谈、目标估值 330 亿美元，不计入排序；Path Robotics 进入名录满 14 天，由新晋转为在册；傲意科技（D 轮数亿元，估值未披露）记入未列入；week 范围改为 11月19日—11月25日，ElevenLabs（洽谈中）替换 Genesis AI"
+    },
+    {
+      "date": "2026-11-25",
+      "text": "新增 1 家（Marlowe：用 AMD、Etched 等非英伟达芯片的 AI 推理云，11/23 种子轮累计 2.77 亿美元、Accel 领投，公司称估值 11.5 亿美元）；估值更新 1 家（Mind Robotics 由 2026.3 A 轮的 20 亿美元更新为 2026.5 据路透 Kleiner Perkins 领投 4 亿美元一轮后的 34 亿美元）；毕业 0 家；核查旧榜单估值 10 家（DataRobot 由榜单来源换为 2021.7 公司宣布的 G 轮，投后 63 亿美元不变；G42 补记据彭博 2026.9 初步商谈融资数十亿美元、未有定论，仍用榜单估值；Lila Sciences 据报约 85 亿美元的一轮仍未见完成；Ambience Healthcare 未见 2025.7 之后的新一轮；Liquid AI、Turing、Gamma、Invisible Technologies、Distyl AI、Harmonic 未见新的定价一轮）；另：Embo（机器人 AI，种子轮 1.1 亿美元，估值未披露）记入未列入；week 范围改为 11月18日—11月24日，Marlowe 替换 Model ML"
+    },
+    {
+      "date": "2026-11-24",
+      "text": "新增 0 家；估值更新 3 家（Sierra 由 2026.5 的超过 150 亿美元更新为 11/23 公司宣布的 F 轮 300 亿美元，Greenoaks、Lightspeed 领投；Instinct 由 2026.8 的 25 亿美元更正为 2026.9.28 C 轮的 100 亿美元；至简动力（原记为 Zhijian Power）由 2026.3 的 10 亿美元更新为据彭博 11 月 Pre-A 轮后的 16 亿美元，蚂蚁集团领投，同时更正中文名和业务描述）；毕业 0 家；移出 1 家（Character.ai：2026.10 申请破产保护，部分资产以 2000 万美元售予迪士尼，记入未列入）；核查旧榜单估值 10 家（Character.ai 见上；Zyphra 补记 2026.5 据《福布斯》正以至少 50 亿美元估值融资 5 亿美元、未见交割，仍用榜单估值；Luma AI、Lightmatter、Black Forest Labs、Abnormal AI、Unconventional AI、Hippocratic AI、Avride、百川智能未见新的定价一轮）；另：Mavria 进入名录满 14 天，由新晋转为在册；week 范围改为 11月17日—11月23日，Sierra、至简动力替换 Corma、Rogo"
+    },
+    {
+      "date": "2026-11-23",
+      "text": "新增 1 家（doubleAI：以色列 Mobileye 创始人沙舒亚创办的代码执行优化 AI，2026.10.19 A 轮 2 亿美元、据 Dealroom 估值超过 10 亿美元，周一核对 Dealroom 10 月新独角兽汇总时补录）；估值更新 0 家；毕业 0 家；核查旧榜单估值 11 家（Scale AI 由榜单来源换为 2025.6 公司确认的 Meta 投资，估值超过 290 亿美元；Superhuman（原 Grammarly）换为 TechCrunch 来源，补记 2025.5 的 10 亿美元非稀释性资金不重设估值；Dataiku 补记最近一轮为 2022.12 F 轮，估值仍用榜单数；Figure AI、Lambda、d-Matrix、Reflection AI、MatX 仍只有洽谈中的更高估值或未披露估值的融资，未见新的定价交割；Writer、Nuro、SandboxAQ 未见新的定价一轮）；另：Warhound（基因编辑军犬，非 AI）、BrightAI（据报估值约 7.5 亿美元，未达门槛）、Boltz（估值未披露）记入未列入；week 范围改为 11月16日—11月22日，条目不变"
+    },
+    {
+      "date": "2026-11-22",
+      "text": "新增 0 家；估值更新 0 家；毕业 0 家；移出 1 家（Wrtn：2026.8 C 轮估值超过 1 万亿韩元，约 7.1 亿美元，未达 10 亿美元门槛，记入未列入）；核查旧榜单估值 10 家（Wrtn 见上；Standard AI 由榜单估值换为 2021.2 C 轮的 10 亿美元来源，补记 2024.3 据 PitchBook 约 15 亿美元；Aaru 估值不变、换为 2025.12 A 轮来源，注明 10 亿美元为名义估值；Safe Superintelligence、Perplexity、Glean、爱笔智能、联影智能、数坤科技未见新的定价一轮；Thinking Machines Lab 据报的 50 亿美元一轮仍未见交割）；另：Cognition 补记据彭博洽谈 750 亿美元估值，Databricks 补记据《华尔街日报》早期洽谈约 2250 亿美元，Decart 补记据报亚马逊洽谈约 70 亿美元收购，均不计入排序；week 范围改为 11月15日—11月21日，Cognition、Databricks（洽谈中）替换 Mirendil、LangChain"
+    },
+    {
+      "date": "2026-11-21",
+      "text": "新增 2 家（Pragmatik Labs：前通义千问负责人林俊旸在上海创办的 AI 实验室，11/20 据彭博新一轮估值 50 亿美元，为首轮约 20 亿美元的 2.5 倍；原力无限：杭州具身大脑公司，11/19 完成杭州资本独家投资的数千万元 Pre-B 轮，据硬氪估值近百亿元（约 14.9 亿美元））；估值更新 1 家（特斯联 由胡润榜 200 亿元更正为 2025.5 D++ 轮后的约 216.91 亿元（约 32.3 亿美元））；毕业 1 家（珞石机器人：2026.7.9 已在港交所主板上市，代码 03752，发行价 38 港元，移入已毕业）；核查旧榜单估值 10 家（特斯联、珞石机器人 见上；西井科技 2026.6.29 创业板 IPO 获受理，状态改为即将毕业，估值不变；CHAI 的 24 亿美元为媒体估算、未见对应融资轮，估值不变；松鼠AI 补记据报 Pre-IPO 轮估值拟不低于 120 亿元；清微智能、光羽芯辰、卓驭科技、零一万物、小冰未见新的定价一轮）；另：Future Secure AI、Sand.ai、Traversal 进入名录满 14 天，由新晋转为在册；week 范围改为 11月14日—11月20日，Pragmatik Labs、原力无限替换 Fractile、思灵机器人"
+    },
+    {
+      "date": "2026-11-20",
+      "text": "新增 0 家；估值更新 3 家（Mashgin 由榜单 20 亿美元更正为 2022.5 B 轮投后的 15 亿美元；Rebellion Defense 由榜单 11.5 亿美元更正为 2021.9 B 轮据报的超过 10 亿美元；Avathon 由榜单 10 亿美元更正为 2022.1 D 轮（时名 SparkCognition）的超过 14 亿美元）；毕业 1 家（Anthropic：11/19 在纳斯达克上市，代码 ANT，发行价 83 美元，首日收于 97.17 美元、较发行价涨 17.07%，移入已毕业）；核查旧榜单估值 10 家（Mashgin、Rebellion Defense、Avathon 见上；SpreeAI、Augury、Immunai 估值不变、换为最新一轮来源；Gatik 的 D 轮仍未披露估值，仍用榜单估值；引望智能、依图科技、高仙机器人未见新的定价一轮）；另：Bedrock Robotics、FuriosaAI、Wabi、Hex 进入名录满 14 天，由新晋转为在册；镁伽科技补记 11/18 宣布的近 2 亿美元新一轮（估值未披露）；Payhawk（支出管理，AI 非核心）、Linq（估值未披露）记入未列入；week 范围改为 11月13日—11月19日，条目不变"
+    },
+    {
+      "date": "2026-11-19",
+      "text": "新增 0 家；估值更新 2 家（Viz 由榜单 10 亿美元更正为 2022.4 D 轮的 12 亿美元；镁伽科技 由榜单 10 亿美元更新为 2025.7 D 轮后的超过 105 亿元（约 15.6 亿美元））；毕业 1 家（Applied Compute：Palo Alto Networks 11/18 签署收购最终协议，作价约 45 亿美元、全股票，移入已毕业）；核查旧榜单估值 10 家（Viz、镁伽科技 见上；Nimble Robotics、Reka AI、Krutrim、People.ai、Owkin、Afiniti 估值不变、换为最新一轮来源；非夕科技 2026.3、Preferred Networks 2026.9 有新一轮但未披露估值，仍用榜单估值）；另：Anthropic 11/18 定价每股 83 美元、发行扩大到 9.8 亿股，11/19 起在纳斯达克交易，挂牌后移入已毕业；Applied Intuition 补记据彭博洽谈投前约 300 亿美元，Rogo 补记据彭博洽谈 37.5 亿美元；Taalas（2026.8 已宣布被 AMD 收购）记入未列入；week 改为 11月12日—11月18日，Rogo（洽谈中）替换 Mercor"
+    },
+    {
+      "date": "2026-11-18",
+      "text": "新增 2 家（Genesis AI：法国通用机器人，11/17 A 轮 5 亿美元、投后估值 35 亿美元；Model ML：英国金融业 AI 智能体，11/17 B 轮 2.5 亿美元、估值 15 亿美元）；估值更新 1 家（Gecko Robotics 由 13 亿美元更正为 2025.6 D 轮的 12.5 亿美元）；毕业 0 家；核查旧榜单估值 10 家（Gecko Robotics 见上；You.com、Locus Robotics、ASAPP、The Bot Co. 估值不变、换为最新一轮来源，The Bot Co. 补记 2025.10 据报洽谈的 40 亿美元以上估值；Seekr、滴滴自动驾驶补记最新一轮，估值不变；昆仑芯、旷视科技、小度科技未见新的定价一轮）；另：Isomorphic Labs 11/17 完成 50 亿美元 C 轮，估值仍未披露，不参与排序；Anthropic 补记据彭博认购接近 7 倍；week 改为 11月11日—11月17日，Genesis AI、Model ML 替换 Mavria、Path Robotics"
+    },
+    {
+      "date": "2026-11-17",
+      "text": "新增 1 家（Corma：以色列网络安全防御 AI，11/16 A 轮 1.25 亿美元、估值 10 亿美元）；估值更新 2 家（星尘智能 由 2026.6 的 15 亿美元更新为 2026.10 B+ 轮投后 150 亿元（约 22.3 亿美元）；DevRev 由榜单 11 亿美元更正为 2024.8 A 轮的 11.5 亿美元）；毕业 2 家（Hailo：Microchip 2026.7 签署收购最终协议；Prior Labs：SAP 2026.7.17 完成收购；均移入已毕业）；核查旧榜单估值 10 家（Hailo、Prior Labs、DevRev 见上；H2O.ai、Ada、Shift Technology、Tractable、Adept 估值不变、换为最新一轮来源；Stability AI 2026.8 B 轮未披露估值，仍用榜单估值；毫末智行 2025.11 起全员停工、未见复工，是否移出名录请主编定，暂留名录）；另：World Labs 11/16 完成被 AMD 收购的交割，已毕业条目更新；week 改为 11月10日—11月16日，Corma 替换 UniPat"
+    },
+    {
+      "date": "2026-11-16",
+      "text": "新增 3 家（补录 10 月新晋：Labelbox，E 轮投前 12.5 亿美元；SignSplit，种子轮 4 亿美元、估值 10 亿美元；Arda，估值 15 亿美元）；估值更新 4 家（Arena 由 2026.1 的 17 亿美元更新为 10/8 B 轮的 31 亿美元；Jasper 由榜单 20 亿美元更正为 2022.10 A 轮的 15 亿美元；Instabase 由榜单 20 亿美元更正为 2025.1 降价 D 轮的 12.4 亿美元；Domyn 由榜单 19 亿美元更正为 2024 年据报约 17 亿欧元）；毕业 1 家（Generate Biomedicines：2026.2.27 纳斯达克上市，代码 GENB，移入已毕业）；核查旧榜单估值 11 家（Jasper、Instabase、Domyn、Generate Biomedicines 见上；Feedzai、Exotec、Verbit、Typeface 估值不变、换为最新一轮来源；Hive、思谋科技、海柔创新未见新的定价一轮）；另：海柔创新 2026.9 再次递表港交所，状态改为即将毕业；思谋科技补记 2026.3 递表；马赫心（理想汽车芯片子公司，投后约 166.3 亿元）是否列入请主编定，暂记入未列入；Axiom Solutions International、Isabers、零零科技记入未列入；week 范围改为 11月9日—11月15日，条目不变"
+    },
+    {
+      "date": "2026-11-15",
+      "text": "新增 1 家（补录 Manus：Meta 收购 2026.4 被叫停、已重新独立，10/8 完成超过 5 亿美元融资，据报估值约 40 亿美元，移出已毕业）；估值更新 5 家（Rebellions 由 2025.9 的 14 亿美元更新为 2026.3 Pre-IPO 轮的 3.4 万亿韩元（约 24.3 亿美元）；Periodic Labs 由 10 亿美元更正为 2025.9 种子轮的 13 亿美元，2026.5 洽谈的 75 亿美元写入其他估值；NextSilicon 由榜单 20 亿美元更正为 2024.10 的约 16 亿美元；Dexterity 由榜单 20 亿美元更正为 2025.3 的投后 16.5 亿美元；AI21 Labs 由榜单 15 亿美元更正为 2025.5 的 14 亿美元）；毕业 0 家；核查旧榜单估值 11 家（Rebellions、Periodic Labs、NextSilicon、Dexterity、AI21 Labs 见上；Eightfold.ai、PixVerse、Nous Research、insitro 估值不变、换为最新一轮来源；Xaira Therapeutics、元戎启行未见新的定价一轮）；另：Nscale（2026.9.18 公开递交 S-1）、硅基流动（2026.6.30 递表港交所）状态改为即将毕业；月之暗面补记拆除开曼架构、Anthropic 补记 260 亿美元定向增发与认购倍数；Q-CTRL（量子计算）、Databento（金融数据）记入未列入；week 范围改为 11月8日—11月14日，条目不变"
+    },
+    {
+      "date": "2026-11-14",
+      "text": "新增 0 家；估值更新 4 家（Mirendil 由 2026.6 种子轮的 10 亿美元更新为 11/12 A 轮据报的 50 亿美元；LangChain 由 2025.10 的 12.5 亿美元更新为 11/13 C 轮的 30 亿美元；Parloa 由榜单 10 亿美元更新为 2026.1 D 轮的 30 亿美元；Resolve.ai 由 10 亿美元更新为 2026.4 A 轮扩展的 15 亿美元）；毕业 2 家（Cresta：Salesforce 11 月 2 日签署收购最终协议，据报约 27 亿美元；Anyscale：Nscale 7 月 30 日签署收购最终协议，据报约 16.5 亿美元；均移入已毕业）；核查旧榜单估值 10 家（Parloa、Resolve.ai、Cresta、Anyscale 见上；WEKA、DeepL、EvenUp 估值不变、换为最新一轮来源；Fireflies.ai、Augment Code、百川智能未见可核实的新一轮）；另：OpenAI 补记据 CNBC 本轮约 150 亿美元，估值不变；Torus（主业为储能）、Nooks（非稀释性资金、估值未披露）记入未列入；week 改为 11月7日—11月13日，Mirendil、LangChain 替换 Shield AI、Sand.ai"
+    },
+    {
+      "date": "2026-11-13",
+      "text": "新增 0 家；估值更新 1 家（思灵机器人 Agile Robots 由榜单 10 亿美元更新为 11/12 F 轮的 85 亿美元，软银领投）；毕业 0 家；核查旧榜单估值 10 家（Gong、Astromech、Olix、Lightning AI、Uniphore 估值不变、换为最新一轮来源；Sourcegraph 由榜单 26 亿美元更正为 2021.7 D 轮的 26.25 亿美元；Safe Superintelligence、DataRobot、G42、Dataminr 未见新的定价一轮）；另：平头哥（阿里控股、无单独估值）、XILECT（未达门槛）、Imprint（AI 非核心）记入未列入，UForce、超聚变补记最新进展；week 改为 11月6日—11月12日，思灵机器人替换 Zipline"
+    },
+    {
+      "date": "2026-11-12",
+      "text": "新增 1 家（Path Robotics：工业焊接物理 AI，11/10 E 轮 3 亿美元、估值 24.5 亿美元）；估值更新 7 家（Fractile 由榜单 46 亿美元更新为 11/11 C 轮的超过 50 亿英镑（约 66.5 亿美元，据报约 70 亿美元）；Chai Discovery 由 13 亿美元更新为 2026.7 C 轮的 38 亿美元；Pathos 由 16 亿美元更新为 2026.10 E 轮投后约 30 亿美元；Rox 由 12 亿美元更新为 11/11 B 轮的 13 亿美元；Liquid AI 由榜单 20 亿美元更正为 2024.12 A 轮的约 23 亿美元；Harmonic 由榜单 14 亿美元更正为 2025.11 C 轮的 14.5 亿美元；Lila Sciences 由 12 亿美元更新为 2025.10 的超过 13 亿美元）；毕业 0 家；核查旧榜单估值 12 家（Pathos、Chai Discovery、Liquid AI、Harmonic、Lila Sciences 见上；Turing、Gamma、Neros、Distyl AI 估值不变、换为最新一轮来源；Invisible Technologies、LangChain、Ambience Healthcare 未见新的定价一轮）；另：Neros 主营攻击型与拦截无人机，是否算 AI 核心业务请主编定，暂留名录；week 改为 11月5日—11月11日，Fractile、Path Robotics 替换 Future Secure AI"
+    },
+    {
+      "date": "2026-11-11",
+      "text": "新增 0 家；估值更新 5 家（Mercor 由 2025.10 C 轮的 100 亿美元更新为 11/10 D 轮的 200 亿美元；DeepSeek 由据报投前约 5000 亿元人民币（约 740 亿美元）更新为据报投后约 6155 亿元（约 917 亿美元）；Tenstorrent 由榜单 26 亿美元更新为 10 月 E 轮投后 62 亿美元；Abridge 由榜单 27.5 亿美元更新为 E 轮 53 亿美元；Field AI 由榜单 20 亿美元更新为据报 10 月 C 轮的 100 亿美元）；毕业 1 家（Fin：Salesforce 6 月 15 日宣布以约 36 亿美元收购，移入已毕业）；核查旧榜单估值 11 家（Tenstorrent、Abridge、Field AI、Fin 见上；Ayar Labs、Snorkel AI 估值不变、换为最新一轮来源；Fractile 补入 C 轮配股文件与据报约 65 亿美元估值；Character.ai、Dataiku、Zyphra Technologies、Avride 未见新的定价一轮）；另：Anthropic 11/10 启动路演，每股 70—78 美元，写入其他估值；week 改为 11月4日—11月10日，Mercor 替换 Fal、Traversal"
+    },
+    {
+      "date": "2026-11-10",
+      "text": "新增 1 家（Mavria：模块化 AI 数据中心，11/9 融资 1.3 亿美元、估值 10 亿美元，主编定先列入）；估值更新 4 家（EliseAI 由榜单 22 亿美元更新为 2026.9 一轮的 40 亿美元；Skydio 由榜单 44 亿美元更新为 Axon 投资对应的投前 52 亿美元；Sakana AI 26.4→27 亿美元；Armada 由榜单 22 亿美元更正为 2026.5 B 轮的 20 亿美元）；毕业 1 家（登临科技 11 月 10 日在港交所上市，移入已毕业）；移出 1 家（Upstage：最近一轮约 1 万亿韩元，英伟达拟参与的扩展轮对应约 8.4 亿美元，按美元未达门槛，记入未列入）；核查旧榜单估值 12 家（EliseAI、Skydio、Sakana AI、Armada 见上；Decart、Hippocratic AI、Unconventional AI、Ineffable Intelligence、Exa、Abnormal Security、AlphaSense 估值不变、换为最新一轮来源；Atoms 仍未见公开估值）；另：Groq 据报以约 80 亿美元估值洽谈 B 轮、Anthropic 据报下周挂牌，写入备注；Nominal、Onodrim Industries、Defense Unicorns 记入未列入；week 改为 11月3日—11月9日，Mavria 替换 Applied Compute"
+    },
+    {
+      "date": "2026-11-09",
+      "text": "新增 0 家；估值更新 2 家（UniPat 据投中网报道完成 3 亿美元新一轮，由投前 10 亿美元更新为投前 25 亿美元；Recursive Superintelligence 由榜单 47 亿美元更正为 46.5 亿美元）；毕业 0 家；核查旧榜单估值 10 家（Hark、Positron、Humans&、Nexthop AI、Ricursive Intelligence、Genspark、AMI Labs、Lightmatter、Black Forest Labs 估值不变、换为最新一轮来源，Recursive Superintelligence 见上）；另：Hark 改归应用层，Black Forest Labs 国家更正为德国；CesiumAstro、Upwind 记入未列入；week 改为 11月2日—11月8日，UniPat 替换 Isomorphic Labs（洽谈中）"
+    },
+    {
+      "date": "2026-11-08",
+      "text": "新增 0 家；估值更新 3 家（Etched 由榜单 103 亿美元更新为 2026.8 一轮的 210 亿美元；Safe Superintelligence 补入 2025.4 据报 320 亿美元估值、参与排序；SandboxAQ 56→57.5 亿美元）；毕业 0 家；核查旧榜单估值 10 家（Etched、SandboxAQ 见上；Higgsfield、Firmus、Saronic Technologies、Nuro、Synthesia、Luma AI 估值不变、换为最新一轮来源；Superhuman、MatX 未见新的定价一轮）；另补备注：Firmus 10 月撤回澳交所上市，松延动力据报秘密递交港股上市申请；Northwood Space（卫星地面站）记入未列入"
+    },
+    {
+      "date": "2026-11-07",
+      "text": "新增 0 家；估值更新 3 家（Applied Intuition 由榜单 60 亿美元更正为 150 亿美元、Wayve 90→86 亿美元、Runway 53.2→53 亿美元）；毕业 1 家（World Labs：AMD 于 9 月 28 日宣布以约 82 亿美元全股票收购，移入已毕业）；核查旧榜单估值 11 家（VAST Data、Fluidstack、Nscale、Skild AI、Mercor、Replit、Reflection AI、Wonderful 估值不变、换为最新一轮来源，另 3 家见估值更新）；OpenAI 据报首批约 110 亿美元到账、换为最新来源，Anthropic、Thinking Machines Lab 更新洽谈中估值。缺口核查：World Labs（更正 11 月 6 日结论：已被 AMD 宣布收购，移入已毕业）"
+    },
+    {
+      "date": "2026-11-06",
+      "text": "新增 9 家（新晋 3 家：Traversal、Future Secure AI、Sand.ai；补录 6 家：World Labs、Apptronik、d-Matrix、Writer、Isomorphic Labs、登临科技）；估值更新 10 家（Waymo、Shield AI、Zipline、Fal、Applied Compute、Physical Intelligence、Decagon、Lambda、Glean、Poolside），另有 Fireworks AI、Baseten、SambaNova 估值不变、换为最新一轮来源，可灵 AI 增资交割、Anthropic 递交 S-1 修订稿；毕业 5 家（Agility Robotics 11 月 5 日上市；xAI、Modular、Hugging Face、OpenRouter 由未列入移入已毕业）；核查旧榜单估值 12 家（Scale AI、Figure AI、Perplexity、Thinking Machines Lab 无新一轮）。缺口核查：World Labs（补录，据报约 50 亿美元）；1X（2026 年估值未披露，记入未列入）；Apptronik（补录，据报约 53 亿美元）；Agility Robotics（11 月 5 日经 SPAC 在纳斯达克上市，记入已毕业）；d-Matrix（补录，20 亿美元）；Writer（补录，19 亿美元）；Hebbia（约 7 亿美元，未达门槛）；Isomorphic Labs（补录，估值未披露）；Waymo（投后 1260 亿美元）；xAI（2026 年 2 月 2 日并入 SpaceX，记入已毕业）；Hugging Face（英伟达 9 月 3 日宣布收购，记入已毕业）；Modular（高通 7 月 29 日完成收购，记入已毕业）；OpenRouter（Stripe 8 月 19 日宣布收购，记入已毕业）"
+    },
+    {
+      "date": "2026-11-05",
+      "text": "名录扩为全量：由网站原 27 家扩为 360 家（汇总 CB Insights、Crunchbase、Dealroom、胡润、维基与本刊跟踪的融资报道）；网站名录改读数据库并提供 Excel 下载。"
+    }
+  ],
+  "count": 369,
+  "download": {
+    "at": "2026-12-04T04:30:26Z",
+    "id": "e8aa3e98749c4c5abba5b23ca260c164",
+    "name": "AI独角兽名录-20261204.xlsx",
+    "sizeBytes": 178237,
+    "url": "/_blob/e8aa3e98749c4c5abba5b23ca260c164"
+  },
+  "fx": {
+    "CAD": 0.702,
+    "CNY": 6.7069,
+    "EUR": 1.0957,
+    "GBP": 1.3122,
+    "HKD": 7.8282,
+    "INR": 93,
+    "JPY": 159.54,
+    "KRW": 1334.9,
+    "date": "2026-12-01",
+    "note": "人民币为中国外汇交易中心 12 月 1 日中间价；其余币种按欧洲央行 11 月 27 日欧元参考汇率交叉折算（本刊推算），仅用于排序。CNY/JPY/KRW/INR/HKD 为 1 美元兑本币；EUR/GBP/CAD 为 1 单位本币兑美元",
+    "sources": [
+      {
+        "label": "中新网：12 月 1 日人民币对美元中间价报 6.7069（2026-12-01）",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740398.shtml"
+      },
+      {
+        "label": "欧洲央行：欧元参考汇率（2026-11-27）",
+        "url": "https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf"
+      }
+    ]
+  },
+  "graduated": [
+    {
+      "date": "2026.11.19",
+      "how": "纳斯达克上市（代码 ANT），11 月 19 日首日交易；发行价每股 83 美元，高于 70—78 美元的区间，发行 9.8 亿股，募资约 813 亿美元；首日开盘 111.50 美元，收于 97.17 美元，较发行价涨 17.07%；上市前最近一轮为 2026.5 H 轮，投后估值 9650 亿美元。利益关联：本刊写作工具 Claude 的开发方",
+      "name": "Anthropic",
+      "src": {
+        "label": "雅虎财经：11 月 19 日美股收盘行情与 Anthropic 首日交易（2026-11-19）",
+        "level": "第三方可核实",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html"
+      }
+    },
+    {
+      "date": "2026.11.18",
+      "how": "Palo Alto Networks 11 月 18 日签署收购最终协议，作价约 45 亿美元（全股票，可调整），预计在其 2027 财年第三季度完成交割；此前 2026.11 一轮估值 32.5 亿美元",
+      "name": "Applied Compute",
+      "src": {
+        "label": "Palo Alto Networks 8-K 附件：签署收购 Applied Compute 的最终协议（2026-11-18）",
+        "level": "企业披露",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex992pressrelease_november.htm"
+      }
+    },
+    {
+      "date": "2026.11.16",
+      "how": "被 AMD 收购，9 月 28 日宣布（约 82 亿美元，全股票），11 月 16 日完成交割",
+      "name": "World Labs",
+      "src": {
+        "label": "AMD：完成对 World Labs 的收购（2026-11-16）",
+        "level": "企业披露",
+        "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/"
+      }
+    },
+    {
+      "date": "2026.11.10",
+      "how": "港交所主板上市（代码 09917），发行价 231 港元，全球发售所得款项净额约 14.8 亿港元；首日开盘 229 港元，低于发行价",
+      "name": "登临科技",
+      "src": {
+        "label": "东网：芯德半导体首挂上涨、登临科技低于发行价（2026-11-10）",
+        "level": "第三方可核实",
+        "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261110/bkn-20261110093054370-1110_00842_001.html"
+      }
+    },
+    {
+      "date": "2026.11.5",
+      "how": "与 SPAC Churchill Capital Corp XI 合并后在纳斯达克上市（代码 AGLT），合并投前股权价值约 25 亿美元",
+      "name": "Agility Robotics",
+      "src": {
+        "label": "TechCrunch：Agility 成为首家上市的纯人形机器人公司（2026-11-05）",
+        "level": "第三方可核实",
+        "url": "https://techcrunch.com/2026/11/05/agility-is-the-first-pure-humanoid-robot-company-on-the-stock-market-are-you-buying"
+      }
+    },
+    {
+      "date": "2026.11.4 宣布",
+      "how": "与 Dialpad 合并（全股票），双方 11 月 4 日宣布，Dialpad 首席执行官执掌合并后公司，Ada 首席执行官任首席 AI 官；公司未披露条款，据《环球邮报》作价约 6 亿加元（约 4.3 亿美元），低于 2021 年 C 轮的 12 亿美元；Dialpad 称预计 11 月 12 日前后交割",
+      "name": "Ada",
+      "src": {
+        "label": "Dialpad 新闻稿：Dialpad 与 Ada 合并，打造面向客户工作的智能体平台（2026-11-04）",
+        "level": "企业披露",
+        "url": "https://www.dialpad.com/press/dialpad-and-ada/"
+      }
+    },
+    {
+      "date": "2026.11.2 宣布",
+      "how": "Salesforce 签署最终协议收购，未披露价格（据 The Information 约 27 亿美元），待监管审批，预计 Salesforce 2028 财年第一季度交割",
+      "name": "Cresta",
+      "src": {
+        "label": "The Next Web：Salesforce 将收购 Cresta，把语音智能体并入 Service Cloud（2026-11-03）",
+        "level": "企业披露",
+        "url": "https://thenextweb.com/news/salesforce-cresta-2-7bn-voice-ai-agents"
+      }
+    },
+    {
+      "date": "2026.9.3 宣布",
+      "how": "英伟达宣布以约 129 亿美元收购，待监管审批、尚未交割",
+      "name": "Hugging Face",
+      "src": {
+        "label": "英伟达官方博客：英伟达将收购 Hugging Face（2026-09-03）",
+        "level": "企业披露",
+        "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"
+      }
+    },
+    {
+      "date": "2026.9",
+      "how": "科创板上市",
+      "name": "燧原科技",
+      "src": {
+        "label": "同花顺财经：燧原科技科创板申购开启（2026-09-02）",
+        "level": "第三方可核实",
+        "url": "https://news.10jqka.com.cn/20260902/c679523490.shtml"
+      }
+    },
+    {
+      "date": "2026.8.19 宣布",
+      "how": "Stripe 宣布收购，价格未披露（据报约 75 亿美元）",
+      "name": "OpenRouter",
+      "src": {
+        "label": "Stripe 新闻室：Stripe 同意收购 OpenRouter（2026-08-19）",
+        "level": "企业披露",
+        "url": "https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter"
+      }
+    },
+    {
+      "date": "2026.7.30 宣布",
+      "how": "名录内的 Nscale 签署最终协议收购，条款未披露（据彭博约 16.5 亿美元），预计 2026 年下半年交割",
+      "name": "Anyscale",
+      "src": {
+        "label": "Nscale：收购 Anyscale，完善全栈 AI 云平台（2026-07-30）",
+        "level": "企业披露",
+        "url": "https://www.nscale.com/press-releases/nscale-acquires-anyscale"
+      }
+    },
+    {
+      "date": "2026.7.29",
+      "how": "被高通收购，已交割（据报以股票支付，约 39 亿美元）",
+      "name": "Modular",
+      "src": {
+        "label": "高通新闻稿（纳斯达克转载）：完成收购 Modular（2026-07-29）",
+        "level": "企业披露",
+        "url": "https://www.nasdaq.com/press-release/qualcomm-completes-acquisition-modular-2026-07-29"
+      }
+    },
+    {
+      "date": "2026.7.26 宣布",
+      "how": "Microchip 签署最终协议收购，条款未披露（据 Globes 作价不高）；Microchip 预计 2026 年三季度末交割",
+      "name": "Hailo",
+      "src": {
+        "label": "Globes：Microchip 收购以色列边缘 AI 芯片公司 Hailo（2026-07-26）",
+        "level": "媒体转述",
+        "url": "https://en.globes.co.il/en/article-1001550424"
+      }
+    },
+    {
+      "date": "2026.7.17",
+      "how": "被 SAP 收购，已完成交割（5 月宣布，价格未披露）；SAP 计划四年投入超过 10 亿欧元，Prior Labs 独立运营",
+      "name": "Prior Labs",
+      "src": {
+        "label": "SAP News：SAP 完成对 Prior Labs 的收购（2026-07-17）",
+        "level": "企业披露",
+        "url": "https://news.sap.com/2026/07/sap-completes-prior-labs-acquisition/"
+      }
+    },
+    {
+      "date": "2026.7.9",
+      "how": "港交所主板上市（代码 03752），发行价 38 港元，对应市值约 99.46 亿港元，募资约 8.75 亿港元；首日开盘 38.02 港元。此前名录列 Dealroom 名单 16 亿美元",
+      "name": "珞石机器人",
+      "src": {
+        "label": "投中网：「全系列智能机器人第一股」珞石机器人上市（2026-07-09）",
+        "level": "第三方可核实",
+        "url": "https://m.chinaventure.com.cn/news/114-20260709-392221.html"
+      }
+    },
+    {
+      "date": "2026.7.8",
+      "how": "港股上市",
+      "name": "Momenta",
+      "src": {
+        "label": "澎湃新闻：Momenta港股上市首日收盘持平发行价（2026-07-08）",
+        "level": "第三方可核实",
+        "url": "https://m.thepaper.cn/newsDetail_forward_33541811"
+      }
+    },
+    {
+      "date": "2026.6.15 宣布",
+      "how": "Salesforce 签署最终协议，以约 36 亿美元收购（原 Intercom），待监管审批、尚未交割（预计 Salesforce 2027 财年第四季度完成）",
+      "name": "Fin",
+      "src": {
+        "label": "Salesforce：签署收购 Fin 的最终协议（2026-06-15）",
+        "level": "企业披露",
+        "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Fin/"
+      }
+    },
+    {
+      "date": "2026.6 宣布",
+      "how": "Cursor 母公司，被 SpaceX 以 600 亿美元收购",
+      "name": "Cursor（Anysphere）",
+      "src": {
+        "label": "Reuters：SpaceX 以 600 亿美元收购 Cursor 母公司（2026-06-16）",
+        "level": "媒体转述",
+        "url": "https://www.reuters.com/legal/transactional/spacex-buy-anysphere-60-billion-2026-06-16/"
+      }
+    },
+    {
+      "date": "2026.5",
+      "how": "纳斯达克上市",
+      "name": "Cerebras Systems",
+      "src": {
+        "label": "TechCrunch：Cerebras IPO 募资 55 亿美元（2026-05-14）",
+        "level": "媒体转述",
+        "url": "https://techcrunch.com/2026/05/14/cerebras-raises-5-5b-kicking-off-2026s-ipo-season-with-a-bang"
+      }
+    },
+    {
+      "date": "2026.4.17",
+      "how": "港股上市",
+      "name": "群核科技",
+      "src": {
+        "label": "澎湃新闻：杭州最新独角兽榜单，六小龙5家在榜1家已毕业（2026-04-23）",
+        "level": "第三方可核实",
+        "url": "https://www.thepaper.cn/newsDetail_forward_33035875"
+      }
+    },
+    {
+      "date": "2026.2.27",
+      "how": "纳斯达克上市（代码 GENB），以每股 16 美元发行 2500 万股、募资 4 亿美元，对应投后估值约 20 亿美元；首日收跌约 21%",
+      "name": "Generate Biomedicines",
+      "src": {
+        "label": "BioCentury：Generate 上市募资达标，首日下跌（2026-02-27）",
+        "level": "第三方可核实",
+        "url": "https://www.biocentury.com/article/658579/generate-ipo-meets-goal-but-shares-sink-in-aftermarket-public-equity-report"
+      }
+    },
+    {
+      "date": "2026.2.2",
+      "how": "被 SpaceX 收购（换股合并，已交割），合并后整体估值约 1.25 万亿美元",
+      "name": "xAI",
+      "src": {
+        "label": "SEC：SpaceX 2026 年二季度 10-Q，披露 2026-02-02 完成收购 X.AI Holdings",
+        "level": "企业披露",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm"
+      }
+    },
+    {
+      "date": "2026.2",
+      "how": "港股上市",
+      "name": "爱芯元智",
+      "src": {
+        "label": "新浪财经转科创板日报：爱芯元智IPO首日市值165亿港元（2026-02-10）",
+        "level": "第三方可核实",
+        "url": "https://cj.sina.com.cn/articles/view/2868676035/aafc85c302001mv3k"
+      }
+    },
+    {
+      "date": "2026.1.9",
+      "how": "港股上市",
+      "name": "MiniMax",
+      "src": {
+        "label": "新华财经：MiniMax 登陆港股，智谱前一日挂牌（2026-01-09）",
+        "level": "媒体转述",
+        "url": "https://www.cnfin.com/gs-lb/detail/20260109/4362956_1.html"
+      }
+    },
+    {
+      "date": "2026.1.8",
+      "how": "港股上市",
+      "name": "智谱",
+      "src": {
+        "label": "新华财经：MiniMax 登陆港股，智谱前一日挂牌（2026-01-09）",
+        "level": "媒体转述",
+        "url": "https://www.cnfin.com/gs-lb/detail/20260109/4362956_1.html"
+      }
+    },
+    {
+      "date": "2026.1.2",
+      "how": "港股上市",
+      "name": "壁仞科技",
+      "src": {
+        "label": "同花顺财经：燧原科技科创板申购开启（2026-09-02）",
+        "level": "第三方可核实",
+        "url": "https://news.10jqka.com.cn/20260902/c679523490.shtml"
+      }
+    },
+    {
+      "date": "2025.12.17",
+      "how": "科创板上市",
+      "name": "沐曦股份",
+      "src": {
+        "label": "同花顺财经：燧原科技科创板申购开启（2026-09-02）",
+        "level": "第三方可核实",
+        "url": "https://news.10jqka.com.cn/20260902/c679523490.shtml"
+      }
+    },
+    {
+      "date": "2025.12.5",
+      "how": "科创板上市",
+      "name": "摩尔线程",
+      "src": {
+        "label": "同花顺财经：燧原科技科创板申购开启（2026-09-02）",
+        "level": "第三方可核实",
+        "url": "https://news.10jqka.com.cn/20260902/c679523490.shtml"
+      }
+    },
+    {
+      "date": "2025.5",
+      "how": "被 CoreWeave 收购",
+      "name": "Weights & Biases",
+      "src": {
+        "label": "CoreWeave：完成收购 Weights & Biases（2025-05-05）",
+        "level": "企业披露",
+        "url": "https://coreweave.com/news/coreweave-completes-acquisition-of-weights-biases-2"
+      }
+    },
+    {
+      "date": "2025.3",
+      "how": "纳斯达克上市",
+      "name": "CoreWeave",
+      "src": {
+        "label": "Wikipedia：List of unicorn startup companies·前独角兽表（2026-11 读取）",
+        "level": "第三方估算",
+        "url": "https://en.wikipedia.org/wiki/List_of_unicorn_startup_companies"
+      }
+    },
+    {
+      "date": "2026",
+      "how": "港股上市",
+      "name": "天数智芯",
+      "src": {
+        "label": "新浪财经：天数智芯进入港股通标的名单（2026-06-09）",
+        "level": "第三方可核实",
+        "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-06-09/doc-iniauqux5184723.shtml"
+      }
+    },
+    {
+      "date": "2026",
+      "how": "已上市（Dealroom 标注）",
+      "name": "极视角",
+      "src": {
+        "label": "Dealroom：全部 272 家 AI 独角兽（2026-11 更新，2026-11 读取）",
+        "level": "第三方估算",
+        "url": "https://dealroom.co/unicorns/ai/"
+      }
+    },
+    {
+      "date": "2026",
+      "how": "已上市（Dealroom 标注）",
+      "name": "Fractal Analytics",
+      "src": {
+        "label": "Dealroom：全部 272 家 AI 独角兽（2026-11 更新，2026-11 读取）",
+        "level": "第三方估算",
+        "url": "https://dealroom.co/unicorns/ai/"
+      }
+    },
+    {
+      "date": "2026",
+      "how": "科创板上市",
+      "name": "宇树科技",
+      "src": {
+        "label": "京报网：宇树科技上市后首份季报（2026-10-29）",
+        "level": "企业披露",
+        "url": "https://news.bjd.com.cn/2026/10/29/12010930.shtml"
+      }
+    },
+    {
+      "date": "2025",
+      "how": "已上市（Dealroom 标注）",
+      "name": "明略科技",
+      "src": {
+        "label": "Dealroom：全部 272 家 AI 独角兽（2026-11 更新，2026-11 读取）",
+        "level": "第三方估算",
+        "url": "https://dealroom.co/unicorns/ai/"
+      }
+    },
+    {
+      "date": "2025",
+      "how": "已上市（Dealroom 标注）",
+      "name": "滴普科技",
+      "src": {
+        "label": "Dealroom：全部 272 家 AI 独角兽（2026-11 更新，2026-11 读取）",
+        "level": "第三方估算",
+        "url": "https://dealroom.co/unicorns/ai/"
+      }
+    },
+    {
+      "date": "2025",
+      "how": "已上市（Dealroom 标注）",
+      "name": "云知声",
+      "src": {
+        "label": "Dealroom：全部 272 家 AI 独角兽（2026-11 更新，2026-11 读取）",
+        "level": "第三方估算",
+        "url": "https://dealroom.co/unicorns/ai/"
+      }
+    },
+    {
+      "date": "2025",
+      "how": "已上市（Dealroom 标注）",
+      "name": "五一视界",
+      "src": {
+        "label": "Dealroom：全部 272 家 AI 独角兽（2026-11 更新，2026-11 读取）",
+        "level": "第三方估算",
+        "url": "https://dealroom.co/unicorns/ai/"
+      }
+    }
+  ],
+  "note": "名录汇总 CB Insights、Crunchbase、Dealroom、胡润、维基等榜单与本刊跟踪的融资报道，按最近一轮估值折算美元排序；榜单估值多为最近一轮的旧数，以公司公告和最新报道为准。",
+  "rosterAsset": "5ef49d5cd984330941fe2c46344b3311",
+  "updatedAt": "2026-12-04T04:30:05Z",
+  "week": {
+    "items": [
+      {
+        "deal": "新一轮超过 30 亿美元，估值 780 亿美元，较 9 月的 480 亿美元高六成以上；年化收入超过 14 亿美元（12/3）",
+        "name": "Cognition",
+        "src": {
+          "label": "TechCrunch：Cognition 估值三个月内由 480 亿美元升至 780 亿美元（2026-12-03）",
+          "level": "企业披露",
+          "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+        },
+        "tag": "估值跃升",
+        "what": "AI 编程智能体（Devin、Windsurf）"
+      },
+      {
+        "deal": "G 轮 30 亿美元，分两档估值 260 亿和 300 亿美元，较 6 月的 130 亿美元翻倍有余（12/3）",
+        "name": "Baseten",
+        "src": {
+          "label": "Baseten 新闻稿：完成 30 亿美元融资（2026-12-03）",
+          "level": "企业披露",
+          "url": "https://globenewswire.com/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html"
+        },
+        "tag": "估值跃升",
+        "what": "AI 模型推理部署平台"
+      },
+      {
+        "deal": "B 轮 1.4 亿美元，Elad Gil、Thrive Capital 领投，估值 14 亿美元（12/3）",
+        "name": "Method Security",
+        "src": {
+          "label": "The Next Web：Method Security 以 14 亿美元估值融资 1.4 亿美元（2026-12-03）",
+          "level": "企业披露",
+          "url": "https://thenextweb.com/news/method-security-140m-series-b-1-4b-valuation-thrive-elad-gil"
+        },
+        "tag": "新晋",
+        "what": "用 AI 智能体模拟攻击的网络防御平台"
+      },
+      {
+        "deal": "种子轮 12 亿美元，Radical Ventures、Khosla Ventures 联合领投，估值未披露（12/2）",
+        "name": "Discovery Loop",
+        "src": {
+          "label": "TechCrunch：杰夫·迪恩的新公司 Discovery Loop 完成 12 亿美元种子轮（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+        },
+        "tag": "新晋",
+        "what": "杰夫·迪恩创办的 AI 科研自动化实验室"
+      },
+      {
+        "deal": "据彭博，洽谈融资 20 亿—30 亿美元，投前估值约 2320 亿美元，TPG 拟领投；8 月为 1900 亿美元（12/2）",
+        "name": "Databricks",
+        "src": {
+          "label": "金融界转载智通财经：Databricks 洽谈新一轮融资，投前估值或达 2320 亿美元（2026-12-03）",
+          "level": "媒体转述",
+          "url": "https://finance.jrj.com.cn/2026/12/03071859365810.shtml"
+        },
+        "tag": "洽谈中",
+        "what": "数据与 AI 平台"
+      },
+      {
+        "deal": "据报近期完成数十亿元新一轮，估值超过 600 亿元，10 月据报约 500 亿元；公司未回应（12/1）",
+        "name": "智元机器人",
+        "src": {
+          "label": "21 世纪经济报道（国际金融报）：传智元完成新一轮数十亿元融资，估值升至 600 亿元（2026-12-01）",
+          "level": "媒体转述",
+          "url": "https://www.21jingji.com/article/20261201/herald/c0d96f0c4e9157d78549d582a217d073.html"
+        },
+        "tag": "估值跃升",
+        "what": "人形机器人与具身大模型"
+      },
+      {
+        "deal": "据智通财经，新一轮近 2 亿美元，投后估值 32 亿美元，较 6 月 B+ 轮的 20.5 亿美元涨约六成（11/27）",
+        "name": "哩布哩布（LiblibAI）",
+        "src": {
+          "label": "证券之星转载智通财经：LiblibAI 母公司完成近 2 亿美元融资，投后估值 32 亿美元（2026-11-27）",
+          "level": "媒体转述",
+          "url": "https://stock.stockstar.com/IG2026112700031366.shtml"
+        },
+        "tag": "估值跃升",
+        "what": "AI 图像/视频创作社区与工具"
+      },
+      {
+        "deal": "A 轮超过 2 亿美元，Coatue 领投、Arm 战略投资，公司称交割后估值超过 22 亿美元（11/30）",
+        "name": "Nuvacore",
+        "src": {
+          "label": "Nuvacore 新闻稿：将融资超过 2 亿美元，为 AI 时代重塑 CPU 性能（2026-11-30）",
+          "level": "企业披露",
+          "url": "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era"
+        },
+        "tag": "新晋",
+        "what": "面向 AI 数据中心的高性能 CPU 芯片"
+      }
+    ],
+    "range": "11月27日—12月3日"
+  }
+}

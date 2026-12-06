@@ -1,0 +1,164 @@
+{
+  "asOf": "北京时间 12 月 1 日 07:22",
+  "date": "2026年12月1日",
+  "day": "2026-12-01",
+  "figure": {
+    "src": {
+      "label": "《财富》：谁为AI革命买单（景顺布里尔撰文，2026-11-30）",
+      "level": "第三方估算",
+      "url": "https://fortune.com/2026/11/30/ai-debt-hyperscalers-investment-grade-credit-bonds-invesco-matt-brill/"
+    },
+    "text": "自2024年底以来大型云厂商新增的债务，同期其息税折旧摊销前利润增加3230亿美元，借钱的速度略快于赚钱。",
+    "unit": "美元",
+    "value": "3650亿"
+  },
+  "generated": {
+    "at": "2026-11-30T23:23:00Z",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "sec-models",
+        "label": "行业分析 05 · 模型公司",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "TechCrunch：Anthropic推迟下一代模型，阿莫代伊呼吁立法为前沿设限（2026-11-30）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
+          "label": "福布斯：阿莫代伊称下一代模型至少推迟6周（2026-11-30）",
+          "level": "媒体转述",
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/11/30/anthropic-delaying-next-model-by-at-least-6-weeks-amodei-says/"
+        }
+      ],
+      "tag": "模型公司",
+      "text": "Anthropic首席执行官达里奥·阿莫代伊（Dario Amodei）11月30日发表长文称，公司下一代模型的预训练由11月推迟到明年1月，至少推迟6周。据TechCrunch报道，公司已把100多名从事强化学习、预训练和推理的技术人员调往对齐、安全与监控项目，用于加固模型权重的安全和提升对齐质量，并称此次推迟并非针对某一具体事故。阿莫代伊同时主张立法设定门槛：能力达标而安全措施未跟上的模型不得训练或部署，前沿模型用于改进下一代模型前须等待60至90天。",
+      "title": "Anthropic将下一代模型预训练推迟至明年1月",
+      "why": "这是头部模型公司首次主动放慢旗舰模型的训练节奏，算力采购和交付节奏可能随之后移，云厂商与芯片厂商的订单确认时点值得留意。上市后的Anthropic要在安全承诺与收入增长之间取舍，推迟对明年收入的影响公司尚未量化。利益披露：本刊写作工具由Anthropic提供。"
+    },
+    {
+      "link": {
+        "anchor": "m-credit",
+        "label": "资本市场 · 信用",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "彭博（The Edge Malaysia转载）：AI债务潮颠覆信用市场应对压力的老办法（2026-11-30）",
+          "level": "媒体转述",
+          "url": "https://theedgemalaysia.com/node/827971"
+        },
+        {
+          "label": "《财富》：谁为AI革命买单（景顺布里尔撰文，2026-11-30）",
+          "level": "第三方估算",
+          "url": "https://fortune.com/2026/11/30/ai-debt-hyperscalers-investment-grade-credit-bonds-invesco-matt-brill/"
+        }
+      ],
+      "tag": "信用市场",
+      "text": "据彭博11月30日报道，彭博指数显示，美国AA级公司债的平均风险溢价即将首次高于A级。Alphabet、Meta和亚马逊三家已占美国AA级公司债指数约三分之一，三家的信用违约互换成本今年至少翻倍。景顺固定收益北美投资级信用主管马特·布里尔（Matt Brill）在《财富》撰文称，今年亚马逊发行美元债630亿美元、Alphabet发行450亿美元，自2024年底以来大型云厂商债务增加3650亿美元，同期息税折旧摊销前利润增加3230亿美元。",
+      "title": "云厂商大举发债，美国AA级债券风险溢价逼近A级",
+      "why": "信用评级更高的公司反而要付更高利息，说明债券投资者已开始为AI资本开支的集中度定价，融资成本上升会直接拉长这一轮投资的回本周期。布里尔预计云厂商自由现金流2027年触底于约负2000亿美元，表外融资尚未计入上述数字，实际杠杆可能更高。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "凤凰网财经：市场继续反弹，创业板指涨超4%（2026-11-30）",
+          "level": "第三方可核实",
+          "url": "https://finance.ifeng.com/c/8yTVB1hFq0R"
+        },
+        {
+          "label": "证券时报（21财经转载）：机器人、芯片、人工智能等集体涨停（2026-11-30）",
+          "level": "媒体转述",
+          "url": "https://m.21jingji.com/article/20261130/herald/febbb81c5b96aad47b054095d9a7703a.html"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "11月30日A股延续上周五的反弹，上证指数收涨1.89%，深证成指涨3.14%，创业板指涨4.02%，全天成交2.35万亿元，逾4900只个股上涨。据证券时报统计，华为概念主力资金净流入181亿元，半导体、国家大基金概念各超100亿元；虎嗅统计全天233只个股涨停、无一跌停。华为昇腾产业链的拓维信息、华胜天成，以及先进封装和存储方向的长电科技、北方华创、兆易创新等涨停。",
+      "title": "A股成交2.35万亿元，华为概念获181亿元资金净流入",
+      "why": "资金集中在国产算力、先进封装和存储环节，与美国近期收紧对华芯片及海外算力出口的背景一致，市场押注的是国产替代需求。但多家媒体的收评都没有给出明确的政策或业绩催化；国产芯片的产能与良率能否跟上订单，要看后续财报验证。"
+    },
+    {
+      "link": {
+        "anchor": "sec-apps",
+        "label": "行业分析 06 · 应用与入口",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "GeekWire：亚马逊推出AI原生文档、表格和幻灯片挑战微软与谷歌（2026-11-30）",
+          "level": "媒体转述",
+          "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/"
+        },
+        {
+          "label": "TNW：AWS推出Quick Docs、Sheets和Slides（2026-11-30）",
+          "level": "媒体转述",
+          "url": "https://thenextweb.com/news/aws-quick-docs-sheets-slides-microsoft-365-google-workspace"
+        }
+      ],
+      "tag": "云与软件",
+      "text": "亚马逊云科技（AWS）11月30日在re:Invent大会开幕时宣布，在AI工作平台AWS Quick中推出Quick Docs、Quick Sheets和Quick Slides三款应用：文档12月开放预览，表格和幻灯片2027年1月预览。据GeekWire报道，三款应用不另收费，包含在每用户每月20美元（专业版）和40美元（企业版）的现有订阅中；公司称每月有逾15万名亚马逊员工使用文档应用背后的技术。",
+      "title": "亚马逊云推出AI文档、表格和幻灯片，直接对标微软",
+      "why": "办公软件是AI应用变现最直接的入口之一。微软今年推出每用户每月99美元的Microsoft 365新档位，据GeekWire，7月微软Copilot付费席位逾3000万个，约占商业用户的7%；亚马逊以不加价捆绑切入，可能压低AI办公的定价。高德纳分析师认为大企业短期内不会替换现有套件，中小企业更可能尝试。"
+    },
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "路透（Investing.com转载）：黄仁勋国会问询将宣誓进行（2026-11-30）",
+          "level": "媒体转述",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-ceo-jensen-huangs-congressional-interview-to-be-under-oath-5057008"
+        },
+        {
+          "label": "Motley Fool：本周国会问询与GTC大会撞期（2026-11-30）",
+          "level": "媒体转述",
+          "url": "https://www.fool.com/investing/2026/11/30/nvidia-stock-congress-and-gtc-collide-this-week/"
+        }
+      ],
+      "tag": "芯片与监管",
+      "text": "据路透11月30日报道，美国众议院外交事务委员会发言人称，英伟达首席执行官黄仁勋12月1日（美东）接受国会委员会问询时须宣誓作证。英伟达GTC华盛顿大会11月30日至12月3日举行，据Motley Fool报道，原定由黄仁勋主讲的1日主题演讲改由超大规模与高性能计算副总裁伊恩·巴克（Ian Buck）主讲。议员关注的是英伟达先进芯片是否被违规转运至中国。",
+      "title": "黄仁勋接受众议院问询将宣誓作证，GTC华盛顿演讲改由他人主讲",
+      "why": "宣誓意味着证词具有法律约束力，问询结果可能影响下一代芯片的出口审查和英伟达东南亚业务。英伟达预计四季度收入1300亿美元，未计入对华数据中心销售；若审查进一步收紧，受影响的是海外新云的芯片供应，而非美国本土需求。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "《华尔街日报》中文版",
+      "src": {
+        "label": "TNW：据《华尔街日报》SpaceX与特斯拉接近合并（2026-11-30）",
+        "level": "媒体转述",
+        "url": "https://thenextweb.com/news/spacex-tesla-merger-eu-china-scrutiny-20-percent-premium"
+      },
+      "text": "据《华尔街日报》，双方或在年底前后达成协议，两家合计市值约3.4万亿美元；11月30日特斯拉收涨3.4%。",
+      "title": "据报SpaceX与特斯拉洽谈全股票合并"
+    }
+  ],
+  "watch": [
+    {
+      "text": "黄仁勋1日宣誓接受众议院委员会问询，英伟达总法律顾问特特2日出席：看议员会后是否公开转运芯片的证据。",
+      "when": "12月1日至2日（美东）"
+    },
+    {
+      "text": "AWS首席执行官加曼在re:Invent发表主题演讲，OpenAI首席执行官奥尔特曼同台：看Trainium芯片与OpenAI合作有无新的容量或金额。",
+      "when": "北京时间12月2日0:30"
+    },
+    {
+      "text": "参议院银行委员会公开听证，黄仁勋出席；同日特斯拉召开年度股东大会：看出口管制立法动向，以及SpaceX与特斯拉合并是否公布条款。",
+      "when": "12月3日（美东）"
+    }
+  ],
+  "weekday": "周二"
+}

@@ -1,0 +1,26 @@
+{
+  "articles": [],
+  "asOf": "2026年11月6日",
+  "contentAsset": "9fbf16b686b8820bb234f213b00e341d",
+  "coverArt": {
+    "alt": "一座数据中心立在一摞越垒越歪、底部开裂的债券证书上，楼顶吊车正把一块红色芯片吊上去",
+    "credit": "插图：AI商业周刊",
+    "file": "cover-money.svg",
+    "url": "/_blob/c13d3132c0326be29e7f670ec2e02d7f"
+  },
+  "dateLabel": "2026年11月7日",
+  "day": "2026-11-07",
+  "generated": {
+    "at": "2026-11-07T09:59:10+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "no": 3,
+  "pdf": {
+    "id": "e638b1a9fe9d530039b29d3336682cad",
+    "name": "AI商业周刊-第03期-20261107.pdf",
+    "pages": 83,
+    "sizeBytes": 5633496,
+    "url": "/_blob/e638b1a9fe9d530039b29d3336682cad"
+  },
+  "theme": "AI 的钱从哪来：中美日韩台资本市场的 AI 股之争与 AI 债务"
+}

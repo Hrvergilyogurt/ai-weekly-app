@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 524" width="1200" height="524" role="img" aria-label="点区间图：截至2026年6月底的算力利用率。全国智能算力实际利用率36.8%；国资和西部千卡级智算项目25%—45%；企业级通用算力中心10%—15%。横轴为0到100%，灰色区间为100%以内尚未用上的部分。">
+<rect x="0.0" y="0.0" width="1200.0" height="524.0" fill="#f6f8f6"></rect>
+<rect x="0.0" y="0.0" width="72.0" height="9.0" fill="#0d6a54"></rect>
+<text x="32.0" y="44.0" font-size="19" fill="#64717a" text-anchor="start" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">利用率（%）</text>
+<rect x="947.0" y="29.0" width="22.0" height="14.0" fill="#b0381f"></rect>
+<text x="977.0" y="44.0" font-size="19" fill="#36434c" text-anchor="start" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">利用率</text>
+<rect x="1062.0" y="29.0" width="22.0" height="14.0" fill="#d2d9d3"></rect>
+<text x="1092.0" y="44.0" font-size="19" fill="#36434c" text-anchor="start" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">尚未用上</text>
+<line x1="260.0" y1="82.0" x2="260.0" y2="342.0" stroke="#d2d9d3" stroke-width="1.2"></line>
+<text x="260.0" y="366.0" font-size="17" fill="#64717a" text-anchor="middle" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">0%</text>
+<line x1="472.5" y1="82.0" x2="472.5" y2="342.0" stroke="#d2d9d3" stroke-width="1.2"></line>
+<text x="472.5" y="366.0" font-size="17" fill="#64717a" text-anchor="middle" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">25%</text>
+<line x1="685.0" y1="82.0" x2="685.0" y2="342.0" stroke="#d2d9d3" stroke-width="1.2"></line>
+<text x="685.0" y="366.0" font-size="17" fill="#64717a" text-anchor="middle" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">50%</text>
+<line x1="897.5" y1="82.0" x2="897.5" y2="342.0" stroke="#d2d9d3" stroke-width="1.2"></line>
+<text x="897.5" y="366.0" font-size="17" fill="#64717a" text-anchor="middle" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">75%</text>
+<line x1="1110.0" y1="82.0" x2="1110.0" y2="342.0" stroke="#d2d9d3" stroke-width="1.2"></line>
+<text x="1110.0" y="366.0" font-size="17" fill="#64717a" text-anchor="middle" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">100%</text>
+<text x="32.0" y="112.0" font-size="20" fill="#121b22" text-anchor="start" font-weight="700" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">全国智能算力</text>
+<text x="32.0" y="138.0" font-size="20" fill="#121b22" text-anchor="start" font-weight="700" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">实际利用率</text>
+<rect x="260.0" y="105.0" width="850.0" height="22.0" fill="#e3e8e4"></rect>
+<rect x="260.0" y="105.0" width="312.8" height="22.0" fill="#b0381f"></rect>
+<text x="584.8" y="123.0" font-size="20" fill="#b0381f" text-anchor="start" font-weight="700" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">36.8%</text>
+<text x="32.0" y="204.0" font-size="20" fill="#121b22" text-anchor="start" font-weight="700" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">国资和西部</text>
+<text x="32.0" y="230.0" font-size="20" fill="#121b22" text-anchor="start" font-weight="700" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">千卡级智算项目</text>
+<rect x="260.0" y="197.0" width="850.0" height="22.0" fill="#e3e8e4"></rect>
+<rect x="260.0" y="197.0" width="212.5" height="22.0" fill="#d9a597"></rect>
+<rect x="472.5" y="197.0" width="170.0" height="22.0" fill="#b0381f"></rect>
+<text x="654.5" y="215.0" font-size="20" fill="#b0381f" text-anchor="start" font-weight="700" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">25%—45%</text>
+<text x="32.0" y="296.0" font-size="20" fill="#121b22" text-anchor="start" font-weight="700" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">企业级通用</text>
+<text x="32.0" y="322.0" font-size="20" fill="#121b22" text-anchor="start" font-weight="700" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">算力中心</text>
+<rect x="260.0" y="289.0" width="850.0" height="22.0" fill="#e3e8e4"></rect>
+<rect x="260.0" y="289.0" width="85.0" height="22.0" fill="#d9a597"></rect>
+<rect x="345.0" y="289.0" width="42.5" height="22.0" fill="#b0381f"></rect>
+<text x="399.5" y="307.0" font-size="20" fill="#b0381f" text-anchor="start" font-weight="700" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">10%—15%</text>
+<rect x="672.8" y="102.0" width="152.0" height="30.0" fill="#ffe24d"></rect><text x="680.8" y="123.0" font-size="17" fill="#121b22" text-anchor="start" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">全国平均不到四成</text>
+<text x="260.0" y="394.0" font-size="16" fill="#64717a" text-anchor="start" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">区间条：浅色到区间下限，深色为区间（不同项目的利用率不同）</text>
+<line x1="32.0" y1="434.0" x2="1168.0" y2="434.0" stroke="#d2d9d3" stroke-width="1.2"></line>
+<text x="32.0" y="464.0" font-size="17" fill="#64717a" text-anchor="start" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">截至2026年6月底的读数，来自第一财经10月26日刊发的上海社会科学院郭进文章，综合工信部、中国信通院、IDC和浪潮数据，没有写明单一出处〔第</text>
+<text x="32.0" y="490.0" font-size="17" fill="#64717a" text-anchor="start" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">三方估算〕。《学习时报》给出的全国算力设施上架率为71.4%，上架率看机柜装没装设备，与利用率口径不同，未画入图中。</text>
+</svg>

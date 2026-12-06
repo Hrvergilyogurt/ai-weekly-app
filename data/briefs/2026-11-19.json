@@ -1,0 +1,159 @@
+{
+  "asOf": "北京时间 11 月 19 日 07:24",
+  "date": "2026年11月19日",
+  "day": "2026-11-19",
+  "figure": {
+    "src": {
+      "label": "路透（Business Recorder 转载）：英伟达停止向中国发运获批 AI 芯片（2026-11-18）",
+      "level": "媒体转述",
+      "url": "https://www.brecorder.com/news/40449576/nvidia-stops-shipping-us-approved-ai-chips-to-china?v=TKxsu5fb5EzdSl7afkpGtgx6"
+    },
+    "text": "据路透，滞留香港、等待中方批准进口的英伟达 H200 数量；美方放行了，北京没放，英伟达随后停止对华发货。",
+    "unit": "块 H200",
+    "value": "约 60 万"
+  },
+  "generated": {
+    "at": "2026-11-19T07:24:35+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "m-primary",
+        "label": "资本市场 · 一级市场",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "TechCrunch：Anthropic 据报以每股 83 美元定价，高于预期区间（2026-11-18）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/"
+        },
+        {
+          "label": "《财富》：Anthropic 定价 83 美元，估值 1.5 万亿美元（2026-11-18）",
+          "level": "媒体转述",
+          "url": "https://fortune.com/2026/11/18/anthropic-prices-ipo-83-per-share-1-5-trillion/"
+        }
+      ],
+      "tag": "资本市场",
+      "text": "据彭博、CNBC 等美东 11 月 18 日报道（均援引知情人士），Anthropic 上市定价每股 83 美元，比 70—78 美元的区间上限高 5 美元，发行规模有所扩大，但未见新股数。按此价格，完全摊薄估值约 1.5 万亿美元，高于 5 月私募时的 9650 亿美元。另有英伟达、微软、台积电等七方按发行价认购 260 亿美元无投票权股份。股票代码 ANT，美东 19 日在纳斯达克开始交易。公司尚未发布定价公告。",
+      "title": "Anthropic据报以每股83美元定价，高于区间上限",
+      "why": "按招股书 8.25 亿股粗算，公开发行加私募募资约 945 亿美元（本刊推算），多出来的钱主要会流向算力合同。供应商同时是股东，这种“循环”安排会让收入和投资难以分开看。首日表现将成为 OpenAI 等后来者的估值参照，最终股数和超额配售仍待公司公告。利益披露：本刊使用的 Claude 由 Anthropic 开发。"
+    },
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "路透（Business Recorder 转载）：英伟达停止向中国发运获批 AI 芯片（2026-11-18）",
+          "level": "媒体转述",
+          "url": "https://www.brecorder.com/news/40449576/nvidia-stops-shipping-us-approved-ai-chips-to-china?v=TKxsu5fb5EzdSl7afkpGtgx6"
+        },
+        {
+          "label": "Kantan News：美国会委员会提议对华 AI 芯片出口设产能要求（2026-11-18）",
+          "level": "媒体转述",
+          "url": "https://kantan.news/news/us-congressional-committee-proposes-production-requirements-for-ai-chip-exports-to-china"
+        }
+      ],
+      "tag": "芯片与中国",
+      "text": "据路透，临时 CEO 克雷斯在美东 11 月 17 日的财报电话会上说，公司已不再向中国发运获美方许可的 Hopper 数据中心产品（含 H200），目前没有继续发货的计划，未说明原因和是否永久。上季度这类产品对华销售约 24 亿美元。路透此前报道，约 60 万块 H200 滞留香港，等待中方批准进口。美中经济与安全审查委员会 18 日发布年报，建议对华出口先进 AI 芯片的企业须证明不挤占美国国内的晶圆、HBM 和封装产能，虚假陈述可追究刑责。",
+      "title": "英伟达停止对华发货H200，美国会委员会提议再加门槛",
+      "why": "卡住对华芯片的已不只是美方：北京也在限制 H200 进口、推国产替代，英伟达的中国收入在指引里已归零。对国内大模型公司来说，算力缺口要靠昇腾等国产芯片补，成本和软件生态都是短板。委员会的建议要国会立法才生效，能否落地还不确定。"
+    },
+    {
+      "link": {
+        "anchor": "sec-models",
+        "label": "行业分析 05 · 模型公司",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "AI Catchup：GPT-6.2 Astra 与 Sol 的价格、评测与开放范围（2026-11-17）",
+          "level": "媒体转述",
+          "url": "https://aicatchup.com/news/openai-gpt-6-2-astra-sol"
+        },
+        {
+          "label": "ExplainX：GPT-6.2 Astra 与 Sol 上线，定价 8/40 与 2/10 美元（2026-11-17）",
+          "level": "媒体转述",
+          "url": "https://explainx.ai/blog/openai-gpt-6-2-astra-sol-launch-pricing-benchmarks-november-2026"
+        }
+      ],
+      "tag": "模型价格",
+      "text": "OpenAI 美东 11 月 17 日发布 GPT-6.2 Astra 和 GPT-6.2 Sol。旗舰 Astra 的 API 价格为每百万输入 Token 8 美元、输出 40 美元，比 GPT-6 Astra 的 10 美元和 50 美元低 20%；缓存输入从 1 美元降到 0.4 美元。Sol 维持每百万输入 2 美元、输出 10 美元不变。公司称 Astra 在多项智能体评测上提升，同时完成任务用的输出 Token 更少。",
+      "title": "OpenAI发布GPT-6.2，旗舰Astra接口价降两成",
+      "why": "旗舰价格三个月内再降两成，说明头部厂商在用降价换用量，单位 Token 的毛利会被压缩。对正在上市、靠模型收入支撑估值的公司，这是收入端的压力；对企业用户，智能体任务的成本门槛继续下降。降价能否被用量增长抵消，要看下一季度的收入数据。评测结果为公司自报。"
+    },
+    {
+      "link": {
+        "anchor": "sec-energy",
+        "label": "行业分析 01 · 能源与数据中心",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "WCLU 电台：肯塔基电力申请为大型数据中心建 28 亿美元电厂（2026-11-18）",
+          "level": "媒体转述",
+          "url": "https://www.wcluradio.com/2026/11/18/kentucky-power-asks-permission-to-build-a-2-8-billion-power-plant-for-big-data-center/"
+        }
+      ],
+      "tag": "数据中心",
+      "text": "据 11 月 18 日报道，美国电力公司（AEP）旗下肯塔基电力向州公用事业委员会申请，建一座最高 769 兆瓦的燃气联合循环电厂，造价约 28.1 亿美元，2031 年投运。用电方是 TeraWulf 规划中的 1 吉瓦超大规模数据中心，公司称可能再扩一倍。TeraWulf 将在 10 年内拿出约 1 亿美元补贴居民冬季电费；电力公司称现有用户电价不会上涨。",
+      "title": "肯塔基电力拟花28亿美元建燃气电厂，供1吉瓦数据中心",
+      "why": "数据中心的瓶颈正从芯片转到电力：一座电厂要五年才能投运，钱先由公用事业垫付。中期选举后“谁为电网买单”成了地方审批的焦点，补贴电费、按合同容量收费是开发商换取同意的新成本。居民长期电费会不会被摊高，州议员已表示明年要立法设防。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "21 世纪经济报道：算力板块大爆发（2026-11-18）",
+          "level": "媒体转述",
+          "url": "https://www.21jingji.com/article/20261118/herald/0d31feadff085bceff15047c2c9c11b1.html"
+        },
+        {
+          "label": "21 世纪经济报道：寒武纪、摩尔线程、海光信息等集体大涨（2026-11-18）",
+          "level": "媒体转述",
+          "url": "https://m.21jingji.com/article/20261118/herald/f5d99367683fafe1db2bbd330d804196.html"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "11 月 18 日 A 股国产算力、光通信板块走强：华工科技盘中一度涨停，华胜天成 4 天 3 板，卡莱特“20cm”涨停，中贝通信、常山北明等涨停；寒武纪、摩尔线程、海光信息等早盘集体上涨。华工科技前三季度光互联业务收入 65.39 亿元，同比增 26%。媒体称昇腾 910C 超节点已部署超过 1000 套。",
+      "title": "A股国产算力与光模块走强，多股涨停",
+      "why": "上周科创 50 单日跌超 5%，本周又因“英伟达退出、国产替代”的预期反弹，说明 A 股算力股主要在交易政策和情绪。真正要看的是国产芯片能否接住大模型公司的算力需求，以及光模块订单能否落到利润上；昇腾部署数为媒体转述，未见公司披露。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "Business Insider",
+      "src": {
+        "label": "LavX（转载 Tom's Hardware）：英伟达 CEO 离职后承诺 12 月前加薪发股（2026-11-18）",
+        "level": "媒体转述",
+        "url": "https://news.lavx.hu/article/nvidia-promises-pay-raises-and-equity-before-december-after-ceo-departure"
+      },
+      "text": "据报道，临时 CEO 克雷斯 11 月 18 日在首次全员会上称，加薪和追加股权提前到 12 月发放。",
+      "title": "英伟达提前到12月给员工加薪、追加股权"
+    }
+  ],
+  "watch": [
+    {
+      "text": "特朗普与习近平在深圳会晤：看是否谈及芯片出口管制，以及双方讨论中的 AI 事故通报机制有无进展。",
+      "when": "11 月 19 日"
+    },
+    {
+      "text": "阿里巴巴公布 9 月季度业绩：看云业务增速、资本开支，以及通义旗舰转闭源后的商业化说法。",
+      "when": "11 月 19 日"
+    },
+    {
+      "text": "Anthropic 以代码 ANT 在纳斯达克首日交易，看开盘相对 83 美元发行价的表现。利益披露：本刊使用的 Claude 由 Anthropic 开发。",
+      "when": "北京时间 11 月 19 日晚"
+    }
+  ],
+  "weekday": "周四"
+}

@@ -1,0 +1,132 @@
+{
+  "asOf": "北京时间 11 月 26 日 07:22",
+  "date": "2026年11月26日",
+  "day": "2026-11-26",
+  "figure": {
+    "src": {
+      "label": "路透（Investing.com转载）：标普将英伟达评级列入下调观察（2026-11-25）",
+      "level": "媒体转述",
+      "url": "https://za.investing.com/news/stock-market-news/sp-global-places-nvidia-rating-on-creditwatch-negative-on-rising-management-and-governance-risks-4597377"
+    },
+    "text": "据路透报道，截至11月25日收盘，英伟达股价较10月6日高点累计下跌约38%；同日标普将其AA评级列入负面观察。",
+    "unit": "",
+    "value": "38%"
+  },
+  "generated": {
+    "at": "2026-11-26T07:22:40+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "m-credit",
+        "label": "资本市场 · 信用",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "路透（Investing.com转载）：标普警告英伟达董事会独立性受损，评级列入下调观察（2026-11-25）",
+          "level": "媒体转述",
+          "url": "https://za.investing.com/news/stock-market-news/sp-global-places-nvidia-rating-on-creditwatch-negative-on-rising-management-and-governance-risks-4597377"
+        },
+        {
+          "label": "雅虎财经：标普因治理问题将英伟达列入信用观察（2026-11-25）",
+          "level": "媒体转述",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-puts-nvidia-creditwatch-over-192625970.html"
+        }
+      ],
+      "tag": "信用",
+      "text": "标普全球评级11月25日（美东）将英伟达的AA长期评级列入负面信用观察，并把管理与治理评估从“正面”下调为“中性”，理由是部分董事任期过长可能影响独立性、对高管的监督偏弱、缺少接班安排。标普称，若在90天内下调，幅度大概率为一个等级，公司的竞争地位和财务状况并未改变。穆迪表示其Aa1评级和稳定展望不受影响。据路透报道，英伟达当日收跌近4%，较10月6日高点累计下跌约38%。",
+      "title": "标普将英伟达AA评级列入负面观察，指董事会独立性存疑",
+      "why": "这是评级机构首次因黄仁勋去留风波对英伟达动用评级工具，治理问题从股价波动延伸到了融资成本。英伟达本身负债不多，一个等级的下调对其影响有限；更值得看的是，它为下游新云和数据中心提供的担保与融资安排，会不会因此被重新定价。董事会改组方案和90天内的评级结论仍不确定。"
+    },
+    {
+      "link": {
+        "anchor": "t-memory",
+        "label": "热点话题 · 存储涨价",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "Wisevoter（援引TrendForce）：韩国芯片厂获长江存储Xtacking技术授权（2026-11-25）",
+          "level": "媒体转述",
+          "url": "https://wisevoter.com/world/2026/11/25/korean-chipmakers-license-ymtc-xtacking-3d-nand"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "据日经亚洲11月25日报道，三星电子和SK海力士已与长江存储签订交叉授权协议，可使用其Xtacking晶圆键合堆叠技术的部分专利，财务条款未披露。TrendForce统计，2017年至2024年1月长江存储持有混合键合相关专利119项，三星和SK海力士截至2023年分别为83项和11项。三星计划用于400层以上NAND闪存的第十代V-NAND，原定2026年8月量产。",
+      "title": "据报三星和SK海力士获长江存储芯片堆叠技术授权",
+      "why": "存储涨价是今年AI硬件链最紧的瓶颈之一，韩国两家龙头向一家受美国出口管制的中国厂商取得专利授权，说明在三维闪存的堆叠工艺上，中国企业已拥有绕不开的技术。授权费规模、是否涉及HBM等高带宽存储，以及美国是否会就此作出反应，目前都没有公开信息。"
+    },
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "Sulat AI & Tech News（援引美国商务部规定）：美国将Megaspeed、阿里Apex等7家列入实体清单（2026-11-25）",
+          "level": "媒体转述",
+          "url": "https://news.sulat.com/2026/11/25/megaspeed-entity-list/"
+        },
+        {
+          "label": "福克斯商业：特朗普政府将Megaspeed列入商务部贸易黑名单（2026-11-23）",
+          "level": "媒体转述",
+          "url": "https://www.foxbusiness.com/politics/trump-admin-adds-megaspeed-commerce-department-trade-blacklist-after-nvidia-scandal"
+        }
+      ],
+      "tag": "监管",
+      "text": "美国商务部工业与安全局把Megaspeed等7家关联企业列入实体清单的规定于11月25日在《联邦公报》正式刊发，涉及新加坡、马来西亚和泰国，其中包括阿里巴巴旗下新加坡公司Apex Enterprise Solutions。被列企业获取受美国出口管理条例管辖的全部物项都须申请许可，审批以拒绝为原则推定，理由是存在先进计算芯片被转运的“重大风险”。据新加坡《海峡时报》报道，阿里巴巴称将Apex列入清单有误，将寻求一切法律途径。",
+      "title": "美国将Megaspeed等7家企业列入实体清单，含阿里子公司",
+      "why": "Megaspeed曾是英伟达官网列出的云合作伙伴，这次管制把东南亚“算力中转”通道上的具体公司点了名，也首次直接触及中国头部云厂商的海外子公司。中国云厂商和模型公司在海外租用英伟达算力的成本与可得性将受影响；阿里巴巴的申诉结果和后续是否有更多企业被列入，仍待观察。"
+    },
+    {
+      "link": {
+        "anchor": "sec-apps",
+        "label": "行业分析 06 · 应用与入口",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "Constellation Research：Workday三季度好于预期，AI智能体采用上升（2026-11-24）",
+          "level": "企业披露",
+          "url": "https://www.constellationr.com/insights/news/workday-q3-better-expected-sees-ai-agent-uptake"
+        },
+        {
+          "label": "Finexus：Workday股价逆市上涨（2026-11-25）",
+          "level": "媒体转述",
+          "url": "https://api.finexus.net/api/news/earnings/129380/html"
+        }
+      ],
+      "tag": "企业软件",
+      "text": "人力与财务软件公司Workday11月24日（美东）公布2027财年第三季度业绩，收入27.05亿美元，同比增长11.2%，略高于市场预期；未来12个月订阅收入积压92.16亿美元，增长12.3%。首席执行官阿尼尔·布斯里（Aneel Bhusri）表示，新推出的AI产品贡献约1.5亿美元年度合同额，已有逾2200家核心客户购买至少一款AI产品。公司把全年订阅收入指引上调至99.58亿美元，但四季度订阅收入增速预计放缓至10%。",
+      "title": "Workday三季度AI产品新增年度合同额约1.5亿美元",
+      "why": "智能体能否在企业软件里变成可计量的收入，是这一轮AI投资回本的关键一环。1.5亿美元年度合同额相对近100亿美元的订阅收入仍是小头，整体增速也没有因此加快，说明AI目前更多是在守住存量客户，而不是带来新的增长。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "SmartBrief for CFOs",
+      "src": {
+        "label": "StockTitan：11月25日美股收盘综述（2026-11-25）",
+        "level": "第三方可核实",
+        "url": "https://stocktitan.net/articles/stock-market-today-live-november-25-2026"
+      },
+      "text": "美国10月PCE物价指数同比涨3.8%，核心PCE涨3.3%；三季度GDP增速由3.4%上修至4.3%，高通胀与高利率仍压着科技股估值。",
+      "title": "美国10月PCE物价同比上涨3.8%，三季度GDP上修"
+    }
+  ],
+  "watch": [
+    {
+      "text": "迈威尔（Marvell）公布2027财年第三季度业绩：看定制AI芯片与光互连收入，与本周芯片股回调对照。",
+      "when": "北京时间12月2日清晨"
+    },
+    {
+      "text": "Salesforce公布2027财年第三季度业绩（美东12月2日盘后）：看智能体产品Agentforce的收入与订单，与Workday的AI合同额对照。",
+      "when": "北京时间12月3日清晨"
+    }
+  ],
+  "weekday": "周四"
+}

@@ -1,0 +1,125 @@
+{
+  "asOf": "北京时间 11 月 16 日 07:23",
+  "date": "2026年11月16日",
+  "day": "2026-11-16",
+  "figure": {
+    "src": {
+      "label": "21经济网（上海证券报）：AI 应用升温，国产大模型抢滩高价值场景（2026-11-15）",
+      "level": "媒体转述",
+      "url": "https://www.21jingji.com/article/20261115/herald/15b7b1bf2ca64cebfd73fe26e1221b8d.html"
+    },
+    "text": "11 月 2—8 日一周中国模型在 OpenRouter 上的处理量，环比增 16.71%，已连续 28 周超过美国模型；但开源模型在美国企业支出中的占比仅约 4%。",
+    "unit": "Token",
+    "value": "116.18 万亿"
+  },
+  "generated": {
+    "at": "2026-11-16T07:23:45+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "Implicator.ai：贝森特向英伟达董事会追问对华销售（2026-11-15）",
+          "level": "媒体转述",
+          "url": "https://www.implicator.ai/bessent-nvidia-board-outside-ceo-china-sales/"
+        },
+        {
+          "label": "Digital Today：贝森特称英伟达应外聘 CEO（2026-11-16）",
+          "level": "媒体转述",
+          "url": "https://www.digitaltoday.co.kr/en/view/125839/bessent-says-nvidia-should-look-outside-for-next-ceo"
+        }
+      ],
+      "tag": "监管",
+      "text": "美国财政部长贝森特 11 月 15 日（美东时间）接受福克斯新闻采访时说，英伟达董事会应从公司外部物色下一任 CEO，并要求董事会和外部律师在 10 天内说明对华芯片销售问题。据报道，他追问公司是否为抬高收入和利润推进了“看似非法”的销售，并点出英伟达在对华直销下滑、新加坡开票收入上升后，停止单独披露新加坡收入。截至发稿，英伟达未回应。",
+      "title": "美财长要求英伟达外聘CEO，限董事会10天内说明对华销售",
+      "why": "此前的压力主要来自国会问询，现在财政部长公开施压，继任人选和出口合规已从公司治理问题变成政策问题。若调查坐实绕道销售，英伟达在东南亚的收入会被重新审视，下游数据中心项目也可能受影响；目前司法部对相关新加坡公司的调查尚无结论。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "21经济网（上海证券报）：AI 应用升温，国产大模型抢滩高价值场景（2026-11-15）",
+          "level": "媒体转述",
+          "url": "https://www.21jingji.com/article/20261115/herald/15b7b1bf2ca64cebfd73fe26e1221b8d.html"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "据上海证券报 11 月 15 日报道，11 月 2—8 日一周，中国模型在模型聚合平台 OpenRouter 上处理约 116.18 万亿 Token，环比增 16.71%，已连续 28 周超过美国模型。报道引门罗风投估算，美国企业开源模型支出中约 89% 流向中国模型。智谱披露的数据显示，到 8 月底平台 Token 调用量为年初的 40 多倍，API 平均价格上涨约 101%，单位推理成本下降约 80%。",
+      "title": "中国模型周用量116万亿Token，连续28周超美国",
+      "why": "用量领先不等于收入领先：同一报道指出，开源模型在企业 Token 用量中的占比升到 19%，支出占比却从 6% 降到 4%，闭源海外厂商仍拿走大部分 API 支出。智谱“涨价同时降本”是少见的毛利改善信号，但能否推广到其他国产模型、能否抵住价格战，还要看后续财报。"
+    },
+    {
+      "link": {
+        "anchor": "t-memory",
+        "label": "热点话题 · 存储涨价",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "LitNews：Garciaguirre 诉三星等 DRAM 合谋案驳回撤诉动议（2026-11-14）",
+          "level": "媒体转述",
+          "url": "https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal"
+        }
+      ],
+      "tag": "存储",
+      "text": "据法律新闻网站报道，美国加州北区联邦法院法官 11 月 14 日驳回三星、SK 海力士和美光要求撤销集体诉讼的动议。原告是来自五个州的 17 名消费者和小企业，指控三家公司协同减产、转产 HBM，推高 DRAM 价格；起诉书称三家合计占全球 DRAM 收入逾 91%，相关价格 18 个月内上涨 697%。被告须在 12 月 7 日前答辩。",
+      "title": "美法院驳回三星、海力士、美光动议，DRAM合谋诉讼继续",
+      "why": "驳回撤诉动议只说明案件可以进入下一阶段，不代表认定合谋。但它把“HBM 挤占普通内存产能、推高价格”这条 AI 时代的成本链条摆上法庭；若进入取证，三家的产能分配和定价决策可能被披露，存储涨价的持续性多了一个法律变量。"
+    },
+    {
+      "link": {
+        "label": "企业案例",
+        "view": "cases"
+      },
+      "srcs": [
+        {
+          "label": "SiliconANGLE：AT&T 用智能体重塑业务流程（2026-11-14）",
+          "level": "媒体转述",
+          "url": "https://siliconangle.com/2026/11/14/att-uses-agentic-ai-to-reinvent-business-processes-from-the-ground-up/"
+        }
+      ],
+      "tag": "企业落地",
+      "text": "据 SiliconANGLE 11 月 14 日报道，AT&T 商业部门数字化与 AI 负责人在亚马逊云科技的波士顿活动上介绍，公司已有近 500 个智能体工作流投入生产，每天处理约 450 亿 Token，平台每月交易量超过 100 万笔，明年计划把流程数量增加到三倍。公司称，投产的 AI 项目一年内回报约为投入的五倍，部分宽带开通时间减半。",
+      "title": "AT&T近500个智能体流程上线，日耗约450亿Token",
+      "why": "这是少见的、按 Token 量披露的大企业用量数字，能帮助估算推理需求从哪里来。回报倍数是公司自己的说法，口径未公开；智能体要先把准确率做到九成五以上才放手自动运行，说明落地的门槛在流程改造和风控，而不只是买模型。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "McKinsey",
+      "src": {
+        "label": "McKinsey：领先者如何把 AI 变成增长（2026-09-29）",
+        "level": "第三方估算",
+        "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-leaders-are-turning-ai-into-growth"
+      },
+      "text": "麦肯锡增长业务负责人 Steve Reis 的观点：差距在于企业没改流程和激励，只买工具难见财务回报（9 月 29 日访谈）。",
+      "title": "麦肯锡：近九成企业投了AI，仅6%见到实质成效"
+    }
+  ],
+  "watch": [
+    {
+      "text": "英伟达三季报电话会：临时 CEO 克雷斯首次主持，看数据中心收入、下季指引，以及对继任人选、新加坡收入和对华出口合规的说法。",
+      "when": "北京时间 11 月 18 日 06:00"
+    },
+    {
+      "text": "Anthropic IPO 定价：看最终价格是否突破每股 70—78 美元区间上沿；据报道 19 日在纳斯达克挂牌。",
+      "when": "11 月 18 日（据报道）"
+    },
+    {
+      "text": "APEC 领导人会议在深圳举行，特朗普确认出席：看中美是否在会期间谈及芯片出口管制和 AI 对话机制。",
+      "when": "11 月 18—19 日"
+    }
+  ],
+  "weekday": "周一"
+}

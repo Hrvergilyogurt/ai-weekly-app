@@ -1,0 +1,150 @@
+{
+  "asOf": "北京时间 11 月 13 日 07:22",
+  "date": "2026年11月13日",
+  "day": "2026-11-13",
+  "figure": {
+    "src": {
+      "label": "Securities.io：思科上调 AI 基础设施收入预期，营收增 24%（2026-11-12）",
+      "level": "媒体转述",
+      "url": "https://www.securities.io/cisco-lifts-ai-infrastructure-revenue-outlook-as-sales-grow-24/"
+    },
+    "text": "思科预计本财年来自超大云厂商的 AI 基础设施收入，8 月时还只预计 75 亿美元，上一财年约 40 亿美元。",
+    "unit": "美元",
+    "value": "90 亿"
+  },
+  "generated": {
+    "at": "2026-11-13T07:22:49+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "sec-chips",
+        "label": "行业分析 02—03 · 芯片、存储与网络",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "英伟达 8-K：宣布 CEO 交接（2026-11-12）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
+        },
+        {
+          "label": "The Motley Fool：11 月 12 日美股收盘，英伟达 CEO 离职（2026-11-12）",
+          "level": "第三方可核实",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/12/stock-market-today-nov-12-nvidia-ceo-s-stunning-exit-sends-wall-street-lower-as-rivals-surge/"
+        }
+      ],
+      "tag": "芯片",
+      "text": "英伟达 11 月 12 日向美国证监会提交文件，宣布黄仁勋即日辞去总裁、CEO 和董事职务，董事会前一天已接受辞呈。财务总监科莱特·克雷斯出任临时 CEO 并兼任 CFO，董事会从内外部物色继任者；1993 年起任董事的哈维·琼斯成为公司首位董事长。当天英伟达股价盘中最多跌约 14%，收跌 4.34% 至 166.19 美元，AMD、博通则分别涨 5.86% 和 5.54%。",
+      "title": "黄仁勋辞去英伟达CEO，CFO克雷斯暂代",
+      "why": "黄仁勋执掌英伟达 33 年，是这轮 AI 投资里最核心的“卖铲人”。公司称运营和产品路线图不受影响，但大客户的长期订单、对华出口谈判都要换人对接，竞争对手当天走强说明市场在重估份额。继任者人选和 11 月 18 日财报电话会上的口径，是接下来最大的变数。"
+    },
+    {
+      "link": {
+        "anchor": "sec-chips",
+        "label": "行业分析 02—03 · 芯片、存储与网络",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "Securities.io：思科上调 AI 基础设施收入预期，营收增 24%（2026-11-12）",
+          "level": "媒体转述",
+          "url": "https://www.securities.io/cisco-lifts-ai-infrastructure-revenue-outlook-as-sales-grow-24/"
+        }
+      ],
+      "tag": "芯片与云",
+      "text": "思科 11 月 12 日公布截至 10 月 24 日的 2027 财年一季度业绩：收入 185 亿美元，同比增 24%，其中网络业务 111 亿美元，增 43%。公司把本财年来自超大云厂商的 AI 基础设施收入预期从 8 月的 75 亿美元上调到 90 亿美元，上一财年约为 40 亿美元。全年收入指引上调至 748 亿—758 亿美元，但非 GAAP 毛利率从 68.1% 降到 65.6%。",
+      "title": "思科上调本财年超大云厂商AI收入预期至90亿美元",
+      "why": "数据中心花钱不只买 GPU，交换机、光互联同样吃紧，思科的数字说明钱正流向网络这一环。毛利率下滑则提醒：AI 收入涨得快，利润未必同步，原因要等电话会细节核实。"
+    },
+    {
+      "link": {
+        "anchor": "sec-energy",
+        "label": "行业分析 01 · 能源与数据中心",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "Fermi 8-K 附件：获超大云厂商 600 兆瓦协议（2026-11-12）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/0002071778/000121390026118351/ea031197701ex99-1.htm"
+        },
+        {
+          "label": "Investing.com：Fermi 拿下 600 兆瓦订单并终止 TensorWave 租约（2026-11-12）",
+          "level": "媒体转述",
+          "url": "https://www.investing.com/news/company-news/fermi-secures-600-mw-hyperscaler-deal-terminates-tensorwave-lease-93CH-5021319"
+        }
+      ],
+      "tag": "数据中心",
+      "text": "美国数据中心开发商 Fermi 11 月 12 日公告，与一家未具名的投资级超大云厂商就得州 Matador 项目首期 600 兆瓦电力容量达成协议，2027 年起交付，客户预付 2 亿美元，正式长期租约仍在谈。同时，Fermi 终止了 8 月与 AI 云公司 TensorWave 签的租约，AMD 为该租约提供的信用支持协议一并终止，公司未说明原因。Fermi 尚无收入，三季度净亏损 1.416 亿美元，净负债约 9.6 亿美元。",
+      "title": "Fermi获大厂600兆瓦订单，终止TensorWave租约",
+      "why": "把租户从小型新云换成投资级大厂，是数据中心项目拿到融资的关键一步，也说明芯片厂为下游客户“兜底”的安排可能在收缩。还不确定的是长期租约能否落地，以及预付款能覆盖多少建设开支。"
+    },
+    {
+      "link": {
+        "anchor": "m-primary",
+        "label": "资本市场 · 一级市场",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "The Next Web：Anthropic IPO 据报超额认购，创始人出售 17.5 亿美元股份（2026-11-12）",
+          "level": "媒体转述",
+          "url": "https://thenextweb.com/news/anthropic-ipo-oversubscribed-founders-sell-retail-europe"
+        }
+      ],
+      "tag": "资本市场",
+      "text": "据彭博 11 月 11—12 日报道，Anthropic IPO 订单已达发行量数倍，最新说法约 6 倍，预计 11 月 18 日定价，细节仍可能调整。招股文件显示，七位联合创始人各出售约 338 万股，合计约 2365 万股，按 74 美元区间中值计约 17.5 亿美元，约占各自持股的 1.5%。英伟达 CEO 更替的同一周，订单热度没有明显降温。",
+      "title": "据报Anthropic IPO超额认购约6倍，创始人售老股",
+      "why": "超额认购倍数决定定价能否上调，这会直接影响其他模型公司的融资条件。但认购倍数不等于上市后表现，大额锚定订单占多少、上市后股价能否站稳，都要等定价和首日交易。利益披露：本简报由 Anthropic 的 Claude 生成。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "21 世纪经济报道：6000 亿龙头重回千元（2026-11-12）",
+          "level": "媒体转述",
+          "url": "https://www.21jingji.com/article/20261112/herald/cd3498b2f7cd0641242a6a59ce9e6cd1.html"
+        },
+        {
+          "label": "21 财经：寒武纪、摩尔线程等算力芯片股集体大涨（2026-11-12）",
+          "level": "媒体转述",
+          "url": "https://m.21jingji.com/article/20261112/herald/d274ab299dc8d040d18933a1fa82c4d9.html"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "11 月 12 日上午，A 股算力芯片板块走强，寒武纪股价涨超 13%，重新站上每股 1000 元，市值约 6401 亿元；摩尔线程、沐曦、海光信息等同步上涨。媒体把消息面归于阿里 11 月 10 日公告分拆平头哥赴港上市；据报道平头哥 AI 芯片截至今年 4 月累计出货 56 万片。",
+      "title": "寒武纪盘中涨超13%重回千元，市值约6401亿元",
+      "why": "平头哥上市给国产 AI 芯片提供了新的估值参照，资金在向整个板块外溢。但国产芯片的瓶颈仍在先进制程产能，股价领先于出货和利润，这一轮上涨能否被业绩兑现还要看四季度订单。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "GFMA SmartBrief",
+      "src": {
+        "label": "英格兰银行：Jonathan Hall 演讲《委托人与代理人》（2026-11-11）",
+        "level": "企业披露",
+        "url": "https://www.bankofengland.co.uk/speech/2026/november/jon-hall-speech-at-cf-imperial-workshop"
+      },
+      "text": "英国央行金融政策委员会外部委员霍尔 11 月 11 日演讲称，调查中 80% 机构已用智能体，但仅 2% 有广泛自主权。",
+      "title": "英国央行委员：AI交易智能体可能放大市场压力"
+    }
+  ],
+  "watch": [
+    {
+      "text": "英伟达三季报电话会：临时 CEO 克雷斯首次主持，看数据中心收入、下季指引，以及对继任安排和对华出口的说法。",
+      "when": "北京时间 11 月 18 日 06:00"
+    },
+    {
+      "text": "Anthropic IPO 定价：看最终价格是否突破每股 70—78 美元区间上沿，以及是否扩大发行。",
+      "when": "11 月 18 日（据报道）"
+    }
+  ],
+  "weekday": "周五"
+}

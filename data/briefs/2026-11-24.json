@@ -1,0 +1,162 @@
+{
+  "asOf": "北京时间 11 月 24 日 07:22",
+  "date": "2026年11月24日",
+  "day": "2026-11-24",
+  "figure": {
+    "src": {
+      "label": "美国证交会：慧与2026财年第四季度业绩新闻稿（2026-11-23）",
+      "level": "企业披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001645590/000164559026000097/ex-991x11232026x8k.htm"
+    },
+    "text": "慧与2026财年第四季度服务器收入的同比增幅，收入达87.9亿美元；同期公司总收入增长50.3%。",
+    "unit": "",
+    "value": "94.7%"
+  },
+  "generated": {
+    "at": "2026-11-23T23:22:12Z",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "label": "公司观察",
+        "view": "watch"
+      },
+      "srcs": [
+        {
+          "label": "美国证交会：英伟达恢复黄仁勋职务的8-K附件（2026-11-23）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+        },
+        {
+          "label": "路透（Investing.com转载）：黄仁勋回归引发市场狂热（2026-11-23）",
+          "level": "媒体转述",
+          "url": "https://www.investing.com/news/economy-news/trading-day-market-euphoria-as-huang-returns-to-nvidia-5046578"
+        }
+      ],
+      "tag": "芯片与资本",
+      "text": "英伟达11月23日公告称，董事会一致投票恢复黄仁勋的总裁、首席执行官和董事职务，即时生效，距他11月12日辞职11天；公告称董事会听取了美国政府高层的意见，确信其回任不构成国家安全风险，独立调查将继续进行。据路透报道，英伟达当日收涨逾30%，芯片股指数涨约12%，纳指涨约6.5%，标普500涨约4.7%；美光涨约18%，CoreWeave涨约22%，Anthropic则跌约1.4%。",
+      "title": "英伟达董事会请回黄仁勋，股价单日收涨逾30%",
+      "why": "上周英伟达单周下跌23%，治理风险被当作整个AI芯片板块的风险定价，回任当天板块随之一起反弹。公告没有说明董事会11月17日所称的行为准则问题如何处理、政府意见由谁给出，12月1日众议院问询和12月初的季度报告是下一步检验。"
+    },
+    {
+      "link": {
+        "anchor": "sec-chips",
+        "label": "行业分析 02—03 · 芯片、存储与网络",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "美国证交会：慧与2026财年第四季度业绩新闻稿（2026-11-23）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001645590/000164559026000097/ex-991x11232026x8k.htm"
+        }
+      ],
+      "tag": "服务器",
+      "text": "慧与（HPE）11月23日公布截至10月31日的2026财年第四季度业绩：收入145.47亿美元，同比增长50.3%；服务器收入87.9亿美元，同比增长94.7%；非美国通用会计准则每股收益1.43美元，高于此前指引上限。公司把2027财年收入增长指引定为27%—35%，即594亿—631亿美元。财报显示，期末存货141亿美元，一年前为64亿美元。",
+      "title": "慧与四季度收入增50%，服务器收入近翻倍",
+      "why": "服务器厂商的收入是AI资本开支落到硬件上的直接读数，季度收入高增说明上周的芯片股抛售没有反映在订单端。但存货和应付账款一年内都翻了一倍多，毛利率环比下降约2个百分点，存储等元件涨价能否顺利转嫁给客户，要看25日凌晨戴尔的财报。"
+    },
+    {
+      "link": {
+        "anchor": "m-credit",
+        "label": "资本市场 · 信用",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "首尔经济日报：Anthropic上市成功，债市却面临垃圾级评级（2026-11-23）",
+          "level": "媒体转述",
+          "url": "https://en.sedaily.com/world/2026/11/23/anthropic-aces-ipo-but-faces-junk-rating-in-bond-market"
+        },
+        {
+          "label": "道琼斯（MarketScreener转载）：华尔街预计Anthropic债务为垃圾级（2026-11-23）",
+          "level": "媒体转述",
+          "url": "https://www.marketscreener.com/news/emea-morning-briefing-wall-street-expects-anthropic-s-debt-to-be-junk-ce785ed3d08bff26"
+        }
+      ],
+      "tag": "资本市场",
+      "text": "据《华尔街日报》11月22日报道，多位债券基金经理预计，Anthropic若发债，信用评级将为BB级，即投机级中的最高一档。报道称，Anthropic未来几年已承诺约9000亿美元的算力支出，约一半从2030年起支付；公司尚未盈利，现金约960亿美元另加上市募资，可覆盖至少一年的支出承诺。",
+      "title": "据报债券基金预计Anthropic评级为垃圾级",
+      "why": "股市给了Anthropic逾1万亿美元的市值，债市却按投机级给它定价，两种估值的差距说明，前沿模型公司的长期算力承诺最终要靠收入兑现。拿不到投资级评级，后续融资可能更多依赖结构化融资或以芯片作抵押，成本更高。利益披露：本刊写作工具Claude由Anthropic开发。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "21世纪经济报道转中国基金报：大模型双雄逆市收涨（2026-11-23）",
+          "level": "媒体转述",
+          "url": "https://www.21jingji.com/article/20261123/herald/37b7d122b85cfa2fd4306dc481ae37dd.html"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "据中国基金报报道，智谱11月23日发布开源模型GLM-5.4，支持100万Token上下文，已上线其编程订阅套餐，额度较GLM-5.3增加50%。当日恒生指数收跌0.12%，南向资金净卖出逾96亿港元，智谱和MiniMax两只大模型股逆市收涨。同日联想集团收涨7.58%，公司此前公布的季度AI服务器收入增长逾300%。",
+      "title": "智谱发布GLM-5.4，港股大模型股逆市收涨",
+      "why": "中国模型公司今年从价格战转向提价和按量计费，新模型配合订阅额度上调，是在用量领先之后争取收入的做法。报道没有给出两家公司的具体涨幅，新模型的架构和定价细节也尚未公布，能否带来付费用户增长还要看后续数据。"
+    },
+    {
+      "link": {
+        "label": "新职业观察",
+        "view": "newjobs"
+      },
+      "srcs": [
+        {
+          "label": "美国全国公共广播电台：报告称AI让年轻人更难找工作（2026-11-23）",
+          "level": "媒体转述",
+          "url": "https://www.wusf.org/2026-11-23/ai-is-making-it-hard-for-young-people-to-find-work-report-says"
+        },
+        {
+          "label": "Superpower Daily：AI密集行业入门岗位占比下降（2026-11-23）",
+          "level": "第三方估算",
+          "url": "https://superpowerdaily.com/posts/entry-level-job-share-shrinks-in-ai-heavy-industries-new-report-finds"
+        }
+      ],
+      "tag": "就业",
+      "text": "伯宁格拉斯研究所（Burning Glass Institute）与RAISE US于11月23日发布报告称，截至2026年6月的一年里，AI密集行业中接受三年以内经验求职者的招聘广告比2021—2026年均值低3%—8%，全经济范围内的入门岗位占比基本未变。报告称，金融、保险、信息和专业服务业8月就业3190万人，比按2005—2019年增速推算的水平少约150万人。",
+      "title": "报告称AI密集行业入门岗位招聘低于五年均值",
+      "why": "这是入门岗位受AI挤压的又一组读数，但报告本身指出，就业缺口来自技术、离岸外包等多种因素，并非AI直接取代的岗位数。对年轻求职者的影响集中在少数行业，全经济的入门岗位还没有出现同样的变化。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "Nikkei Asia",
+      "src": {
+        "label": "Inside AI转述日经：Claude在日本企业中的使用一年增长10倍（2026-11-23）",
+        "level": "媒体转述",
+        "url": "https://insideai.news/news/ai-in-business/anthropic-claude-japan-adoption/15891/"
+      },
+      "text": "据日经11月23日援引知情人士报道，未披露绝对数。利益披露：本刊写作工具Claude由Anthropic开发。",
+      "title": "日本企业使用Claude的数量一年增长约10倍"
+    },
+    {
+      "from": "SmartBrief for CFOs",
+      "src": {
+        "label": "雅虎财经转Moneywise：赞迪称AI推动三分之二投资增长并带来三个副作用（2026-11-18）",
+        "level": "第三方估算",
+        "url": "https://finance.yahoo.com/economy/articles/mark-zandi-says-ai-drives-101500011.html"
+      },
+      "text": "穆迪分析首席经济学家赞迪认为，ChatGPT问世以来AI占美国投资增长近三分之二，2024年中以来其余投资增速放缓过半。",
+      "title": "穆迪赞迪：AI贡献美国近三分之二的投资增长"
+    }
+  ],
+  "watch": [
+    {
+      "text": "小米集团公布2026年三季度业绩：看存储涨价对手机毛利的影响，以及大模型和算力投入的规模。",
+      "when": "11月24日"
+    },
+    {
+      "text": "戴尔公布三季度业绩：看AI服务器出货、毛利和对存储、PCB涨价的表态，与慧与的读数对照。",
+      "when": "北京时间25日凌晨"
+    },
+    {
+      "text": "黄仁勋接受众议院三个委员会闭门问询：回任后问询是否如期进行，两党议员会后如何表态。",
+      "when": "12月1日（美东）"
+    }
+  ],
+  "weekday": "周二"
+}

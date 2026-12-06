@@ -1,0 +1,144 @@
+{
+  "asOf": "北京时间 12 月 3 日 07:24",
+  "date": "2026年12月3日",
+  "day": "2026-12-03",
+  "figure": {
+    "src": {
+      "label": "路透（Investing.com转载）：AI债券抛售暴露融资分化（2026-12-02）",
+      "level": "媒体转述",
+      "url": "https://www.investing.com/news/stock-market-news/analysisai-debtselloff-exposes-growing-divide-in-financing-its-growth-5060354"
+    },
+    "text": "据路透统计，过去三个月CoreWeave四只无担保债券的利差走阔557个基点，同期大型云厂商债券利差中位数仅走阔18个基点。",
+    "unit": "个基点",
+    "value": "557"
+  },
+  "generated": {
+    "at": "2026-12-02T23:24:24Z",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "m-credit",
+        "label": "资本市场 · 信用",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "路透（Investing.com转载）：AI债券抛售暴露融资分化（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://www.investing.com/news/stock-market-news/analysisai-debtselloff-exposes-growing-divide-in-financing-its-growth-5060354"
+        }
+      ],
+      "tag": "信用市场",
+      "text": "据路透12月2日刊发的分析，对110只2029年至2033年到期的AI相关债券统计显示，过去三个月数据中心项目债的利差中位数走阔118个基点，芯片公司走阔30个基点，大型云厂商仅走阔18个基点。甲骨文债券利差走阔178个基点；CoreWeave四只无担保债券利差走阔557个基点，收益率升至约17.5%，公司称2027年前不会按当前收益率再发无担保债。路透援引伦敦证券交易所集团数据称，今年AI相关发债已超5000亿美元，其中大型云厂商发债2790亿美元，是2025年全年的2.5倍以上。",
+      "title": "AI债券抛售分化：数据中心项目债利差三个月走阔118个基点",
+      "why": "现金流充裕的云厂商仍能以较低成本借钱，依靠租约和项目融资的新云与数据中心开发商融资成本快速上升，融资能力正在把这一轮建设分成两档。标普11月下旬把Edged Compute的有担保债评级下调至BB级，原因是输电延误使其芝加哥设施推迟到2028年开业，电力瓶颈已开始反映到信用定价上。利差走阔会持续多久，取决于未来几个季度AI收入能否跟上。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "路透（雅虎财经转载）：腾讯、阿里、字节将英伟达预算转向国产芯片（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html"
+        },
+        {
+          "label": "TrendForce：中国三大厂据报调整2027年英伟达预算（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "据路透12月2日援引四名知情人士报道，腾讯、阿里巴巴和字节跳动正把2027年用于购买和租用英伟达芯片的部分预算转向国产供应商。腾讯原计划明年在英伟达芯片上至少花费300亿元，正考虑把最多一半转给国内厂商，华为预计仍是其最大的国产供应商；阿里巴巴将增加对自研芯片平头哥的投入；字节跳动加大自研芯片投入，并继续采购华为、寒武纪的产品。报道称，触发因素是美国商务部11月收紧中国企业远程使用海外英伟达算力的规定，三家公司均未回应置评。",
+      "title": "据路透，腾讯阿里字节将部分2027年英伟达预算转向国产芯片",
+      "why": "远程访问被收紧后，中国大厂租用东南亚算力的通道变窄，英伟达在华收入与国产芯片订单此消彼长。但据报道，国产产能受制于中芯国际扩产受限和海外代工限制，三名知情人士预计中国云厂商明年AI投资总额会放缓；国产芯片能补上多少缺口、会把模型迭代拖慢多少，仍待观察。"
+    },
+    {
+      "link": {
+        "anchor": "sec-energy",
+        "label": "行业分析 01 · 能源与数据中心",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "维斯特拉、响尾蛇能源与Helix：西得州数据中心园区合作与购电协议公告（2026-12-02）",
+          "level": "企业披露",
+          "url": "https://globenewswire.com/news-release/2026/12/02/3413797/22886/en/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas.html"
+        }
+      ],
+      "tag": "数据中心",
+      "text": "美国电力公司维斯特拉（Vistra）、页岩油公司响尾蛇能源（Diamondback Energy）和Helix数字基础设施公司12月2日宣布，在得克萨斯州西部合建数据中心园区，一期由486兆瓦模块化燃气发电加储能供电，三方合计投资约23亿美元。公告称，项目已与一家前沿AI实验室签订15年购电协议，目标2027年四季度投入商业运营；一期以离网方式运行，最早2029年并入得州电网，届时并网容量最多800兆瓦。",
+      "title": "维斯特拉等在西得州建486兆瓦燃气自供电数据中心园区",
+      "why": "等不及并网的AI公司开始在油气产区就地发电，电源和土地成为议价筹码，这一轮建设的利润有一部分流向能源公司。客户身份未披露，离网燃气方案的成本与排放，以及须经得州电网运营商研究程序的并网时间表，仍有不确定性。"
+    },
+    {
+      "link": {
+        "label": "公司观察",
+        "view": "watch"
+      },
+      "srcs": [
+        {
+          "label": "华盛顿审查者报：布兰奇称英伟达不是司法部芯片销售调查目标（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://www.washingtonexaminer.com/news/justice/4820792/todd-blanche-doj-illegal-microchip-sales-investigations-not-include-nvidia/"
+        },
+        {
+          "label": "半岛电视台：黄仁勋重返国会山，英伟达首席律师接受问询（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned"
+        }
+      ],
+      "tag": "芯片与监管",
+      "text": "美国司法部长托德·布兰奇（Todd Blanche）12月2日接受福克斯新闻采访时称，英伟达从来不是司法部对华违规芯片销售调查的目标，多项相关调查仍在进行，英伟达已配合传票提供记录。同日，英伟达总法律顾问蒂姆·特特（Tim Teter）接受众议院外交委员会和中国问题特别委员会的闭门问询。前一天黄仁勋接受了近12小时问询，外交委员会主席马斯特称对其回答不满意。",
+      "title": "美司法部长称英伟达不是对华违规芯片销售调查对象",
+      "why": "司法部的表态降低了公司层面被追诉的风险，但国会问询和加州总检察长11月19日发出的传票仍在推进，涉及出口管制合规和对投资者的信息披露。黄仁勋3日（美东）出席参议院银行委员会公开听证，议员的追问方向将影响下一代芯片对华出口审查的松紧。"
+    },
+    {
+      "link": {
+        "anchor": "m-primary",
+        "label": "资本市场 · 一级市场",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "StockAnalysis（转述彭博）：Databricks洽谈以2320亿美元估值融资（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://stockanalysis.com/news/databricks-funding-talks-232b-valuation/"
+        }
+      ],
+      "tag": "一级市场",
+      "text": "据彭博12月2日援引知情人士报道，数据与AI软件公司Databricks正洽谈新一轮20亿至30亿美元融资，投前估值2320亿美元，TPG有意领投，交易尚未宣布。这一估值较公司8月融资时的1900亿美元高约22%。公司8月称，年化收入已超过70亿美元，同比增长逾80%。",
+      "title": "据彭博，Databricks洽谈以2320亿美元估值融资",
+      "why": "在OpenAI据报下调融资目标和估值的同时，向企业销售数据平台和智能体工具的公司仍能抬高估值，一级市场资金正在模型公司与企业软件之间重新分配。本刊按8月披露的收入测算，估值约为年化收入的33倍，能否撑住取决于企业AI支出能否持续增长。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "McKinsey",
+      "src": {
+        "label": "麦肯锡经济流动研究所：AI时代推进美国经济流动（2026-11-20）",
+        "level": "第三方估算",
+        "url": "https://www.mckinsey.com/institute-for-economic-mobility/our-insights/advancing-us-economic-mobility-in-the-age-of-ai"
+      },
+      "text": "麦肯锡11月20日报告估算，到2035年美国约21%的工时可被自动化，低薪者需转岗的可能性是高薪者的7.6倍。",
+      "title": "麦肯锡：AI或使约1100万美国劳动者需转换职业"
+    }
+  ],
+  "watch": [
+    {
+      "text": "黄仁勋出席参议院银行委员会公开听证并电视直播：看议员是否追问Megaspeed转运、政府入股设想和下一代芯片对华出口审查。",
+      "when": "北京时间12月3日23:00"
+    },
+    {
+      "text": "摩尔线程约1.86亿股限售股解禁，按11月27日收盘价计约567亿元：看解禁后股价和成交额变化。",
+      "when": "12月7日"
+    }
+  ],
+  "weekday": "周四"
+}

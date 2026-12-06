@@ -1,0 +1,125 @@
+{
+  "asOf": "北京时间 10 月 24 日 13:00",
+  "date": "2026年10月24日",
+  "day": "2026-10-24",
+  "figure": {
+    "src": {
+      "label": "Meta：2026 年第三季度业绩（2026-10-21）",
+      "level": "企业披露",
+      "url": "https://s21.q4cdn.com/399680738/files/doc_news/Meta-Reports-Third-Quarter-2026-Results-2026.pdf"
+    },
+    "text": "Meta 第三季度的自由现金流。同一季度，它的资本开支是 349.1 亿美元。",
+    "unit": "美元",
+    "value": "−21.2 亿"
+  },
+  "generated": {
+    "at": "2026-10-24T13:10:00+08:00",
+    "by": "Claude（首期，人工触发）"
+  },
+  "items": [
+    {
+      "link": {
+        "label": "封面故事 · 7500亿美元之后",
+        "view": "cover"
+      },
+      "srcs": [
+        {
+          "label": "Meta：2026 年第三季度业绩（2026-10-21）",
+          "level": "企业披露",
+          "url": "https://s21.q4cdn.com/399680738/files/doc_news/Meta-Reports-Third-Quarter-2026-Results-2026.pdf"
+        }
+      ],
+      "tag": "资本开支",
+      "text": "Meta 10 月 21 日（美国时间）公布三季报：收入 646 亿美元，同比增长 26%；当季资本开支（含融资租赁本金）349.1 亿美元，自由现金流为负 21.2 亿美元。全年资本开支指引收窄为 1350 亿至 1450 亿美元，下限上调 50 亿美元。公司没有给出 2027 年指引，只表示会继续大举投入。",
+      "title": "Meta 三季度自由现金流转负，全年资本开支下限上调",
+      "why": "收入还在以两成以上的速度增长，但经营现金流已经盖不住资本开支。这正是创刊号封面故事讲的回本账：需求是真的，现金压力也是真的。下周微软、Alphabet、亚马逊的三季报会显示，这是 Meta 一家的选择，还是行业共同的处境。"
+    },
+    {
+      "link": {
+        "anchor": "sec-cloud",
+        "label": "行业分析 04 · 云与新云",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "The Information：贾西称 AWS 算力已售至 2028 年（2026-10）",
+          "level": "媒体转述",
+          "url": "https://www.theinformation.com/briefings/aws-sold-capacity-2028-jassy-says"
+        }
+      ],
+      "tag": "云",
+      "text": "据 The Information 本周报道，亚马逊 CEO 贾西在 a16z 的播客中说，AWS 2026 年的算力已经售罄，2027 年也基本订满，只留出一部分给按需使用和 Bedrock、EC2 等自家服务；2028 年已有相当一部分被预订。",
+      "title": "亚马逊 CEO：AWS 今明两年算力基本卖完，2028 年也订出不少",
+      "why": "资本开支能否回本，先看有没有人提前下单。云厂商把未来两三年的产能提前卖出，说明需求有合同支撑，但买家集中在少数模型公司身上。亚马逊北京时间 10 月 30 日凌晨发布三季报，可以拿 AWS 的收入增速和未履约订单来对照这番话。"
+    },
+    {
+      "link": {
+        "label": "公司观察 · OpenAI",
+        "view": "w-openai"
+      },
+      "srcs": [
+        {
+          "label": "TechCrunch：OpenAI 洽谈以 1.25 万亿美元估值融资 300 亿美元（2026-10-22）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/10/22/openai-working-on-new-30b-raise-at-1-25t-valuation-ahead-of-ipo/"
+        }
+      ],
+      "tag": "模型公司",
+      "text": "据 CNBC 10 月 22 日援引知情人士报道，OpenAI 正在洽谈最多 300 亿美元的新一轮融资，投前估值 1.25 万亿美元，由 Coatue 领投，阿联酋投资者参与，这笔钱可能与一笔算力合作绑定。条款仍在谈判中，OpenAI 未置评。一个月前彭博报道的估值是 1.4 万亿美元；今年 3 月那一轮的投后估值为 8520 亿美元。",
+      "title": "OpenAI 据报以 1.25 万亿美元投前估值洽谈新一轮融资",
+      "why": "报价低于一个月前报道的 1.4 万亿美元，可以看作一级市场对头部模型公司估值开始松动的信号。OpenAI 和 Anthropic 都已在 6 月秘密递交上市申请，这一轮私募的定价会成为 IPO 估值的参照。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "南华早报：寒武纪三季度利润增长 148%（2026-10-23）",
+          "level": "企业披露",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3371959/cambricons-third-quarter-profit-surges-148-us210m-amid-push-replace-nvidia-chips"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "寒武纪 10 月 23 日公布三季报：第三季度营收约 35 亿元，同比增长 104.5%，快于二季度 75.8% 的增速；净利润约 14 亿元，同比增长 147.7%，去年同期为 5.67 亿元。",
+      "title": "寒武纪三季度营收翻倍，净利润增长近一倍半",
+      "why": "国产 AI 芯片替代英伟达的需求还在加速兑现。接下来要看存货和经营现金流：营收高速增长时回款能不能跟上，决定这份增长的成色。"
+    },
+    {
+      "link": {
+        "anchor": "sec-models",
+        "label": "行业分析 05 · 模型公司",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "新浪财经：MiniMax 开源 M3.1 Flash，港股 AI 股走强（2026-10-23）",
+          "level": "企业披露",
+          "url": "http://finance.sina.com.cn/stock/hkstock/2026-10-23/doc-iniweuqu1982328.shtml"
+        }
+      ],
+      "tag": "模型价格",
+      "text": "MiniMax 10 月 23 日开源 M3.1 Flash。公司称该模型上线 72 小时处理了超过 100 万亿 Token，使用成本比上一代 M3 低七成；开源当天即适配华为昇腾、平头哥、昆仑芯、摩尔线程以及英伟达、AMD 的芯片。当天 MiniMax 港股涨超 13%，智谱涨超 7%。",
+      "title": "MiniMax 开源 M3.1 Flash，开源当天适配多家国产芯片",
+      "why": "国产模型的打法是开放权重加低价，再加上首日适配国产芯片：既压低 Token 价格，也给昇腾等芯片带来现成的用户。用量和成本数字都是公司自报，暂无第三方核实。"
+    }
+  ],
+  "label": "",
+  "watch": [
+    {
+      "text": "SK 海力士三季报电话会：HBM4 出货进度与四季度存储价格",
+      "when": "10 月 28 日 08:00"
+    },
+    {
+      "text": "微软、Alphabet 发布季报：资本开支指引和云收入增速，看 Meta 的现金压力是否普遍",
+      "when": "北京时间 29 日凌晨"
+    },
+    {
+      "text": "亚马逊、英特尔发布季报：AWS 增速能否印证“算力已售罄”",
+      "when": "北京时间 30 日凌晨"
+    }
+  ],
+  "weekday": "周六"
+}

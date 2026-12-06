@@ -1,0 +1,153 @@
+{
+  "asOf": "北京时间 11 月 17 日 07:22",
+  "date": "2026年11月17日",
+  "day": "2026-11-17",
+  "figure": {
+    "src": {
+      "label": "TechCrunch：美国收紧 AI 芯片出口管制，阻止中国公司远程获取算力（2026-11-16）",
+      "level": "第三方估算",
+      "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/"
+    },
+    "text": "美国远程访问新规的算力门槛（1200 万 TPP）大约相当于 750 块 H100 或 H200，超过这一规模、可能服务中国客户的境外数据中心都要先拿许可。",
+    "unit": "块 H100",
+    "value": "750"
+  },
+  "generated": {
+    "at": "2026-11-16T23:22:53Z",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "TechCrunch：美国收紧 AI 芯片出口管制，阻止中国公司远程获取算力（2026-11-16）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/"
+        },
+        {
+          "label": "Nextgov/FCW：商务部着手堵上 AI 芯片漏洞（2026-11-16）",
+          "level": "媒体转述",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/11/commerce-department-moves-close-ai-chip-loophole/417255/"
+        }
+      ],
+      "tag": "监管",
+      "text": "美国商务部 11 月 16 日发布暂行最终规则：境外数据中心若可能向中国等受限国家的公司提供算力，出口、转运 AI 芯片和服务器需先拿许可，经中间商的间接访问也算在内。门槛为总处理性能 1200 万 TPP 以上，TechCrunch 估算约相当于 750 块 H100 或 H200；已在服务这类客户的数据中心有 90 天补办许可。新规同时要求向马来西亚、新加坡、印尼、泰国、巴西出口先进芯片须申请许可，并正式撤销拜登时期的“AI 扩散规则”，意见征集期 60 天。",
+      "title": "美商务部收紧AI算力远程访问，东南亚四国及巴西出口需许可",
+      "why": "此前中国公司可在海外“租算力”绕开芯片禁运，这条路现在被直接卡住，海外新云和东南亚数据中心的中国订单将面临重新审查。英伟达、各家云厂商的营收会受多大影响，要看许可发放的松紧，目前还不清楚。"
+    },
+    {
+      "link": {
+        "anchor": "m-second",
+        "label": "资本市场 · 二级市场",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "The Motley Fool：11 月 16 日美股，美国收紧 AI 芯片限制，英伟达下跌（2026-11-16）",
+          "level": "第三方可核实",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/16/stock-market-today-nov-16-nvidia-sinks-as-u-s-tightens-ai-chip-restrictions-and-analysts-slash-price-targets/"
+        },
+        {
+          "label": "Toronto Sun（Yahoo 转载）：英伟达不会重新考虑黄仁勋去职（2026-11-16）",
+          "level": "媒体转述",
+          "url": "https://ca.news.yahoo.com/nvidia-wont-reconsider-huang-ouster-220117966.html"
+        }
+      ],
+      "tag": "资本市场",
+      "text": "11 月 16 日美股科技股走低，纳指跌 2.49%，标普 500 跌 1.92%；英伟达收跌 4.12% 至 156.14 美元，成交量约为三个月均值的两倍多，AMD 跌 5.58%，博通跌 3.92%。据《华尔街日报》报道，英伟达董事会不考虑让黄仁勋复职，尽管特朗普称“不介意”他回来。英伟达股价较 10 月 6 日高点已跌约 35%。",
+      "title": "英伟达财报前再跌4.12%，董事会据报不考虑黄仁勋回归",
+      "why": "三季报是克雷斯暂代 CEO 后的第一份成绩单，又赶上远程访问新规落地。市场要看的不只是数据中心收入，还有管理层能否说清对华合规和东南亚客户的风险；多家分析师已在财报前下调目标价。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "21财经：A股收评，沪指跌 0.87% 险守 3600 点（2026-11-16）",
+          "level": "第三方可核实",
+          "url": "https://m.21jingji.com/article/20261116/herald/7cfcf7f815949d9a31dca98dd12a9884.html"
+        },
+        {
+          "label": "新浪财经：科技板块再遭重挫（2026-11-16）",
+          "level": "媒体转述",
+          "url": "https://k.sina.cn/article_1702925432_6580947801901cxi0.html"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "11 月 16 日 A 股普跌，沪指跌 0.87% 至 3602.57 点，创业板指跌 4.37%，科创 50 跌 5.16%，两市成交 1.48 万亿元，68 只股票跌停。通信设备、电子元件领跌，中际旭创跌超 12%，成交额居首。据新浪财经梳理，6 只重仓 AI 硬件的公募基金触发清盘或清盘预警。",
+      "title": "A股科技股重挫，科创50跌5.16%，68股跌停",
+      "why": "国产算力链此前走出独立行情，这次与海外 AI 股同步回撤，说明“国产替代”估值同样绕不开海外资本开支预期。基金赎回与被动卖出可能放大波动；但这与芯片需求是否转弱是两回事，要看后续订单和产能利用率。"
+    },
+    {
+      "link": {
+        "anchor": "m-primary",
+        "label": "资本市场 · 一级市场",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "Investopedia（Yahoo 转载）：Anthropic 周三定价，投资者须知（2026-11-16）",
+          "level": "媒体转述",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-prices-ipo-wednesday-investors-185110963.html"
+        }
+      ],
+      "tag": "模型公司",
+      "text": "据彭博报道，Anthropic IPO 的认购需求已升至发行量的约 7 倍（上周报道为约 6 倍），定价区间仍为每股 70—78 美元，预计美东时间 18 日晚定价、19 日在纳斯达克以代码 ANT 交易。英伟达、Alphabet、微软等七家科技公司同意按发行价另购 260 亿美元股票，按区间上限，公开发行加私募合计约 904 亿美元，估值最高约 1.4 万亿美元。",
+      "title": "Anthropic IPO据报超额认购7倍，另获260亿私募",
+      "why": "这是模型公司第一次接受公开市场全面定价，结果会影响 OpenAI 等后来者的估值锚。认购火热与英伟达等供应商同时充当买家并存，“循环投资”问题值得追问；另据 FT 统计，今年美国十大 IPO 平均已跌破发行价约 20%。利益披露：本刊使用的 Claude 由 Anthropic 开发。"
+    },
+    {
+      "link": {
+        "label": "新职业观察",
+        "view": "newjobs"
+      },
+      "srcs": [
+        {
+          "label": "《财富》：2026 年 AI 裁员潮没有到来，高盛称只是推迟（2026-11-16）",
+          "level": "第三方估算",
+          "url": "https://fortune.com/2026/11/16/why-no-ai-layoff-wave-goldman-sachs-outlook-recession-jobs/"
+        }
+      ],
+      "tag": "就业",
+      "text": "据《财富》11 月 16 日报道，高盛 2027 年展望认为，美国当前低招聘、低裁员的就业格局还会持续一年，AI 对就业的更大冲击在之后几年显现；其经济学家此前估算，转型期内最多约 9% 的劳动者可能被替代。高盛预计 2027 年美国 GDP 增长 2.4%，不预测衰退。斯坦福研究显示，AI 暴露度最高岗位中 22—25 岁员工的就业比预期低约 19%。",
+      "title": "高盛：AI裁员潮推迟，“低招聘低裁员”或再持续一年",
+      "why": "冲击先落在年轻人和新人岗位，而不是大规模裁员，这让总量数据看起来平稳。替代多快到来，取决于企业何时真正重组流程；若遇上衰退，调整可能集中爆发。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "McKinsey Leading Off",
+      "src": {
+        "label": "McKinsey：AI 改变了工作，现在必须改变组织（2026-10-05）",
+        "level": "第三方估算",
+        "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization"
+      },
+      "text": "麦肯锡 10 月 5 日文章：80% 受访者称 AI 提升个人效率，仅 37% 称利润受正面影响；主张围绕结果重组工作。",
+      "title": "麦肯锡：AI提效了个人，组织不改就难见利润"
+    }
+  ],
+  "watch": [
+    {
+      "text": "英伟达公布 2027 财年三季报：临时 CEO 克雷斯首次主持，看数据中心收入、下季指引，以及对远程访问新规和东南亚客户的说法。",
+      "when": "北京时间 11 月 18 日清晨"
+    },
+    {
+      "text": "Anthropic IPO 定价（美东 18 日晚），看最终价格是否突破 70—78 美元区间；美东 19 日在纳斯达克首日交易。",
+      "when": "北京时间 11 月 19 日上午"
+    },
+    {
+      "text": "重仓 AI 硬件的长盛成长精选混合基金进入清算程序，看 A 股科技基金赎回压力是否继续扩散。",
+      "when": "11 月 21 日"
+    }
+  ],
+  "weekday": "周二"
+}

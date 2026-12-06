@@ -1,0 +1,163 @@
+{
+  "asOf": "北京时间 12 月 2 日 07:22",
+  "date": "2026年12月2日",
+  "day": "2026-12-02",
+  "figure": {
+    "src": {
+      "label": "CoinDesk：据FT OpenAI下调融资目标并推迟上市（2026-12-01）",
+      "level": "媒体转述",
+      "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation"
+    },
+    "text": "据《金融时报》报道，OpenAI上季度含股权激励的经营亏损约135亿美元，同口径下Anthropic为5.67亿美元，相差约24倍。",
+    "unit": "美元",
+    "value": "135亿"
+  },
+  "generated": {
+    "at": "2026-12-02T07:22:35+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "label": "公司观察",
+        "view": "watch"
+      },
+      "srcs": [
+        {
+          "label": "NPR：黄仁勋向国会表示未危害国家安全（2026-12-01）",
+          "level": "媒体转述",
+          "url": "https://www.nprillinois.org/2026-12-01/nvidia-ceo-huang-tells-congress-he-didnt-compromise-national-security"
+        },
+        {
+          "label": "Newsquawk：据Semafor特朗普认真考虑政府入股英伟达（2026-12-01）",
+          "level": "媒体转述",
+          "url": "https://www.newsquawk.com/daily/5885-us-market-open-trump-is-reportedly-seriously-considering-a-us-government-equity-stake-in-nvidia-dxy-lower-whilst-aud-gains"
+        }
+      ],
+      "tag": "芯片与监管",
+      "text": "英伟达首席执行官黄仁勋12月1日（美东）接受众议院外交事务委员会和对华特设委员会闭门问询，持续逾6小时。据NPR报道，他表示从未向Megaspeed前高管黄爱丽（Alice Huang）提供英伟达敏感信息，也不认为她是间谍；司法部和商务部此前称，英伟达2025年6月已将Megaspeed列入禁售名单。同日据Semafor报道，白宫高级官员称特朗普认真考虑由政府持有英伟达股份，尚未向公司提出。英伟达当日收涨2.70%，半导体ETF SMH收涨4.0%。",
+      "title": "黄仁勋闭门问询否认危害国家安全，白宫据报考虑入股英伟达",
+      "why": "如果政府入股成真，英伟达将从被审查对象变成政府持股公司，出口许可和海外客户结构都可能随之改变；但目前只有匿名官员的说法，没有规模、价格和法律路径。参议院已把三项限制芯片流向中国的两党法案并入年度国防授权法，问询结果会影响这些条款的松紧。"
+    },
+    {
+      "link": {
+        "anchor": "m-primary",
+        "label": "资本市场 · 一级市场",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "CoinDesk：据FT OpenAI下调融资目标并推迟上市（2026-12-01）",
+          "level": "媒体转述",
+          "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation"
+        },
+        {
+          "label": "The Decoder：OpenAI 200亿美元融资受阻（2026-12-01）",
+          "level": "媒体转述",
+          "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+        }
+      ],
+      "tag": "模型公司",
+      "text": "据《金融时报》12月1日援引知情人士报道，OpenAI把正在进行的私募融资目标从9月的300亿美元降至最多200亿美元，目标估值从至少1.4万亿美元降至1.25万亿美元，并延长了投资者认购期限，上市时间推迟至2027年上半年。报道称，OpenAI上季度含股权激励的经营亏损约135亿美元，同口径下Anthropic亏损5.67亿美元；OpenAI预计2026年收入350亿美元、2027年1050亿美元。OpenAI未予置评。",
+      "title": "据报OpenAI融资目标降至200亿美元，估值下调",
+      "why": "这是一级市场对头部模型公司估值的第一次明显让步，说明投资者开始按亏损和收入兑现速度定价，而不只看用户规模；OpenAI计划转向债市，但尚无主要评级机构的信用评级，融资成本会更高。本刊写作工具由Anthropic提供，与文中公司存在竞争关系，请读者留意。"
+    },
+    {
+      "link": {
+        "anchor": "sec-cloud",
+        "label": "行业分析 04 · 云与新云",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "亚马逊：re:Invent 2026 新闻汇总（2026-12-01）",
+          "level": "企业披露",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+        }
+      ],
+      "tag": "芯片与云",
+      "text": "亚马逊云科技12月1日在re:Invent大会上发布Trainium3SR，把Trainium3与一款基于SRAM的新芯片组合以提升推理速度和能效，未披露性能数字；公司称Trainium4已超出性能目标，计划2027年推出。同日发布的开放权重模型Ergo在Trainium3上的输出速度逾每秒400个Token。公司称逾30万家机构在Bedrock上运行推理，并宣布扩大与OpenAI的合作，GPT-6 Cyber模型上线Bedrock。",
+      "title": "亚马逊云发布Trainium3SR芯片与开放权重模型",
+      "why": "云厂商自研芯片加自研模型，是在推理环节降低对英伟达依赖、压低每Token成本的路径；但亚马逊没有给出Trainium3SR的价格和能效数据，节省多少还无法核算。Bedrock同时提供Anthropic和OpenAI的模型，本刊写作工具由Anthropic提供，请读者留意。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "澎湃新闻：摩尔线程年内推出花港架构全功能GPU（2026-12-01）",
+          "level": "企业披露",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34600778"
+        },
+        {
+          "label": "澎湃新闻：A股12月逾3500亿元解禁（2026-12-01）",
+          "level": "第三方可核实",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34598880"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "摩尔线程12月1日在投资者交流会上表示，基于“花港”架构的全功能GPU将于年内推出，重点客户订单持续交付；截至9月末公司存货33.6亿元、预付款26.0亿元，合计59.6亿元。公司三季度收入15.52亿元，同比增长逾17倍，首次实现扣非盈利。据澎湃新闻统计，该公司约1.86亿股将于12月7日解禁，按11月27日收盘价计市值约567亿元，占总股本39.55%。摩尔线程当日收跌5.07%，A股沪深两市成交额降至1.90万亿元。",
+      "title": "摩尔线程称年内推出花港架构GPU，7日解禁567亿元股份",
+      "why": "近60亿元存货和预付款是国产GPU厂商在代工产能偏紧时锁定供应的做法，也意味着收入兑现依赖下游订单节奏；公司未确认四季度能否继续盈利。大额解禁叠加A股AI硬件回调，国产算力股的估值将面临检验。"
+    },
+    {
+      "link": {
+        "label": "新职业观察",
+        "view": "newjobs"
+      },
+      "srcs": [
+        {
+          "label": "CFO Dive：高德纳称削减人员将为2027年AI增支筹资（2026-12-01）",
+          "level": "第三方估算",
+          "url": "https://www.cfodive.com/news/workforce-cuts-help-fund-cfos-ai-investments-gartner/875942/"
+        },
+        {
+          "label": "CPA Practice Advisor：高德纳称过早削减管理费用或损害AI回报（2026-12-01）",
+          "level": "第三方估算",
+          "url": "https://www.cpapracticeadvisor.com/2026/12/01/gartner-says-enterprises-risk-undermining-ai-returns-through-early-sga-cuts/194946/"
+        }
+      ],
+      "tag": "就业",
+      "text": "高德纳11月30日公布对全球150名财务高管的调查（8月至9月进行，受访企业年收入不低于2.5亿美元）：54%计划用销售、管理及行政费用（SG&A）中的人员和预算削减，为2027年增加的AI投入筹资；70%预计AI自动化将减少这类岗位人数，92%计划提高AI预算，平均增幅15%—16%。另有47%的企业今年AI支出已超初始预算，主因是用量计费高于预期。",
+      "title": "高德纳：54%受访财务主管拟削减管理费用为AI增支",
+      "why": "这组数字显示企业AI预算的资金来源正在从新增投入转向挤占后台岗位，对财务、人事、行政等白领岗位的影响会先于整体就业数据显现。高德纳分析师同时提醒，提前把预期节省写进预算往往适得其反；样本只有150家，结论有待更大范围的数据验证。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "Nikkei Asia",
+      "src": {
+        "label": "VLSI Korea：日本碍子投资2065亿日元扩产晶圆承载与腔体部件（2026-12-01）",
+        "level": "媒体转述",
+        "url": "https://www.vlsi.kr/en/ngk-susceptor-chamber-expansion-flash-en/"
+      },
+      "text": "日本碍子12月1日宣布在日、马、美投资约2065亿日元，把半导体设备部件产能提高约70%，2027—2029年投产。",
+      "title": "日本碍子投资2065亿日元扩产半导体设备部件"
+    },
+    {
+      "from": "SmartBrief for CFOs",
+      "src": {
+        "label": "The Thursday Times：美国就六项中方法规提醒企业风险（2026-12-01）",
+        "level": "媒体转述",
+        "url": "https://thursdaytimes.com/2026/12/01/news/economy/us-warns-firms-rising-risks-china-six-decrees/"
+      },
+      "text": "据报道，美国务院等三部门11月30日提示，中方今年4月以来六项法规提高了美企在华资产扣押与出入境限制风险。",
+      "title": "美国三部门提醒企业在华法律风险上升"
+    }
+  ],
+  "watch": [
+    {
+      "text": "英伟达总法律顾问特特2日出席众议院同一组委员会问询，黄仁勋3日出席参议院银行委员会电视公开听证：看议员是否追问政府入股设想和Megaspeed转运问题。",
+      "when": "12月2日至3日（美东）"
+    },
+    {
+      "text": "摩尔线程约1.86亿股限售股解禁，按11月27日收盘价计约567亿元：看解禁后股价和成交额变化。",
+      "when": "12月7日"
+    }
+  ],
+  "weekday": "周三"
+}

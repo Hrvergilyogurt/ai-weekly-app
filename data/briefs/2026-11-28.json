@@ -1,0 +1,119 @@
+{
+  "asOf": "北京时间 11 月 28 日 07:24",
+  "date": "2026年11月28日",
+  "day": "2026-11-28",
+  "figure": {
+    "src": {
+      "label": "TradingKey：道指半日交易涨近600点，科技股走强（2026-11-27）",
+      "level": "媒体转述",
+      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey"
+    },
+    "text": "费城半导体指数11月27日上涨4.69%，30只成分股全部上涨；同日标普500指数涨1.60%，芯片股涨幅约为大盘的三倍。",
+    "unit": "单日涨幅",
+    "value": "4.69%"
+  },
+  "generated": {
+    "at": "2026-11-27T23:24:08Z",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "路透（Investing.com转载）：英伟达暂停向东南亚四国发运服务器（2026-11-27）",
+          "level": "媒体转述",
+          "url": "https://investing.com/news/stock-market-news/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports-5053574"
+        }
+      ],
+      "tag": "监管",
+      "text": "据路透11月27日援引英国《金融时报》报道，英伟达已通知制造伙伴，暂停向马来西亚、新加坡、泰国和印度尼西亚发运搭载其芯片的服务器。报道援引三名知情人士称，戴尔和超微电脑已告知四国买家，相关订单暂时无法交付。此前一周，美国商务部要求向多个东南亚国家出口先进芯片须申请许可证，目的是堵住中国企业被认为在使用的转运通道。暂停是否只是合规审查期间的临时安排，报道称尚不清楚；英伟达、戴尔和超微电脑未立即回应置评请求。",
+      "title": "据报英伟达暂停向东南亚四国发运AI服务器",
+      "why": "东南亚是近两年海外算力建设最快的地区之一，发货一停，当地数据中心和租用算力的新云厂商的交付时间表都会受影响。如果许可审批拖长，英伟达经新加坡等地确认的收入可能下滑，中国企业经第三国取得算力的渠道也会进一步收窄。暂停持续多久、哪些客户能拿到许可，目前都没有官方说法。"
+    },
+    {
+      "link": {
+        "anchor": "m-second",
+        "label": "资本市场 · 二级市场",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "TradingKey：道指半日交易涨近600点，科技股走强，Anthropic涨近11%（2026-11-27）",
+          "level": "媒体转述",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey"
+        },
+        {
+          "label": "Motley Fool：标普500录得19个月来最佳单周表现，AI股反弹（2026-11-27）",
+          "level": "第三方可核实",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/"
+        }
+      ],
+      "tag": "资本市场",
+      "text": "美股11月27日半日交易，标普500指数收涨1.60%至7297.49点，纳斯达克综合指数涨2.31%，本周标普500累计上涨5.60%，为2025年4月以来最大周涨幅。据TradingKey统计，费城半导体指数当日涨4.69%，30只成分股全部上涨；存储股领涨，闪迪涨15.96%，美光涨7.60%。TradingKey援引高盛估算称，2027年DRAM供给缺口约5.1%。Anthropic当日涨近11%，收于91.88美元，此前公司披露API后端改造使单次请求的CPU用量下降约70%。",
+      "title": "芯片股领涨，标普500录得19个月来最大周涨幅",
+      "why": "这轮反弹发生在节后清淡的半日交易里，没有单一利好，更多是此前超跌的芯片和AI股回补。存储股领涨，说明市场仍把内存短缺看作这一轮AI建设中最确定的瓶颈之一。反弹能否延续，下周要看黄仁勋国会问询和东南亚出口许可的进展。本刊写作工具由Anthropic提供，读者可据此判断本条的利益关联。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "We Are the Frontier：华为绕开美国管制自建芯片设计工具（2026-11-27）",
+          "level": "媒体转述",
+          "url": "https://wearethefrontier.org/world/2026/11/27/huawei-phlexing-eda-tools-export-controls"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "据《日经亚洲》和Techzine等媒体11月27日前后报道，在美国出口管制切断其使用楷登电子（Cadence）、新思科技（Synopsys）和西门子设计软件之后，华为正与国内EDA企业Phlexing合作开发新一代电子设计自动化（EDA）工具。报道称，双方自2024年起合作开发工艺设计套件，目前已用于中芯国际的芯片生产。报道同时指出，这套工具仍在开发中，尚未作为商用产品发布，未披露良率、性能和上市时间。",
+      "title": "据报华为联合国内企业开发芯片设计工具替代美国软件",
+      "why": "EDA是中国芯片产业链里国产化程度最低的环节之一，设计工具能否替代，决定国产AI芯片能否持续迭代。目前公开信息只有合作方向，没有可核对的指标，离成熟商用还有距离；先进制程产能和HBM供给仍是更直接的约束。"
+    },
+    {
+      "link": {
+        "anchor": "sec-energy",
+        "label": "行业分析 01 · 能源与数据中心",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "LavX News（援引日经亚洲）：日本数据中心补贴将纳入社区影响（2026-11-27）",
+          "level": "媒体转述",
+          "url": "https://news.lavx.hu/article/japan-to-add-community-impact-to-data-center-subsidy-criteria"
+        },
+        {
+          "label": "路透（WHBL转载）：日本数据中心热潮遭城市居民抵制（2026-11-26）",
+          "level": "媒体转述",
+          "url": "https://whbl.com/2026/11/25/japans-data-centre-boom-faces-growing-revolt-from-urban-residents/"
+        }
+      ],
+      "tag": "数据中心",
+      "text": "据《日经亚洲》11月27日报道，日本政府计划在数据中心补贴的审核标准中加入对周边社区影响的考量，相关指引要求运营商就余热和噪音问题与居民沟通，报道未披露补贴金额和实施时间。路透11月26日报道称，日本约60%的数据中心集中在东京都市圈，柏市、江东区和印西市居民反对声浪上升；在印西市，英国Colt公司一座32兆瓦数据中心距民宅仅11米，居民已起诉市政府。日本政府的相关行动计划预计年底前定稿。",
+      "title": "据报日本拟把社区影响纳入数据中心补贴审核",
+      "why": "日本正吸引海外云厂商和模型公司建设算力，补贴附加社区条件后，选址和审批周期可能拉长，土地、电力之外又多了一道约束。新标准的具体门槛尚未公布，对在建项目是否适用也不清楚。"
+    }
+  ],
+  "label": "",
+  "watch": [
+    {
+      "text": "黄仁勋接受众议院情报、外交和中国问题特别委员会闭门问询：看议员会后对东南亚出口许可和对华销售的表态。",
+      "when": "12月1日（美东）"
+    },
+    {
+      "text": "迈威尔（Marvell）公布2027财年第三季度业绩：看定制AI芯片与光互连收入，对照本周芯片股反弹。",
+      "when": "北京时间12月2日清晨"
+    },
+    {
+      "text": "参议院银行委员会就英伟达举行公开听证：看出口管制和公司治理问题有无新的立法动向。",
+      "when": "12月3日（美东）"
+    }
+  ],
+  "weekday": "周六"
+}

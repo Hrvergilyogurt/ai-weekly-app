@@ -1,0 +1,795 @@
+{
+  "ahead": [
+    {
+      "date": "11.2",
+      "event": "苹果、Palantir 发布季报（美国时间盘后）",
+      "watch": "苹果端侧 AI 与内存涨价对毛利率的影响；Palantir 企业 AI 收入增速能否撑住估值"
+    },
+    {
+      "date": "11.2",
+      "event": "世界互联网大会乌镇峰会开幕（11 月 2—5 日）",
+      "watch": "国产模型、算力与智能体的商业化进展和政策表态"
+    },
+    {
+      "date": "11.3",
+      "event": "AMD 发布季报（美国时间盘后）；同日美国中期选举投票",
+      "watch": "数据中心 GPU 收入与指引，OpenAI、Meta 订单进展；选举结果对数据中心限建和 AI 监管的影响"
+    },
+    {
+      "date": "11.4",
+      "event": "高通、Arm 发布季报（美国时间盘后）",
+      "watch": "内存涨价对手机出货的冲击，以及端侧 AI 芯片需求"
+    },
+    {
+      "date": "11.5",
+      "event": "Lumentum 发布季报（美国时间盘后）",
+      "watch": "光器件是否仍售罄到 2029 年，以及与 Marvell 收购谈判的进展"
+    },
+    {
+      "date": "11.6",
+      "event": "美国 10 月就业报告（美东时间 8:30）",
+      "watch": "非农新增与年轻大学毕业生就业，对 12 月加息预期的影响"
+    }
+  ],
+  "briefDays": [
+    "2026-10-25",
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-10-31"
+  ],
+  "bubble": {
+    "asOf": "2026.10.31",
+    "dims": [
+      {
+        "id": "val",
+        "key": "CAPE 40.9 倍 / 远期 18.7 倍",
+        "name": "估值",
+        "src": [
+          {
+            "label": "multpl：标普 500 席勒市盈率（2026-10-29 收盘后）",
+            "level": "第三方可核实",
+            "url": "https://www.multpl.com/shiller-pe"
+          },
+          {
+            "label": "FactSet：标普 500 财报季更新（2026-10-23）",
+            "level": "第三方可核实",
+            "url": "https://insight.factset.com/sp-500-earnings-season-update-october-23-2026"
+          }
+        ],
+        "status": "观察",
+        "text": "按十年利润算仍接近 2000 年顶点，按未来一年利润算不贵；权重集中度从月初纪录略回落。"
+      },
+      {
+        "id": "debt",
+        "key": "甲骨文 CDS 约 275 基点（年初 141）",
+        "name": "债务与信用",
+        "src": [
+          {
+            "label": "24/7 Wall St.：微软为 AI 借款 250 亿美元，2017 年来首次发债（2026-10-30）",
+            "level": "媒体转述",
+            "url": "https://247wallst.com/investing/2026/10/30/microsoft-is-borrowing-25-billion-for-ai-its-first-bond-sale-since-2017/"
+          },
+          {
+            "label": "ITP.net 转路透：微软定价 250 亿美元债券（2026-10-30）",
+            "level": "媒体转述",
+            "url": "https://www.itp.net/ai-automation/microsoft-prices-25-billion-bond-sale-as-ai-infrastructure-spending-climbs"
+          }
+        ],
+        "status": "警示",
+        "text": "大厂转向举债，微软新债被抢购；甲骨文 CDS 略收窄但仍是年初两倍，新云仍在高收益区间。"
+      },
+      {
+        "id": "crowd",
+        "key": "做多半导体＝最拥挤交易",
+        "name": "拥挤与杠杆",
+        "src": [
+          {
+            "label": "investingLive：美银 10 月基金经理调查（2026-10-13）",
+            "level": "媒体转述",
+            "url": "https://investinglive.com/news/long-global-semiconductors-remains-the-most-crowded-trade-followed-by-short-us-treasuries-according-to-bank-of-america/"
+          },
+          {
+            "label": "21 世纪经济报道：两融余额降至年内新低（2026-10-29）",
+            "level": "第三方可核实",
+            "url": "https://m.21jingji.com/article/20261029/herald/b6461c23defab3eac4d5091032c45b08.html"
+          }
+        ],
+        "status": "警示",
+        "text": "拥挤仓位开始松动，半导体指数周五单日跌 7.2%；A 股两融余额降至年内新低。"
+      },
+      {
+        "id": "cash",
+        "key": "五大科技资本开支首超经营现金流",
+        "name": "现金流与回本",
+        "src": [
+          {
+            "label": "AI Weekly 汇总路透、彭博：五大科技公司现金流与亚马逊 800 亿美元贷款额度（2026-10-30）",
+            "level": "媒体转述",
+            "url": "https://aiweekly.co/ai-news-today"
+          },
+          {
+            "label": "亚马逊投资者关系：2026 年三季度业绩公告（2026-10-29）",
+            "level": "企业披露",
+            "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+          }
+        ],
+        "status": "警示",
+        "text": "由观察升为警示：三家云里只有微软自由现金流为正，五大公司资本开支首次超过经营现金流。"
+      }
+    ],
+    "items": [
+      {
+        "date": "2026.10.29",
+        "dim": "val",
+        "name": "席勒市盈率（CAPE）",
+        "note": "仍在 1881 年以来约 99 分位；读数在周五大跌前，月末值可能回落。",
+        "reading": "40.88 倍",
+        "ref": "上期 40.7 倍；纪录 44.2 倍（1999.12）",
+        "src": [
+          {
+            "label": "multpl：标普 500 席勒市盈率（2026-10-29 收盘后）",
+            "level": "第三方可核实",
+            "url": "https://www.multpl.com/shiller-pe"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.10.23",
+        "dim": "val",
+        "name": "标普 500 远期市盈率",
+        "note": "本周没有查到新读数，沿用上期。利润增长仍在消化估值。",
+        "reading": "18.7 倍",
+        "ref": "5 年均值 19.8、10 年均值 19.1",
+        "src": [
+          {
+            "label": "FactSet：标普 500 财报季更新（2026-10-23）",
+            "level": "第三方可核实",
+            "url": "https://insight.factset.com/sp-500-earnings-season-update-october-23-2026"
+          }
+        ],
+        "status": "平稳"
+      },
+      {
+        "date": "2026.9.25",
+        "dim": "val",
+        "name": "英伟达远期市盈率",
+        "note": "本周没有可靠的新读数，沿用上期；周五股价跌 4.22%。",
+        "reading": "约 14 倍",
+        "ref": "十年来最低（按 2028 财年预期利润）",
+        "src": [
+          {
+            "label": "Motley Fool：英伟达远期市盈率处于十年低位（2026-09-26）",
+            "level": "第三方估算",
+            "url": "https://fool.com/investing/2026/09/26/nvidia-trades-near-its-52-week-high-at-its-cheapes"
+          }
+        ],
+        "status": "平稳"
+      },
+      {
+        "date": "2026.10.30",
+        "dim": "val",
+        "name": "前三大权重股占标普 500",
+        "note": "按 Slickcharts 权重本刊加总，与上期来源口径不同，不宜直接比降幅；仍远高于历史纪录。",
+        "reading": "约 18.7%（前十约 38.2%）",
+        "ref": "上期 21.7%（10.6，另一口径）；此前纪录 13.4%",
+        "src": [
+          {
+            "label": "Slickcharts：标普 500 成分股权重（2026-10-31 查询）",
+            "level": "第三方可核实",
+            "url": "https://www.slickcharts.com/sp500"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.10.22",
+        "dim": "debt",
+        "name": "AI 相关债务年内新增",
+        "note": "沿用上期，未含 10.29 微软 250 亿美元新债。媒体汇总口径，不与其他口径相加。",
+        "reading": "超过 4660 亿美元",
+        "ref": "含公司债、私募信贷与项目融资",
+        "src": [
+          {
+            "label": "Forbes：AI 债务热潮（2026-10-22）",
+            "level": "媒体转述",
+            "url": "https://www.forbes.com/sites/mayrarodriguezvalladares/2026/10/22/the-half-trillion-dollar-silicon-gamble-inside-the-ai-debt-boom/"
+          },
+          {
+            "label": "ITP.net 转路透：微软定价 250 亿美元债券（2026-10-30）",
+            "level": "媒体转述",
+            "url": "https://www.itp.net/ai-automation/microsoft-prices-25-billion-bond-sale-as-ai-infrastructure-spending-climbs"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.7",
+        "dim": "debt",
+        "name": "五大云厂商表内债务＋表外承诺",
+        "note": "本周没有新的合计口径；亚马逊新增最高约 800 亿美元担保贷款额度（据彭博）。",
+        "reading": "约 1.35 万亿＋1.65 万亿美元",
+        "ref": "Meta 三季度末未起租租约与不可撤销承诺约 8100 亿美元",
+        "src": [
+          {
+            "label": "Forbes：AI 债务热潮（2026-10-22）",
+            "level": "媒体转述",
+            "url": "https://www.forbes.com/sites/mayrarodriguezvalladares/2026/10/22/the-half-trillion-dollar-silicon-gamble-inside-the-ai-debt-boom/"
+          },
+          {
+            "label": "AI Weekly 汇总路透、彭博：五大科技公司现金流与亚马逊 800 亿美元贷款额度（2026-10-30）",
+            "level": "媒体转述",
+            "url": "https://aiweekly.co/ai-news-today"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.10.30",
+        "dim": "debt",
+        "name": "甲骨文 5 年期 CDS",
+        "note": "较上期收窄，但仍是年初两倍；投资者日给出现金流转正时间表后有所缓和。",
+        "reading": "约 275 基点",
+        "ref": "上期约 308 基点（10.21）；1 月约 141 基点",
+        "src": [
+          {
+            "label": "24/7 Wall St.：微软为 AI 借款 250 亿美元，2017 年来首次发债（2026-10-30）",
+            "level": "媒体转述",
+            "url": "https://247wallst.com/investing/2026/10/30/microsoft-is-borrowing-25-billion-for-ai-its-first-bond-sale-since-2017/"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.10.21",
+        "dim": "debt",
+        "name": "CoreWeave 5 年期 CDS",
+        "note": "本周没有查到新的数值，沿用上期；据报 10.27 有所收窄。",
+        "reading": "约 1066 基点",
+        "ref": "10 月 15 日盘中纪录约 1195 基点",
+        "src": [
+          {
+            "label": "Forbes：AI 债务热潮（2026-10-22）",
+            "level": "媒体转述",
+            "url": "https://www.forbes.com/sites/mayrarodriguezvalladares/2026/10/22/the-half-trillion-dollar-silicon-gamble-inside-the-ai-debt-boom/"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.10.30",
+        "dim": "debt",
+        "name": "美国 10 年期国债收益率",
+        "note": "周中一度升破 5%，周五回落；市场对 12 月加息的定价约八成。",
+        "reading": "4.93%",
+        "ref": "上期 4.999%（10.23）；10.28 盘中约 5.04%",
+        "src": [
+          {
+            "label": "雅虎财经：周五美股收盘，10 月以 AI 抛售收尾（2026-10-30）",
+            "level": "第三方可核实",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-october-30-dow-sp-500-nasdaq-amazon-intel-ai-sell-off-191429143.html"
+          },
+          {
+            "label": "Capp Notes：10 月 30 日美股与美债收盘数据（2026-10-30）",
+            "level": "第三方可核实",
+            "url": "https://cappnotes.substack.com/p/closing-look-friday-october-30-2026"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.10",
+        "dim": "crowd",
+        "name": "美银基金经理调查：最拥挤交易",
+        "note": "11 月调查未出，沿用 10 月。周五费城半导体指数单日跌 7.2%，拥挤仓位开始松动。",
+        "reading": "做多全球半导体",
+        "ref": "7 月有 82% 的受访者选它",
+        "src": [
+          {
+            "label": "investingLive：美银 10 月基金经理调查（2026-10-13）",
+            "level": "媒体转述",
+            "url": "https://investinglive.com/news/long-global-semiconductors-remains-the-most-crowded-trade-followed-by-short-us-treasuries-according-to-bank-of-america/"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.10",
+        "dim": "crowd",
+        "name": "基金经理超配科技",
+        "note": "11 月调查未出，沿用 10 月读数。",
+        "reading": "净 37%",
+        "ref": "9 月净 30%；2020 年 8 月以来最高",
+        "src": [
+          {
+            "label": "investingLive：美银 10 月基金经理调查（2026-10-13）",
+            "level": "媒体转述",
+            "url": "https://investinglive.com/news/long-global-semiconductors-remains-the-most-crowded-trade-followed-by-short-us-treasuries-according-to-bank-of-america/"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.9",
+        "dim": "crowd",
+        "name": "美国保证金债务（FINRA）",
+        "note": "10 月数据未出，沿用上期；同比增速已从 5 月的约 54% 放缓。",
+        "reading": "1.48 万亿美元",
+        "ref": "6 月纪录约 1.50 万亿；同比 +31%",
+        "src": [
+          {
+            "label": "Political.org 转美银：保证金债务增速从高点明显放缓（2026-10-27）",
+            "level": "媒体转述",
+            "url": "https://political.org/2026/10/27/margin-debt-growth-slows-sharply-from-2026-peak-as-bank-of-america-flags-stock-market-warning-signs/"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.9",
+        "dim": "crowd",
+        "name": "AI 相关公司 CDS 周均交易额",
+        "note": "本周没有查到新读数，沿用上期（摩根士丹利数据，经媒体转述）。",
+        "reading": "超过 90 亿美元",
+        "ref": "7 月不到 20 亿美元",
+        "src": [
+          {
+            "label": "Forbes：AI 债务热潮（2026-10-22）",
+            "level": "媒体转述",
+            "url": "https://www.forbes.com/sites/mayrarodriguezvalladares/2026/10/22/the-half-trillion-dollar-silicon-gamble-inside-the-ai-debt-boom/"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.10.27",
+        "dim": "crowd",
+        "name": "A 股两市融资余额",
+        "note": "年内新低，较峰值少约两成；电子行业 7.1—10.27 融资净卖出 2117 亿元。",
+        "reading": "约 2.41 万亿元（两融）",
+        "ref": "上期 2.42 万亿元；6.25 峰值 3.03 万亿元",
+        "src": [
+          {
+            "label": "21 世纪经济报道：两融余额降至年内新低（2026-10-29）",
+            "level": "第三方可核实",
+            "url": "https://m.21jingji.com/article/20261029/herald/b6461c23defab3eac4d5091032c45b08.html"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026 Q3",
+        "dim": "cash",
+        "name": "Meta 季度自由现金流",
+        "note": "之后公布的 Alphabet、亚马逊也为负，现金流转负已是多家共性。",
+        "reading": "−21.2 亿美元",
+        "ref": "同季资本开支 349.1 亿美元",
+        "src": [
+          {
+            "label": "Meta：2026 年第三季度业绩（2026-10-21）",
+            "level": "企业披露",
+            "url": "https://s21.q4cdn.com/399680738/files/doc_news/Meta-Reports-Third-Quarter-2026-Results-2026.pdf"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026 Q3",
+        "dim": "cash",
+        "name": "云厂商季度自由现金流",
+        "note": "新增指标。三家云里只有微软为正；资本开支分别为 452 亿、513.6 亿、772.6 亿美元。",
+        "reading": "微软 +186.3 亿；Alphabet −90.7 亿美元",
+        "ref": "亚马逊过去 12 个月 −423.6 亿美元（一年前 +147.9 亿）",
+        "src": [
+          {
+            "label": "Alphabet：2026 年三季度业绩公告（2026-10-28）",
+            "level": "企业披露",
+            "url": "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf"
+          },
+          {
+            "label": "亚马逊投资者关系：2026 年三季度业绩公告（2026-10-29）",
+            "level": "企业披露",
+            "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026 前三季度",
+        "dim": "cash",
+        "name": "五大科技公司资本开支 ÷ 经营现金流",
+        "note": "新增指标，据路透统计（含甲骨文）。股东回报占经营现金流 9.3%，2011 年以来最低。",
+        "reading": "5569 亿 ÷ 5429 亿美元",
+        "ref": "首次超过 1；回购同比 −83%",
+        "src": [
+          {
+            "label": "AI Weekly 汇总路透、彭博：五大科技公司现金流与亚马逊 800 亿美元贷款额度（2026-10-30）",
+            "level": "媒体转述",
+            "url": "https://aiweekly.co/ai-news-today"
+          }
+        ],
+        "status": "警示"
+      }
+    ],
+    "note": "状态是本刊对每个指标相对历史区间和近期变化的判断：平稳＝在常态区间；观察＝偏离常态或快速变化；警示＝接近或刷新历史纪录。不合成单一指数，不构成投资建议。"
+  },
+  "day": "2026-10-31",
+  "generated": {
+    "at": "2026-10-31T08:40:00+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "markets": {
+    "lines": [
+      {
+        "anchor": "m-second",
+        "lab": "二级市场 · 股价",
+        "n": 4,
+        "text": "费城半导体指数周五单日跌 7.2%，全周约 −0.8%；纳指 10 月累计跌约 5.2%，英特尔单日跌约 29%。",
+        "view": "markets"
+      },
+      {
+        "anchor": "m-credit",
+        "lab": "二级市场 · 信用",
+        "n": 4,
+        "text": "微软 250 亿美元债获超千亿美元订单；甲骨文 5 年期 CDS 约 275 基点，仍是年初的两倍。",
+        "view": "markets"
+      },
+      {
+        "anchor": "m-primary",
+        "lab": "一级市场",
+        "n": 5,
+        "text": "DeepSeek 据报融资约千亿元，Cohere 启动最高 70 亿加元 E 轮；三季度全球风投 1590 亿美元，AI 占 64%。",
+        "view": "markets"
+      }
+    ],
+    "stats": [
+      {
+        "date": "2026.10.30",
+        "label": "费城半导体指数周涨跌",
+        "level": "本刊推算",
+        "sub": "10.23—30；前四天上涨，周五单日跌 7.2%",
+        "unit": "",
+        "value": "−0.8%"
+      },
+      {
+        "date": "2026.10.30",
+        "label": "甲骨文 5 年期 CDS",
+        "level": "媒体转述",
+        "sub": "10.21 约 308、年初约 141；仍是年初两倍",
+        "unit": "基点",
+        "value": "约 275"
+      },
+      {
+        "date": "2026.10.30",
+        "label": "美国 10 年期国债收益率",
+        "level": "第三方可核实",
+        "sub": "10.23 为 4.999%；10.28 盘中曾升至约 5.04%",
+        "unit": "%",
+        "value": "4.93"
+      },
+      {
+        "date": "2026.10.06",
+        "label": "全球风险投资 2026 年三季度",
+        "level": "媒体转述",
+        "sub": "AI 约 1020 亿美元，占 64%；同比 +53%",
+        "unit": "亿美元",
+        "value": "1590"
+      }
+    ]
+  },
+  "news": [
+    {
+      "date": "10.29",
+      "field": "云与平台",
+      "level": "企业披露",
+      "next": "11 月 17 日（美国时间）英伟达三季报，看客户融资收紧会不会传到芯片订单。",
+      "sources": [
+        {
+          "label": "Alphabet：2026 年三季度业绩公告（2026-10-28）",
+          "level": "企业披露",
+          "url": "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf"
+        },
+        {
+          "label": "亚马逊投资者关系：2026 年三季度业绩公告（2026-10-29）",
+          "level": "企业披露",
+          "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+        }
+      ],
+      "title": "三季报：云收入全部加速，自由现金流为正的只剩微软",
+      "what": "10 月 28—29 日（美国时间），微软 Azure 增长 48%，谷歌云收入 307.1 亿美元、同比翻倍，亚马逊 AWS 增长 39%。但 Alphabet 当季自由现金流为 −90.7 亿美元，亚马逊过去 12 个月为 −423.6 亿美元，Meta 为 −21.2 亿美元；只有微软为正，186.3 亿美元。2026 年资本开支指引没有一家因需求转弱而收缩，Alphabet、亚马逊都说 2027 年会花得更多。",
+      "why": "需求不是问题，问题在谁付账单。市场的反应把这把尺子写得很清楚：10 月 29 日 Alphabet 跌 12.6%，现金流能自给或给出转正时间表的微软、甲骨文受到奖励。详见本刊特别报道《AI 产业链巨头三季报》。"
+    },
+    {
+      "date": "10.30",
+      "field": "信用",
+      "level": "媒体转述",
+      "next": "11 月 4 日微软债券交割后，看甲骨文据报约 100 亿美元新债和新云再融资的利率。",
+      "sources": [
+        {
+          "label": "AI Weekly 汇总路透、彭博：五大科技公司现金流与亚马逊 800 亿美元贷款额度（2026-10-30）",
+          "level": "媒体转述",
+          "url": "https://aiweekly.co/ai-news-today"
+        },
+        {
+          "label": "ITP.net 转路透：微软定价 250 亿美元债券（2026-10-30）",
+          "level": "媒体转述",
+          "url": "https://www.itp.net/ai-automation/microsoft-prices-25-billion-bond-sale-as-ai-infrastructure-spending-climbs"
+        }
+      ],
+      "title": "大厂开始借钱付账单：资本开支首次超过经营现金流",
+      "what": "据路透 10 月 30 日统计，微软、Alphabet、亚马逊、Meta、甲骨文今年前九个月资本开支合计约 ==5569 亿美元==，翻了一倍，首次超过 5429 亿美元的经营现金流；回购下降 83%，至 136 亿美元。同周微软发行 250 亿美元债券，订单超过 1000 亿美元；据彭博，亚马逊披露最高约 800 亿美元、以基础设施资产担保的供应商贷款额度，可在 2027 年一季度至 2028 年三季度提款。",
+      "why": "五家公司回馈股东的现金占经营现金流的比例降到 2011 年以来最低，AI 投资正在从“自己的钱”转向“借来的钱”。信用最好的公司还能低价借到钱，越往下游，融资越贵。"
+    },
+    {
+      "date": "10.28",
+      "field": "存储",
+      "level": "企业披露",
+      "next": "2027 年 1 月下旬两家四季报，看 HBM4 出货和长协价格区间是否披露。",
+      "sources": [
+        {
+          "label": "SK 海力士（美通社）：2026 年三季度业绩（2026-10-28）",
+          "level": "企业披露",
+          "url": "https://www.tradingview.com/news/prnewswire:10159c85e082e:0-sk-hynix-announces-3q26-financial-results/"
+        },
+        {
+          "label": "三星电子：2026 年三季度业绩（2026-10-29）",
+          "level": "企业披露",
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results"
+        }
+      ],
+      "title": "SK 海力士利润率 80%、三星单季赚 107 万亿韩元，利润流向存储",
+      "what": "SK 海力士三季度营收 104.6 万亿韩元，营业利润 83.3 万亿韩元，营业利润率 ==80%==；与 14 家大客户的长协覆盖 2027、2028 年一半以上产能。三星电子营业利润 107.4 万亿韩元，半导体部门贡献 106.5 万亿韩元，并称 2027 年 HBM 已按商定价格售罄；手机和家电所在的部门则因内存涨价亏损 0.8 万亿韩元。",
+      "why": "云厂商在烧现金，存储厂在收现金：花钱的和赚钱的不是同一批公司。涨价的代价正落到下游，英特尔把 PC 下滑部分归因于内存涨价。"
+    },
+    {
+      "date": "10.26",
+      "field": "模型公司",
+      "level": "企业披露",
+      "next": "据报道 11 月 9 日当周起路演、感恩节前挂牌，看修订版招股书是否补上毛利率和算力承诺明细。",
+      "sources": [
+        {
+          "label": "美国证监会：Anthropic S-1 招股书（2026-10-26）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
+        },
+        {
+          "label": "半岛电视台转美联社、路透：Anthropic 招股书显示高增长与高成本（2026-10-26）",
+          "level": "媒体转述",
+          "url": "https://aljazeera.com/economy/2026/10/26/anthropics-ipo-filing-shows-explosive-growth-risks-and-staggering-costs"
+        }
+      ],
+      "title": "Anthropic 公开招股书：收入一年涨十几倍，算力合同是固定账单",
+      "what": "Anthropic 10 月 26 日（美国时间）公开递交 S-1，拟以代码 ANT 在纳斯达克上市。2026 年上半年收入 162.9 亿美元，去年同期 11.6 亿美元；算力与基础设施支出 89.5 亿美元，约占收入 55%，2025 年约 160%（本刊推算）。上半年净亏损 807 亿美元，其中 724 亿美元是可转债等公允价值变动，属账面亏损。",
+      "why": "这是前沿模型公司第一次按上市标准摊开账本。收入按用量计，算力承诺却跨越多年，媒体对承诺总额的读法相差两千多亿美元；同周还有报道称 OpenAI 以大幅折扣抢它的大客户。"
+    },
+    {
+      "date": "10.30",
+      "field": "资本市场",
+      "level": "第三方可核实",
+      "next": "11 月 3 日（美国时间）AMD 财报，看数据中心 GPU 指引能否稳住芯片股。",
+      "sources": [
+        {
+          "label": "雅虎财经：周五美股收盘，10 月以 AI 抛售收尾（2026-10-30）",
+          "level": "第三方可核实",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-october-30-dow-sp-500-nasdaq-amazon-intel-ai-sell-off-191429143.html"
+        },
+        {
+          "label": "Capp Notes：10 月 30 日美股与美债收盘数据（2026-10-30）",
+          "level": "第三方可核实",
+          "url": "https://cappnotes.substack.com/p/closing-look-friday-october-30-2026"
+        }
+      ],
+      "title": "AI 股月末大跌：费城半导体指数单日跌 7.2%，英特尔跌近三成",
+      "what": "10 月 30 日（美国时间）纳指收跌 2.86%，至 25437 点，为 6 月以来最大单日跌幅，10 月累计跌约 5.2%；标普 500 跌 1.82%。费城半导体指数单日跌 7.2%，英伟达跌 4.22%。英特尔因四季度营收指引 150 亿—160 亿美元低于预期，单日跌约 29%；Reddit 跌约 24%。同日 A 股创业板指跌 4.13%，科创 50 跌超 5%。",
+      "why": "本周前四天芯片股还在涨，周五一天就抹平：仓位集中时，坏消息会被放大。涨跌之间的分界线，是自由现金流和指引，而不是 AI 需求本身。"
+    },
+    {
+      "date": "10.28",
+      "field": "中国观察",
+      "level": "企业披露",
+      "next": "2027 年 1 月底前后的年度业绩预告，看寒武纪能否达到 135 亿元营收考核线。",
+      "sources": [
+        {
+          "label": "21 世纪经济报道：海光、寒武纪三季报，利润高增、现金流承压（2026-10-28）",
+          "level": "企业披露",
+          "url": "https://www.21jingji.com/article/20261028/4ed6cbcf3e33fd040dd2e50ac7595b96.html"
+        },
+        {
+          "label": "南方财经转 21 世纪经济报道：中科曙光三季报（2026-10-28）",
+          "level": "企业披露",
+          "url": "https://www.sfccn.com/2026/10-28/zNMDE0MDdfMjI4NTIzNg.html"
+        }
+      ],
+      "title": "国产算力链三季报：利润翻倍，现金压在存货里",
+      "what": "寒武纪前三季度营收 95.26 亿元，同比增长 107%，归母净利润 37.15 亿元；9 月末存货 116.65 亿元，比年初增长 136%。海光信息净利润 28.47 亿元，经营现金流却转为净流出 24.43 亿元。中科曙光存货 80.71 亿元，增长 128%；佰维存储三季度净利润环比降约 62%，10 月 29 日股价跌 15.79%。",
+      "why": "订单是真的，钱还没收回来：先进制程产能紧张时只能提前备货。一旦价格回落或产品换代，跌价损失会直接进利润表；寒武纪已计提存货跌价 5.02 亿元。"
+    }
+  ],
+  "no": 2,
+  "overview": [
+    {
+      "headline": "美国能源部放贷支持核电扩容，PJM 重排数据中心应急电力拍卖；夏洛特则把数据中心暂停令延到明年",
+      "reading": "能源部核电扩容贷款 50 亿美元（10.28）",
+      "seg": "能源与数据中心",
+      "sources": [
+        {
+          "label": "TechCrunch：美国能源部向供电数据中心的核电站贷款 50 亿美元（2026-10-28）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/10/28/trump-doe-loans-5b-to-nuclear-plants-that-will-power-data-centers"
+        },
+        {
+          "label": "Power 98 FM：夏洛特市议会把数据中心暂停令延长至 2027 年（2026-10-29）",
+          "level": "媒体转述",
+          "url": "https://power98fm.com/2026/10/29/charlotte-city-council-extends-data-center-moratorium-to-2027"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "英特尔四季度指引低于预期，周五单日跌近三成；OpenAI 据报要买谷歌 TPU，GPU 之外的选项变多",
+      "reading": "英特尔四季度营收指引 150—160 亿美元",
+      "seg": "计算芯片与制造",
+      "sources": [
+        {
+          "label": "英特尔：2026 年三季度财报（2026-10-29）",
+          "level": "企业披露",
+          "url": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results"
+        },
+        {
+          "label": "TNW 转路透：OpenAI 据报计划采购谷歌 TPU（2026-10-28）",
+          "level": "媒体转述",
+          "url": "https://thenextweb.com/news/openai-google-tpu-chips"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "SK 海力士、三星季度利润创纪录，长协锁住 2027—2028 年产能，利润继续向存储集中",
+      "reading": "SK 海力士三季度营业利润率 80%（10.28）",
+      "seg": "存储与网络",
+      "sources": [
+        {
+          "label": "SK 海力士（美通社）：2026 年三季度业绩（2026-10-28）",
+          "level": "企业披露",
+          "url": "https://www.tradingview.com/news/prnewswire:10159c85e082e:0-sk-hynix-announces-3q26-financial-results/"
+        },
+        {
+          "label": "三星电子：2026 年三季度业绩（2026-10-29）",
+          "level": "企业披露",
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results"
+        }
+      ],
+      "temp": "升温"
+    },
+    {
+      "headline": "三家云收入全部加速，但自由现金流为正的只剩微软；亚马逊签下最高约 800 亿美元贷款额度",
+      "reading": "亚马逊过去 12 个月自由现金流 −423.6 亿美元",
+      "seg": "云与新云",
+      "sources": [
+        {
+          "label": "亚马逊投资者关系：2026 年三季度业绩公告（2026-10-29）",
+          "level": "企业披露",
+          "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+        },
+        {
+          "label": "微软：2027 财年一季度业绩公告（2026-10-28）",
+          "level": "企业披露",
+          "url": "https://news.microsoft.com/source/2026/10/28/microsoft-announces-first-quarter-results-2/"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "Anthropic 公开招股书，收入一年涨十几倍；OpenAI 据报以三成以上折扣抢大客户，单价承压",
+      "reading": "Anthropic 上半年收入 162.9 亿美元（S-1）",
+      "seg": "模型与 Token 经济",
+      "sources": [
+        {
+          "label": "美国证监会：Anthropic S-1 招股书（2026-10-26）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
+        },
+        {
+          "label": "The Decoder：据报 OpenAI 以最高九成折扣争夺 Anthropic 大客户（2026-10-25）",
+          "level": "媒体转述",
+          "url": "https://the-decoder.com/openai-offers-discounts-up-to-90-percent-to-poach-anthropics-biggest-customers/"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "ServiceNow 季报后单日大跌，Reddit 称 AI 搜索分流引流；市场担心 AI 冲击软件和内容平台",
+      "reading": "Reddit 搜索引流每周少 100 万次以上（10 月）",
+      "seg": "应用、软件与入口",
+      "sources": [
+        {
+          "label": "StockTitan 转 Reddit 8-K：三季度业绩与四季度用户展望（2026-10-29）",
+          "level": "企业披露",
+          "url": "https://www.stocktitan.net/sec-filings/RDDT/8-k-reddit-inc-reports-material-event-6fe67d31b106.html"
+        },
+        {
+          "label": "Briefs：ServiceNow 季报平淡、AI 回报偏慢，盘中跌约 25%（2026-10-29）",
+          "level": "媒体转述",
+          "url": "https://www.briefs.co/news/servicenow-sinks-25-as-q3-underwhelms-and-ai-payoff-looks-sl/"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "算力链三季报利润高增，现金却压在存货里；谷歌财报后光模块、存储股领跌，DeepSeek 据报再融巨资",
+      "reading": "寒武纪存货 116.65 亿元，较年初 +136%",
+      "seg": "中国 AI 产业链",
+      "sources": [
+        {
+          "label": "21 世纪经济报道：海光、寒武纪三季报，利润高增、现金流承压（2026-10-28）",
+          "level": "企业披露",
+          "url": "https://www.21jingji.com/article/20261028/4ed6cbcf3e33fd040dd2e50ac7595b96.html"
+        },
+        {
+          "label": "新浪财经：10 月 A 股收官，科创 50 跌超 5%（2026-10-30）",
+          "level": "媒体转述",
+          "url": "https://k.sina.cn/article_5952915705_v162d248f906703s2om.html"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "纳指周五跌 2.86%，费城半导体指数单日跌 7.2%；市场按“谁用自己的现金付账单”重新定价",
+      "reading": "纳指 10 月累计跌约 5.2%（10.30）",
+      "seg": "资本市场",
+      "sources": [
+        {
+          "label": "雅虎财经：周五美股收盘，10 月以 AI 抛售收尾（2026-10-30）",
+          "level": "第三方可核实",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-october-30-dow-sp-500-nasdaq-amazon-intel-ai-sell-off-191429143.html"
+        },
+        {
+          "label": "Capp Notes：10 月 30 日美股与美债收盘数据（2026-10-30）",
+          "level": "第三方可核实",
+          "url": "https://cappnotes.substack.com/p/closing-look-friday-october-30-2026"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "微软向约 6 万人提供自愿离职，美国计算机专业入学降一成以上；国办发文要求 AI 推广兼顾就业",
+      "reading": "美国计算机专业本科入学同比 −12.4%（秋季）",
+      "seg": "就业与应用",
+      "sources": [
+        {
+          "label": "美国国家学生信息交换中心研究中心：2026 年秋季入学初步趋势（2026-10-29）",
+          "level": "第三方可核实",
+          "url": "https://nscresearchcenter.org/enrollment-insights/"
+        },
+        {
+          "label": "微软官方博客：推出自愿离职方案（2026-10-26）",
+          "level": "企业披露",
+          "url": "https://blogs.microsoft.com/blog/2026/10/26/introducing-a-voluntary-exit-offer/"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "美联储按兵不动但两票主张加息，三季度 GDP 增 3.4%、核心 PCE 升至 3.1%，加息预期升温",
+      "reading": "美国三季度 GDP 年化增长 3.4%（10.29）",
+      "seg": "宏观与政策",
+      "sources": [
+        {
+          "label": "Admiral Markets：美联储 10 月议息会议维持利率（2026-10-28）",
+          "level": "媒体转述",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/fomc-october-2026-fed-holds-rates"
+        },
+        {
+          "label": "The Private Banker：美国三季度经济增长 3.4%，9 月核心 PCE 升至 3.1%（2026-10-29）",
+          "level": "媒体转述",
+          "url": "https://leprivatebanker.com/2026/10/29/u-s-economy-grows-3-4-in-third-quarter-as-september-core-pce-accelerates-to-3-1/"
+        }
+      ],
+      "temp": "升温"
+    }
+  ],
+  "range": "10月24日—30日"
+}

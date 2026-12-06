@@ -1,0 +1,114 @@
+{
+  "asOf": "北京时间 10 月 26 日 07:23",
+  "date": "2026年10月26日",
+  "day": "2026-10-26",
+  "figure": {
+    "src": {
+      "label": "首尔经济日报：高盛将 KOSPI 目标下调至 9000 点（2026-10-25）",
+      "level": "第三方估算",
+      "url": "https://en.sedaily.com/international/2026/10/25/goldman-sachs-cuts-kospi-target-to-9000-down-25-percent-in"
+    },
+    "text": "高盛估算，按目前股价，市场相当于假设韩国半导体利润明年下滑 65%；与此同时，SK 海力士三季度营业利润的市场一致预期约 77 万亿韩元，同比和环比都大增。",
+    "unit": "",
+    "value": "65%"
+  },
+  "generated": {
+    "at": "2026-10-26T07:23:06+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "sec-models",
+        "label": "行业分析 05 · 模型公司",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "The Decoder：OpenAI 以最高九成折扣挖走 Anthropic 大客户（2026-10-25）",
+          "level": "媒体转述",
+          "url": "https://the-decoder.com/openai-offers-discounts-up-to-90-percent-to-poach-anthropics-biggest-customers/"
+        }
+      ],
+      "tag": "模型公司",
+      "text": "据 The Information 报道、The Decoder 10 月 25 日转述，OpenAI 为争取 Anthropic 的大客户，给出最高约 90% 的折扣。Replit 一份年额超 1 亿美元的合同获得三成以上的减价；DataCamp CEO 称成本因此降了八到九成。Rippling CEO 称，公司编程任务中 OpenAI 的占比从 16% 升到 52%，Anthropic 从 57% 降到 18%。OpenAI 与 Anthropic 均未就此置评。",
+      "title": "据报 OpenAI 以最高九成折扣抢 Anthropic 客户",
+      "why": "模型价格战从公开标价打到了企业合同里，Token 单价下行的速度可能快过推理成本的下降，模型公司的毛利率承压。用补贴换份额能撑多久，取决于 OpenAI 的融资能力；客户迁移是否持久、Anthropic 会不会跟进降价，还要看下几个季度。"
+    },
+    {
+      "link": {
+        "anchor": "m-second",
+        "label": "资本市场 · 二级市场",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "首尔经济日报：高盛将 KOSPI 目标下调至 9000 点（2026-10-25）",
+          "level": "第三方估算",
+          "url": "https://en.sedaily.com/international/2026/10/25/goldman-sachs-cuts-kospi-target-to-9000-down-25-percent-in"
+        },
+        {
+          "label": "首尔经济日报：SK 海力士较 6 月高点腰斩，市场关注财报与回报（2026-10-26）",
+          "level": "第三方可核实",
+          "url": "https://en.sedaily.com/finance/2026/10/26/sk-hynix-halves-from-june-peak-as-earnings-payouts-draw"
+        }
+      ],
+      "tag": "资本市场",
+      "text": "高盛 10 月 25 日发布报告，把 KOSPI 未来 12 个月目标点位下调 25%，至 9000 点；四个月前它刚把目标上调到 12000 点。KOSPI 已较 6 月高点跌超 35%，SK 海力士较 6 月高点跌去一半以上。高盛称，目前的股价相当于假设韩国半导体利润明年下滑 65%，这一预期过于悲观。",
+      "title": "高盛将 KOSPI 目标下调 25% 至 9000 点",
+      "why": "韩国股市是全球 AI 交易的风向标，三星和 SK 海力士又是 HBM 的主要供应商。市场在担心的是 AI 基建支出能否持续、融资成本上升，而不是眼下的存储订单。28 日 SK 海力士的季报，将检验“利润腰斩”的悲观预期有没有依据。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "每日经济新闻（新浪财经转载）：光迅科技三季度净利翻倍（2026-10-26）",
+          "level": "企业披露",
+          "url": "https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwnkhp2849350.shtml"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "光迅科技 10 月 25 日披露三季报：第三季度营收 50.73 亿元，同比增长 54%；归母净利润 7.02 亿元，同比增长 103%，环比也翻了一倍。前三季度净利润 12.84 亿元，同比增长 79%。公司此前在业绩预告中称，增长来自全球 AI 算力投资带动的数通光模块需求，以及国内云厂商加大数据中心投入。",
+      "title": "光迅科技三季度净利润 7.02 亿元，同比翻倍",
+      "why": "光模块是 AI 集群里连接芯片的“血管”，国产厂商正在分到海外资本开支的钱。这份季报与海外股市对 AI 投资的担忧形成反差：订单还在兑现，但若海外云厂商放缓支出，光模块会最先感受到。"
+    },
+    {
+      "link": {
+        "anchor": "sec-energy",
+        "label": "行业分析 01 · 能源与数据中心",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "新浪财经：全国首单源网荷储一体化算力基础设施 REITs 获批（2026-10-25）",
+          "level": "媒体转述",
+          "url": "https://finance.sina.com.cn/esg/2026-10-25/doc-iniwnkhp2845429.shtml"
+        }
+      ],
+      "tag": "数据中心",
+      "text": "据新浪财经 10 月 25 日报道，上交所显示“华泰-中金数据持有型不动产资产支持专项计划”已于 10 月 21 日获批，发行规模 36.52 亿元。底层资产是中金数据在内蒙古乌兰察布的源网荷储一体化项目：30 万千瓦新能源发电、配 4.5 万千瓦储能，用自建线路给零碳算力基地供电。",
+      "title": "首单算力基础设施 REITs 获批，募资 36.52 亿元",
+      "why": "数据中心和配套电源投入大、回收慢，用 REITs 把建成资产卖给长期资金，开发商可以回笼现金再投。这也是“算电协同”第一次走到资本市场。后续能否批量复制，要看项目的电力收益和上架率是否稳定。"
+    }
+  ],
+  "label": "",
+  "watch": [
+    {
+      "text": "SK 海力士三季报电话会：营业利润能否达到约 77 万亿韩元的预期，以及是否公布新的股东回报计划",
+      "when": "10 月 28 日"
+    },
+    {
+      "text": "美联储公布利率决议：利率路径直接影响 AI 基建的融资成本",
+      "when": "北京时间 29 日 02:00"
+    },
+    {
+      "text": "2026 人工智能+大会在北京举行：看国产模型与算力企业的商业化进展",
+      "when": "10 月 30 日—11 月 1 日"
+    }
+  ],
+  "weekday": "周一"
+}

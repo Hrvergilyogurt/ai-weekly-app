@@ -1,0 +1,132 @@
+{
+  "asOf": "北京时间 11 月 21 日 07:22",
+  "date": "2026年11月21日",
+  "day": "2026-11-21",
+  "figure": {
+    "src": {
+      "label": "TradingKey：纳指跌逾5%抹去年内涨幅（2026-11-20）",
+      "level": "第三方可核实",
+      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262316111-nasdaq-falls-ai-stock-selloff-nvidia-sec-probe-tradingkey"
+    },
+    "text": "费城半导体指数11月20日单日跌幅，30只成分股全线下跌；同日英伟达跌14.01%，纳指抹去2026年全部涨幅。",
+    "unit": "",
+    "value": "10.73%"
+  },
+  "generated": {
+    "at": "2026-11-20T23:22:15Z",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "m-second",
+        "label": "资本市场 · 二级市场",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "The Motley Fool：11月20日美股收盘，证监会会计审查加剧英伟达抛售（2026-11-20）",
+          "level": "第三方可核实",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/20/stock-market-today-nov-20-nvidia-s-usd2-5-trillion-rout-deepens-as-sec-accounting-probe-adds-to-wall-street-s-ai-sell-off/"
+        },
+        {
+          "label": "TradingKey：纳指跌逾5%抹去年内涨幅，转述路透关于证监会审查的报道（2026-11-20）",
+          "level": "媒体转述",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262316111-nasdaq-falls-ai-stock-selloff-nvidia-sec-probe-tradingkey"
+        }
+      ],
+      "tag": "芯片与资本",
+      "text": "据路透11月20日援引两位知情人士报道，美国证券交易委员会执法人员正在审查英伟达可能存在的会计问题，审查始于何时、涉及哪些事项尚不清楚，证监会不予置评，英伟达未立即回应。《华尔街日报》11月17日曾报道证监会对英伟达展开调查，当时未披露调查方向。当日英伟达收跌14.01%至125.53美元，创52周新低；费城半导体指数跌10.73%，30只成分股全线下跌，AMD、美光、博通分别跌13.26%、13.86%和12.12%。纳斯达克综合指数收跌5.28%，抹去年内全部涨幅，标普500指数跌3.70%。",
+      "title": "据报美证监会审查英伟达会计问题，股价单日跌14%",
+      "why": "此前市场担心的是英伟达的治理和对华政策风险，会计问题一旦坐实，将直接影响投资者对其收入和现金流质量的判断，而英伟达的订单是整条AI供应链资本开支的风向标。目前只有匿名信源，审查本身不代表监管认定存在违规，下一步要看公司是否发布声明或在文件中披露。Anthropic股价同日一度跌至83.10美元附近，逼近83美元发行价；利益披露：本刊使用的Claude由Anthropic开发。"
+    },
+    {
+      "link": {
+        "anchor": "sec-energy",
+        "label": "行业分析 01 · 能源与数据中心",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "路透（Investing.com转载）：特朗普称将惩罚在海外建数据中心的企业（2026-11-20）",
+          "level": "媒体转述",
+          "url": "https://www.investing.com/news/world-news/trump-says-us-to-penalize-firms-building-data-centers-abroad-5042390"
+        }
+      ],
+      "tag": "数据中心",
+      "text": "据路透报道，美国总统特朗普11月20日在白宫记者会上表示，不会允许美国公司在境外建设数据中心，并称将对这类公司征收“巨额税收”。他没有说明税率、法律依据、适用范围和生效时间，也没有点名具体公司。路透指出，Equinix、Digital Realty等美国数据中心开发商在海外建有并运营大量设施；美国商务部11月16日刚收紧对东南亚数国的先进芯片出口。",
+      "title": "特朗普称将对在海外建数据中心的美企征重税",
+      "why": "如果落地，美国云厂商和模型公司在中东、东南亚、欧洲的算力布局都要重新算账，建设压力会更集中地压到美国本土电网和地方审批上，而选举后多地已出现反对数据中心的投票。目前只是表态，尚无行政令或立法文本，能否对跨国企业的海外投资征税本身存在法律疑问。"
+    },
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "美国众议院外交事务委员会：马斯特公开对华AI芯片许可信息（2026-11-19）",
+          "level": "企业披露",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-brian-mast-exercises-legislative-authority-to-publicly-release-ai-chip-license-information-for-china"
+        },
+        {
+          "label": "The Wire China：英伟达向与受制裁高校有业务的服务器商申请出口（2026-11-20）",
+          "level": "媒体转述",
+          "url": "https://www.thewirechina.com/2026/11/20/not-too-close-for-nvidias-comfort/"
+        }
+      ],
+      "tag": "监管",
+      "text": "美国众议院外交事务委员会主席布赖恩·马斯特（Brian Mast）11月19日依据《出口管制改革法》公开英伟达和AMD对华AI芯片出口许可申请信息。委员会声明称，两家公司申请向中国出售约340万颗AI芯片，美国商务部工业与安全局已批准逾87.9万颗，获批对象包括被美国国防部列为中国军事企业的阿里巴巴和腾讯；声明还称英伟达曾申请借助可能的走私中间商完成销售。The Wire China 11月20日据这批记录报道，英伟达曾申请向北京一家服务器商出口H200，而该公司向2001年起列入实体清单的北京航空航天大学供货。",
+      "title": "美众议院公布对华AI芯片许可：获批逾87.9万颗",
+      "why": "这是对华AI芯片许可首次以数量口径公开，87.9万颗获批量说明此前的对华收入并非都在灰色地带，但也让国会更有理由要求收紧个案审批。英伟达已在本季指引中不计对华数据中心收入，短期财务影响有限，更大的影响在于合规审查会否延伸到其客户核查流程。委员会声明未给出金额，“走私中间商”的说法尚无公司回应。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "新京报（新浪转载）：A股收评，创业板指收跌3.54%（2026-11-20）",
+          "level": "第三方可核实",
+          "url": "https://k.sina.cn/article_1644114654_61ff32de02002dpbi.html"
+        },
+        {
+          "label": "FX168：博时市场点评11月20日（2026-11-20）",
+          "level": "第三方估算",
+          "url": "https://www.fx168news.com/article/1117992"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "11月20日A股三大指数全线收跌，上证指数跌1.23%至3533.79点，深证成指跌3.09%，创业板指跌3.54%，科创50指数跌3.12%。交易所数据显示，全市场成交额约1.43万亿元，较上一交易日增加约1165亿元，逾5200只个股下跌。光刻机、半导体、电子化学品、存储芯片板块跌幅居前，申万电子行业跌4.60%；银行板块逆势上涨1.29%。",
+      "title": "A股创业板指跌3.54%，光刻机、半导体、存储领跌",
+      "why": "这是美股周五芯片股重挫之前的走势，市场评论把下跌归于美国利率预期上行、英伟达换帅后的不确定性和美国科技公司自由现金流转负等海外因素。国产算力链此前靠替代逻辑走强，下周一要看隔夜美股费城半导体指数跌逾10%后，A股半导体设备和存储板块能否守住，以及资金是否继续向银行等防御板块转移。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "McKinsey",
+      "src": {
+        "label": "McKinsey：应对AI基础设施错配——访Equinix首席执行官（2026-11-16）",
+        "level": "企业披露",
+        "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/navigating-the-ai-infrastructure-mismatch-equinix-ceo-adaire-fox-martin"
+      },
+      "text": "Equinix首席执行官福克斯-马丁在11月16日刊出的访谈中认为，训练用的偏远园区与推理所需的就近部署错配，取得已通电土地是首要任务。",
+      "title": "Equinix CEO：AI基础设施的瓶颈将是网络连接而非算力"
+    }
+  ],
+  "watch": [
+    {
+      "text": "小米集团公布2026年三季度业绩：看存储涨价对手机毛利的影响，以及大模型和算力投入的规模。",
+      "when": "11月24日"
+    },
+    {
+      "text": "美股感恩节休市一天、27日提前收盘：连跌一周后交易日缩短，看英伟达是否就证监会审查报道发声，以及芯片股能否企稳。",
+      "when": "11月26日—27日（美东）"
+    }
+  ],
+  "weekday": "周六"
+}

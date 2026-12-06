@@ -1,0 +1,133 @@
+{
+  "asOf": "北京时间 11 月 20 日 07:26",
+  "date": "2026年11月20日",
+  "day": "2026-11-20",
+  "figure": {
+    "src": {
+      "label": "21世纪经济报道：腾讯前三季度资本开支超千亿元（2026-11-20）",
+      "level": "企业披露",
+      "url": "https://m.21jingji.com/article/20261120/5559c3e129fdca4d077a2567311d0f72.html"
+    },
+    "text": "腾讯三季度资本开支，同比增527%，一个季度就超过2024年全年的768亿元。",
+    "unit": "元",
+    "value": "814亿"
+  },
+  "generated": {
+    "at": "2026-11-19T23:26:16Z",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "m-primary",
+        "label": "资本市场 · 一级市场",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "Yahoo Finance：美股收盘行情与Anthropic首日交易（2026-11-19）",
+          "level": "第三方可核实",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html"
+        },
+        {
+          "label": "Decrypt（Yahoo转载）：Anthropic收盘高于发行价17%，英伟达、AMD、美光下跌（2026-11-19）",
+          "level": "媒体转述",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-micron-sink-anthropic-211206180.html"
+        }
+      ],
+      "tag": "资本市场",
+      "text": "美东时间11月19日，Anthropic以代码ANT在纳斯达克上市，开盘价111.50美元，较83美元的发行价高34%，随后回落，收于97.17美元，涨17.07%。公司此次发行9.8亿股，募资约813亿美元，据报道是史上募资规模最大的IPO。据Decrypt报道，开盘时按完全稀释股本计算的估值一度超过2万亿美元。",
+      "title": "Anthropic上市首日收涨17%，开盘一度涨34%",
+      "why": "首日表现给OpenAI等后续上市的模型公司提供了估值参照。开盘涨幅当日回吐约一半，同日美股科技股普遍下跌，市场愿意为头部模型公司付溢价，却没有因此重新买入整条AI链条。利益披露：本刊使用的Claude由Anthropic开发。"
+    },
+    {
+      "link": {
+        "anchor": "m-second",
+        "label": "资本市场 · 二级市场",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "The Motley Fool：11月19日美股，英伟达因CEO交接余波下跌（2026-11-19）",
+          "level": "第三方可核实",
+          "url": "https://fool.com/coverage/stock-market-today/2026/11/19/stock-market-today-nov-19-nvidia-slides-as-investors-weigh-ceo-transition-fallout-despite-strong-q3-results"
+        },
+        {
+          "label": "Decrypt（Yahoo转载）：Anthropic收盘高于发行价17%，英伟达、AMD、美光下跌（2026-11-19）",
+          "level": "媒体转述",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-micron-sink-anthropic-211206180.html"
+        }
+      ],
+      "tag": "芯片",
+      "text": "11月19日，道指收跌1101点（2.19%），纳指收跌2.25%，标普500指数收跌2.02%。芯片股领跌：AMD收跌7.72%，据路透报道，调查机构Hunterbrook的关联基金以其涉华关系为由建立空头头寸；英伟达收跌3.30%至145.98美元，盘中触及52周低点。CoreWeave、Nebius跌幅在5%—8%之间。",
+      "title": "美股三大指数跌逾2%，AMD跌7.7%，英伟达再跌3.3%",
+      "why": "英伟达两天前公布收入同比增长103%的季报，股价仍连续下行。本刊认为，压制芯片股的是公司治理变动、对华业务风险和5%以上的10年期美债收益率，而非需求数据；若下月云厂商下调资本开支或芯片公司下修指引，这一判断就不成立。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "21世纪经济报道：腾讯前三季度资本开支超千亿元，高管称2028年财务趋势将改善（2026-11-20）",
+          "level": "企业披露",
+          "url": "https://m.21jingji.com/article/20261120/5559c3e129fdca4d077a2567311d0f72.html"
+        },
+        {
+          "label": "FX168：11月19日ETF综述，腾讯财报拖累恒生科技指数（2026-11-19）",
+          "level": "第三方可核实",
+          "url": "https://www.fx168news.com/article/1117670"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "腾讯11月18日公布的三季报显示，收入2073.4亿元，同比增8%；非国际财务报告准则经营利润680.7亿元，同比降6%。当季资本开支814.33亿元，同比增527%，前三季度合计1661.53亿元；自由现金流为负691亿元。11月19日，腾讯港股跌逾6%，恒生科技指数收跌2.33%，盘中创两年新低。",
+      "title": "腾讯三季度资本开支814亿元，同比增527%",
+      "why": "腾讯一个季度的资本开支已超过2024年全年的768亿元，利润和现金流同时承压。总裁刘炽平在电话会上表示，国内供应链能够支撑其模型，2026、2027年投入之后，2028年的财务情况会好得多。这一说法要看2027年设备价格是否回落，以及云和广告收入增速能否覆盖新增折旧。"
+    },
+    {
+      "link": {
+        "anchor": "sec-cloud",
+        "label": "行业分析 04 · 云与新云",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "上海证券报（21经济网转载）：阿里云单季收入突破600亿元（2026-11-19）",
+          "level": "企业披露",
+          "url": "https://www.21jingji.com/article/20261119/herald/92fb0c8f64c8672b4041659dc56b36a0.html"
+        },
+        {
+          "label": "财闻网：阿里巴巴称自研旗舰芯片优先用于基础模型训练（2026-11-19）",
+          "level": "企业披露",
+          "url": "https://www.caiwennews.com/article/1709470.shtml"
+        }
+      ],
+      "tag": "云与算力",
+      "text": "阿里巴巴11月19日公布截至9月30日的季度业绩：收入2715.2亿元，同比增10%；AI云与算力服务收入609.7亿元，同比增53%，其中外部客户收入增64%。当季资本开支504.77亿元，同比增60%，自由现金流净流出344.7亿元。管理层在电话会上表示，2027年以后新增的AI芯片产能将以国产自主芯片为主，自研旗舰芯片优先用于自家基础模型训练。",
+      "title": "阿里云季度收入610亿元增53%，新增芯片将以国产为主",
+      "why": "外部客户收入增64%，说明阿里的算力投入已开始转成对外收入，这是中国云厂商回本的一个正面读数。但国产芯片优先满足内部训练，对外算力供给可能偏紧；据英为财情报道，经调整净利润低于市场预期，资本开支的回收节奏仍待观察。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "SIFMA SmartBrief",
+      "src": {
+        "label": "BNY：与微软完成首笔美国国债智能体议价（2026-11-17）",
+        "level": "企业披露",
+        "url": "https://www.bny.com/corporate/global/en/about-us/newsroom/press-release/bny-and-microsoft-complete-first-agentic-negotiation-of-a-us-treasury-trade.html"
+      },
+      "text": "纽约梅隆11月17日称，双方智能体在授权范围内就一笔美国国库券议价，经人工审批后由原有系统执行，交易规模未披露。",
+      "title": "纽约梅隆与微软用AI智能体完成美债交易议价"
+    }
+  ],
+  "watch": [
+    {
+      "text": "小米集团董事会审议三季度业绩，通常在港股收盘后发布：看存储涨价对手机毛利的影响，以及大模型和算力投入的规模。",
+      "when": "11月24日"
+    }
+  ],
+  "weekday": "周五"
+}

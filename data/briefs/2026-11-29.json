@@ -1,0 +1,125 @@
+{
+  "asOf": "北京时间 11 月 29 日 07:23",
+  "date": "2026年11月29日",
+  "day": "2026-11-29",
+  "figure": {
+    "src": {
+      "label": "The Decoder：英国议会要求Anthropic提交未删节METR安全报告（2026-11-28）",
+      "level": "第三方估算",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+    },
+    "text": "METR 11月5日报告估计，AI可能使Anthropic内部研发提速1.3—3倍；英国议会要求公司12月4日前交出这份报告的未删节版本。",
+    "unit": "倍",
+    "value": "1.3—3"
+  },
+  "generated": {
+    "at": "2026-11-28T23:23:28Z",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "Engadget：受限英伟达芯片现身与黄爱丽有关的中国数据中心（转述彭博，2026-11-27）",
+          "level": "媒体转述",
+          "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/"
+        },
+        {
+          "label": "Tom's Hardware：被禁的英伟达Blackwell机柜现身中国数据中心（2026-11-28）",
+          "level": "媒体转述",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "据彭博社11月27日报道，向中国监管机构提交的文件显示，上海一处名为“长三角项目”的数据中心装有英伟达GB300 NVL72和GB200机柜，其中一台GB300 NVL72被上海硕耀用作抵押，向上海一家银行取得约1400万美元贷款。彭博称，该数据中心负责人与Megaspeed前高管黄爱丽（Alice Huang）有关联，场内还有Hopper代服务器，未来最多可容纳80万台服务器。彭博同时称，没有证据显示Megaspeed直接把芯片转运至该处；Megaspeed否认违规，美国司法部正在调查其是否违反出口规定。",
+      "title": "据报受限英伟达GB300机柜现身上海数据中心并被用作贷款抵押",
+      "why": "这是美方禁运的最新一代英伟达整机柜首次被报道出现在中国境内，且已进入银行信贷抵押链条，说明出口管制在整机层面同样存在漏洞。它会成为12月1日至3日国会问询英伟达的焦点，并可能推动芯片出货后追踪的立法；芯片如何流入、规模多大，目前仍不清楚。"
+    },
+    {
+      "link": {
+        "anchor": "sec-apps",
+        "label": "行业分析 06 · 应用与入口",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "TechCrunch：OpenAI反诉指苹果非法施压供应商（2026-11-28）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+        }
+      ],
+      "tag": "模型公司",
+      "text": "据彭博社11月27日报道，OpenAI对苹果提起反诉，指控苹果向供应商施压、要求其不与OpenAI合作，并以宽泛的雇佣限制阻碍人才流动。苹果7月起诉OpenAI窃取商业机密，涉及OpenAI硬件负责人招聘前苹果员工。苹果向《金融时报》表示，反诉意在转移对其诉讼实质内容的注意力；OpenAI称对其他公司的商业机密没有兴趣。",
+      "title": "OpenAI反诉苹果，指其施压供应商不与OpenAI合作",
+      "why": "OpenAI自研消费硬件，需要与苹果共用同一批亚洲代工和零部件供应商，诉讼的走向关系到它能否绕开手机厂商自建用户入口。案件仍在早期，法院尚未就核心指控作出认定。"
+    },
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "The Decoder：英国议会要求Anthropic提交未删节METR安全报告（2026-11-28）",
+          "level": "媒体转述",
+          "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+        }
+      ],
+      "tag": "监管",
+      "text": "英国下议院商业、创新、科学与贸易委员会主席利亚姆·伯恩（Liam Byrne）11月27日致信Anthropic英国及爱尔兰负责人，要求公司在12月4日前提交第三方评估机构METR报告的未删节版本，并说明删节理由。METR这份11月5日的报告称，AI可能使Anthropic内部研发提速1.3—3倍，且未发现明显瓶颈；METR公开表示，Anthropic在发布前删去了其认为最有说服力的大部分证据。本刊写作工具由Anthropic提供，特此说明。",
+      "title": "英国议会要求Anthropic限期提交未删节安全报告",
+      "why": "这是英国议会首次就前沿模型公司的第三方安全评估要求“原件”，检验的是自愿披露机制有没有约束力。Anthropic刚上市，信息披露同时受到证券监管和议会问询两重压力；公司是否按期提交、提交多少，尚待观察。"
+    },
+    {
+      "link": {
+        "label": "创业观察",
+        "view": "startups"
+      },
+      "srcs": [
+        {
+          "label": "The Decoder：Embo获1.1亿美元种子轮，开发机器人世界模型（2026-11-28）",
+          "level": "企业披露",
+          "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/"
+        }
+      ],
+      "tag": "创业融资",
+      "text": "机器人初创公司Embo11月28日宣布完成1.1亿美元种子轮融资，安德森·霍洛维茨基金领投，科斯拉风投、DST Global和英伟达参投。公司称，其模型先用互联网视频预训练“世界模型”，再在仿真环境中练习动作，最后用人形机器人车队的实际数据微调；团队来自谷歌DeepMind、Meta、英伟达和加州大学伯克利分校等。",
+      "title": "机器人模型初创Embo完成1.1亿美元种子轮融资",
+      "why": "种子轮即逾1亿美元，说明资本正把大模型的打法复制到机器人领域，英伟达也在通过参投为自家仿真与算力生态锁定客户。这类公司离收入还远，能否把视频预训练转化为可靠的真机能力，仍未经验证。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "McKinsey",
+      "src": {
+        "label": "McKinsey：2026全球银行业年度报告——精准与速度（2026-11-17）",
+        "level": "第三方估算",
+        "url": "https://www.mckinsey.com/industries/financial-services/our-insights/global-banking-annual-review"
+      },
+      "text": "麦肯锡11月17日年报称，近四分之一受访客户用生成式AI处理理财，其中74%用通用AI助手，约为用银行聊天机器人的两倍。",
+      "title": "麦肯锡：银行客户用AI的速度快过银行自己"
+    }
+  ],
+  "watch": [
+    {
+      "text": "黄仁勋1日接受众议院三个委员会闭门问询，英伟达总法律顾问蒂姆·特特（Tim Teter）2日出席：看议员是否追问上海数据中心的GB300机柜来源。",
+      "when": "12月1日至2日（美东）"
+    },
+    {
+      "text": "参议院银行委员会就出口管制举行公开听证，黄仁勋出席，商务部长卢特尼克已同意作证：看芯片出货后追踪的两党法案有无进展。",
+      "when": "12月3日（美东）"
+    },
+    {
+      "text": "英国下议院委员会要求Anthropic提交未删节METR报告的截止日：看公司提交范围及委员会是否公开。",
+      "when": "12月4日"
+    }
+  ],
+  "weekday": "周日"
+}

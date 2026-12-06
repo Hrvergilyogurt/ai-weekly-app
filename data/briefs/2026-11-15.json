@@ -1,0 +1,103 @@
+{
+  "asOf": "北京时间 11 月 15 日 07:24",
+  "date": "2026年11月15日",
+  "day": "2026-11-15",
+  "figure": {
+    "src": {
+      "label": "首尔经济日报：三星洽购美国数据中心冷却企业 Modine（2026-11-14）",
+      "level": "媒体转述",
+      "url": "https://en.sedaily.com/economy/2026/11/14/samsung-in-talks-to-buy-us-data-center-cooling-firm-modine"
+    },
+    "text": "Modine 三季度数据中心业务收入同比增幅，达 4.397 亿美元；据报三星正洽购这家百年冷却设备商，散热成了 AI 基建里涨得最快的环节之一。",
+    "unit": "%",
+    "value": "95"
+  },
+  "generated": {
+    "at": "2026-11-14T23:24:32Z",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "sec-energy",
+        "label": "行业分析 01 · 能源与数据中心",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "首尔经济日报：三星洽购美国数据中心冷却企业 Modine（2026-11-14）",
+          "level": "媒体转述",
+          "url": "https://en.sedaily.com/economy/2026/11/14/samsung-in-talks-to-buy-us-data-center-cooling-firm-modine"
+        }
+      ],
+      "tag": "数据中心",
+      "text": "据《首尔经济日报》11 月 14 日援引外媒报道，三星电子正就收购美国数据中心冷却设备商 Modine 进行谈判，双方均未置评。按 Modine 约 56.4 亿美元市值加 33%—42% 控制权溢价估算，全资收购价约 75 亿—80 亿美元。Modine 三季度数据中心业务收入 4.397 亿美元，同比增 95%。三星去年已以 15 亿欧元收购德国 FläktGroup。",
+      "title": "据报三星洽购美国冷却设备商Modine，或成其最大并购",
+      "why": "AI 机柜功率越来越高，散热正从配套变成瓶颈，钱开始流向液冷和暖通设备商。存储涨价让三星手头更宽裕，它在用这笔钱买数据中心的“下一个环节”。交易尚未确认，价格只是媒体估算，即便谈成也可能还要过监管审查。"
+    },
+    {
+      "link": {
+        "anchor": "t-memory",
+        "label": "热点话题 · 存储涨价",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "新浪财经（财闻）：AI 训练推动芯片产业重构，IC China 2026 见闻（2026-11-14）",
+          "level": "媒体转述",
+          "url": "https://finance.sina.com.cn/jjxw/2026-11-14/doc-iniyszsx0467093.shtml"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "11 月 12—14 日在北京举行的中国国际半导体博览会上，长鑫存储展示了 LPDDR6 等内存产品。公司称其 LPDDR6 最高速率 12800Mbps，带宽比 LPDDR5X 高约 60%，功耗低约 20%，单颗芯片容量最高 16GB，首批已用于小米 18 Fold 折叠屏手机。北方华创、华天科技同场展示了刻蚀、沉积设备和面向 AI 算力的先进封装。",
+      "title": "长鑫存储展示量产LPDDR6，速率12800Mbps",
+      "why": "全球存储涨价、产能向 HBM 倾斜的时候，国产 DRAM 在手机内存上跟上了新一代标准，有机会接住被挤出的中低端需求。但手机内存不等于 HBM，国产 AI 芯片最缺的高带宽显存仍受设备与工艺限制，量产规模和良率公司未披露。"
+    },
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "澳大利亚广播公司：黄仁勋离任后，围绕此事的疑问仍在（2026-11-14）",
+          "level": "媒体转述",
+          "url": "https://www.abc.net.au/news/2026-11-14/questions-over-jensen-huang-affair-for-us-administration-nvidia/107382476"
+        }
+      ],
+      "tag": "监管",
+      "text": "据澳大利亚广播公司 11 月 14 日报道，美国国会三个委员会要求黄仁勋和英伟达总法律顾问 Tim Teter 于 12 月 1 日和 2 日接受闭门问询，否则可能被传唤；商务部副部长 Jeffrey Kessler 将出席 12 月 3 日的听证。英伟达已启动独立调查，核查黄仁勋是否曾是外国情报活动的目标，公司和黄仁勋还面临一起拟议的股东集体诉讼。",
+      "title": "黄仁勋与英伟达总法律顾问被要求12月1—2日接受国会问询",
+      "why": "换帅之后，风险从“谁来当 CEO”转向“出口管制会不会再收紧”。国会问询的焦点是先进芯片流向中国的渠道，结论可能影响英伟达在亚洲的销售和合规成本。目前没有任何指控，问询结果和时间都还可能变化。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "McKinsey",
+      "src": {
+        "label": "McKinsey：从科幻到现实，共享自动驾驶的下一阶段（2026-11-04）",
+        "level": "第三方估算",
+        "url": "https://www.mckinsey.com/industries/automotive-and-assembly/our-insights/from-science-fiction-to-reality-the-next-phase-of-shared-autonomous-mobility"
+      },
+      "text": "麦肯锡 11 月 4 日报告：2024 年 12 月 3 城、2026 年 9 月 15 城，照此速度 2027 年底或达约 40 城。",
+      "title": "美国开通无人驾驶出租车的城市两年从3个增至15个"
+    }
+  ],
+  "watch": [
+    {
+      "text": "英伟达三季报电话会：临时 CEO 克雷斯首次主持，看数据中心收入、下季指引，以及对新云担保承诺和继任人选的说法。",
+      "when": "北京时间 11 月 18 日 06:00"
+    },
+    {
+      "text": "Anthropic IPO 定价：看最终价格是否突破每股 70—78 美元区间上沿；据报道 19 日在纳斯达克挂牌。",
+      "when": "11 月 18 日（据报道）"
+    },
+    {
+      "text": "腾讯公布三季报：看资本开支是否回升，以及国产芯片供应对算力采购的影响。",
+      "when": "11 月 18 日"
+    }
+  ],
+  "weekday": "周日"
+}

@@ -1,0 +1,108 @@
+{
+  "asOf": "北京时间 10 月 21 日 21:00",
+  "date": "2026年10月21日",
+  "day": "2026-10-21",
+  "figure": {
+    "src": {
+      "label": "Fortune：SpaceX 三季度业绩，AI 业务收入超过星链（2026-10-20）",
+      "level": "企业披露",
+      "url": "https://fortune.com/2026/10/20/spacex-q3-profit-ai-si-elon-musk/"
+    },
+    "text": "SpaceX 一个季度的资本开支。同一季度，它的 AI 业务收入是 75.6 亿美元。",
+    "unit": "美元",
+    "value": "196 亿"
+  },
+  "generated": {
+    "at": "2026-10-21T21:00:00+08:00",
+    "by": "编辑部（试刊）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "ind-eco",
+        "label": "行业分析 · 谁在越界",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "TechCrunch：谷歌加入亚马逊，争夺 AI 应用开发者（2026-10-20）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/10/20/google-has-joined-amazon-in-attacking-nvidias-stronghold-with-ai-app-developers/"
+        }
+      ],
+      "tag": "芯片与云",
+      "text": "谷歌 10 月 20 日开源 TorchTPU，亚马逊前一天发布 TorchNeuron。两者都让基于 PyTorch 的 AI 应用\"改配置、不改代码\"就能迁到自家芯片（TPU、Trainium）和云上。亚马逊还在向 PyTorch 主项目提交代码，让它默认不绑定英伟达硬件。",
+      "title": "谷歌、亚马逊同时攻英伟达的软件护城河",
+      "why": "英伟达的优势不只在芯片，也在于开发者默认用它。云厂商自研芯片要真正替代，先得把迁移成本降下来——这是生态位总图里\"云 → 芯片\"越界的最新一步。开发者不会因此马上大规模迁移，要看实际性能和配套工具。"
+    },
+    {
+      "link": {
+        "anchor": "sec-energy",
+        "label": "行业分析 01 · 能源与数据中心",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "DatacenterDynamics：英伟达发布 DSX POD（2026-10-21）",
+          "level": "企业披露",
+          "url": "https://www.datacenterdynamics.com/en/news/nvidia-launches-dsx-pod-claims-the-vera-rubin-reference-architecture-will-make-ai-data-centers-more-water-and-energy-efficient/"
+        }
+      ],
+      "tag": "数据中心",
+      "text": "英伟达在 GTC 柏林发布 DSX POD：把基于 Vera Rubin 的数据中心模块在工厂里集成、验证，再运到现场接电接水。公司称部署时间可从约 6 个月缩短到约 14 天，同等产出用电最多减少 30%，2027 年初开始交付。合作方包括戴尔、施耐德电气、维谛、富士康、广达等。",
+      "title": "英伟达把 AI 工厂做成\"集装箱\"",
+      "why": "\"已经通电的容量\"是产业链上最慢的一环。英伟达从卖芯片延伸到卖\"可直接上电的机房\"，继续往下游走。效率数字均为公司说法。"
+    },
+    {
+      "link": {
+        "label": "本期辩论 · 这一轮 AI 投资是泡沫",
+        "view": "debate"
+      },
+      "srcs": [
+        {
+          "label": "Fortune：SpaceX 三季度业绩，AI 业务收入超过星链（2026-10-20）",
+          "level": "企业披露",
+          "url": "https://fortune.com/2026/10/20/spacex-q3-profit-ai-si-elon-musk/"
+        }
+      ],
+      "tag": "算力出租",
+      "text": "SpaceX 10 月 20 日公布三季度业绩：总收入 146 亿美元，同比增长 161%；AI 业务（\"超级智能\"板块）收入 75.6 亿美元，约为二季度的 3 倍，超过以星链为主的连接业务（52.5 亿美元）。当季资本开支 196 亿美元。据报道，AI 收入主要来自向 Anthropic、谷歌等出租算力，以及 Cursor 和 Grok。",
+      "title": "SpaceX 的 AI 业务收入首次超过星链",
+      "why": "又一家跨界的算力出租方在快速做大。它的收入同样来自少数模型公司的算力需求——需求集中在谁身上，正是本期辩论双方争论的焦点之一。"
+    },
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 06 · 监管开始\"取证\"",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "TechCrunch：Anthropic 向国会推销 AI 安全法案草案（2026-10-20）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/10/20/anthropic-pitches-ai-safety-bill-that-may-block-a-model-if-50-people-could-be-killed/"
+        }
+      ],
+      "tag": "监管",
+      "text": "据 Politico 10 月 16 日首报、TechCrunch 10 月 20 日报道，草案设想：在商务部登记的独立评估机构若发现\"可预见、迫在眉睫\"的灾难性风险（可能造成 50 人以上死亡或 10 亿美元以上财产损失），须在 72 小时内通报商务部，由商务部请联邦法官叫停模型发布；联邦机构不得自行叫停。",
+      "title": "Anthropic 向国会推销一份安全法案草案",
+      "why": "监管争论从\"要不要管\"进入\"条文怎么写\"。报道质疑由模型公司付费的评估机构能否保持独立；黄仁勋近期表示行业不需要新法律，哈萨比斯则提议成立行业自律机构。"
+    }
+  ],
+  "label": "试刊",
+  "watch": [
+    {
+      "text": "泛林、德州仪器、IBM 发布季报：看半导体设备订单、模拟芯片需求的回暖程度，以及 IBM 的 AI 业务积压订单",
+      "when": "北京时间 22 日凌晨"
+    },
+    {
+      "text": "SK 海力士三季报：HBM 出货与 2027 年供给，本刊公司观察已发前瞻稿",
+      "when": "10 月 27 日"
+    },
+    {
+      "text": "四大云厂商三季报：本期辩论的第一次检验",
+      "when": "10 月 28—29 日"
+    }
+  ],
+  "weekday": "周三"
+}

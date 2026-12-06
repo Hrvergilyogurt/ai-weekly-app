@@ -1,0 +1,267 @@
+{
+  "asOf": "2026年11月7日",
+  "body": [
+    {
+      "t": "p",
+      "text": "数据截至 2026年11月6日（北京时间）。本文为第 03 期定稿的网站版。"
+    },
+    {
+      "t": "p",
+      "text": "11 月 5 日，纳斯达克综合指数收跌 5.52%（24315.00 点），较 10 月 6 日纪录高点回落超过 10%；标普 500 收跌 4.36%，道指收跌 3.44%；费城半导体指数收跌 ==12.25%==，是 2020 年 3 月以来最差的一天（第三方可核实）。"
+    },
+    {
+      "t": "p",
+      "text": "这是健康的回调，还是 AI 降温？本刊认为都不准确，更准确的说法是 AI 基建在重新定价：同一个数据中心项目，借钱的利息、拿许可的难度、等投产的时间都变了，市场把它值多少钱重算一遍。这对现金流强的大厂是价格回调，对靠借钱扩张的新云（专门出租 GPU 算力的公司，如 CoreWeave）是条件收紧。"
+    },
+    {
+      "t": "p",
+      "text": "利益披露：本刊借助 Anthropic 开发的 AI 助手 Claude 检索资料、起草本文。文中涉及 Anthropic 的内容只用其公开文件和公开报道。"
+    },
+    {
+      "t": "h",
+      "text": "为什么是现在"
+    },
+    {
+      "items": [
+        "11 月 4 日：中期选举民主党赢得两院多数，得州等地新当选州长主张放慢数据中心建设；当天微软、亚马逊涨 6% 以上，CoreWeave 跌约 10%（媒体转述）。",
+        "11 月 5 日：英伟达收跌 9.26%（181.60 美元），美光、AMD 各收跌约 17%，CoreWeave 收跌约 9.8%，Nebius 盘中一度跌约 18%（第三方可核实；Nebius 为盘中读数）。",
+        "11 月 6 日：KOSPI 收跌 6.02%（5059.69 点），日经 225 收跌 5.96%，台股加权指数收跌约 4.5%（第三方可核实）。",
+        "11 月 6 日（美东）：10 月非农好于预期，美股反弹，纳指收涨 1.09%，AMD 涨 11.04%，英伟达涨 2.78%，费城半导体指数涨约 4.2%；纳指全周仍跌约 3.4%（第三方可核实；费城半导体涨幅为媒体转述；周涨跌为本刊推算）。"
+      ],
+      "t": "list"
+    },
+    {
+      "t": "h",
+      "text": "三种解释，各有什么证据"
+    },
+    {
+      "t": "p",
+      "text": "解释一，健康回调：有证据。美银 10 月基金经理调查里，做多半导体是最拥挤的交易（第三方估算）；仓位拥挤会放大跌幅，但不等于基本面变了。"
+    },
+    {
+      "t": "p",
+      "text": "解释二，需求降温：证据最弱。Anthropic 三季度收入 169.56 亿美元，环比增长约 47%（企业披露，经媒体转引）。弱信号在价格：Ramp 样本里，每百万 Token（模型计量文字的单位）的有效价格比 5 月峰值低约 47%（第三方估算）。"
+    },
+    {
+      "t": "p",
+      "text": "解释三，AI 基建在重新定价，本刊认为最能解释盘面。三样东西同时变贵："
+    },
+    {
+      "items": [
+        "钱更贵：美联储 9 月已加息；CoreWeave 新贷款利差 5 月到 8 月升了 1 个百分点，债券收益率超过 15%（企业披露；媒体转述）。",
+        "地更难批：据 Ballotpedia 11 月 4 日的非正式结果，与数据中心有关的地方投票多数倾向限制开发（第三方可核实）。",
+        "时间更长：中金测算，一个八成靠借债的数据中心项目，投产延迟三年以上，股东回报会降到约 1%（第三方估算）。"
+      ],
+      "t": "list"
+    },
+    {
+      "t": "p",
+      "text": "最先受伤的是现金流最薄、杠杆最高的一层：11 月 4 日大厂涨、新云跌；11 月 5 日扩散到大盘，更多是仓位和情绪。"
+    },
+    {
+      "t": "h",
+      "text": "债市怎么看"
+    },
+    {
+      "t": "p",
+      "text": "国债在避险，加息预期松动，但谈不上降息托底。2 年期美债收益率从 11 月 4 日的约 4.58% 降到 11 月 5 日的约 4.47%，降约 11 个基点（1 个基点为 0.01 个百分点）；10 年期从约 4.89% 降到约 4.84%（第三方可核实）。据 CME FedWatch，12 月再加息概率从约 82% 降到约 66%—68%，仍是多数情形（媒体转述）。6 日非农好于预期，2 年期回升到约 4.51%，10 年期约 4.86%，12 月加息概率仍在 65% 以上（媒体转述）。"
+    },
+    {
+      "t": "p",
+      "text": "信用压力集中在借钱扩张的一层：CoreWeave 2031 年到期的无担保债一度跌到面值的 79.5%（媒体转述）。但美国高收益债（低评级公司债）比国债多给的收益，即整体利差，10 月 30 日为 3.44%，11 月 4 日回落到 3.32%，5 日大跌当天回升到 ==3.48%==（FRED，第三方可核实），离通常被视为困境的 4%—5% 还远。债市没有恐慌，而是按信用好坏给借款人重新排队。"
+    },
+    {
+      "t": "h",
+      "text": "本刊看法（编辑部判断）"
+    },
+    {
+      "items": [
+        "需求降温，证据不足：终端付费仍在增长，Token 单价下降是弱信号。",
+        "也不只是健康回调：健康回调只跌价格；这一次新云融资成本上升，审批成了新的不确定性。",
+        "怎样算本刊判断错了：到 12 月中旬，如果高收益债利差升破 4%、新云财报出现交付延迟或融资受阻、英伟达下调指引，那就是降温；如果利差回到约 3.1%—3.2%、交付按期，就更接近健康回调。"
+      ],
+      "t": "list"
+    },
+    {
+      "t": "h",
+      "text": "接下来看什么"
+    },
+    {
+      "head": [
+        "时间",
+        "事件",
+        "看什么"
+      ],
+      "note": "美股除注明外为 11 月 5 日收盘读数，Nebius 为盘中读数。美债为市场报价。",
+      "rows": [
+        [
+          "11 月 10 日 21:30（北京时间）",
+          "美国 10 月 CPI",
+          "12 月加息概率走向"
+        ],
+        [
+          "11 月 10 日、12 日",
+          "CoreWeave、Nebius 三季报",
+          "交付进度、融资利差"
+        ],
+        [
+          "11 月 17 日",
+          "英伟达三季报",
+          "数据中心收入与指引"
+        ]
+      ],
+      "t": "table"
+    },
+    {
+      "t": "ask",
+      "text": "如果只看三个数字来区分「回调」和「降温」，你会选哪三个？为什么？"
+    }
+  ],
+  "column": "特别报道",
+  "day": "2026-11-07",
+  "deck": "11 月 5 日纳指收跌 5.52%，费城半导体指数收跌 12.25%。本刊判断：说 AI 需求降温没有证据，说只是健康回调也不准确；更准确的说法是 AI 基建在重新定价，大厂遇到的是价格回调，靠借钱扩张的新云遇到的是条件收紧。本文为第 03 期（11 月 7 日）热点话题《11 月 5 日的下跌：不是 AI 降温，是 AI 基建在重新定价》的网站版，与出刊定稿一致。",
+  "issueLabel": "网站先发 · 已编入第 03 期热点话题",
+  "minutes": 5,
+  "module": "课程模块四 · 4.9—4.10",
+  "projectDoc": "周刊稿件/第03期-20261107.md",
+  "section": "特别报道 · 网站先发",
+  "sources": [
+    {
+      "label": "美联社（La Nación 转载）：11 月 5 日美国主要股指收盘（2026-11-05）",
+      "level": "第三方可核实",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-1152026-nid05112026/"
+    },
+    {
+      "label": "雅虎财经：11 月 5 日美股收盘直播（费城半导体指数收于 9011.14 点）（2026-11-05）",
+      "level": "第三方可核实",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-5-dow-sp-500-nasdaq-plunge-chip-stocks-melt-down-193726491.html"
+    },
+    {
+      "label": "StockTitan：11 月 5 日美股收盘直播（个股收盘价）（2026-11-05）",
+      "level": "第三方可核实",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-5-2026"
+    },
+    {
+      "label": "StockAnalysis：英伟达历史股价（2026-11-06 读取）",
+      "level": "第三方可核实",
+      "url": "https://stockanalysis.com/stocks/nvda/history"
+    },
+    {
+      "label": "Finwire：费城半导体指数创 2020 年 3 月以来最差单日（2026-11-05）",
+      "level": "媒体转述",
+      "url": "https://finwire.io/news/general/qualcomms-margin-squeeze-tests-the-case-for-a-diversified-recovery"
+    },
+    {
+      "label": "CNBC：中期选举可能拉大 AI 数据中心的分化（2026-11-05）",
+      "level": "媒体转述",
+      "url": "https://www.cnbc.com/2026/11/05/ai-data-centers-midterms-capacity.html"
+    },
+    {
+      "label": "雅虎财经英国站转彭博：CoreWeave 债券跌至新低（2026-11-04）",
+      "level": "媒体转述",
+      "url": "https://uk.finance.yahoo.com/news/coreweave-bonds-hit-lows-texas-154016333.html"
+    },
+    {
+      "label": "Global Data Center Hub：CoreWeave 新贷款定价（2026-08）",
+      "level": "媒体转述",
+      "url": "https://www.globaldatacenterhub.com/p/coreweave-ddtl-5-5-infrastructure-loan"
+    },
+    {
+      "label": "AI Weekly 汇总路透：五大科技公司资本开支首超经营现金流（2026-10-30）",
+      "level": "媒体转述",
+      "url": "https://aiweekly.co/ai-news-today"
+    },
+    {
+      "label": "美联储圣路易斯分行 FRED：ICE 美银美国高收益债期权调整利差（2026-11-07 读取，11 月 4 日 3.32%、5 日 3.48%）",
+      "level": "第三方可核实",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "美国财政部：每日国债平价收益率曲线（2026-11-06 读取，最新为 11 月 4 日：2 年期 4.58%、10 年期 4.90%）",
+      "level": "第三方可核实",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "label": "Trading Economics：美国 2 年期国债收益率（11 月 5 日约 4.47%）（2026-11-06 读取）",
+      "level": "第三方可核实",
+      "url": "https://tradingeconomics.com/united-states/2-year-note-yield"
+    },
+    {
+      "label": "Trading Economics：美国 10 年期国债收益率与加息预期综述（2026-11-06 读取）",
+      "level": "媒体转述",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "label": "IC Markets：11 月 5 日市场分析（11 月 4 日美债收盘读数）（2026-11-05）",
+      "level": "媒体转述",
+      "url": "https://www.ic.com/blog/general-market-analysis-05-november-2026-ic/"
+    },
+    {
+      "label": "FXStreet：纳指 100 重挫，12 月加息概率由 82% 降至 66%（2026-11-05）",
+      "level": "媒体转述",
+      "url": "https://fxstreet.com/news/gold-rallies-above-4-100-as-nasdaq-100-crashes-december-hike-bets-fade-202611052023"
+    },
+    {
+      "label": "PPC Land：Anthropic 三季度营业亏损 5.67 亿美元（据修订版招股书）（2026-11-03）",
+      "level": "企业披露",
+      "url": "https://ppc.land/anthropic-swings-to-567m-q3-operating-loss-on-5bn-of-short-term-compute/"
+    },
+    {
+      "label": "Constellation Research：AWS 三季度收入增长 39%（2026-10-29）",
+      "level": "企业披露",
+      "url": "https://www.constellationr.com/insights/news/aws-q3-revenue-growth-surges-39-capex-stings-amazons-cash-flow"
+    },
+    {
+      "label": "Ramp：AI 指数 2026 年 10 月（2026-10-14）",
+      "level": "第三方估算",
+      "url": "https://ramp.com/data/ai-index-oct-2026"
+    },
+    {
+      "label": "investingLive：美银 10 月基金经理调查（2026-10）",
+      "level": "第三方估算",
+      "url": "https://investinglive.com/news/long-global-semiconductors-remains-the-most-crowded-trade-followed-by-short-us-treasuries-according-to-bank-of-america/"
+    },
+    {
+      "label": "Ballotpedia：2026 年与数据中心相关的地方投票（2026-11-04）",
+      "level": "第三方可核实",
+      "url": "https://ballotpedia.org/Data_center-related_ballot_measures,_2026"
+    },
+    {
+      "label": "富途转中金公司：AI 基建融资的风险（2026-10-30）",
+      "level": "第三方估算",
+      "url": "https://news.futunn.com/en/post/1002825360/cicc-the-financial-of-ai-subprime"
+    },
+    {
+      "label": "Trading Economics：韩国股市 11 月 6 日收盘综述（2026-11-06）",
+      "level": "媒体转述",
+      "url": "https://tradingeconomics.com/south-korea/stock-market"
+    },
+    {
+      "label": "Trading Economics：日本股市 11 月 6 日收盘综述（2026-11-06）",
+      "level": "媒体转述",
+      "url": "https://tradingeconomics.com/japan/stock-market"
+    },
+    {
+      "label": "StockTitan：11 月 6 日美股收盘直播（个股收盘涨跌）（2026-11-06）",
+      "level": "第三方可核实",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-6-2026"
+    },
+    {
+      "label": "Capp Notes：11 月 6 日美股与美债收盘数据（2026-11-06）",
+      "level": "第三方可核实",
+      "url": "https://cappnotes.substack.com/p/closing-look-friday-november-6-2026"
+    },
+    {
+      "label": "21 世纪经济报道：美股科技股大幅反弹，费城半导体指数涨 4.2%（2026-11-07）",
+      "level": "媒体转述",
+      "url": "https://m.21jingji.com/article/20261107/herald/aa305721d43f2efa932428a9bc5c64b0.html"
+    },
+    {
+      "label": "东方财富网：全球市场，纳指涨超 1%，本周纳指跌 3.37%、标普跌 2.68%（2026-11-07）",
+      "level": "第三方可核实",
+      "url": "https://finance.eastmoney.com/a/202611073925260479.html"
+    }
+  ],
+  "title": "11 月 5 日的下跌：不是 AI 降温，是 AI 基建在重新定价",
+  "updatedAt": "2026-11-07T13:01:11+08:00"
+}

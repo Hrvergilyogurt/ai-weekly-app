@@ -1,0 +1,655 @@
+{
+  "asOf": "2026年12月5日",
+  "cards": {
+    "_page": {
+      "asOf": "2026年12月5日"
+    }
+  },
+  "indicators": [
+    {
+      "date": "2026.11",
+      "name": "任务时长（METR）",
+      "note": "METR 11/20 季度能力更新，约 15 个公开模型重测：GPT-6 Astra 约 40 小时，Claude Opus 5.5 约 39 小时（Anthropic 为本刊写作工具开发商）；区间极宽，倍增时间对任务构成敏感，METR 称公开前沿模型整体未见明显加速",
+      "region": "全球",
+      "ring": "pg-l1",
+      "src": {
+        "label": "METR：2026 年第四季度能力更新（2026-11-20）",
+        "level": "第三方可核实",
+        "url": "https://metr.org/zh-hans/blog/2026-11-20-q4-2026-capability-update/"
+      },
+      "trend": "↑",
+      "value": "前沿模型有一半把握完成约 40 小时的人类任务（95% 区间约 13—2645 小时）；约每 3.6 个月翻一倍"
+    },
+    {
+      "date": "2025.10",
+      "name": "对比行业专家（GDPval）",
+      "note": "计入人工复核后，提速只有约 1.1—1.4 倍。本刊尚未找到 2026 年的官方更新，第三方榜单口径不明，暂不采用",
+      "region": "全球",
+      "ring": "pg-l1",
+      "src": "gdpval",
+      "trend": "—",
+      "value": "首发时最好成绩：47.6% 的交付物被评为不差于专家（44 个职业）"
+    },
+    {
+      "date": "2026",
+      "name": "中美模型差距",
+      "region": "全球",
+      "ring": "pg-l1",
+      "src": "epochGeo",
+      "trend": "→",
+      "value": "2023 年以来，中国模型平均落后美国前沿约 7 个月"
+    },
+    {
+      "date": "2026",
+      "name": "同等能力的价格",
+      "region": "全球",
+      "ring": "pg-l1",
+      "src": "epochPrice",
+      "trend": "↓",
+      "value": "每年下降约 9—900 倍，因任务而异"
+    },
+    {
+      "date": "2026.4",
+      "name": "智能体所处阶段（Gartner）",
+      "region": "全球",
+      "ring": "pg-l1",
+      "src": "gartner",
+      "trend": "—",
+      "value": "处在\"期望膨胀的顶峰\"；预计 2027 年底前超过 40% 的智能体项目被取消"
+    },
+    {
+      "date": "2026.11",
+      "name": "网络安全能力（OpenAI 准备度框架）",
+      "note": "厂商自评",
+      "region": "全球",
+      "ring": "pg-l1",
+      "src": {
+        "label": "OpenAI 部署安全中心：GPT-6 Cyber 系统卡（2026-11-05）",
+        "level": "企业披露",
+        "url": "https://deploymentsafety.openai.com/gpt-6-cyber"
+      },
+      "trend": "↑",
+      "value": "GPT-6 Cyber 网络安全能力自评为最高的「Critical」档；漏洞利用测试成功率 48.45%，只开放给通过身份核验的用户"
+    },
+    {
+      "date": "2026.10",
+      "name": "美国企业 AI 使用率（人口普查局 BTOS）",
+      "note": "5 月官方专题：250 人以上企业 37%，4 人以下不到 20%，增长主要来自 20 人以上企业。2025.11 起问法改为\"任何业务职能\"。另据第三方博客，10 月 19 日起问卷改问“超级智能”，已发布数字仍为旧问法，待核官方说明",
+      "region": "美国",
+      "ring": "pg-l2",
+      "src": "census",
+      "trend": "↑",
+      "value": "24.6%（截至 10 月 18 日的两周）；9 月初为 23.2%"
+    },
+    {
+      "date": "2026.10",
+      "name": "美国企业付费采用（Ramp）",
+      "note": "只覆盖 Ramp 客户；10 月 AI 支出环比 +1.65%（OpenAI +2.1%、Anthropic +0.5%）；截至 11 月 15 日当周词元支出份额 Anthropic 58.7%、OpenAI 37.2%，每百万词元混合价 0.45 美元（一个月 −11.2%，Ramp 词元支出管理客户样本）",
+      "region": "美国",
+      "ring": "pg-l2",
+      "src": {
+        "label": "Ramp Economics Lab：2026 年 11 月 AI Index（数据至 10 月，2026-11-11）",
+        "level": "第三方可核实",
+        "url": "https://econlab.substack.com/p/ai-index-nov-2026"
+      },
+      "trend": "↑",
+      "value": "56.8% 的企业为 AI 付费（9 月 55.8%）；付费使用 Anthropic 44.8%（9 月 43.7%）、OpenAI 40.6%（可重叠）"
+    },
+    {
+      "date": "2026.5—6",
+      "name": "全球企业调查（麦肯锡）",
+      "note": "1719 名受访者、97 个国家",
+      "region": "全球",
+      "ring": "pg-l2",
+      "src": "mckinsey",
+      "trend": "↑",
+      "value": "44% 已在全企业推开（上年 38%）；37% 报告带来利润，与上年持平；约两成在规模化部署智能体"
+    },
+    {
+      "date": "2026.3",
+      "name": "中国日均词元调用量",
+      "region": "中国",
+      "ring": "pg-l2",
+      "src": "nda",
+      "trend": "↑",
+      "value": "超过 140 万亿，两年增长超过一千倍"
+    },
+    {
+      "date": "2026.3",
+      "name": "实际覆盖 vs 理论可行（Anthropic）",
+      "note": "基于企业自身产品的使用数据，宜与其他来源交叉核对",
+      "region": "美国",
+      "ring": "pg-l3",
+      "src": "anthropicLm",
+      "trend": "—",
+      "value": "\"计算机与数学\"类任务实际覆盖约 33%，其中程序员约 75%；高暴露人群平均收入高 47%"
+    },
+    {
+      "date": "2026.8",
+      "name": "替代型 vs 增强型职业（斯坦福）",
+      "region": "美国",
+      "ring": "pg-l3",
+      "src": "stanford",
+      "trend": "—",
+      "value": "AI 主要用于\"代人做\"的职业，年轻人就业下降；主要用于\"帮人做\"的职业持平或上升"
+    },
+    {
+      "date": "2026.11",
+      "name": "高技能任务的单位成本（漏洞利用）",
+      "note": "厂商自报、任务自选，不能外推为人工被替代的比例",
+      "region": "全球",
+      "ring": "pg-l3",
+      "src": {
+        "label": "新浪财经转 InfoQ：OpenAI 发布网络安全模型 GPT-6 Cyber（2026-11-06）",
+        "level": "媒体转述",
+        "url": "https://finance.sina.com.cn/roll/2026-11-06/doc-inixtnvq5794413.shtml"
+      },
+      "trend": "—",
+      "value": "GPT-6 Cyber 在 Linux 内核上做出 948 个可用提权漏洞利用，API 花费约 121 万美元，平均每个约 1279 美元"
+    },
+    {
+      "date": "2026.6",
+      "name": "年轻人就业（斯坦福 / ADP 薪资数据）",
+      "note": "主要来自少招人，而不是裁员；研究为描述性，不是因果证明",
+      "region": "美国",
+      "ring": "pg-l4",
+      "src": "stanford",
+      "trend": "↓",
+      "value": "22—25 岁、AI 暴露度最高职业的就业比对照组低约 19%（上年为 15%）"
+    },
+    {
+      "date": "2026.11",
+      "name": "以 AI 为由的裁员公告（Challenger）",
+      "note": "公告是雇主自报理由，不等于实际裁员，也不分年龄；11 月跳升主要来自消费品企业和保险公司",
+      "region": "美国",
+      "ring": "pg-l4",
+      "src": {
+        "label": "CFO Dive：11 月 AI 相关裁员重新抬头（2026-12-03）",
+        "level": "第三方可核实",
+        "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/"
+      },
+      "trend": "↑",
+      "value": "11 月 20,992 人，占当月裁员公告 75,321 人的 28%，为 5 月以来单月最高；1—11 月累计 142,393 人（10 月 1265 人）"
+    },
+    {
+      "date": "2026.5—6",
+      "name": "企业减员：预期 vs 实际（麦肯锡）",
+      "region": "全球",
+      "ring": "pg-l4",
+      "src": "mckinsey",
+      "trend": "—",
+      "value": "39% 预计明年因 AI 减员；过去一年实际报告减员的只有 14%"
+    },
+    {
+      "date": "2026.7",
+      "name": "AI 岗位需求（智联招聘）",
+      "region": "中国",
+      "ring": "pg-l4",
+      "src": "zhaopin",
+      "trend": "↑",
+      "value": "1—5 月 AI 工程师入门岗位招聘同比 +28.4%，芯片工程师 +21.0%"
+    },
+    {
+      "date": "2026.7",
+      "name": "新岗位需求（智联招聘）",
+      "note": "基数小；完整读数见新职业观察",
+      "region": "中国",
+      "ring": "pg-l4",
+      "trend": "↑",
+      "value": "上半年智能体开发人才需求同比 +244%，AI 产品经理职位 +87.7%"
+    },
+    {
+      "date": "2026.9",
+      "name": "新职业认定（人社部）",
+      "region": "中国",
+      "ring": "pg-l4",
+      "trend": "↑",
+      "value": "第八批 11 个新职业、23 个新工种，含具身智能机器人应用技术员、智能体开发员"
+    },
+    {
+      "date": "2026.9",
+      "name": "AI 冲击追踪（耶鲁预算实验室）",
+      "region": "美国",
+      "ring": "pg-l5",
+      "src": "yale",
+      "trend": "→",
+      "value": "职业结构变化、失业者的 AI 暴露度、使用数据均在历史区间内：尚无清晰的 AI 冲击"
+    },
+    {
+      "date": "2026.9",
+      "name": "应届本科生失业率（CESifo）",
+      "region": "美国",
+      "ring": "pg-l5",
+      "src": "cesifo",
+      "trend": "→",
+      "value": "22—25 岁 7.3%（2026 年夏），在近四年区间内"
+    },
+    {
+      "date": "2026.11",
+      "name": "美国非农就业（劳工统计局）",
+      "note": "9、10 月合计下修 7.8 万（10 月改为 +14.4 万）；时薪同比 +3.0%，为 2021 年以来最小；信息业、专业与商业服务变化不大",
+      "region": "美国",
+      "ring": "pg-l5",
+      "src": {
+        "label": "美国劳工统计局：2026 年 11 月就业形势报告（2026-12-04）",
+        "level": "第三方可核实",
+        "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      },
+      "trend": "↓",
+      "value": "11 月减少 6000 人（市场预期约 +8.6 万），失业率 4.0%（10 月 4.1%）；劳动参与率 61.8%"
+    },
+    {
+      "date": "2026.10",
+      "name": "全国城镇调查失业率",
+      "region": "中国",
+      "ring": "pg-l5",
+      "src": {
+        "label": "国家统计局：10 月份国民经济运行总体平稳（2026-11-16）",
+        "level": "第三方可核实",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html"
+      },
+      "trend": "↓",
+      "value": "5.1%，比上月下降 0.1 个百分点"
+    },
+    {
+      "date": "2026.10",
+      "name": "16—24 岁失业率（不含在校生）",
+      "note": "上年同月 17.3%；25—29 岁 7.3%，30—59 岁 3.9%（连续 4 个月持平）",
+      "region": "中国",
+      "ring": "pg-l5",
+      "src": {
+        "label": "澎湃新闻：国家统计局发布 10 月分年龄组失业率，16—24 岁为 17.2%（2026-11-18）",
+        "level": "第三方可核实",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34503131"
+      },
+      "trend": "↓",
+      "value": "17.2%，比 9 月下降 0.8 个百分点，连续两个月回落；8 月 18.9%（近 12 个月高点）"
+    },
+    {
+      "date": "2026.11",
+      "name": "AI 加速自身研发（METR 评估 Anthropic）",
+      "note": "评估方受邀进入公司，关键证据多被涂黑，公众无法独立核验；受评对象为本刊写作工具开发商",
+      "region": "美国",
+      "ring": "pg-l1",
+      "src": {
+        "label": "METR：Anthropic 2026 年 10 月 AI 研发加速独立评估（2026-11-05）",
+        "level": "第三方可核实",
+        "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment"
+      },
+      "trend": "↑",
+      "value": "自 2025 年 10 月以来能力进步速度约为此前趋势的 1.9 倍（95% 区间 1.5—2.8），约八成归因于 AI"
+    },
+    {
+      "date": "2026.6—7",
+      "name": "金融业多智能体部署（凯捷）",
+      "note": "14 个市场 1100 名高管，2026 年 11 月 5 日发布",
+      "region": "全球",
+      "ring": "pg-l2",
+      "src": {
+        "label": "凯捷《2027 金融服务世界云报告》（EuropaWire，2026-11-05）",
+        "level": "第三方可核实",
+        "url": "https://news.europawire.eu/capgemini-study-finds-multi-agent-ai-adoption-advancing-in-banking-and-insurance-as-firms-seek-measurable-returns/eu-press-release/2026/11/05/14/59/07/186217/"
+      },
+      "trend": "—",
+      "value": "59% 的金融机构在试点或部署多智能体 AI，只有 5% 实现企业级规模化；约一半无法稳定证明回报"
+    },
+    {
+      "date": "2026.8",
+      "name": "韩国青年就业岗位（韩国银行）",
+      "note": "韩国银行提醒，疫情后招聘回调、偏好有经验者、远程办公也在起作用，AI 是加速因素；据韩媒，同期 50 多岁就业增加 23 万个",
+      "region": "韩国",
+      "ring": "pg-l4",
+      "src": {
+        "label": "韩国银行：BOK 이슈노트 第 2026-19 号，青年就业萎缩是 AI 造成的吗（2026-08-18）",
+        "level": "第三方可核实",
+        "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11063845&searchCnd=1&searchKwd=&depth2=201156&depth3=200433&depth=200433&pageUnit=10&pageIndex=1&programType=newsData&menuNo=200433&oldMenuNo=200433"
+      },
+      "trend": "↓",
+      "value": "2022.6—2026.6，15—29 岁就业岗位减少 28.5 万个，其中 26.8 万个（94%）在 AI 高暴露行业"
+    },
+    {
+      "date": "2026.7",
+      "name": "替代压力区招聘占比（上科大 CEISD）",
+      "note": "收缩最深的是 1—3 年经验、月薪 5000—8000 元的岗位；暴露不等于失业",
+      "region": "中国",
+      "ring": "pg-l4",
+      "src": {
+        "label": "上海科技大学 CEISD：AI 时代的中国劳动力市场，从职业消失论到任务重组论（2026-07-29）",
+        "level": "第三方估算",
+        "url": "https://ceisd.shanghaitech.edu.cn/2026/0729/c16878a1125955/page.htm"
+      },
+      "trend": "—",
+      "value": "2026 年 1—4 月 4001 万条线上招聘需求中 26.6% 落在「AI 暴露高、与人互补低」的替代压力区"
+    },
+    {
+      "date": "2026.6",
+      "name": "AI 代下单（麦肯锡消费者调查）",
+      "note": "约 2.1 万名消费者自报；分母是近三个月用过 AI 工具的人，不是全体消费者",
+      "region": "美国",
+      "ring": "pg-l2",
+      "src": {
+        "label": "麦肯锡：AI 替人购物，谁是赢家——智能体电商的新证据（2026-10-28）",
+        "level": "第三方估算",
+        "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/who-wins-when-ai-does-the-shopping-new-evidence-on-agentic-commerce"
+      },
+      "trend": "↑",
+      "value": "美国 AI 用户中用 AI 完成过购买的比例 17%（2025 年 12 月为 10%），全球 14%"
+    },
+    {
+      "date": "2026.9",
+      "name": "客服服务量交给 AI 的比例（中国平安）",
+      "note": "企业自报；「服务量」口径、是否由 AI 独立办完、人员变化和降本金额均未披露",
+      "region": "中国",
+      "ring": "pg-l3",
+      "src": {
+        "label": "TNGlobal 转载中国平安新闻稿：2026 年前三季度业绩（2026-10-28）",
+        "level": "企业披露",
+        "url": "https://technode.global/?p=996348"
+      },
+      "trend": "↑",
+      "value": "前三季度 AI 坐席服务量约 14.84 亿次，占客服总服务量的 82%（上半年 81%）"
+    },
+    {
+      "date": "2026.11",
+      "name": "攻击方使用智能体（FBI 通报）",
+      "note": "框架靠接入外部大模型运行，FBI 列出的有 Claude、GPT、DeepSeek、Kimi 等；Claude 由本刊写作工具开发商 Anthropic 开发",
+      "region": "美国",
+      "ring": "pg-l1",
+      "src": {
+        "label": "美国联邦调查局：ARTEX 自主渗透测试框架威胁通报 FLASH-20261113-001（2026-11-13）",
+        "level": "第三方可核实",
+        "url": "https://www.ic3.gov/csa/2026/261113.pdf"
+      },
+      "trend": "↑",
+      "value": "开源渗透测试框架 ARTEX 被攻击者用于自动完成从侦察到窃取数据的各环节，部分入侵从锁定目标到拿到特权访问不到 3 小时；公网暴露的控制台超过 1600 个"
+    },
+    {
+      "date": "2026.11",
+      "name": "企业智能体用量（AT&T）",
+      "note": "企业自报；准确率达 95% 以上的高位区间才放手自动运行，「一年五倍回报」没有公开算法",
+      "region": "美国",
+      "ring": "pg-l2",
+      "src": {
+        "label": "SiliconANGLE：AT&T 用智能体从头重做业务流程（2026-11-14）",
+        "level": "媒体转述",
+        "url": "https://siliconangle.com/2026/11/14/att-uses-agentic-ai-to-reinvent-business-processes-from-the-ground-up/"
+      },
+      "trend": "↑",
+      "value": "近 500 个智能体工作流投产，日均处理约 450 亿个 Token；明年流程数计划增至三倍"
+    },
+    {
+      "date": "2026.10",
+      "name": "美国招聘率与裁员率（JOLTS）",
+      "note": "企业少招人、没有多裁人；百分点差值为本刊推算",
+      "region": "美国",
+      "ring": "pg-l5",
+      "src": {
+        "label": "美国劳工统计局：2026 年 10 月职位空缺与劳动力流动调查（2026-12-01）",
+        "level": "第三方可核实",
+        "url": "https://www.bls.gov/news.release/archives/jolts_12012026.htm"
+      },
+      "trend": "→",
+      "value": "10 月招聘率 3.4%（536.5 万人）、裁员率 1.0%（156.7 万人），均与 9 月持平；职位空缺 773.9 万个，空缺率 4.6%；主动辞职率 2.1%（9 月 2.2%）"
+    },
+    {
+      "date": "2026.11",
+      "name": "智能体推理算力增速（Epoch）",
+      "note": "第三方估算；同日另一条洞察称 Anthropic 算力支出年增约 4 倍、OpenAI 约 3 倍（Anthropic 为本刊写作工具开发商）",
+      "region": "全球",
+      "ring": "pg-l2",
+      "src": {
+        "label": "Epoch AI 数据洞察：智能体推理算力一年增长 4.6 倍（2026-11-18）",
+        "level": "第三方估算",
+        "url": "https://epoch.ai/data-insights"
+      },
+      "trend": "↑",
+      "value": "用于智能体推理的算力一年增长约 4.6 倍，同期总算力约 2.6 倍"
+    },
+    {
+      "date": "2026.11",
+      "name": "美国首次申请失业救济（劳工部）",
+      "note": "经季节调整；四周均值 19.6 万，截至 11 月 14 日当周持续申领 169.7 万人、参保失业率 1.1%",
+      "region": "美国",
+      "ring": "pg-l5",
+      "src": {
+        "label": "美国劳工部：失业保险周报，截至 11 月 21 日当周（2026-11-25）",
+        "level": "第三方可核实",
+        "url": "https://www.dol.gov/ui/data.pdf?stream=top"
+      },
+      "trend": "↓",
+      "value": "截至 11 月 21 日当周 18.9 万人，比前一周修正后的 20.2 万减少 1.3 万"
+    },
+    {
+      "date": "2026.11",
+      "name": "美联储褐皮书：AI 与用工",
+      "note": "褐皮书为各辖区企业联系人的定性反馈，截至 11 月 16 日；一年前（2025 年 11 月）的褐皮书写过少数企业用 AI 取代入门岗位",
+      "region": "美国",
+      "ring": "pg-l4",
+      "src": {
+        "label": "美联储：褐皮书全文，各辖区报告（2026-11-25）",
+        "level": "第三方可核实",
+        "url": "https://www.federalreserve.gov/monetarypolicy/files/BeigeBook_20261125.pdf"
+      },
+      "trend": "—",
+      "value": "波士顿辖区企业提到因 AI 少招人，克利夫兰辖区有企业用 AI 限制招聘，旧金山辖区有企业用 AI 和自动化满足需求而不增人；达拉斯、堪萨斯城辖区称 AI 几乎没有影响人数；全国综述没有提到 AI"
+    },
+    {
+      "date": "2026.11",
+      "name": "大公司 AI 重组（SAP）",
+      "note": "按全职等效口径，2024 年 1 月宣布的上一轮重组后，2026 年 6 月末员工 112019 人，比 2023 年末多 4417 人（4.1%）；新一轮裁员未经公司确认",
+      "region": "全球",
+      "ring": "pg-l4",
+      "src": {
+        "label": "Investing.com 转彭博：SAP 据报考虑至少裁减 1 万个岗位（2026-11-26）",
+        "level": "媒体转述",
+        "url": "https://www.investing.com/news/company-news/sap-reportedly-weighs-at-least-10000-job-cuts-in-ai-restructuring-5052712"
+      },
+      "trend": "—",
+      "value": "据彭博援引知情人士，SAP 考虑新一轮裁减至少 1 万个岗位，约占员工的 9%"
+    },
+    {
+      "date": "2026.11",
+      "name": "AI 相关职位占比（Indeed）",
+      "note": "口径为各行业含 AI 关键词的职位，不是 AI 行业全部职位；英国 10.6%（一年前 5.7%）；11/18 Indeed 另称软件开发职位增量中 71% 为资深岗位",
+      "region": "美国",
+      "ring": "pg-l4",
+      "src": {
+        "label": "Indeed Hiring Lab：美国劳动力市场快照，2026 年 11 月（2026-11-24）",
+        "level": "企业披露",
+        "url": "https://hiringlab.indeed.com/2026/11/24/us-labor-market-snapshot-november-2026/"
+      },
+      "trend": "↑",
+      "value": "7.8%（2022 年峰值 3.3%）；职位发布指数 106.2，同比 +5.1%"
+    }
+  ],
+  "rings": {
+    "pg-l1": {
+      "judge": "能做的任务越来越长，但\"能做\"和\"能放心交给它做\"之间还隔着人工复核。",
+      "name": "能力",
+      "temp": "升温"
+    },
+    "pg-l2": {
+      "judge": "用的企业还在变多：10 月为 AI 付费的美国企业升到 56.8%；但企业 AI 支出环比只增 1.65%，用量涨得比花费快。",
+      "name": "采用",
+      "temp": "升温"
+    },
+    "pg-l3": {
+      "judge": "真正用上 AI 的任务远少于理论上能做的；11 月褐皮书里，写到 AI 用途的辖区多数说的是提效，而不是替人。",
+      "name": "任务",
+      "temp": "持平"
+    },
+    "pg-l4": {
+      "judge": "入口在收窄：美国、韩国、中国的读数都指向年轻人和入门岗；但 11 月褐皮书里多数辖区称 AI 没有影响人数，重组集中在少数大公司（SAP 据报考虑裁减至少 1 万个岗位）；裁员公告里的「AI」要打折看。",
+      "name": "岗位与招聘",
+      "temp": "分化"
+    },
+    "pg-l5": {
+      "judge": "宏观数据里还看不到清晰的 AI 冲击：美国 11 月非农减少 6000 人，但失业率降到 4.0%，10 月裁员率仍是 1.0%；岗位不增、失业率不升，调整在进门和退出两端；中国 10 月 16—24 岁失业率回落到 17.2%；这些都是滞后指标。",
+      "name": "劳动力市场",
+      "temp": "持平"
+    }
+  },
+  "sources": {
+    "amazon": {
+      "label": "The Register：亚马逊 CEO 称生成式 AI 将减少公司职能员工（2025-06-18）",
+      "level": "媒体转述",
+      "url": "https://theregister.com/2025/06/18/amazon_ceo_warns_ai_job_cuts"
+    },
+    "anthropicLm": {
+      "label": "Anthropic：AI 对劳动力市场的影响（2026-03，基于 Claude 使用数据）",
+      "level": "企业披露",
+      "url": "https://www.anthropic.com/research/labor-market-impacts"
+    },
+    "bain": {
+      "label": "贝恩公司：Token 经济将如何改变运营开支",
+      "level": "第三方估算",
+      "url": "https://www.bain.com/insights/how-token-economics-will-change-opex/"
+    },
+    "census": {
+      "label": "美国人口普查局 BTOS 双周数据（programs.com 整理，截至 2026-10-18）",
+      "level": "第三方可核实",
+      "url": "https://programs.com/resources/business-ai-adoption/"
+    },
+    "cesifo": {
+      "label": "TechSpot 转述 CESifo 研究：应届生失业率并不异常（2026-09-26）",
+      "level": "媒体转述",
+      "url": "https://www.techspot.com/news/113997-ai-job-apocalypse-hasnt-hit-recent-college-grads.html"
+    },
+    "challenger": {
+      "label": "Challenger, Gray & Christmas：2026 年 9 月裁员报告",
+      "level": "第三方可核实",
+      "url": "https://www.challengergray.com/wp-content/uploads/2026/10/Challenger-Report-September-2026.pdf"
+    },
+    "challengerOct": {
+      "label": "Challenger, Gray & Christmas：10 月裁员降至三年低点（2026-11-05）",
+      "level": "第三方可核实",
+      "url": "https://www.challengergray.com/blog/october-layoffs-at-three-year-low-seasonal-hiring-plans-up-26/"
+    },
+    "epochGeo": {
+      "label": "Epoch AI：地缘与中美模型差距",
+      "level": "第三方估算",
+      "url": "https://epoch.ai/topics/geopolitics"
+    },
+    "epochPrice": {
+      "label": "Epoch AI：大模型推理价格趋势",
+      "level": "第三方估算",
+      "url": "https://epoch.ai/data-insights/llm-inference-price-trends"
+    },
+    "fde": {
+      "label": "中国日报：FDE 岗位增长与腾讯 × 长安汽车等案例（2026-08-18）",
+      "level": "媒体转述",
+      "url": "https://cn.chinadaily.com.cn/a/202608/18/WS6a83f93ca3105d3d7a27b7fc.html"
+    },
+    "fortuneWash": {
+      "label": "Fortune：耶鲁预算实验室与\"AI 洗白\"（2026-02-02）",
+      "level": "媒体转述",
+      "url": "https://fortune.com/2026/02/02/ai-labor-market-yale-budget-lab-ai-washing/"
+    },
+    "gartner": {
+      "label": "NoCode.Tech 转述 Gartner：2026 智能体技术成熟度曲线（2026-04）",
+      "level": "媒体转述",
+      "url": "https://www.nocode.tech/article/gartners-2026-hype-cycle-agentic-ai"
+    },
+    "gdpval": {
+      "label": "OpenAI：GDPval 论文（arXiv 2510.04374，2025-10）",
+      "level": "企业披露",
+      "url": "https://arxiv.org/html/2510.04374v1"
+    },
+    "gemini": {
+      "label": "9to5Google：Gemini 个人智能进入 Android Auto（2026-10-20）",
+      "level": "媒体转述",
+      "url": "https://9to5google.com/2026/10/20/gemini-android-auto-personal-intelligence/"
+    },
+    "haier": {
+      "label": "海尔官网：小优智能体与 L4 级智能体家电认证（2026-07-21）",
+      "level": "企业披露",
+      "url": "https://www.haier.com/about_haier/xinwen/20260721_293350.shtml"
+    },
+    "klarna": {
+      "label": "FinTech Weekly：Klarna 重新招聘人工客服",
+      "level": "媒体转述",
+      "url": "https://www.fintechweekly.com/magazine/articles/klarna-hires-customer-service-after-ai-pivot"
+    },
+    "lovable": {
+      "label": "Forbes：AI 原生公司的人均收入（2026-03-31）",
+      "level": "媒体转述",
+      "url": "https://www.forbes.com/sites/paulbaier/2026/03/31/ai-native-firms-lead-in-revenue-per-employee/"
+    },
+    "mckinsey": {
+      "label": "麦肯锡：The state of AI in 2026（2026-08-25）",
+      "level": "第三方可核实",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"
+    },
+    "metr": {
+      "label": "ASCII 转述 METR：AI 可完成任务的时长约每 7 个月翻倍（2026-04）",
+      "level": "媒体转述",
+      "url": "https://ascii.co.uk/news/article/news-20260402-5829ff84/ai-time-horizons-double-every-seven-months-metr-study-shows"
+    },
+    "midea": {
+      "label": "投资界转载：美的智能体工厂（2026-01-20）",
+      "level": "企业披露",
+      "url": "https://news.pedaily.cn/20260120/122432.shtml"
+    },
+    "nbsSep": {
+      "label": "新华财经：9 月全国城镇调查失业率 5.2%（2026-10-19）",
+      "level": "媒体转述",
+      "url": "https://www.cnfin.com/kx/detail/20261019/4482785_1.html"
+    },
+    "nbsYouth": {
+      "label": "新浪财经转载国家统计局：9 月分年龄组失业率（2026-10-21）",
+      "level": "第三方可核实",
+      "url": "https://k.sina.cn/article_5182171545_134e1a99902002klli.html"
+    },
+    "nda": {
+      "label": "国家数据局（转载新华社）：日均词元调用量",
+      "level": "第三方可核实",
+      "url": "https://www.nda.gov.cn/sjj/swdt/mtsy/0325/20260325113132934906079_pc.html"
+    },
+    "platformonomics": {
+      "label": "Platformonomics：四大云厂商 Q2 资本开支记分牌（2026-07-31）",
+      "level": "第三方可核实",
+      "url": "https://platformonomics.com/2026/07/follow-the-capex-q2-2026-scoreboard/"
+    },
+    "ramp": {
+      "label": "Ramp AI Index（数据至 2026 年 9 月）",
+      "level": "第三方可核实",
+      "url": "https://ramp.com/data/ai-index"
+    },
+    "salesforce": {
+      "label": "The Register：Salesforce 客服从约 9000 人降到约 5000 人（2025-09-02）",
+      "level": "媒体转述",
+      "url": "https://www.theregister.com/2025/09/02/salesforce_4000_jobs_ai"
+    },
+    "shopify": {
+      "label": "HC Magazine：Shopify CEO 要求先证明 AI 做不了再申请增员（2025-04）",
+      "level": "媒体转述",
+      "url": "https://hcamag.com/us/news/general/shopify-ceo-prove-ai-cant-do-job-before-asking-for-increase-in-headcount/531735"
+    },
+    "stanford": {
+      "label": "斯坦福数字经济实验室：\"煤矿金丝雀\"2026 年 8 月更新",
+      "level": "第三方可核实",
+      "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/"
+    },
+    "walmart": {
+      "label": "CNBC：智能体购物与沃尔玛调整（2026-03-20）",
+      "level": "媒体转述",
+      "url": "https://www.cnbc.com/2026/03/20/open-ai-agentic-shopping-etsy-shopify-walmart-amazon.html"
+    },
+    "wef": {
+      "label": "世界经济论坛：领先组织如何让 AI 落地（2026-01）",
+      "level": "第三方可核实",
+      "url": "https://cn.weforum.org/press/2026/01/from-potential-to-performance-how-leading-organizations-are-making-ai-work-cn/"
+    },
+    "yale": {
+      "label": "耶鲁预算实验室：追踪 AI 对劳动力市场的影响（2026-09-15 更新）",
+      "level": "第三方可核实",
+      "url": "https://budgetlab.yale.edu/sites/default/files/page_to_pdf/1419/publication_1419.pdf"
+    },
+    "zhaopin": {
+      "label": "新华网转经济参考报：互联网企业释放超 20 万岗位（智联招聘数据，2026-07-03）",
+      "level": "媒体转述",
+      "url": "https://www.news.cn/fortune/20260703/d497530d69704890b4c234af224185b8/c.html"
+    }
+  },
+  "updatedAt": "2026-12-05T01:48:08Z"
+}

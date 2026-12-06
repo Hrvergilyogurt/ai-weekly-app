@@ -1,0 +1,150 @@
+{
+  "asOf": "北京时间 11 月 11 日 07:22",
+  "date": "2026年11月11日",
+  "day": "2026-11-11",
+  "figure": {
+    "src": {
+      "label": "TradingKey：CoreWeave 三季度资本开支达 145.11 亿美元（2026-11-10）",
+      "level": "媒体转述",
+      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262299527-coreweave-earnings-report-q3-revenue-growth-backlog-capital-expenditures-net-loss-tradingkey"
+    },
+    "text": "CoreWeave 三季度单季资本开支，约为同期收入 36.6 亿美元的 4 倍。",
+    "unit": "亿美元",
+    "value": "145"
+  },
+  "generated": {
+    "at": "2026-11-11T07:22:15+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "m-primary",
+        "label": "资本市场 · 一级市场",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "Anthropic：启动拟议首次公开发行路演（2026-11-10）",
+          "level": "企业披露",
+          "url": "https://www.anthropic.com/news/roadshow-launch"
+        },
+        {
+          "label": "本刊推算：8.25 亿股 × 70—78 美元",
+          "level": "本刊推算",
+          "url": "https://www.anthropic.com/news/roadshow-launch"
+        }
+      ],
+      "tag": "资本市场",
+      "text": "Anthropic 11 月 10 日宣布启动 IPO 路演，计划发行 8.25 亿股 A 类股，其中约 8.01 亿股由公司发行，其余由老股东出售，每股定价区间 70—78 美元，拟在纳斯达克上市，代码“ANT”。按区间计算，基础发行规模约 578 亿—644 亿美元，公司自身募资约 561 亿—625 亿美元（本刊推算，未含超额配售）。公司未公布对应估值和上市日期。",
+      "title": "Anthropic启动上市路演，定价区间每股70—78美元",
+      "why": "这是目前规模最大的模型公司上市，公开市场第一次直接给“卖 Token 的生意”定价。此前媒体称投资者把估值讨论压到 1.2 万亿—1.3 万亿美元，最终定价落在区间哪一端，会影响其他模型公司的融资条件。总股本和最终估值要等定价后才能核实。"
+    },
+    {
+      "link": {
+        "anchor": "sec-cloud",
+        "label": "行业分析 04 · 云与新云",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "CoreWeave：公布 2026 年第三季度业绩（2026-11-10）",
+          "level": "企业披露",
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx"
+        },
+        {
+          "label": "TradingKey：CoreWeave 三季度资本开支达 145.11 亿美元（2026-11-10）",
+          "level": "媒体转述",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262299527-coreweave-earnings-report-q3-revenue-growth-backlog-capital-expenditures-net-loss-tradingkey"
+        }
+      ],
+      "tag": "芯片与云",
+      "text": "新云公司 CoreWeave 11 月 10 日公布三季度业绩：收入 36.61 亿美元，同比增约 168%；净亏损 7.09 亿美元，上年同期亏 1.10 亿美元。收入积压约 1325 亿美元，已上线电力超过 1.7 吉瓦、签约电力超过 4.6 吉瓦。公司把全年收入指引上调至 130 亿—133 亿美元，资本开支指引为 370 亿—390 亿美元。",
+      "title": "CoreWeave三季度收入增168%，单季投入145亿美元",
+      "why": "单季资本开支约 145 亿美元，是同期收入的约 4 倍，新云“先借钱建、后收租”的模式仍在加速。1325 亿美元的积压订单能否按期变成现金，取决于客户集中度和电力交付进度，财报里亏损仍在扩大。盘后股价先涨超 8%，随后涨幅收窄，市场分歧明显。"
+    },
+    {
+      "link": {
+        "anchor": "sec-energy",
+        "label": "行业分析 01 · 能源与数据中心",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "W.Media：俄亥俄数据中心电力设备减记致软银亏损 70 亿美元（2026-11-10）",
+          "level": "媒体转述",
+          "url": "https://w.media/ohio-data-center-power-equipment-writedown-pushes-softbank-to-us-7-billion-loss/"
+        },
+        {
+          "label": "Poland Insight：软银因 AI 成本上升亏损 70 亿美元（2026-11-10）",
+          "level": "媒体转述",
+          "url": "https://polandinsight.com/softbank-7-billion-loss-ai-data-centres-65200/"
+        }
+      ],
+      "tag": "数据中心",
+      "text": "软银集团 11 月 10 日公布 7—9 月业绩，归属股东净亏损约 1.12 万亿日元（约 70 亿美元），上年同期为盈利。子公司 Silver Bands 7 修改俄亥俄州 8 吉瓦数据中心园区的发电设备订单，计提约 37 亿美元损失，其中 28.5 亿美元预付款不可退还。季度融资成本升至约 4620 亿日元，上年同期约 1750 亿日元。",
+      "title": "软银单季亏损约70亿美元，电力设备减记37亿美元",
+      "why": "这是 AI 基建链上少见的大额“计划变更”损失：电力设备先付钱、后改方案，损失落在出资方身上。软银对 OpenAI 的累计投入已达 646 亿美元、持股约 13%，本季估值未再带来收益，借钱投 AI 的利息负担开始显性化。设备返利最多 21 亿美元，但金额尚未确定。"
+    },
+    {
+      "link": {
+        "anchor": "sec-chips",
+        "label": "行业分析 02—03 · 芯片、存储与网络",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "台积电向美国证交会提交的 10 月营收报告（2026-11-10）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000796/tsm-revenue20261110.htm"
+        }
+      ],
+      "tag": "芯片",
+      "text": "台积电 11 月 10 日公布 10 月合并营收约 5868.9 亿新台币，环比增 14.7%，同比增 59.7%。1—10 月累计营收约 4.49 万亿新台币，同比增 43.3%。",
+      "title": "台积电10月营收5869亿新台币，同比增近六成",
+      "why": "美股 AI 股近期回调、投资者担心需求见顶，但最上游的代工厂月收入仍在加速，说明订单端暂未降温。月营收只反映出货，下游云厂商和新云的资本开支能否持续，还要看本月各家财报和融资情况。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "澎湃新闻：阿里巴巴拟分拆平头哥独立赴港上市（2026-11-10）",
+          "level": "企业披露",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34446777"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "阿里巴巴 11 月 10 日晚公告，拟分拆全资子公司平头哥在港交所主板独立上市；平头哥已于 9 月 11 日以保密形式递交上市申请。分拆后平头哥仍为阿里子公司，阿里持股减少比例未定。上市还需港交所上市委员会批准和中国证监会备案；媒体称募资至少 20 亿—30 亿美元，公司未确认。",
+      "title": "阿里拟分拆芯片公司平头哥赴港上市，9月已秘密递表",
+      "why": "继寒武纪、燧原等之后，大厂自研 AI 芯片也开始走向资本市场单独定价，国产算力的融资渠道在变宽。平头哥收入、出货量和对阿里云的依赖程度尚未披露，招股书公开后才能判断它离“可外售”的商用芯片还有多远。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "Nikkei Asia",
+      "src": {
+        "label": "TipRanks：三井金属计划约 1900 亿日元的马来西亚铜箔工厂（2026-11-10）",
+        "level": "企业披露",
+        "url": "https://www.tipranks.com/news/company-announcements/mitsui-kinzoku-plans-approximately-jpy190-billion-malaysia-copper-foil-plant"
+      },
+      "text": "11 月 10 日公布：新厂生产用于 AI 服务器电路板和芯片封装基板的高端铜箔，2031 年 4 月起分期投产。",
+      "title": "三井金属拟投约1900亿日元在马来西亚建铜箔厂"
+    }
+  ],
+  "watch": [
+    {
+      "text": "Anthropic IPO 最早可定价：看最终价格落在 70—78 美元区间哪一端，以及是否扩大发行。",
+      "when": "11 月 13 日起"
+    },
+    {
+      "text": "英伟达三季报电话会：看数据中心收入、下季指引，以及管理层是否回应董事会对黄仁勋的调查。",
+      "when": "北京时间 11 月 18 日 06:00"
+    }
+  ],
+  "weekday": "周三"
+}

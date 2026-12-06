@@ -1,0 +1,154 @@
+{
+  "asOf": "北京时间 11 月 12 日 07:22",
+  "date": "2026年11月12日",
+  "day": "2026-11-12",
+  "figure": {
+    "src": {
+      "label": "韩国中央日报（联合社）：11 月前 10 天出口翻倍（2026-11-11）",
+      "level": "第三方可核实",
+      "url": "https://www.koreajoongangdaily.com/business/exports-more-than-double-in-1st-10-days-of-november/12966595"
+    },
+    "text": "韩国 11 月前 10 天半导体出口同比增幅，芯片出口 166 亿美元，占出口总额近一半（49.7%），一年前这一比例约为 24%。",
+    "unit": "%",
+    "value": "331"
+  },
+  "generated": {
+    "at": "2026-11-12T07:22:48+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "sec-models",
+        "label": "行业分析 05 · 模型公司",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "福布斯：OpenAI 季度收入达 100 亿美元，亏损 109 亿美元（2026-11-11）",
+          "level": "媒体转述",
+          "url": "https://www.forbes.com/sites/gabrielalinzainescu/2026/11/11/openai-revenue-hits-10-billion-as-losses-reach-109-billion/"
+        }
+      ],
+      "tag": "模型公司",
+      "text": "据报道，《华尔街日报》看到的 OpenAI 内部文件显示，公司第三季度收入约 100 亿美元，比二季度的约 67 亿美元增长约五成；调整后经营亏损约 109 亿美元，高于上季的约 101 亿美元。企业业务已超过个人订阅，成为最大收入来源，据报道环比翻倍，个人订阅增长约两成。",
+      "title": "据报OpenAI三季度收入约100亿美元，经营亏损109亿",
+      "why": "每收入 1 美元仍要亏约 1.09 美元，但亏损率比上季的约 150% 明显收窄。对照 Anthropic 招股书披露的三季度收入 169.6 亿美元、经营亏损 5.67 亿美元，两家都靠企业客户和编程工具增长，烧钱速度却差得很远。OpenAI 的数字是内部调整口径，未经审计，不能和上市公司报表直接比。"
+    },
+    {
+      "link": {
+        "anchor": "t-memory",
+        "label": "热点话题 · 存储涨价",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "韩国中央日报（联合社）：11 月前 10 天出口翻倍（2026-11-11）",
+          "level": "第三方可核实",
+          "url": "https://www.koreajoongangdaily.com/business/exports-more-than-double-in-1st-10-days-of-november/12966595"
+        }
+      ],
+      "tag": "芯片与存储",
+      "text": "韩国关税厅 11 月 11 日公布，11 月 1—10 日出口 335 亿美元，比去年同期翻一番多，创同期纪录。其中半导体出口 166 亿美元，同比增长 331.2%，占出口总额的 49.7%。同期对中国出口增 148%，对美国增 164%；今年累计出口 9636 亿美元，全年有望首次突破 1 万亿美元。",
+      "title": "韩国11月前10天芯片出口166亿美元，同比增331%",
+      "why": "这是存储涨价最直接的读数：量价齐升，让韩国一半的出口变成了芯片，利润正集中流向 SK 海力士和三星。10 天数据受基数和工作日影响大，要看月底全月数和 HBM 合约价能否维持。"
+    },
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "Express Tribune：贝森特称美中将合作管理 AI 风险（2026-11-11）",
+          "level": "媒体转述",
+          "url": "https://tribune.com.pk/story/2639746/us-china-to-cooperate-on-managing-ai-risks-bessent"
+        },
+        {
+          "label": "EconoTimes：美中计划为先进模型设 AI 事件通报渠道（2026-11-11）",
+          "level": "媒体转述",
+          "url": "https://econotimes.com/U-S-and-China-Plan-AI-Incident-Channel-for-Advanced-Models-1775053"
+        }
+      ],
+      "tag": "监管",
+      "text": "美国财长贝森特美东时间 11 月 10 日在纽约美中关系全国委员会晚宴上说，两国正在建立直接渠道，一方的 AI 模型出现严重事件时可及时通知对方；双方还将交流先进模型上线前的评估和测试做法。他说这一对话由特朗普指示启动，并称下周将随特朗普赴深圳与习近平会面，同时提醒两国利益不会总是一致。",
+      "title": "贝森特称中美将建AI严重事件直接通报渠道",
+      "why": "这是中美首次在前沿模型安全上谈到具体机制。若落地，模型公司的上线前评测可能多出一个跨国参照。通报的门槛、由谁执行、是否覆盖企业模型都还没公布，同一时期两国在芯片和技术出口上的管制并未放松。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "半岛电视台（路透）：中国高校不顾美国禁令采购英伟达 H200（2026-11-11）",
+          "level": "媒体转述",
+          "url": "https://www.aljazeera.com/news/2026/11/11/chinese-university-buys-nvidia-ai-h200-chips-despite-us-ban-records-show"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "据路透 11 月 11 日报道，被列入美国实体清单的西北工业大学，其管理学院 10 月 21 日经陕西一家网络科技公司采购两块英伟达 H200，金额 87.47 万元人民币，约合 12.3 万美元。报道称该校今年还通过五份合同，向国内公司租用 H200 等英伟达算力。",
+      "title": "路透：实体清单上的西北工业大学买到英伟达H200",
+      "why": "本刊推算单块成交价约 44 万元。数量虽小，说明转手和租用算力仍能绕开管制，美方执法的难点正从卖芯片转向管云端租用。时机也敏感：英伟达董事会正调查黄仁勋事件，此类报道可能推动华盛顿收紧对华芯片和云服务审查，对国产芯片厂商则是替代需求的又一个信号。"
+    },
+    {
+      "link": {
+        "anchor": "sec-chips",
+        "label": "行业分析 02—03 · 芯片、存储与网络",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "TechCrunch：7.2 亿美元融资助英国 Fractile 加入 AI 芯片竞赛（2026-11-11）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips"
+        }
+      ],
+      "tag": "资本市场",
+      "text": "英国 AI 推理芯片初创公司 Fractile 11 月 11 日完成 7.2 亿美元 C 轮融资，由 Thrive Capital、Founders Fund、Lightspeed 和 Redpoint 领投，英国主权 AI 基金参投。英国政府称估值超过 50 亿英镑，据金融时报和路透报道约 70 亿美元。公司把 DRAM 直接堆叠在芯片上，主打降低推理成本，计划明年交付首批芯片和系统。",
+      "title": "英国推理芯片公司Fractile融资7.2亿美元",
+      "why": "资金正从训练转向推理：谁能把每个 Token 的成本压下去，谁就可能分走英伟达的一部分利润。但芯片尚未出货，估值押的是明年能否按期交付、性能能否兑现；政府基金入场也说明各国正把推理芯片当作产业政策。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "橡树资本",
+      "src": {
+        "label": "橡树资本：一个外行想 AI（2026-11-11）",
+        "level": "第三方估算",
+        "url": "https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai"
+      },
+      "text": "马克斯 11 月 11 日备忘录引高盛称，今年 AI 相关发债近 6000 亿美元，约占美元投资级债指数 12%。",
+      "title": "马克斯：AI 能否回本，很大程度靠信念"
+    },
+    {
+      "from": "Nikkei Asia",
+      "src": {
+        "label": "台积电：董事会决议（2026-11-10）",
+        "level": "企业披露",
+        "url": "https://pr.tsmc.com/english/news/3352"
+      },
+      "text": "台积电董事会11月10日批准按IPO价认购Anthropic普通股、认购OpenAI优先股，各不超过5亿美元。",
+      "title": "台积电拟各投至多5亿美元入股两大模型公司"
+    }
+  ],
+  "watch": [
+    {
+      "text": "英伟达三季报电话会：看数据中心收入、下季指引，以及管理层如何回应董事会对黄仁勋的调查和对华出口问题。",
+      "when": "北京时间 11 月 18 日 06:00"
+    },
+    {
+      "text": "腾讯公布三季报：看资本开支是否回升、元宝推广投入，以及国产芯片供应对算力采购的影响。",
+      "when": "11 月 18 日"
+    },
+    {
+      "text": "据报道 Anthropic IPO 将定价：看最终价格落在每股 70—78 美元区间哪一端，以及台积电等战略投资者的认购。",
+      "when": "11 月 18 日前后"
+    }
+  ],
+  "weekday": "周四"
+}

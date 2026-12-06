@@ -1,0 +1,806 @@
+{
+  "ahead": [
+    {
+      "date": "11.16",
+      "event": "百度三季报（北京 20:30）；国家统计局 10 月数据，含城镇调查失业率（10:00）",
+      "watch": "百度 AI 云收入与资本开支；青年失业率能否回答 AI 对入门岗位的影响"
+    },
+    {
+      "date": "11.18",
+      "event": "英伟达三季报（美东 17 日盘后，北京 18 日 06:00）",
+      "watch": "数据中心收入与下季指引，临时 CEO 对继任和对华出口的表述"
+    },
+    {
+      "date": "11.18",
+      "event": "Anthropic IPO 定价（据报），19 日纳斯达克挂牌",
+      "watch": "是否突破每股 78 美元上沿、超额配售是否行使、首日成交"
+    },
+    {
+      "date": "11.18",
+      "event": "腾讯三季报；APEC 领导人会议在深圳举行（18—19 日）",
+      "watch": "腾讯资本开支与芯片供应；中美元首是否会面、AI 事件通报渠道有无落地"
+    },
+    {
+      "date": "11.19",
+      "event": "美联储 10 月会议纪要（北京 03:00）；阿里巴巴三季报（北京 20:00）",
+      "watch": "12 月加息幅度的讨论；阿里云增速与平头哥分拆进度"
+    }
+  ],
+  "briefDays": [
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14"
+  ],
+  "bubble": {
+    "asOf": "2026.11.14",
+    "dims": [
+      {
+        "id": "val",
+        "key": "CAPE 40.1 倍 / 远期 17.7 倍",
+        "name": "估值",
+        "src": [
+          {
+            "label": "multpl：标普 500 席勒市盈率（2026-11-12）",
+            "level": "第三方可核实",
+            "url": "https://www.multpl.com/shiller-pe/table"
+          },
+          {
+            "label": "FactSet：Earnings Insight（2026-11-06）",
+            "level": "第三方可核实",
+            "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_110626.pdf"
+          }
+        ],
+        "status": "观察",
+        "text": "席勒市盈率回到 40 倍上方，按未来一年利润算仍低于均值；英伟达跌到 10 倍以下。"
+      },
+      {
+        "id": "debt",
+        "key": "AI 相关发债年内近 6000 亿美元",
+        "name": "债务与信用",
+        "src": [
+          {
+            "label": "橡树资本：一个外行想 AI（马克斯备忘录，引高盛估算，2026-11-11）",
+            "level": "第三方估算",
+            "url": "https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai"
+          },
+          {
+            "label": "Trading Economics：美国 10 年期国债收益率本周升约 30 基点（2026-11-13）",
+            "level": "第三方可核实",
+            "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+          }
+        ],
+        "status": "警示",
+        "text": "发债规模创纪录，10 年期美债一周升 30 基点；高收益利差仍稳在 3.3% 左右。"
+      },
+      {
+        "id": "crowd",
+        "key": "半导体指数周涨 8%，英伟达跌 13%",
+        "name": "拥挤与杠杆",
+        "src": [
+          {
+            "label": "TheStreet：芯片股周五再跌，标普 500 全周仍涨 2.5%（2026-11-13）",
+            "level": "第三方可核实",
+            "url": "https://pro.thestreet.com/market-commentary/chips-slide-again-but-the-sp-500-still-ends-the-week-up-2-5"
+          },
+          {
+            "label": "21 世纪经济报道：本周两融资金转为净买入（2026-11-13）",
+            "level": "第三方可核实",
+            "url": "https://www.21jingji.com/article/20261113/herald/599aff7448c39fc0f0f991e026d7637b.html"
+          }
+        ],
+        "status": "警示",
+        "text": "资金在芯片股内部换仓而非撤离；A 股融资盘转为净买入。月度调查均未更新。"
+      },
+      {
+        "id": "cash",
+        "key": "CoreWeave 单季资本开支约为收入 4 倍",
+        "name": "现金流与回本",
+        "src": [
+          {
+            "label": "CoreWeave：公布 2026 年第三季度业绩（2026-11-10）",
+            "level": "企业披露",
+            "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx"
+          },
+          {
+            "label": "AI Weekly 汇总路透、彭博：五大科技公司现金流与亚马逊 800 亿美元贷款额度（2026-10-30）",
+            "level": "媒体转述",
+            "url": "https://aiweekly.co/ai-news-today"
+          }
+        ],
+        "status": "警示",
+        "text": "本周无大厂新季报；新云收入兑现但债务增速更快，回本节奏仍是最大问号。"
+      }
+    ],
+    "items": [
+      {
+        "date": "2026.11.12",
+        "dim": "val",
+        "name": "席勒市盈率（CAPE）",
+        "note": "一周回升约 1.3 倍，重回 40 倍上方，仍处历史极高区间。",
+        "reading": "40.09 倍",
+        "ref": "上期 38.79 倍（11.05）；纪录 44.2 倍（1999.12）",
+        "src": [
+          {
+            "label": "multpl：标普 500 席勒市盈率（2026-11-12）",
+            "level": "第三方可核实",
+            "url": "https://www.multpl.com/shiller-pe/table"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.11.05",
+        "dim": "val",
+        "name": "标普 500 远期市盈率",
+        "note": "大跌后的读数，低于长期均值；三季度利润增速约 31.4%，利润在追赶股价。",
+        "reading": "17.7 倍",
+        "ref": "上期 18.7 倍（10.30）；5 年均值 19.8、10 年均值 19.1",
+        "src": [
+          {
+            "label": "FactSet：Earnings Insight（2026-11-06）",
+            "level": "第三方可核实",
+            "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_110626.pdf"
+          }
+        ],
+        "status": "平稳"
+      },
+      {
+        "date": "2026.11.10",
+        "dim": "val",
+        "name": "英伟达远期市盈率",
+        "note": "本周股价跌约 13%，估值降到个位数，反映对管理层更替的折价，不是泡沫信号。",
+        "reading": "不到 10 倍",
+        "ref": "上期约 14 倍（9.25）；十年来最低",
+        "src": [
+          {
+            "label": "investingLive：瑞穗称英伟达市盈率已跌破 10 倍（2026-11-10）",
+            "level": "媒体转述",
+            "url": "https://investinglive.com/stocks/mizuho-s-klein-calls-nvidia-silly-cheap-below-10x-earnings-despite-huang-uncertainty/"
+          }
+        ],
+        "status": "平稳"
+      },
+      {
+        "date": "2026.11.07",
+        "dim": "val",
+        "name": "前三大权重股占标普 500",
+        "note": "本周查询数值与上期完全相同，疑页面未更新，沿用上期；英伟达大跌后实际占比应略降。",
+        "reading": "约 18.7%（前十约 38.2%）",
+        "ref": "上期约 18.7%（同口径）；此前纪录 13.4%",
+        "src": [
+          {
+            "label": "Slickcharts：标普 500 成分股权重（2026-11-07 查询）",
+            "level": "第三方可核实",
+            "url": "https://www.slickcharts.com/sp500"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.11.11",
+        "dim": "debt",
+        "name": "AI 相关债务年内新增",
+        "note": "由观察升为警示：高盛口径约占美元投资级指数 12%，美国投资级发行全年已创纪录。口径不同，不与上期相加。",
+        "reading": "近 6000 亿美元（全球）",
+        "ref": "上期超过 4660 亿美元（10.22，福布斯口径）；美国投资级约 4000 亿",
+        "src": [
+          {
+            "label": "橡树资本：一个外行想 AI（马克斯备忘录，引高盛估算，2026-11-11）",
+            "level": "第三方估算",
+            "url": "https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai"
+          },
+          {
+            "label": "Kitco 转路透：大型科技公司推动美国公司债发行创年度纪录（2026-11-06）",
+            "level": "第三方可核实",
+            "url": "https://www.kitco.com/news/off-the-wire/2026-11-06/big-tech-drives-us-corporate-bond-sales-annual-record-high-data-shows"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.7",
+        "dim": "debt",
+        "name": "五大云厂商表内债务＋表外承诺",
+        "note": "本周没有新的合计口径，沿用上期；发债额约占美国投资级发行的五分之一。",
+        "reading": "约 1.35 万亿＋1.65 万亿美元",
+        "ref": "今年超大云厂商投资级发债超 3707 亿美元（11.4）",
+        "src": [
+          {
+            "label": "Forbes：AI 债务热潮（2026-10-22）",
+            "level": "媒体转述",
+            "url": "https://www.forbes.com/sites/mayrarodriguezvalladares/2026/10/22/the-half-trillion-dollar-silicon-gamble-inside-the-ai-debt-boom/"
+          },
+          {
+            "label": "Kitco 转路透：大型科技公司推动美国公司债发行创年度纪录（2026-11-06）",
+            "level": "第三方可核实",
+            "url": "https://www.kitco.com/news/off-the-wire/2026-11-06/big-tech-drives-us-corporate-bond-sales-annual-record-high-data-shows"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.10.30",
+        "dim": "debt",
+        "name": "甲骨文 5 年期 CDS",
+        "note": "本周没有查到新数值，沿用上期。",
+        "reading": "约 275 基点",
+        "ref": "10.21 约 308 基点；1 月约 141 基点",
+        "src": [
+          {
+            "label": "24/7 Wall St.：微软为 AI 借款 250 亿美元，2017 年来首次发债（2026-10-30）",
+            "level": "媒体转述",
+            "url": "https://247wallst.com/investing/2026/10/30/microsoft-is-borrowing-25-billion-for-ai-its-first-bond-sale-since-2017/"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.10.21",
+        "dim": "debt",
+        "name": "CoreWeave 5 年期 CDS",
+        "note": "本周没有查到可靠新数值，沿用上期；季报后债券据报走强，但总债务升至 469 亿美元。",
+        "reading": "约 1066 基点",
+        "ref": "10 月 15 日盘中纪录约 1195 基点",
+        "src": [
+          {
+            "label": "Forbes：AI 债务热潮（2026-10-22）",
+            "level": "媒体转述",
+            "url": "https://www.forbes.com/sites/mayrarodriguezvalladares/2026/10/22/the-half-trillion-dollar-silicon-gamble-inside-the-ai-debt-boom/"
+          },
+          {
+            "label": "首尔经济日报：CoreWeave 业绩超预期，但债务成本攀升（2026-11-11）",
+            "level": "媒体转述",
+            "url": "https://en.sedaily.com/world/2026/11/11/coreweave-beats-estimates-but-debt-costs-mount-as-bond"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.11.11",
+        "dim": "debt",
+        "name": "美国高收益债整体利差",
+        "note": "本周小幅收窄，仍低于 4% 的困境线；压力集中在利率，不在违约预期。",
+        "reading": "3.30%",
+        "ref": "上期 3.32%（11.4）；11.5 为 3.48%",
+        "src": [
+          {
+            "label": "美联储圣路易斯分行 FRED：ICE 美银美国高收益债利差（2026-11-11）",
+            "level": "第三方可核实",
+            "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.11.13",
+        "dim": "debt",
+        "name": "美国 10 年期国债收益率",
+        "note": "通胀偏热，一周升约 30 基点，10 月以来最高；快速变化，维持观察。",
+        "reading": "5.15%",
+        "ref": "上期 4.86%（11.6）；10.28 盘中约 5.04%",
+        "src": [
+          {
+            "label": "Trading Economics：美国 10 年期国债收益率本周升约 30 基点（2026-11-13）",
+            "level": "第三方可核实",
+            "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.10",
+        "dim": "crowd",
+        "name": "美银基金经理调查：最拥挤交易",
+        "note": "11 月调查未出（按惯例月中发布），沿用 10 月。",
+        "reading": "做多全球半导体",
+        "ref": "7 月有 82% 的受访者选它",
+        "src": [
+          {
+            "label": "investingLive：美银 10 月基金经理调查（2026-10-13）",
+            "level": "媒体转述",
+            "url": "https://investinglive.com/news/long-global-semiconductors-remains-the-most-crowded-trade-followed-by-short-us-treasuries-according-to-bank-of-america/"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.10",
+        "dim": "crowd",
+        "name": "基金经理超配科技",
+        "note": "11 月调查未出，沿用 10 月读数。",
+        "reading": "净 37%",
+        "ref": "9 月净 30%；2020 年 8 月以来最高",
+        "src": [
+          {
+            "label": "investingLive：美银 10 月基金经理调查（2026-10-13）",
+            "level": "媒体转述",
+            "url": "https://investinglive.com/news/long-global-semiconductors-remains-the-most-crowded-trade-followed-by-short-us-treasuries-according-to-bank-of-america/"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.9",
+        "dim": "crowd",
+        "name": "美国保证金债务（FINRA）",
+        "note": "10 月数据未出（约 11 月下旬），沿用上期。",
+        "reading": "1.48 万亿美元",
+        "ref": "6 月纪录约 1.50 万亿；同比 +31%",
+        "src": [
+          {
+            "label": "Political.org 转美银：保证金债务增速从高点明显放缓（2026-10-27）",
+            "level": "媒体转述",
+            "url": "https://political.org/2026/10/27/margin-debt-growth-slows-sharply-from-2026-peak-as-bank-of-america-flags-stock-market-warning-signs/"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.9",
+        "dim": "crowd",
+        "name": "AI 相关公司 CDS 周均交易额",
+        "note": "本周没有查到新读数，沿用上期（摩根士丹利数据，经媒体转述）。",
+        "reading": "超过 90 亿美元",
+        "ref": "7 月不到 20 亿美元",
+        "src": [
+          {
+            "label": "Forbes：AI 债务热潮（2026-10-22）",
+            "level": "媒体转述",
+            "url": "https://www.forbes.com/sites/mayrarodriguezvalladares/2026/10/22/the-half-trillion-dollar-silicon-gamble-inside-the-ai-debt-boom/"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.11.12",
+        "dim": "crowd",
+        "name": "A 股两市融资余额",
+        "note": "本周融资净买入超 188 亿元、结束连续 7 周净卖出，电子净买入约 52 亿元居首。",
+        "reading": "约 2.27 万亿元",
+        "ref": "上期约 2.26 万亿元（11.4，同口径）；6.25 两融峰值 3.03 万亿元",
+        "src": [
+          {
+            "label": "同花顺：两市融资余额增加 6.85 亿元（2026-11-13）",
+            "level": "第三方可核实",
+            "url": "https://stock.10jqka.com.cn/20261113/c681778265.shtml"
+          },
+          {
+            "label": "21 世纪经济报道：本周两融资金转为净买入（2026-11-13）",
+            "level": "第三方可核实",
+            "url": "https://www.21jingji.com/article/20261113/herald/599aff7448c39fc0f0f991e026d7637b.html"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026 Q3",
+        "dim": "cash",
+        "name": "Meta 季度自由现金流",
+        "note": "本周没有新季报，沿用三季度。",
+        "reading": "−21.2 亿美元",
+        "ref": "同季资本开支 349.1 亿美元",
+        "src": [
+          {
+            "label": "Meta：2026 年第三季度业绩（2026-10-21）",
+            "level": "企业披露",
+            "url": "https://s21.q4cdn.com/399680738/files/doc_news/Meta-Reports-Third-Quarter-2026-Results-2026.pdf"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026 Q3",
+        "dim": "cash",
+        "name": "云厂商季度自由现金流",
+        "note": "本周没有大厂新季报，沿用三季度；新云 CoreWeave 单季资本开支约为收入的 4 倍。",
+        "reading": "微软 +186.3 亿；Alphabet −90.7 亿美元",
+        "ref": "亚马逊过去 12 个月 −423.6 亿美元（一年前 +147.9 亿）",
+        "src": [
+          {
+            "label": "Alphabet：2026 年三季度业绩公告（2026-10-28）",
+            "level": "企业披露",
+            "url": "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf"
+          },
+          {
+            "label": "亚马逊投资者关系：2026 年三季度业绩公告（2026-10-29）",
+            "level": "企业披露",
+            "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026 前三季度",
+        "dim": "cash",
+        "name": "五大科技公司资本开支 ÷ 经营现金流",
+        "note": "本周没有新读数，沿用上期（路透统计，含甲骨文）。",
+        "reading": "5569 亿 ÷ 5429 亿美元",
+        "ref": "首次超过 1；回购同比 −83%",
+        "src": [
+          {
+            "label": "AI Weekly 汇总路透、彭博：五大科技公司现金流与亚马逊 800 亿美元贷款额度（2026-10-30）",
+            "level": "媒体转述",
+            "url": "https://aiweekly.co/ai-news-today"
+          }
+        ],
+        "status": "警示"
+      }
+    ],
+    "note": "状态是本刊对每个指标相对历史区间和近期变化的判断：平稳＝在常态区间；观察＝偏离常态或快速变化；警示＝接近或刷新历史纪录。不合成单一指数，不构成投资建议。"
+  },
+  "day": "2026-11-14",
+  "generated": {
+    "at": "2026-11-14T08:26:55+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "markets": {
+    "lines": [
+      {
+        "anchor": "m-second",
+        "lab": "二级市场 · 股价",
+        "n": 4,
+        "text": "费城半导体指数本周涨约 8%，AMD 涨约 19%、博通涨约 18%；英伟达跌约 13%，市值跌破 4 万亿美元。",
+        "view": "markets"
+      },
+      {
+        "anchor": "m-credit",
+        "lab": "二级市场 · 信用",
+        "n": 4,
+        "text": "10 年期美债一周升约 30 基点至 5.15%；CoreWeave 债务增至 469 亿美元，据报再洽谈 40 亿美元贷款。",
+        "view": "markets"
+      },
+      {
+        "anchor": "m-primary",
+        "lab": "一级市场",
+        "n": 5,
+        "text": "Anthropic 路演区间每股 70—78 美元、私募 260 亿美元；Mirendil 融资 10 亿、Fractile 7.2 亿美元",
+        "view": "markets"
+      }
+    ],
+    "stats": [
+      {
+        "date": "2026.11.13",
+        "label": "费城半导体指数周涨跌",
+        "level": "第三方可核实",
+        "sub": "11.6—11.13；周五跌 3.4%，英伟达全周跌约 13%",
+        "unit": "",
+        "value": "+8%"
+      },
+      {
+        "date": "2026.11.10",
+        "label": "CoreWeave 总债务",
+        "level": "企业披露",
+        "sub": "9 月末；6 月末为 351 亿，季度净利息 8.46 亿美元",
+        "unit": "亿美元",
+        "value": "469"
+      },
+      {
+        "date": "2026.11.13",
+        "label": "美国 10 年期国债收益率",
+        "level": "第三方可核实",
+        "sub": "上周五 4.86%；一周升约 30 基点，10 月以来最高",
+        "unit": "%",
+        "value": "5.15"
+      },
+      {
+        "date": "2026.11.13",
+        "label": "本周最大 AI 融资：Mirendil",
+        "level": "第三方可核实",
+        "sub": "A 轮，研发智能体；Crunchbase 11.7—11.13 美国统计",
+        "unit": "亿美元",
+        "value": "10"
+      }
+    ]
+  },
+  "news": [
+    {
+      "date": "11.12",
+      "field": "芯片",
+      "level": "企业披露",
+      "next": "美东 11 月 17 日盘后（北京 18 日 06:00）三季报，克雷斯首次主持电话会，看数据中心收入、指引和继任安排。",
+      "sources": [
+        {
+          "label": "英伟达 8-K：宣布 CEO 交接（2026-11-12）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
+        },
+        {
+          "label": "TheStreet：芯片股周五再跌，标普 500 全周仍涨 2.5%（2026-11-13）",
+          "level": "第三方可核实",
+          "url": "https://pro.thestreet.com/market-commentary/chips-slide-again-but-the-sp-500-still-ends-the-week-up-2-5"
+        }
+      ],
+      "title": "黄仁勋辞去英伟达 CEO：资金没有离开 AI 芯片，而是离开了英伟达",
+      "what": "英伟达 11 月 12 日提交 8-K，黄仁勋辞去总裁、CEO 和董事职务，财务总监克雷斯暂代 CEO，董事会从内外部物色继任者。英伟达本周股价累计跌约 ==13%==，周五收于 162.85 美元，市值跌破 4 万亿美元；同期 AMD 涨约 19%、博通涨约 18%，费城半导体指数全周仍涨约 8%。汇丰 11 月 13 日将英伟达评级降为持有。",
+      "why": "市场在给单一公司的治理风险定价，而不是给算力需求定价：同一周台积电、应用材料的订单读数仍在加速。客户的长期订单和对华出口沟通都要换人对接，竞争对手正借机争取份额。"
+    },
+    {
+      "date": "11.10",
+      "field": "资本市场",
+      "level": "企业披露",
+      "next": "11 月 18 日（据报）定价，看是否突破 78 美元上沿、是否行使超额配售。",
+      "sources": [
+        {
+          "label": "Anthropic：启动拟议首次公开发行路演（2026-11-10）",
+          "level": "企业披露",
+          "url": "https://www.anthropic.com/news/roadshow-launch"
+        },
+        {
+          "label": "TechCrunch：Anthropic 定价区间 70—78 美元，对应估值最高 1.404 万亿美元（2026-11-10）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/"
+        }
+      ],
+      "title": "Anthropic 公布发行区间：公开市场第一次给前沿模型公司出价",
+      "what": "Anthropic 11 月 10 日启动路演，计划发行 8.25 亿股 A 类股，每股 70—78 美元，代码 ANT；按区间上沿，完全摊薄估值约 ==1.40 万亿美元==（TechCrunch 计算）。另以发行价向 AMD、博通、谷歌、美光、微软、英伟达、台积电私募 260 亿美元无投票权股。据彭博，订单约为发行量 6 倍，预计 11 月 18 日定价、19 日挂牌。",
+      "why": "定价落在区间哪一端，会成为 OpenAI 等模型公司下一轮融资的参照，也决定 9000 亿美元级算力承诺背后的资金是否到位。七家上游供应商同时入股，说明产业链在用股权绑定最大的买家。利益披露：本刊编辑工作使用 Anthropic 的 Claude。"
+    },
+    {
+      "date": "11.10",
+      "field": "云与新云",
+      "level": "企业披露",
+      "next": "2027 年 2—3 月四季报前，先看 40 亿美元贷款的利率和抵押品条件。",
+      "sources": [
+        {
+          "label": "CoreWeave：公布 2026 年第三季度业绩（2026-11-10）",
+          "level": "企业披露",
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx"
+        },
+        {
+          "label": "首尔经济日报：CoreWeave 业绩超预期，但债务成本攀升（2026-11-11）",
+          "level": "媒体转述",
+          "url": "https://en.sedaily.com/world/2026/11/11/coreweave-beats-estimates-but-debt-costs-mount-as-bond"
+        }
+      ],
+      "title": "CoreWeave 交出高增长，也交出更重的债",
+      "what": "CoreWeave 三季度收入 36.61 亿美元，同比增约 168%；收入积压约 1325 亿美元，全年资本开支指引 370 亿—390 亿美元。总债务从 6 月末的 351 亿美元升至 9 月末 ==469 亿美元==，季度净利息支出 8.46 亿美元。公司称芯片抵押贷款利率约 7%—7.5%，而其无担保债收益率 10 月一度到 15%。11 月 13 日据报洽谈至少 40 亿美元新贷款，股价当日跌 6.1%。",
+      "why": "收入在兑现，但每多一美元收入要先借更多钱。新云能否以抵押贷款的低利率续借，决定这一层的扩张速度；利率上行一周就把这道题变难了。"
+    },
+    {
+      "date": "11.13",
+      "field": "宏观",
+      "level": "第三方可核实",
+      "next": "北京时间 11 月 19 日 03:00 美联储公布 10 月会议纪要，美联储 12 月 8—9 日议息。",
+      "sources": [
+        {
+          "label": "StockAnalysis：美国 10 月 CPI 环比涨 0.4%，高于预期（2026-11-10）",
+          "level": "第三方可核实",
+          "url": "https://stockanalysis.com/news/us-cpi-rises-october-2026/"
+        },
+        {
+          "label": "Trading Economics：美国 10 年期国债收益率本周升约 30 基点（2026-11-13）",
+          "level": "第三方可核实",
+          "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+        }
+      ],
+      "title": "通胀偏热，10 年期美债一周升 30 基点：AI 借钱的成本又涨了",
+      "what": "美国 10 月 CPI 环比涨 0.4%、核心涨 0.3%，均高于预期；据报 10 月 PPI 同比涨 6.5%，为 2022 年以来最大。美联储理事沃勒此前称，核心通胀在 0.3% 或以上就应考虑 12 月加息 50 基点。10 年期美债收益率 11 月 13 日收于约 ==5.15%==，一周升约 30 基点，上周五为 4.86%。",
+      "why": "数据中心、新云和大厂的发债都以国债为定价基准，基准一周升 30 基点，相当于新增借款的利息成本同步上抬。高收益债整体利差仍在 3.3% 左右，压力暂时集中在利率而非违约预期。"
+    },
+    {
+      "date": "11.13",
+      "field": "芯片制造",
+      "level": "企业披露",
+      "next": "12 月 10 日前后台积电公布 11 月营收，看增速是否维持。",
+      "sources": [
+        {
+          "label": "应用材料：四季度及 2026 财年业绩（2026-11-12）",
+          "level": "企业披露",
+          "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026"
+        },
+        {
+          "label": "澎湃新闻：中芯国际三季度业绩说明会（2026-11-13）",
+          "level": "企业披露",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34465782"
+        }
+      ],
+      "title": "上游订单还在加速：应用材料看明年设备需求增三成，中芯产能近满",
+      "what": "应用材料截至 10 月的季度收入 104.1 亿美元，同比增 53%，管理层预计 2027 年晶圆厂设备需求增长 30% 以上。中芯国际三季度收入 31.9 亿美元，同比增 33.9%，产能利用率 ==97.3%==，称 AI 配套芯片需求快于预期、明年晶圆供应将非常紧张。台积电 10 月营收约 5869 亿新台币，同比增 59.7%。",
+      "why": "三家处在链条最上游，读数都指向明后年继续扩产，与英伟达股价的下跌方向相反。应用材料的中国收入占比从 29% 降到 25%，增长重心转向先进制程和 HBM。"
+    },
+    {
+      "date": "11.11",
+      "field": "存储与网络",
+      "level": "第三方可核实",
+      "next": "12 月 1 日韩国公布 11 月全月出口，看芯片占比能否维持近一半。",
+      "sources": [
+        {
+          "label": "韩国中央日报（联合社）：11 月前 10 天出口翻倍（2026-11-11）",
+          "level": "第三方可核实",
+          "url": "https://www.koreajoongangdaily.com/business/exports-more-than-double-in-1st-10-days-of-november/12966595"
+        },
+        {
+          "label": "Securities.io：思科上调 AI 基础设施收入预期（2026-11-12）",
+          "level": "媒体转述",
+          "url": "https://www.securities.io/cisco-lifts-ai-infrastructure-revenue-outlook-as-sales-grow-24/"
+        }
+      ],
+      "title": "韩国一半出口是芯片，思科把 AI 收入预期上调两成",
+      "what": "韩国关税厅公布，11 月 1—10 日半导体出口 166 亿美元，同比增 ==331%==，占出口总额的 49.7%。思科 11 月 12 日把本财年来自超大云厂商的 AI 基础设施收入预期从 75 亿美元上调到 90 亿美元，网络业务收入同比增 43%，但非 GAAP 毛利率从 68.1% 降到 65.6%。",
+      "why": "AI 的钱正从 GPU 外溢到存储和网络，量价齐升的利润主要落在存储厂。思科毛利率下滑提醒：收入涨得快，利润未必同步。"
+    }
+  ],
+  "no": 4,
+  "overview": [
+    {
+      "headline": "据报 Anthropic 34 亿美元买燃气机组；Fermi 换来大厂订单；参议院推进让数据中心自付电网成本的法案",
+      "reading": "Fermi 获 600 兆瓦协议、预付 2 亿美元",
+      "seg": "能源与数据中心",
+      "sources": [
+        {
+          "label": "Fermi 8-K 附件：获超大云厂商 600 兆瓦协议（2026-11-12）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/0002071778/000121390026118351/ea031197701ex99-1.htm"
+        },
+        {
+          "label": "伟凯律所：参议院许可改革法案强化数据中心条款，进入全院表决（2026-11-11）",
+          "level": "第三方可核实",
+          "url": "https://www.whitecase.com/insight-alert/senate-permitting-bill-bolsters-data-center-provisions-moves-full-vote"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "黄仁勋辞职，英伟达一周跌约 13%；资金转向 AMD、博通，台积电和应用材料的订单读数仍在加速",
+      "reading": "台积电 10 月营收同比 +59.7%",
+      "seg": "计算芯片与制造",
+      "sources": [
+        {
+          "label": "英伟达 8-K：宣布 CEO 交接（2026-11-12）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
+        },
+        {
+          "label": "台积电向美国证交会提交的 10 月营收报告（2026-11-10）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000796/tsm-revenue20261110.htm"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "韩国 11 月头 10 天芯片出口涨三倍多；思科把本财年大厂 AI 收入预期上调到 90 亿美元",
+      "reading": "韩国 11.1—10 芯片出口 166 亿美元（+331%）",
+      "seg": "存储与网络",
+      "sources": [
+        {
+          "label": "韩国中央日报（联合社）：11 月前 10 天出口翻倍（2026-11-11）",
+          "level": "第三方可核实",
+          "url": "https://www.koreajoongangdaily.com/business/exports-more-than-double-in-1st-10-days-of-november/12966595"
+        },
+        {
+          "label": "Securities.io：思科上调 AI 基础设施收入预期（2026-11-12）",
+          "level": "媒体转述",
+          "url": "https://www.securities.io/cisco-lifts-ai-infrastructure-revenue-outlook-as-sales-grow-24/"
+        }
+      ],
+      "temp": "升温"
+    },
+    {
+      "headline": "CoreWeave 收入增 168%、积压 1325 亿美元，债务三个月增 118 亿美元；微软 365 全球故障近一天",
+      "reading": "CoreWeave 9 月末总债务 469 亿美元",
+      "seg": "云与新云",
+      "sources": [
+        {
+          "label": "CoreWeave：公布 2026 年第三季度业绩（2026-11-10）",
+          "level": "企业披露",
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx"
+        },
+        {
+          "label": "首尔经济日报：CoreWeave 业绩超预期，但债务成本攀升（2026-11-11）",
+          "level": "媒体转述",
+          "url": "https://en.sedaily.com/world/2026/11/11/coreweave-beats-estimates-but-debt-costs-mount-as-bond"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "Anthropic 公布每股 70—78 美元区间，据报认购约 6 倍；OpenAI 据报三季度收入约 100 亿美元",
+      "reading": "Anthropic 区间上沿对应估值约 1.40 万亿美元",
+      "seg": "模型与 Token 经济",
+      "sources": [
+        {
+          "label": "Anthropic：启动拟议首次公开发行路演（2026-11-10）",
+          "level": "企业披露",
+          "url": "https://www.anthropic.com/news/roadshow-launch"
+        },
+        {
+          "label": "TechCrunch：Anthropic 定价区间 70—78 美元，对应估值最高 1.404 万亿美元（2026-11-10）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/"
+        }
+      ],
+      "temp": "升温"
+    },
+    {
+      "headline": "OpenAI 企业收入据报超过个人订阅；微软 365 与 Copilot 故障近 24 小时，暴露单一云依赖",
+      "reading": "微软 365 故障持续近 24 小时（11.13）",
+      "seg": "应用、软件与入口",
+      "sources": [
+        {
+          "label": "福布斯：OpenAI 季度收入达 100 亿美元，亏损 109 亿美元（2026-11-11）",
+          "level": "媒体转述",
+          "url": "https://www.forbes.com/sites/gabrielalinzainescu/2026/11/11/openai-revenue-hits-10-billion-as-losses-reach-109-billion/"
+        },
+        {
+          "label": "澳大利亚广播公司：微软全球故障影响 Teams、Outlook 和 Copilot（2026-11-13）",
+          "level": "媒体转述",
+          "url": "https://www.abc.net.au/news/2026-11-13/microsoft-outage-affects-users-worldwide/107381050"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "中芯收入创新高、阿里拟分拆平头哥；周五算力硬件集体回调，创业板指跌 3.32%",
+      "reading": "中芯国际三季度产能利用率 97.3%",
+      "seg": "中国 AI 产业链",
+      "sources": [
+        {
+          "label": "澎湃新闻：中芯国际三季度业绩说明会（2026-11-13）",
+          "level": "企业披露",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34465782"
+        },
+        {
+          "label": "21 世纪经济报道：双创大幅回调、算力链集体杀跌（2026-11-13）",
+          "level": "第三方可核实",
+          "url": "https://www.21jingji.com/article/20261113/herald/4757591da63bb356a1b9f77f762bb73a.html"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "费城半导体指数一周涨约 8%，英伟达却跌约 13%；10 年期美债一周升约 30 基点",
+      "reading": "费城半导体指数本周约 +8%（11.13）",
+      "seg": "资本市场",
+      "sources": [
+        {
+          "label": "TheStreet：芯片股周五再跌，标普 500 全周仍涨 2.5%（2026-11-13）",
+          "level": "第三方可核实",
+          "url": "https://pro.thestreet.com/market-commentary/chips-slide-again-but-the-sp-500-still-ends-the-week-up-2-5"
+        },
+        {
+          "label": "Trading Economics：美国 10 年期国债收益率本周升约 30 基点（2026-11-13）",
+          "level": "第三方可核实",
+          "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "本周没有新的读数；美国 AI 归因裁员沿用 10 月数据，中国 10 月失业率 11 月 16 日发布",
+      "reading": "10 月 AI 归因裁员 1265 人（11.5 发布）",
+      "seg": "就业与应用",
+      "sources": [
+        {
+          "label": "Challenger：10 月裁员降至三年低点（2026-11-05）",
+          "level": "第三方可核实",
+          "url": "https://www.challengergray.com/blog/october-layoffs-at-three-year-low-seasonal-hiring-plans-up-26/"
+        }
+      ],
+      "temp": "持平"
+    },
+    {
+      "headline": "美国 10 月 CPI、PPI 偏热，美联储理事提及加息 50 基点；美中称将建 AI 严重事件通报渠道",
+      "reading": "10 年期美债收益率 5.15%（11.13）",
+      "seg": "宏观与政策",
+      "sources": [
+        {
+          "label": "StockAnalysis：美国 10 月 CPI 环比涨 0.4%，高于预期（2026-11-10）",
+          "level": "第三方可核实",
+          "url": "https://stockanalysis.com/news/us-cpi-rises-october-2026/"
+        },
+        {
+          "label": "Trading Economics：美国 10 年期国债收益率本周升约 30 基点（2026-11-13）",
+          "level": "第三方可核实",
+          "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+        }
+      ],
+      "temp": "降温"
+    }
+  ],
+  "range": "11月7日—13日"
+}

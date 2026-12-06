@@ -1,0 +1,140 @@
+{
+  "asOf": "北京时间 10 月 28 日 07:25",
+  "date": "2026年10月28日",
+  "day": "2026-10-28",
+  "figure": {
+    "src": {
+      "label": "FinanceFeeds：Meta 250 亿美元普通股定价 625 美元，另发 6.5% 优先股（2026-10-27）",
+      "level": "媒体转述",
+      "url": "https://financefeeds.com/meta-stock-25-billion-priced-625-preferred/"
+    },
+    "text": "Meta 本轮定价的 375 亿美元里，本月能真正到账的只有 125 亿美元优先股；另外 250 亿美元普通股要到 2027 年 11 月前才交割。",
+    "unit": "美元",
+    "value": "125 亿"
+  },
+  "generated": {
+    "at": "2026-10-28T07:25:00+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "label": "回本看板",
+        "view": "board"
+      },
+      "srcs": [
+        {
+          "label": "FinanceFeeds：Meta 250 亿美元普通股定价 625 美元，另发 6.5% 优先股（2026-10-27）",
+          "level": "媒体转述",
+          "url": "https://financefeeds.com/meta-stock-25-billion-priced-625-preferred/"
+        },
+        {
+          "label": "TechStartups：英伟达向 Meta 投资 30 亿美元，扩大 AI 合作（2026-10-27）",
+          "level": "媒体转述",
+          "url": "https://techstartups.com/2026/10/27/nvidia-to-invest-3-billion-in-meta-as-part-of-expanded-ai-partnership-amid-zuckerbergs-97-5-billion-fundraising-push/"
+        }
+      ],
+      "tag": "资本市场",
+      "text": "Meta 10 月 27 日（美国时间）为增发定价：A 类普通股规模从 225 亿美元上调到 250 亿美元，每股 625 美元，比上周五收盘价低约 2.7%；另发 125 亿美元强制可转换优先股，年股息率 6.5%。普通股以远期出售方式发行，钱最晚 2027 年 11 月 19 日前才到账，本月真正入账的只有优先股部分。英伟达同日宣布向 Meta 投资 30 亿美元股权，并扩大在 Vera Rubin 系统上的合作。",
+      "title": "Meta 增发定价 375 亿美元，英伟达入股 30 亿",
+      "why": "上一期写到芯片厂“有意认购”，现在英伟达把 30 亿美元落到了纸面上：供应商入股客户，客户再拿钱买供应商的芯片，钱在产业链里转了一圈。加上明年初拟启动的 600 亿美元按市价发行，Meta 整个融资计划约 975 亿美元，但后者条款和时间都没定。市场的态度也写在价格上：发行价打了折，当天股价收跌约 1.7%。"
+    },
+    {
+      "link": {
+        "anchor": "sec-cloud",
+        "label": "行业分析 04 · 云与新云",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "雅虎财经转路透：甲骨文扩大英伟达芯片合作，新增谷歌与 Cerebras（2026-10-27）",
+          "level": "媒体转述",
+          "url": "https://finance.yahoo.com/technology/ai/articles/oracle-expands-chip-supply-deal-160104585.html"
+        },
+        {
+          "label": "Startup Fortune：甲骨文确认 Cerebras 芯片进入其云平台（2026-10-27）",
+          "level": "媒体转述",
+          "url": "https://startupfortune.com/oracle-confirms-cerebras-chips-now-run-inside-its-cloud-alongside-nvidia/"
+        }
+      ],
+      "tag": "芯片与云",
+      "text": "甲骨文 10 月 27 日在 AI World 大会上宣布，与英伟达的合作扩大到“数吉瓦”规模，采用 Vera Rubin 服务器，部分系统改用甲骨文自研的 Acceleron 网络芯片。同时，甲骨文云将首次提供谷歌 TPU，并引入 Cerebras 和 SambaNova 的推理芯片，其中 Cerebras 推理服务计划 2027 年上线。交易金额没有披露，公司也没说怎么筹钱；上次财报时它维持 2027 财年资本开支约 900 亿至 950 亿美元的目标。",
+      "title": "甲骨文扩大英伟达订单至数吉瓦，首次引入谷歌 TPU",
+      "why": "推理正在成为算力需求的大头，云厂商开始在英伟达之外多备几家芯片，既压采购成本，也降低对单一供应商的依赖。黄仁勋说过，每吉瓦 Vera Rubin 能给英伟达带来最高 400 亿美元收入，按这个口径，“数吉瓦”意味着数千亿美元级的投入。甲骨文本周要开投资者日，钱从哪来、客户预付能覆盖多少，是最大的未知数。"
+    },
+    {
+      "link": {
+        "anchor": "m-credit",
+        "label": "资本市场 · 信用",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "MarketScreener 转路透：新云 Argentum AI 洽谈 50 亿美元芯片融资（2026-10-27）",
+          "level": "媒体转述",
+          "url": "https://www.marketscreener.com/news/neocloud-firm-argentum-ai-in-talks-for-5-billion-ai-chip-financing-sources-say-ce785cdddc8af122"
+        }
+      ],
+      "tag": "信用",
+      "text": "据路透 10 月 27 日援引两名知情人士报道，2025 年成立的芝加哥新云公司 Argentum AI 正与一家大型私募信贷机构洽谈约 50 亿美元的芯片融资，用于给它在波兰的数据中心添置芯片，这些芯片将租给没有投资级评级的客户。知情人士称，公司已锁定超过 120 亿美元的合同收入。马斯克同日在 X 上称，除 AI 数据中心外没有可观收入的公司，几乎已借不到债市的钱，并预计 200 多家新云将大批倒闭或被整合。",
+      "title": "新云 Argentum 据报洽谈 50 亿美元芯片融资",
+      "why": "一周之内，SpaceX 拿到 400 亿美元、Nebius 拿到 35 亿美元，现在又是 Argentum：钱没有消失，但越来越只流向手握大合同或有其他收入的公司。把芯片租给无评级客户，等于把下游模型公司和应用公司的风险装进了贷款里。这笔融资仍在洽谈，能否谈成、利率多高，是观察信用市场胃口的一个样本。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "21 世纪经济报道：国产算力芯片双雄 PK，海光营收领跑、寒武纪净利反超（2026-10-28）",
+          "level": "企业披露",
+          "url": "https://www.21jingji.com/article/20261028/4ed6cbcf3e33fd040dd2e50ac7595b96.html"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "据 21 世纪经济报道 10 月 28 日梳理两家已披露的三季报：寒武纪前三季度营收 95.26 亿元，同比增长 107%，归母净利润 37.15 亿元，同比增长 131%；海光信息营收 149.55 亿元，增长 58%，净利润 28.47 亿元，增长 45%。两家毛利率都在 56.5% 左右。但海光经营现金流从去年同期净流入 22.55 亿元转为净流出 24.43 亿元，前三季度新借款 71.27 亿元；寒武纪存货比年初增长 136%，达 116.65 亿元，并计提存货跌价 5.02 亿元。",
+      "title": "海光、寒武纪三季报：利润高增，现金流承压",
+      "why": "国产算力芯片的需求在兑现，但两家都在把大量现金压进存货和预付款，合计各约 148 亿元和 147 亿元，这是在先进制程产能紧张时抢货的代价。一旦需求放缓或产品换代，跌价损失会直接落到利润表上。寒武纪要完成 135 亿元的年度营收激励目标，四季度需约 40 亿元，比三季度再高一成多。"
+    },
+    {
+      "link": {
+        "label": "新职业观察",
+        "view": "newjobs"
+      },
+      "srcs": [
+        {
+          "label": "微软官方博客：推出自愿离职方案（2026-10-26）",
+          "level": "企业披露",
+          "url": "https://blogs.microsoft.com/blog/2026/10/26/introducing-a-voluntary-exit-offer/"
+        },
+        {
+          "label": "Tom's Guide：微软向 6 万员工提供离职选项（2026-10-27）",
+          "level": "媒体转述",
+          "url": "https://www.tomsguide.com/ai/microsoft-just-offered-60-000-workers-a-way-out-as-ai-spending-soars-heres-what-it-could-mean-for-your-job"
+        }
+      ],
+      "tag": "就业",
+      "text": "微软 10 月 26 日（美国时间）宣布推出限时的自愿离职计划，面向美国、加拿大、英国和印度参与部门中 70 级及以下的员工，提供经济补偿和职业规划支持。据 CRN 报道、Tom's Guide 10 月 27 日转述，符合条件的约 6 万人，约占微软全球约 22.3 万员工的 27%。公司没有披露预计离职人数和成本，也没有把这一计划与 AI 替代挂钩。",
+      "title": "微软向约 6 万名员工提供自愿离职方案",
+      "why": "一边是 AI 资本开支持续加码，一边用自愿离职收缩人力，大公司正在用人员成本给算力腾预算。斯坦福 8 月的研究显示，22 至 25 岁年轻人在 AI 高暴露岗位的就业比趋势低 19%，主要来自招聘放缓。最终走多少人要看接受率，微软本周的季报可能给出更多线索。"
+    }
+  ],
+  "label": "",
+  "watch": [
+    {
+      "text": "SK 海力士发布三季报：市场预期营业利润约 77 万亿韩元，看 HBM4 出货、长期供货协议和股东回报计划",
+      "when": "10 月 28 日"
+    },
+    {
+      "text": "微软发布季报：看资本开支指引、Azure 增速，以及自愿离职计划的规模和成本",
+      "when": "北京时间 29 日凌晨"
+    },
+    {
+      "text": "三星电子公布三季度完整业绩：对照 10 月 8 日的初步数字，看存储与 HBM 业务的拆分",
+      "when": "10 月 29 日"
+    }
+  ],
+  "weekday": "周三"
+}

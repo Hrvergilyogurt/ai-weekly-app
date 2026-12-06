@@ -1,0 +1,1107 @@
+{
+  "asOf": "北京时间 2026 年 12 月 4 日 16:15",
+  "groups": [
+    {
+      "id": "events",
+      "name": "事件节点"
+    },
+    {
+      "id": "readings",
+      "name": "持续读数"
+    }
+  ],
+  "intro": "正方是陈龙等人 11 月 2 日文章的看多逻辑，反方是本刊在本文中的商榷。每个节点写明什么样的读数支持哪一方；状态是编辑部按公开读数作的判断，随新读数调整。",
+  "items": [
+    {
+      "con": "资本开支指引下调；交付延迟；新增融资利差继续走阔",
+      "group": "events",
+      "history": [
+        {
+          "date": "财报前",
+          "text": "上一组可比读数：DDTL 5.0（5 月）定价 SOFR+4.50%，DDTL 5.5（8 月）升到 SOFR+5.50%，两次评级相同。"
+        }
+      ],
+      "id": "crwv-q3",
+      "latest": {
+        "date": "11 月 10 日",
+        "text": "美东 11 月 10 日盘后公布：三季度收入 36.61 亿美元（上年同期 13.65 亿美元），净亏损 7.09 亿美元，净利息支出 8.46 亿美元，收入积压约 1325 亿美元；全年资本开支指引由 350 亿—390 亿美元改为 370 亿—390 亿美元，全年收入指引上调到 130 亿—133 亿美元（公司新闻稿）。电话会上管理层称，部分四季度交付提前到三季度，看不到 2027 年交付的重大风险；到 2027 年的已承诺资本开支超过 75% 对应投资级和企业客户；下一笔投资级 DDTL 预计按当前 SOFR 对应约 7%—7.5% 的收益率，尚未定价（据电话会纪要）。"
+      },
+      "name": "CoreWeave 三季报",
+      "pro": "新签合同以投资级客户为主；新增融资利差收窄；交付按期",
+      "question": "新云的增量还划算吗：新签合同、交付进度、新增融资成本",
+      "sources": [
+        {
+          "label": "美国商业资讯：CoreWeave 完成 31 亿美元 DDTL 5.0，定价 SOFR+4.50%（2026-05-18）",
+          "level": "企业披露",
+          "url": "https://www.businesswire.com/news/home/20260518337916/en/CoreWeave-Closes-%243.1-Billion-Loan-Facility-Expanding-Access-to-Public-Markets-for-GPU-Backed-Financing"
+        },
+        {
+          "label": "Global Data Center Hub：CoreWeave DDTL 5.5 定价为 SOFR+5.50%（2026-08）",
+          "level": "媒体转述",
+          "url": "https://www.globaldatacenterhub.com/p/coreweave-ddtl-5-5-infrastructure-loan"
+        },
+        {
+          "label": "CoreWeave：2026 年三季度业绩（2026-11-10）",
+          "level": "企业披露",
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx"
+        },
+        {
+          "label": "Investing.com：CoreWeave 三季度电话会纪要，盘后涨 5.7%（2026-11-10）",
+          "level": "媒体转述",
+          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-coreweave-tops-q3-2026-forecast-and-shares-rise-57-93CH-5017354"
+        }
+      ],
+      "status": "pro",
+      "statusLabel": "读数偏向正方：交付提前、资本开支指引未下调、新增资本开支以投资级客户为主；利差收窄待下一笔贷款定价确认",
+      "when": "2026-11-10",
+      "whenLabel": "11 月 10 日美股收盘后（北京时间 11 月 11 日早间），电话会美东 17:00"
+    },
+    {
+      "con": "融资条件收紧；客户集中度上升",
+      "group": "events",
+      "history": [
+        {
+          "date": "11 月 5 日",
+          "text": "财报前一周，Nebius 股价在美东上午盘中跌约 13%（路透，盘中读数）。"
+        },
+        {
+          "date": "财报前",
+          "text": "公司 10 月 30 日公告：三季报于美东 11 月 12 日开盘前发布，电话会美东 08:00（北京时间 21:00）。"
+        }
+      ],
+      "id": "nbis-q3",
+      "latest": {
+        "date": "11 月 12 日",
+        "text": "美东 11 月 12 日开盘前公布：三季度收入 9.808 亿美元（上年同期 1.461 亿美元），调整后 EBITDA 4.658 亿美元，持续经营净亏损 3750 万美元；三季度资本开支约 73 亿美元，9 月末长期借款约 140 亿美元，年初约 41 亿美元（公司 6-K）。电话会上管理层称，三季度新签合同价格高于每兆瓦 2500 万美元（二季度 2000 万—2500 万美元），9 月初提价后新签合同额超过 120 亿美元，三季度新签合同的预付款覆盖对应资本开支的 100% 以上；利用率没有量化，称现有产能都能按现价售出。另一面，新泽西等第三方机房进度落后，部分产能推到 2027 年，全年收入指引收窄到 30 亿—32 亿美元（原 30 亿—34 亿美元），全年资本开支约 270 亿美元（原 200 亿—250 亿美元）（据电话会纪要）。当天收跌 16.84%，报 128.64 美元。"
+      },
+      "name": "Nebius 三季报",
+      "pro": "现货算力价格和利用率继续上行",
+      "question": "现货算力的价格和利用率还在往上走吗",
+      "sources": [
+        {
+          "label": "Investing.com 转路透：科技股重挫，纳指逼近调整区间（2026-11-05）",
+          "level": "第三方可核实",
+          "url": "https://investing.com/news/stock-market-news/sp-500-futures-steady-after-midterm-rally-nasdaq-lags-on-chip-weakness-5003237"
+        },
+        {
+          "label": "Nebius：三季报发布与电话会时间公告（2026-10-30）",
+          "level": "企业披露",
+          "url": "https://nebius.com/newsroom/nebius-group-announces-date-of-third-quarter-2026-results-and-conference-call"
+        },
+        {
+          "label": "Nebius：2026 年三季度业绩（SEC 6-K 附件 99.1，2026-11-12）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        {
+          "label": "Motley Fool：Nebius 2026 年三季度电话会纪要（2026-11-12）",
+          "level": "媒体转述",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/12/nebius-group-nbis-q3-2026-earnings-call-transcript/"
+        },
+        {
+          "label": "Motley Fool：Nebius 下调 2026 年展望后收跌近 17%（2026-11-12）",
+          "level": "第三方可核实",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/12/stock-market-today-nov-12-nebius-group-sinks-nearly-17-after-lowering-2026-outlook/"
+        }
+      ],
+      "status": "pro",
+      "statusLabel": "读数偏向正方：新签合同价格上行、预付款覆盖资本开支；但第三方机房延期，全年收入落在原指引低端，利用率未量化",
+      "when": "2026-11-12",
+      "whenLabel": "美东 11 月 12 日开盘前（北京时间 11 月 12 日晚），电话会美东 08:00"
+    },
+    {
+      "con": "新云或模型公司客户推迟提货；表外担保增加",
+      "group": "events",
+      "history": [
+        {
+          "date": "财报前",
+          "text": "尚未公布。"
+        },
+        {
+          "date": "11 月 12 日",
+          "text": "公司 11 月 12 日宣布黄仁勋辞去总裁、CEO 和董事职务，即时生效，CFO 克雷斯任临时 CEO；同一公告确认三季报照原计划在太平洋时间 11 月 17 日 13:20 前后发布、14:00 开电话会，没有给出新的财务指引。"
+        }
+      ],
+      "id": "nvda-q3",
+      "latest": {
+        "date": "11 月 17 日",
+        "text": "美东 11 月 17 日盘后公布截至 10 月 25 日的季度：收入 1158.4 亿美元，环比增 20%、同比增 103%，其中数据中心 1076 亿美元、同比增 110%（超大规模云厂商 601 亿美元，AI 云、工业与企业 475 亿美元）；四季度（含额外一周）收入指引 1300 亿美元 ±3%，不计中国数据中心算力收入（公司新闻稿、CFO 评论）。据路透引 LSEG 数据，市场预期三季度收入约 1091.1 亿美元、四季度约 1252.5 亿美元。应收账款 810 亿美元，周转天数由 60 天升至 64 天，公司称与 Rubin 出货节奏和给部分投资级客户的多季度账期有关；电话会上管理层没有提到客户推迟提货，把下一财年收入增长预期由约 70% 提高到约 75%（据电话会纪要）。另一面，担保最高敞口约 1180 亿美元（见「英伟达担保敞口」）。当天收跌 0.44%，报 155.46 美元，盘后涨约 4.5%（盘后读数，据路透）。"
+      },
+      "name": "英伟达三季报",
+      "pro": "数据中心收入与指引继续超预期",
+      "question": "上游订单背后有没有付得起钱的客户",
+      "sources": [
+        {
+          "label": "英伟达：宣布 CEO 交接，黄仁勋辞职、克雷斯任临时 CEO（2026-11-12）",
+          "level": "企业披露",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+        },
+        {
+          "label": "英伟达：2027 财年三季度业绩（2026-11-17）",
+          "level": "企业披露",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+        },
+        {
+          "label": "英伟达：2027 财年三季度 CFO 评论（经 MarketScreener，2026-11-17）",
+          "level": "企业披露",
+          "url": "https://www.marketscreener.com/news/nvidia-third-quarter-2027-cfo-commentary-ce785edcdc81f420"
+        },
+        {
+          "label": "路透（经 MarketScreener）：英伟达四季度收入指引高于预期，黄仁勋离任后首份财报（2026-11-17）",
+          "level": "媒体转述",
+          "url": "https://www.marketscreener.com/news/nvidia-forecasts-quarterly-revenue-above-estimates-in-first-report-since-huang-s-exit-as-ceo-ce785edcdc8eff23"
+        },
+        {
+          "label": "SingjuPost：英伟达 2027 财年三季度电话会纪要（2026-11-17）",
+          "level": "媒体转述",
+          "url": "https://singjupost.com/nvidia-q3-fy27-earnings-call-transcript/"
+        }
+      ],
+      "status": "mixed",
+      "statusLabel": "各有支撑：收入与四季度指引高于市场预期，未见客户推迟提货；担保最高敞口约 1180 亿美元，比上一份 10-Q 的约 1085 亿美元增加约 95 亿美元",
+      "when": "2026-11-17",
+      "whenLabel": "美东 11 月 17 日收盘后已公布"
+    },
+    {
+      "con": "募资额明显低于市场预期",
+      "group": "events",
+      "history": [
+        {
+          "date": "11 月 10 日",
+          "text": "美东 11 月 10 日，公司提交招股书第 2 次修订稿：发行 8.25 亿股 A 类股（公司约 8.01 亿股、老股东约 2365 万股），每股 70—78 美元，按区间发行额约 577.5 亿—643.5 亿美元；七家公司按发行价同步私募 260 亿美元 N 类股。据 CNBC（雅虎财经转述），按上限完全稀释估值约 1.405 万亿美元，预计 11 月 18 日定价、19 日开始交易。路演前 FT 所报募资预期为 800 亿—1000 亿美元：不含私募的发行额低于这一区间，含私募约 838 亿—904 亿美元（本刊推算）。最终以定价为准。"
+        },
+        {
+          "date": "11 月 10 日",
+          "text": "美东 11 月 10 日，公司发布公告启动路演，并提交招股书第 2 次修订稿：发行 8.25 亿股 A 类股，每股 70—78 美元，按区间发行额约 577.5 亿—643.5 亿美元；七家公司按发行价同步私募 260 亿美元 N 类股。据 FT 美东 11 月 10 日晚报道（媒体转述，援引知情人士），路演首日机构订单已覆盖全部发行股数，承销商在考虑上调价格区间，银行家按 1.5 万亿美元或更高的估值准备；CNBC 此前报道预计 11 月 18 日定价。路演前 FT 所报募资预期为 800 亿—1000 亿美元：不含私募的发行额低于这一区间，含私募约 838 亿—904 亿美元（本刊推算）。最终以定价为准。"
+        },
+        {
+          "date": "11 月 11 日",
+          "text": "正式条款未变：每股 70—78 美元、8.25 亿股 A 类股，另有 260 亿美元同步私募；本次检索未见调整价格区间的修订稿。据彭博美东 11 月 11 日报道（investingLive 转述，援引知情人士），认购已达发行规模数倍，没有具体倍数；定价仍据报在美东 11 月 18 日、19 日挂牌（媒体转述）。不含私募的发行额约 577.5 亿—643.5 亿美元，含私募约 838 亿—904 亿美元（本刊推算），后者在路演前 FT 所报 800 亿—1000 亿美元的区间内。最终以定价为准。"
+        },
+        {
+          "date": "11 月 12 日",
+          "text": "正式条款未变：每股 70—78 美元、8.25 亿股 A 类股，另有 260 亿美元同步私募；本次检索未见调整价格区间的修订稿。据彭博美东 11 月 12 日报道（Stocktwits 经雅虎财经转述），订单约为可发行股数的 6 倍；据雅虎财经，公司预计美东 11 月 18 日定价、19 日开始交易，英伟达认购的 100 亿美元私募预计在上市后立即交割、附条件，黄仁勋辞职是否影响这笔认购尚不清楚（媒体转述）。不含私募的发行额约 577.5 亿—643.5 亿美元，含私募约 838 亿—904 亿美元（本刊推算）。最终以定价为准。"
+        },
+        {
+          "date": "11 月 15 日",
+          "text": "正式条款未变：每股 70—78 美元、8.25 亿股 A 类股，另有 260 亿美元同步私募；本次检索未见调整价格区间的修订稿。据彭博美东 11 月 15 日报道（Stocktwits 经雅虎财经转述），订单接近可发行股数的 7 倍（11 月 12 日报道约 6 倍）；据多家媒体转述，公司仍预计美东 11 月 18 日定价、19 日开始交易。不含私募的发行额约 577.5 亿—643.5 亿美元，含私募约 838 亿—904 亿美元（本刊推算）。最终以定价为准。"
+        },
+        {
+          "date": "11 月 17 日",
+          "text": "美东 11 月 17 日提交的第 3 次修订稿维持每股 70—78 美元、8.25 亿股 A 类股和 260 亿美元同步私募，并载明已获准在纳斯达克上市，代码 ANT。据彭博（经 PYMNTS 转述），公司指引按区间上限或以上定价，订单接近可发行股数的 7 倍；据《华尔街日报》（同上转述），定价可能高于 80 美元。仍预计美东 11 月 18 日定价、19 日开始交易。按 78 美元，不含私募的发行额约 643.5 亿美元（本刊推算）。最终以定价为准。"
+        },
+        {
+          "date": "11 月 18 日",
+          "text": "美东 11 月 18 日公司公告定价：A 类股每股 83 美元，高于 70—78 美元区间；发行 9.8 亿股（招股书为 8.25 亿股），超额配售上限 1.47 亿股；股票预计 11 月 19 日在纳斯达克开始交易，代码 ANT（企业披露）。公开发行额约 813.4 亿美元，比按区间上限和招股书股数算的约 643.5 亿美元多约 26%；完全摊薄估值约 1.504 万亿美元（本刊推算）。另有 260 亿美元同步私募，以发行完成为前提，待交割。"
+        },
+        {
+          "date": "11 月 19 日",
+          "text": "据 StockTitan 和路透报道，Anthropic A类股美东11月19日在纳斯达克挂牌，首笔成交111.50美元，收盘报97.17美元，比83美元的发行价高约17.1%。公司公告的定价为每股83美元、发行9.8亿股；据本刊测算，公开发行额约813.4亿美元，按完全摊薄口径估值约1.504万亿美元。260亿美元同步私募定于11月20日结算，本次更新未见交割公告。单日涨跌只作读数。"
+        }
+      ],
+      "id": "anth-ipo",
+      "latest": {
+        "date": "11 月 20 日",
+        "text": "公司美东11月20日公告，首次公开发行与同步私募均已完成交割：承销商全额行使超额配售权，A 类股合计发行11.27亿股、每股83美元，其中公司约11.03亿股、老股东约2365万股；公开发行募资总额约935亿美元，公司所得约916亿美元；七家公司认购的313,253,007股 N 类股、约260亿美元私募同时交割，两者合计募资总额约1195亿美元，均为扣除承销折扣和费用前的数字（公司公告）。挂牌首日收盘97.17美元，比发行价高约17.1%，第二个交易日收报88.91美元。单日涨跌只作读数。"
+      },
+      "name": "Anthropic 路演与定价",
+      "pro": "价格区间与募资额符合预期",
+      "question": "龙头的账本，资本市场按什么价格接受",
+      "sources": [
+        {
+          "label": "雅虎财经转 Stocktwits：据彭博，Anthropic 上市订单接近 7 倍（2026-11-15）",
+          "level": "媒体转述",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-ipo-reportedly-oversubscribed-7-035659320.html"
+        },
+        {
+          "label": "美国证交会 EDGAR：Anthropic, PBC 招股书第 3 次修订稿（S-1/A，2026-11-17）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+        },
+        {
+          "label": "Anthropic：首次公开发行定价公告，每股 83 美元、9.8 亿股、超额配售 1.47 亿股（2026-11-18）",
+          "level": "企业披露",
+          "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+        },
+        {
+          "label": "StockTitan：Anthropic 首日交易直播，首笔成交111.50美元、收盘97.17美元（2026-11-19）",
+          "level": "媒体转述",
+          "url": "https://www.stocktitan.net/articles/anthropic-ipo-live-ant-first-trading-day-2026"
+        },
+        {
+          "label": "雅虎财经转路透：Anthropic 上市未能提振 AI 股，美股收跌逾2%（2026-11-19）",
+          "level": "第三方可核实",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-ends-sharply-lower-213427908.html"
+        },
+        {
+          "label": "Anthropic：宣布完成首次公开发行（含承销商全额行使超额配售权）和同步私募交割（2026-11-20）",
+          "level": "企业披露",
+          "url": "https://www.anthropic.com/news/ipo-close"
+        }
+      ],
+      "status": "pro",
+      "statusLabel": "读数偏向正方：按 83 美元定价、高于区间，超额配售全额行使，公开发行募资总额约 935 亿美元（公司公告）",
+      "when": "2026-11-18",
+      "whenLabel": "美东 11 月 18 日定价（公司公告），19 日挂牌"
+    },
+    {
+      "con": "加息，新云浮动利率成本上升",
+      "group": "events",
+      "history": [
+        {
+          "date": "11 月 10 日",
+          "text": "美国 10 月 CPI 环比涨 0.4%、核心 CPI 涨 0.3%，均高于预期的 0.3% 和 0.2%（11 月 10 日发布；因去年政府停摆缺少 2025 年 10 月数据，没有同比读数）。据雅虎财经直播，数据公布后交易员对 12 月加息 25 基点的定价约 84%，加息 50 基点的定价从 0 升到约 15%（读数随时点变动）；美联储理事沃勒表示倾向 12 月加息 25 基点（StockTitan）。"
+        },
+        {
+          "date": "11 月 11 日",
+          "text": "据 Capp Notes 汇总的美东 11 月 11 日收盘读数，CME FedWatch 显示 12 月加息 25 基点已完全计入，加息 50 基点的概率约 10.4%；预测市场 Kalshi 上加息 25 基点约 85.5%、不加息约 4.5%（读数随时点变动）。当天为退伍军人节，美债现货休市，官方收益率最新仍为 11 月 10 日的 2 年期 4.73%、10 年期 4.98%。"
+        },
+        {
+          "date": "11 月 13 日",
+          "text": "美国 10 月 PPI 环比涨 0.3%，低于预期的 0.4%；同比涨 6.5%，为 2022 年 11 月以来最大年涨幅（劳工统计局数据，据路透、Capp Notes 转述）。据 Capp Notes 汇总的美东 11 月 13 日收盘读数，CME FedWatch 显示 12 月加息 25 基点已完全计入，加息 50 基点的概率约 10%；Kalshi 上加息 25 基点约 91.5%（读数随时点变动）。美债收益率 2 年期约 4.88%、10 年期约 5.15%（市场收盘读数，不是财政部官方曲线）。"
+        },
+        {
+          "date": "11 月 18 日",
+          "text": "据 Trading Economics 汇总的市场读数，截至北京时间 11 月 18 日，市场计入 12 月加息 25 基点的概率约 96%，加息 50 基点约 4%（11 月 16 日约 93% 以上）；10 年期美债收益率 11 月 16 日为 5.13%，11 月 18 日约 5.09%（盘中读数，不是财政部官方曲线）。读数随时点变动；议息结果以美联储 12 月 9 日声明为准。"
+        },
+        {
+          "date": "11 月 18 日",
+          "text": "美联储美东 11 月 18 日公布 10 月会议纪要：10 月暂停加息，部分与会者当时主张加 25 个基点，部分人认为暂停是两可的决定；少数人表示 12 月可考虑幅度超过 25 个基点的加息（据 InvestmentNews、Bloomingbit 转述）。纪要公布后，据 InvestmentNews 引 CME FedWatch，市场计入 12 月加息 25 基点的概率约 91.7%、50 基点约 8.3%（与此前 Trading Economics 的读数口径不同）；10 年期美债收益率当天约 5.07%（据雅虎财经）。议息结果以美联储 12 月 9 日声明为准。"
+        },
+        {
+          "date": "11 月 20 日",
+          "text": "据路透美东11月20日报道，CME FedWatch 显示市场计入12月加息25个基点的可能性接近确定，报道未给出百分比；预测市场 Kalshi 当天计入加息25个基点约90%、维持不变约9%（据 CappNotes）。同日，美联储理事库克表示，就通胀而言政策利率还不够高（据路透）。10年期美债收益率当天下行约12个基点至4.92%（据 CappNotes）。议息结果以美联储12月9日声明为准。"
+        },
+        {
+          "date": "11 月 25 日",
+          "text": "美国商务部经济分析局美东11月25日公布，10月核心 PCE 物价指数同比上涨3.3%，高于市场预期的3.2%（据雅虎财经）。据雅虎财经援引 CME 数据，当天市场计入12月加息25个基点的概率约98%，为盘中读数；10年期美债收益率当天约4.85%，下行约6个基点（据雅虎财经行情页）。议息结果以美联储12月9日声明为准。"
+        },
+        {
+          "date": "11 月 30 日",
+          "text": "据 CappNotes 援引路透，11月30日 CME FedWatch 已完全计入12月8—9日会议至少加息25个基点，加息50个基点的概率约1.6%；预测市场 Polymarket 对12月加息25个基点的定价为95%。10年期美债收益率当天下行1个基点至4.93%（据 CappNotes）。议息结果以美联储12月9日声明为准。"
+        }
+      ],
+      "id": "fomc-dec",
+      "latest": {
+        "date": "2026-12-03",
+        "text": "据 Vista Partners 美东12月3日收盘报告，联邦基金期货隐含12月9日会议加息25个基点的概率约92%—93%。议息结果以美联储12月9日声明为准。"
+      },
+      "name": "美联储 12 月议息",
+      "pro": "不加息",
+      "question": "利率还会往对新云不利的方向走吗",
+      "sources": [
+        {
+          "label": "雅虎财经：11 月 18 日美股收盘，Anthropic 定价前道指、标普收跌（2026-11-18）",
+          "level": "第三方可核实",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-18-dow-sp-500-nasdaq-nvidia-earnings-anthropic-ipo-143530588.html"
+        },
+        {
+          "label": "雅虎财经转路透：AI 股抛售加剧，标普500与道指进入调整区间（2026-11-20）",
+          "level": "第三方可核实",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-anthropic-104746137.html"
+        },
+        {
+          "label": "CappNotes：11月20日美股与美债收盘数据（2026-11-20）",
+          "level": "第三方可核实",
+          "url": "https://cappnotes.substack.com/p/closing-look-friday-november-20-2026"
+        },
+        {
+          "label": "雅虎财经：11月25日美股直播，10月核心 PCE 同比3.3%，12月加息预期巩固（2026-11-25）",
+          "level": "媒体转述",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html"
+        },
+        {
+          "label": "CappNotes：11月30日美股与美债收盘数据，CME FedWatch 读数（2026-11-30）",
+          "level": "第三方可核实",
+          "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026"
+        },
+        {
+          "label": "Vista Partners：12月3日美股收盘，大盘涨跌互现、芯片股走强（2026-12-03）",
+          "level": "媒体转述",
+          "url": "https://vistapglobal.com/stocks-traded-choppy-finish-mixed-as-encryption-fears-rattled-crypto-and-lifted-cybersecurity-daily-market-summary-for-thursday-december-3-2026-amd-amzn-ant-biib-crm-eprx-googl/"
+        }
+      ],
+      "status": "pending",
+      "statusLabel": "待发生",
+      "when": "2026-12-09",
+      "whenLabel": "12 月 9 日（美国时间）"
+    },
+    {
+      "con": "暂停审批落地；听证点名循环融资",
+      "group": "events",
+      "history": [
+        {
+          "date": "11 月 4 日",
+          "text": "据每日经济新闻，得州新任州长主张在州议会出台约束条款前暂停审批新数据中心；据报道，众议院民主党人在准备针对 AI 产业的监督议程。"
+        }
+      ],
+      "id": "gov-2027",
+      "latest": {
+        "date": "11 月 12 日",
+        "text": "据 KUT（经 KTEP 转载）美东 11 月 12 日报道，选举后民主党控制得州众议院，州参议院仍由共和党控制；延长数据中心审批暂停主要在州长权限之内，当选州长伊诺霍萨预计会延长并可能加严，取消行业税收优惠则需要两党在州议会合作。国会一侧，众议院三位委员会主席要求黄仁勋 12 月 1 日接受转录问询（据 Roll Call），属于本届国会；新国会 1 月的议程尚未公布，未见针对循环融资的听证安排。"
+      },
+      "name": "新州长就职与新国会",
+      "pro": "审批规则清晰、项目可预期",
+      "question": "「许可」会不会成为新云的新成本",
+      "sources": [
+        {
+          "label": "每日经济新闻：民主党横扫国会两院，数据中心重镇易主（2026-11-04）",
+          "level": "媒体转述",
+          "url": "https://www.nbd.com.cn/articles/2026-11-04/4638354.html"
+        },
+        {
+          "label": "AI Weekly 转 The Verge：众议院民主党人准备 AI 产业监督议程（2026）",
+          "level": "媒体转述",
+          "url": "https://aiweekly.co/alerts/the-verge-house-democrats-prepare-ai-industry-oversight-blitz-weigh-select"
+        },
+        {
+          "label": "KTEP 转 KUT：得州民主党承诺约束数据中心，现在有了机会（2026-11-12）",
+          "level": "媒体转述",
+          "url": "https://www.ktep.org/2026-11-12/texas-democrats-promised-to-rein-in-data-centers-now-they-have-their-chance"
+        },
+        {
+          "label": "Roll Call：要求调查英伟达、收紧芯片出口的呼声升温（2026-11-12）",
+          "level": "媒体转述",
+          "url": "https://rollcall.com/2026/11/12/calls-for-nvidia-probes-new-chip-export-limits-intensify/"
+        }
+      ],
+      "status": "pending",
+      "statusLabel": "待发生",
+      "when": "2027-01-03",
+      "whenLabel": "2027 年 1 月起"
+    },
+    {
+      "con": "连续第二个季度下降",
+      "group": "events",
+      "history": [],
+      "id": "anth-q4",
+      "latest": {
+        "date": "三季度",
+        "text": "收入 ÷ 算力与基础设施费用约 1.72，二季度约 2.08、一季度约 1.40（本刊按 S-1、S-1/A 推算）。"
+      },
+      "name": "Anthropic 四季度数据",
+      "pro": "收入算力比回升到 2 以上",
+      "question": "收入算力比能不能回到 2 以上",
+      "sources": [
+        {
+          "label": "Anthropic：S-1 公开提交（2026-10-26）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+        },
+        {
+          "label": "PPC Land：Anthropic 三季度营业亏损 5.67 亿美元（2026-11-03）",
+          "level": "企业披露",
+          "url": "https://ppc.land/anthropic-swings-to-567m-q3-operating-loss-on-5bn-of-short-term-compute/"
+        },
+        {
+          "label": "StockTitan：Anthropic 修订版招股书要点（2026-11-02）",
+          "level": "企业披露",
+          "url": "https://www.stocktitan.net/articles/anthropic-ipo-amended-s1-2026-guide"
+        }
+      ],
+      "status": "pending",
+      "statusLabel": "待发生",
+      "when": "2027-02-15",
+      "whenLabel": "2027 年 2 月（预计）"
+    },
+    {
+      "con": "明显低于 2000 亿美元",
+      "group": "events",
+      "history": [],
+      "id": "labs-arr",
+      "latest": {
+        "date": "三季度",
+        "text": "Anthropic 三季度确认收入 169.56 亿美元，按季度年化约 678 亿美元（本刊推算）；据 CNBC 8 月 17 日报道，Anthropic 自称 7 月年化收入约 650 亿美元，低于陈龙 8 月文中引用的第三方估测（超过 800 亿美元）。两家收入口径不同，不直接相加。"
+      },
+      "name": "两家头部模型公司的年化收入",
+      "pro": "年底合计接近或超过 2000 亿美元",
+      "question": "Anthropic 与 OpenAI 年底能否合计约 2000 亿美元（陈龙 8 月的估计）",
+      "sources": [
+        {
+          "label": "CNBC：Anthropic 称 7 月年化收入升至 650 亿美元（2026-08-17）",
+          "level": "媒体转述",
+          "url": "https://www.cnbc.com/2026/08/17/anthropic-says-annualized-revenue-climbed-to-65-billion-in-july.html"
+        },
+        {
+          "label": "PPC Land：Anthropic 三季度营业亏损 5.67 亿美元（2026-11-03）",
+          "level": "企业披露",
+          "url": "https://ppc.land/anthropic-swings-to-567m-q3-operating-loss-on-5bn-of-short-term-compute/"
+        },
+        {
+          "label": "为溪进化派：陈龙、郑凯文《AI 泡沫之辨》（2026-08-17）",
+          "level": "第三方估算",
+          "url": "https://mp.weixin.qq.com/s/Vk2Poe7zWqf_z-mrODy5iw"
+        }
+      ],
+      "status": "pending",
+      "statusLabel": "待发生",
+      "when": "2027-02-15",
+      "whenLabel": "2027 年 2 月（Anthropic 四季度数据）"
+    },
+    {
+      "con": "收益率继续走高，或新签贷款利差高于 SOFR+5.50%",
+      "group": "readings",
+      "history": [
+        {
+          "date": "11 月 10 日",
+          "text": "电话会上管理层称，三季度末加权平均债务成本 7.9%，同比降 2.5 个百分点；上市以来各笔 DDTL 利差在 SOFR+2.25% 至 +5.50% 之间，投资级客户在低端、AI 实验室在高端；下一笔投资级 DDTL 预计按当前 SOFR 对应约 7%—7.5% 的收益率，尚未定价；当前收益率下不会进入无担保债市场（据电话会纪要）。二级市场没有新读数，最新仍为 Briefs 11 月 9 日所报 CDS 1240 基点以上、部分 2031 年到期债券收益率 16% 以上。"
+        },
+        {
+          "date": "11 月 12 日",
+          "text": "据 Stocktwits 引彭博数据，美东11月12日上午，CoreWeave 2031年到期、票息9.75%的债券价格升0.3个百分点至面值的82.25%，报道未给出收益率；为其债务提供违约保护的成本明显下降，未给出具体水平。据 FourWeekMBA 汇总的 FINRA TRACE 成交记录，同一只债券11月2日成交价约79.75、收益率约15.83%。管理层称下一笔投资级贷款收益率预计约7%—7.5%，尚未定价。11月12日的读数此前几次更新漏记，本次补入；此后未见新的二级市场读数。"
+        },
+        {
+          "date": "11 月 24 日",
+          "text": "据 Wisevoter 转述 The Edge Malaysia 的报道，美东11月24日 CoreWeave 债券跌至发行以来最低：2031年到期、票息9.75%的债券跌3.75个百分点至面值的76.3%，截至纽约时间13:36，四只债券报面值的74.9%—80.9%（TRACE 数据），抹去11月23日英伟达恢复黄仁勋职务后的涨幅；报道未给出收益率和违约保护成本，对2031年债券的票息前后写作9%和9.75%。同一只债券11月12日报82.25%，11月2日成交价约79.75、收益率约15.83%，价格更低对应的收益率更高。下一笔投资级贷款仍未见定价。"
+        },
+        {
+          "date": "11 月 25 日",
+          "text": "据 Invezz（经 Finwire 转载）援引路透所引 Tradeweb 数据，美东11月25日 CoreWeave 2031年到期债券的收益率接近18%，价格再跌逾1.6美分，接近发行以来最低；同文援引标普全球市场财智的数据称，其五年期违约概率约68%，信用违约互换利差创纪录，未给基点数。前一日，2031年到期、票息9.75%的债券报面值的76.3%（据 Wisevoter 转述的 TRACE 数据）。11月2日2031年到期债券的收益率约15.83%，收益率继续走高；下一笔投资级贷款仍未见定价。"
+        },
+        {
+          "date": "11 月 30 日",
+          "text": "据彭博11月30日报道（经雅虎财经），CoreWeave 2032年到期的12.5亿美元债券成交价已低于75美分，收益率约16.7%，五年期 CDS 上周升至新高。同日，摩根士丹利和三菱日联开始银团推介一笔43亿美元、6年期有担保贷款，以 Meta 合同下部署的 GPU 作担保，报价为基准利率加3.25个百分点、发行价98.5—99美分，预计获投资级评级，下单截止12月3日（报道援引知情人士）。报价利差低于8月 DDTL 5.5 的 SOFR 加5.50个百分点，但新贷款的基准利率报道未写明，担保结构也与无担保债不同；尚未定价。"
+        },
+        {
+          "date": "12 月 2 日",
+          "text": "据彭博12月1日报道（经马来西亚《星报》12月2日转载），CoreWeave 这笔43亿美元、6年期有担保贷款的报价为基准利率加3.25个百分点、发行价98.5—99美分，折算全部收益率至少约7.6%，不到其2032年到期高收益债约16%收益率的一半；报道称其多数存量高收益债在困境价位交易。贷款以 Meta 合同下部署的 GPU 作担保，仍在推介，下单截止12月3日（据彭博11月30日报道），尚未定价。报价利差低于8月 DDTL 5.5 的 SOFR 加5.50个百分点，但担保结构不同，以最终定价为准。"
+        },
+        {
+          "date": "12 月 2 日",
+          "text": "据彭博12月2日报道（经 Startup Fortune 转述），CoreWeave 这笔43亿美元、6年期有担保贷款的认购订单超过80亿美元，约为发行规模的1.9倍，下单截止提前至美东12月3日中午；报价仍为基准利率加3.25个百分点、发行价98.5—99美分，报道称配售时利差或折价可能收窄。彭博12月1日报道按报价折算的全部收益率至少约7.6%，不到其2032年到期高收益债约16%收益率的一半。贷款以 Meta 合同下部署的 GPU 作担保，尚未定价；报价利差低于8月 DDTL 5.5 的 SOFR 加5.50个百分点，但担保结构不同，以最终定价为准。"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "据彭博美东12月3日报道（经 Stocktwits、GuruFocus 转述），CoreWeave 这笔43亿美元、6年期有担保贷款的认购订单超过100亿美元，拟议利差由基准利率加3.25个百分点下调0.25个百分点至加3个百分点，发行价定在98.75美分（原区间98.5—99美分的中值）；牵头行为摩根士丹利和三菱日联。报道仍称这是拟议条款，截至本次更新未见最终定价和配售结果。贷款以 Meta 合同下部署的英伟达 GPU 作担保，预计获投资级评级，CoreWeave 本身由三家机构评为投机级；彭博测算其全部收益率不到 CoreWeave 2032年到期高收益债所要求约15.2%的一半。报价利差低于8月 DDTL 5.5 的 SOFR 加5.50个百分点，但担保结构不同，以最终定价为准。"
+        }
+      ],
+      "id": "crwv-credit",
+      "latest": {
+        "date": "2026-12-03",
+        "text": "据 Briefs（美东12月3日17:32）和智通财经（经长桥）报道，CoreWeave 与 Meta 合同挂钩的有担保贷款已完成定价：规模43.5亿美元（彭博标题为43亿美元）、期限6年，通过特殊目的载体发行，以 Meta 合同下部署的 AI 芯片作担保；利差为基准利率加3个百分点，比最初报价收窄0.25个百分点，发行价98.75美分，认购订单超过100亿美元，牵头行为摩根士丹利和三菱日联。报道没有给出收益率；按彭博12月1日以原报价折算的全部收益率至少约7.6%，利差收窄后约为7.3%—7.4%（本刊推算，基准利率按当前水平）。CoreWeave 本身由三家机构评为投机级。彭博测算其收益率不到 CoreWeave 2032年到期高收益债所要求约15.2%的一半；利差低于8月 DDTL 5.5 的 SOFR 加5.50个百分点，但担保结构不同。CoreWeave 股价12月3日收涨4.82%，报54.62美元（据智通财经），单日涨跌只作读数。"
+      },
+      "name": "CoreWeave 债券与新增融资成本",
+      "pro": "二级市场收益率回落到 15% 以下，新增融资利差收窄",
+      "question": "存量便宜、增量变贵，这个判断还成立吗",
+      "sources": [
+        {
+          "label": "Finwire 转 Invezz：CoreWeave、Nebius、IREN 周三下跌，2031年到期债券收益率近18%（2026-11-25）",
+          "level": "媒体转述",
+          "url": "https://finwire.io/news/stock-markets-news/why-coreweave-nebius-and-iren-shares-are-tumbling-on-wednesday"
+        },
+        {
+          "label": "彭博（经雅虎财经）：CoreWeave 启动与 Meta 合同挂钩的43亿美元贷款发售（2026-11-30）",
+          "level": "媒体转述",
+          "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-kicks-off-sale-4-131011926.html"
+        },
+        {
+          "label": "彭博（经马来西亚《星报》）：CoreWeave 与 Meta 合同挂钩的贷款提振投资级融资预期（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/02/coreweaves-meta-backed-loan-lifts-high-grade-hopes"
+        },
+        {
+          "label": "Startup Fortune（转述彭博）：CoreWeave 43亿美元贷款订单超80亿美元，提前截止下单（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://startupfortune.com/coreweave-speeds-up-43-billion-loan-sale-after-lenders-offer-more-than-8-billion/"
+        },
+        {
+          "label": "Briefs（转述彭博）：CoreWeave 完成43.5亿美元投资级贷款，订单超100亿美元（2026-12-03）",
+          "level": "媒体转述",
+          "url": "https://www.briefs.co/news/coreweave-clinches-4-35-billion-investment-grade-loan-as-dem/"
+        },
+        {
+          "label": "本刊推算：按彭博原报价收益率与利差下调幅度估算贷款收益率约7.3%—7.4%（2026-12-04）",
+          "level": "本刊推算",
+          "url": "https://www.briefs.co/news/coreweave-clinches-4-35-billion-investment-grade-loan-as-dem/"
+        }
+      ],
+      "status": "con",
+      "statusLabel": "读数偏向反方",
+      "when": "",
+      "whenLabel": "持续"
+    },
+    {
+      "con": "租价回落，现货敞口开始亏钱",
+      "group": "readings",
+      "history": [
+        {
+          "date": "2026 年 3 月",
+          "text": "SemiAnalysis 一年期租价指数每卡每小时 2.35 美元（2025 年 10 月为 1.70 美元）；同一机构的综合指数从 2023 年下半年约 6.62 美元降到 2026 年 2 月约 2.83 美元。"
+        },
+        {
+          "date": "11 月 3 日",
+          "text": "据 ChainCatcher、BigGo 财经转述，SemiAnalysis 创始人帕特尔 11 月 3 日在 Runtime 2026 大会上称，H100 一年期合约当前成交价在每卡每小时 2.40—3.20 美元，中位数约 2.80 美元，高于该机构指数 3 月的 2.35 美元和 2025 年 10 月低点约 1.70 美元（媒体转述；该机构兼做算力撮合，与读数有利益关联）。另据 Akash 页面，其市场 11 月 3 日 H100 按需加权均价约 2.73 美元（按需口径，非一年期合约）。"
+        },
+        {
+          "date": "11 月 17 日",
+          "text": "英伟达临时首席执行官克雷斯11月17日在三季度电话会上表示，各代 GPU 的租价都在上涨，Hopper GPU 按多年期协议续约的价格最高为原价的两倍，B300 租价自推出以来涨逾60%（据 Wccftech 所载电话会内容）；没有给出 H100 每小时价格，也不是一年期合约口径。这条表态此前几次更新漏记，本次补入。一年期合约读数仍为 SemiAnalysis 帕特尔11月3日所称的中位数约2.80美元（媒体转述）。"
+        },
+        {
+          "date": "11 月 30 日",
+          "text": "Silicon Data 新云租价指数（数据表读数）：H100 每卡每小时从11月1日的2.93美元升到11月30日的3.04美元（11月29日为3.08美元），B200 从6.50美元升到7.21美元；指数页常见问题栏的「当前租价」与数据表不一致，不用。这是新云租价指数，不是一年期合约口径；一年期合约读数仍为 SemiAnalysis 帕特尔11月3日所称的中位数约2.80美元（媒体转述）。英伟达11月17日电话会称 Hopper 多年期续约价最高为原价两倍（据 Wccftech）。"
+        },
+        {
+          "date": "12 月 1 日",
+          "text": "Silicon Data 新云租价指数（数据表读数）：H100 每卡每小时12月1日为3.10美元，11月30日为3.04美元，11月1日为2.93美元；B200 12月1日为7.48美元，近30天区间6.50—7.48美元。指数页常见问题栏的「当前租价」与数据表不一致，不用。这是新云租价指数，不是一年期合约口径；一年期合约读数仍为 SemiAnalysis 帕特尔11月3日所称的中位数约2.80美元（媒体转述）。英伟达11月17日电话会称 Hopper 多年期续约价最高为原价两倍（据 Wccftech）。"
+        },
+        {
+          "date": "12 月 2 日",
+          "text": "Silicon Data 新云租价指数（数据表读数）：H100 每卡每小时12月2日为3.12美元，12月1日为3.10美元，11月1日为2.93美元，一个月上涨约6.5%；B200 最新读数为7.49美元（页面只列最新值）。指数页常见问题栏的「当前租价」与数据表不一致，不用。这是新云租价指数，不是一年期合约口径；一年期合约读数仍为 SemiAnalysis 帕特尔11月3日所称的中位数约2.80美元（媒体转述）。英伟达11月17日电话会称 Hopper 多年期续约价最高为原价两倍（据 Wccftech）。"
+        }
+      ],
+      "id": "gpu-rent",
+      "latest": {
+        "date": "2026-12-03",
+        "text": "Silicon Data 新云租价指数（数据表读数）：H100 每卡每小时12月3日为3.21美元，12月2日为3.12美元，12月1日为3.10美元，11月30日为3.04美元；B200 12月3日为7.68美元，12月2日为7.49美元。指数页常见问题栏的「当前租价」与数据表不一致，不用。这是新云租价指数，不是一年期合约口径。一年期合约读数仍为 SemiAnalysis 帕特尔11月3日所称的中位数约2.80美元（媒体转述）。英伟达11月17日电话会称 Hopper 多年期续约价最高为原价两倍（据 Wccftech）。"
+      },
+      "name": "H100 租价",
+      "pro": "一年期租价继续上行",
+      "question": "现货出租是加分项还是减分项",
+      "sources": [
+        {
+          "label": "SemiAnalysis：GPU 大短缺与 H100 一年期租价指数（2026-04-02）",
+          "level": "第三方估算",
+          "url": "https://newsletter.semianalysis.com/p/the-great-gpu-shortage-rental-capacity"
+        },
+        {
+          "label": "ChainCatcher：SemiAnalysis 帕特尔在 Runtime 2026 演讲谈 H100 租价（2026-11-06）",
+          "level": "媒体转述",
+          "url": "https://www.chaincatcher.com/en/article/2302202"
+        },
+        {
+          "label": "BigGo 财经：H100 一年期租价一年涨逾六成（2026-11-04）",
+          "level": "媒体转述",
+          "url": "https://finance.biggo.com/news/79985da1-950d-4765-8d93-64bbcaa9353f"
+        },
+        {
+          "label": "Wccftech：英伟达电话会称各代 GPU 租价上涨，Hopper 续约价最高翻倍（2026-11-17）",
+          "level": "媒体转述",
+          "url": "https://wccftech.com/nvidia-gpu-rental-prices-have-doubled-asserts-interim-ceo-kress-as-she-reports-a-whopping-309-billion-in-supply-commitments-fueled-by-pricey-memory-chips/"
+        },
+        {
+          "label": "Silicon Data：H100 新云租价指数 SDH100RT 数据表（2026-12-04 读取，最新为12月3日3.21美元）",
+          "level": "第三方可核实",
+          "url": "https://www.silicondata.com/products/silicon-index/h100"
+        },
+        {
+          "label": "Silicon Data：B200 新云租价指数 SDB200RT 数据表（2026-12-04 读取，最新为12月3日7.68美元）",
+          "level": "第三方可核实",
+          "url": "https://www.silicondata.com/products/silicon-index/b200"
+        }
+      ],
+      "status": "pro",
+      "statusLabel": "读数偏向正方：租价指数仍在上涨",
+      "when": "",
+      "whenLabel": "持续"
+    },
+    {
+      "con": "限制性投票正式认证；州级暂停审批落地",
+      "group": "readings",
+      "history": [
+        {
+          "date": "11 月 4 日",
+          "text": "据 Ballotpedia，11 月 3 日共有 41 项与数据中心有关的地方投票；截至 11 月 4 日已决的 47 项（含年内其他日期）中，46 项结果倾向限制开发（非正式结果）。"
+        },
+        {
+          "date": "11 月 18 日",
+          "text": "得州环境质量委员会（TCEQ）11月16日恢复数据中心相关许可的审查：州长阿博特办公室11月13日通知，电网运营商 ERCOT 已完成对排队项目的社区影响审查；ERCOT 计划12月10日公布完整结论，州公用事业委员会12月17日讨论。当选州长伊诺霍萨表示1月就职后恢复暂停，直至州议会通过新规（据彭博经 Insurance Journal、Fox 4）。地方投票一侧，Ballotpedia 11月4日的统计之后没有新读数。"
+        },
+        {
+          "date": "11 月 20 日",
+          "text": "得州当选州长伊诺霍萨11月19日在福克斯新闻节目中表示，州议会立法保护居民之前应停发新的数据中心许可，在建项目她无权叫停；州参议员佩里同期提交 SB 338 号法案，要求2027年9月1日以后的新建数据中心采用节水冷却方式并申报用水，由州公用事业委员会设定用水、噪音和退让距离等限制，不达标者不得接入得州电网，地方给数据中心的房产税减免不超过50%（据 KCBD）。杰富瑞估计得州约13吉瓦已宣布项目面临直接风险（第三方估算，据 Gas Turbine World）。州议会1月12日开会，伊诺霍萨1月19日就职。"
+        },
+        {
+          "date": "11 月 29 日",
+          "text": "据《每日来电》11月29日援引数据中心追踪机构 Cleanview 11月4日的分析，九个州的州长或当选州长已承诺或下令暂停新建数据中心，这些州合计约158.6吉瓦规划容量、约占全美41%，其中得州约88.4吉瓦（第三方估算）；已经落地的州级措施仍是纽约（7月起对50兆瓦以上设施的州环境许可申请暂缓处理）和俄勒冈（州有土地申请与新建、扩建项目的空气和水许可暂停到2027年7月1日）。新墨西哥州议员正为1月的会期起草约18个月的暂停法案和问责法案，尚未提交（据 ByteWire 援引《圣达菲新墨西哥人报》）。得州新州长1月19日就职，州议会1月12日开会。"
+        },
+        {
+          "date": "12 月 2 日",
+          "text": "地方一侧，佛罗里达州奥兰治县委员会美东12月1日通过为期12个月的数据中心暂停，适用于峰值负荷20兆瓦以上的新建和扩建项目，委员会可提前终止或延长（据《奥兰多周刊》）；得州丹顿市议会同日以6比0通过90天暂停，期间起草规则（据 Focal News）。州一侧，纽约州长霍楚尔7月的行政令已暂缓大型数据中心许可，州议会6月通过的 S10642 法案（对20兆瓦以上数据中心许可暂停一年、电价单列、扩大环评）须由州长在年底前处理，州长办公室称仍在协商（据 Inside Climate News）。九个州州长或当选州长承诺暂停的统计不变，新州长的暂停令都还没有签署。"
+        }
+      ],
+      "id": "dc-permits",
+      "latest": {
+        "date": "2026-12-03",
+        "text": "联邦一侧，特朗普美东12月3日在内政部签署《两党美国可负担性与就业法案》（H.R. 2347），法案成为法律（据《德塞雷特新闻》、Valley News Live）。据 Valley News Live 转述的白宫说明，法律要求数据中心开发商承担为其供电所需的发电和输电成本。地方一侧，佛罗里达州奥兰治县12个月、得州丹顿市90天的暂停已于美东12月1日通过；纽约 S10642 法案须由州长年底前处理。九个州州长或当选州长承诺暂停的统计不变，新州长的暂停令都还没有签署。"
+      },
+      "name": "数据中心地方投票与州级审批",
+      "pro": "限制性结果未获认证，或州级审批规则清晰可预期",
+      "question": "闸门在州和地方：限制有多少真正落地",
+      "sources": [
+        {
+          "label": "《每日来电》：哪些州长想冻结新建数据中心（2026-11-29）",
+          "level": "媒体转述",
+          "url": "https://dailycaller.com/2026/11/29/governors-data-center-pause-moratorium-hinojosa-bottoms-haaland-abbott/"
+        },
+        {
+          "label": "ByteWire（援引《圣达菲新墨西哥人报》）：新墨西哥议员起草18个月数据中心暂停与问责法案（2026-11-29）",
+          "level": "媒体转述",
+          "url": "https://bytewire.news/new-mexico-lawmakers-draft-18-month-data-center-moratorium-and-accountability-bill-ahead-of-session/"
+        },
+        {
+          "label": "《奥兰多周刊》：奥兰治县通过为期12个月的数据中心暂停（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://www.orlandoweekly.com/news/orlando-area-news/orange-county-approves-12-month-moratorium-on-data-centers/"
+        },
+        {
+          "label": "Focal News：得州丹顿市议会一致通过90天数据中心暂停（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://focalnews.org/dallas-tx/local/denton-council-unanimously-backs-90-day-pause-on-new-data-centers"
+        },
+        {
+          "label": "Inside Climate News：纽约议员称州数据中心暂停力度不够，S10642 待州长处理（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://insideclimatenews.org/news/02122026/new-york-data-center-moratorium-legislation/"
+        },
+        {
+          "label": "Valley News Live：特朗普签署许可改革法案，H.R. 2347 成为法律（2026-12-03）",
+          "level": "媒体转述",
+          "url": "https://www.valleynewslive.com/2026/12/03/trump-signs-permitting-reform-bill-into-law-cramer-hoeven-fedorchak-attend-ceremony/"
+        }
+      ],
+      "status": "con",
+      "statusLabel": "读数偏向反方",
+      "when": "",
+      "whenLabel": "持续"
+    },
+    {
+      "con": "股价与信用利差同步恶化",
+      "group": "readings",
+      "history": [
+        {
+          "date": "11 月 27 日美股收盘",
+          "text": "美东11月27日感恩节后半日交易（13:00收盘），纳指收涨2.31%至24129.50点，全周涨6.68%；费城半导体指数收涨4.69%至9186.71点，30只成分股全部上涨；英伟达收涨0.80%，CoreWeave 涨3.71%，美光涨7.60%，闪迪涨15.96%；10年期美债收益率升约9个基点至约4.94%（据 CappNotes、TradingKey）。信用一侧，FRED 高收益债利差11月25日、26日均为3.77%，比11月24日的3.72%走阔5个基点；CoreWeave 债券没有新读数。股价回升，信用利差没有收窄。单日涨跌只作读数。"
+        },
+        {
+          "date": "11 月 30 日亚洲收盘",
+          "text": "北京时间11月30日亚洲收盘，三地均收涨：KOSPI 收涨6.21%至5221.17点，三星电子涨7.04%，SK 海力士涨11.44%；日经225指数收涨2.32%至60070.75点，铠侠涨12.38%，软银集团涨3.50%（据 TradingKey）；台股加权指数收涨1811.47点、涨4.61%，报41119.55点，为史上第4大收盘涨点，台积电收涨100新台币、涨4.59%，报2280新台币，成交值约9956亿新台币，当天是台湾地方选举后的首个交易日，MSCI 权重调整于收盘生效（据中央社、钜亨网）。美股本次更新时尚未开盘；信用一侧，FRED 高收益债利差最新仍为11月26日的3.77%，下一次发布在美东11月30日，CoreWeave 债券没有新读数。单日涨跌只作读数。"
+        },
+        {
+          "date": "11 月 30 日美股收盘",
+          "text": "美东11月30日收盘，纳指收涨1.45%至24479.21点，11月累计下跌约3.8%，纳斯达克100指数11月下跌约4.6%；费城半导体指数收涨2.74%至9438.71点，11月下跌约11.7%；英伟达收涨1.37%至152.55美元，11月下跌约25.5%，为2022年4月以来最差的单月表现；CoreWeave 收涨8.6%至47.96美元（据 TECHi；指数读数与 Motley Fool 经雅虎财经、Vista Partners 所载一致）。10年期美债收益率收在约4.92%（据 Vista Partners）。信用一侧，FRED 高收益债利差最新仍为11月26日的3.77%，CoreWeave 债券未见11月25日以后的新读数。股价回升，信用利差没有收窄。单日涨跌只作读数。"
+        },
+        {
+          "date": "12 月 1 日亚洲收盘",
+          "text": "北京时间12月1日亚洲收盘：KOSPI 收涨1.21%至5284.58点，盘中一度涨约2.9%，SK 海力士收涨1.86%、三星电子涨0.78%，外资净买入约9251亿韩元；日经225指数收涨0.47%至60355.85点；台股加权指数收涨1.02%至41540.04点（据中央社、Chip Dispatch、MLQ.ai 援引韩联社和日经）。信用一侧，FRED 高收益债利差11月27日为3.68%，比11月25—26日的3.77%收窄9个基点，当天费城半导体指数涨4.69%、CoreWeave 涨3.71%；11月30日的利差读数尚未发布。CoreWeave 2032年到期债券收益率约16.7%，五年期 CDS 上周创新高（据彭博）。单日涨跌只作读数。"
+        },
+        {
+          "date": "12 月 1 日美股收盘",
+          "text": "美东12月1日收盘：纳指收涨1.31%至24800.05点，标普500指数涨0.81%至7404.20点；英伟达收涨2.7%至156.67美元，AMD 涨8.4%，半导体 ETF SMH 涨约4.0%（据 Chip Dispatch、StockTitan）；CoreWeave 盘中一度涨7.3%至51.46美元（美东10:45 盘中读数，据 Unusual Whales），收盘读数本次未查到。信用一侧，FRED 高收益债利差最新仍为11月27日的3.68%，11月30日以后的读数尚未发布；10年期美债收益率当天上行约13个基点，收于约5.05%（CBOE 指数，据 Chip Dispatch）。单日涨跌只作读数。"
+        },
+        {
+          "date": "12 月 2 日亚洲收盘",
+          "text": "北京时间12月2日亚洲收盘：韩国综合指数收涨1.22%至5348.86点，盘中涨幅一度超过3%，SK 海力士收涨2.46%、三星电子收涨1.19%；日经225指数盘中一度涨逾1400点，收涨0.46%至60632.73点，软银集团收跌3.09%（据澎湃新闻、《韩国时报》）。台股加权指数盘中涨逾千点后收跌288点至41252点，台积电收涨1.32%至2310新台币（据 ETtoday）。《韩国时报》把午后涨幅收窄部分归因于市场对黄仁勋12月3日参议院作证的谨慎。信用一侧，FRED 高收益债利差最新仍为11月27日的3.68%；美股12月2日尚未开盘。单日涨跌只作读数。"
+        },
+        {
+          "date": "12 月 2 日美股收盘",
+          "text": "美东12月2日收盘，纳指收跌0.45%至24689.01点，费城半导体指数跌2.59%，英伟达收跌约3%至151.72美元，甲骨文跌1.46%（据 The Library 收盘报告、Motley Fool）；当天据彭博报道，美国司法部在一起芯片走私调查中以证人身份向英伟达发出传票，司法部长布兰奇称英伟达不是调查对象（据 Washington Sun）。信用一侧，FRED 高收益债利差11月30日为3.60%、12月1日为3.51%，连同11月27日已连续三个读数收窄，累计约26个基点；同期芯片股和新云在11月27日至12月1日回升。另一面，CoreWeave 2032年到期债券仍在75美分以下、收益率约16.7%（据彭博11月30日报道），12月2日芯片股回落。单日涨跌只作读数。"
+        },
+        {
+          "date": "12 月 3 日亚洲收盘",
+          "text": "北京时间12月3日亚洲收盘，韩国综合指数收涨3.17%至5518.27点，日经225指数收涨1.61%，台股加权指数收涨1.92%，其中 SK 海力士、三星电子尾盘分别涨约3.6%和2.8%（尾盘读数，据 Chip Dispatch）。据美联社，英伟达美东12月2日收跌约3%后盘后再跌约0.9%（盘后读数），黄仁勋美东12月3日在参议院公开作证。信用一侧，FRED 高收益债利差最新仍为12月1日的3.51%，12月2日读数尚未发布。单日涨跌只作读数。"
+        }
+      ],
+      "id": "market",
+      "latest": {
+        "date": "2026-12-03 美股收盘",
+        "text": "美东12月3日收盘，纳指收涨0.34%至24773.02点，标普500指数涨0.06%，道指跌0.20%；英伟达在黄仁勋参议院作证期间早盘一度跌约4%，随后收复大部分跌幅，AMD、美光涨约6%—7%（据 Vista Partners）。信用一侧，FRED 高收益债利差12月2日为3.48%，比12月1日的3.51%再收窄3个基点。单日涨跌只作读数。"
+      },
+      "name": "市场定价：芯片与新云",
+      "pro": "芯片与新云回升，信用利差同步收窄",
+      "question": "市场是否同时为「许可」和「利率」定价",
+      "sources": [
+        {
+          "label": "Motley Fool：12月2日美股收盘，道指涨逾300点、科技股回落（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-jumps-more-than-300-points-as-tech-stocks-slide-is-wall-street-rotating-away-from-ai/"
+        },
+        {
+          "label": "Washington Sun（转述彭博）：司法部就对华芯片走私调查以证人身份向英伟达发出传票（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://www.washingtonsun.com/legal/doj-subpoena-nvidia-jensen-huang-china-chip-smuggling-probe-todd-blanche"
+        },
+        {
+          "label": "Chip Dispatch：韩国综合指数收于5500点上方，日经、台股同步收涨（2026-12-03）",
+          "level": "媒体转述",
+          "url": "https://chipdispatch.com/articles/kospi-closes-above-5-500-as-hd-hyundai-electric-surges-20"
+        },
+        {
+          "label": "美联社（经 WSLS）：美国对英伟达的问询扩大，亚洲股市涨跌互现（2026-12-03）",
+          "level": "媒体转述",
+          "url": "https://www.wsls.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/"
+        },
+        {
+          "label": "Vista Partners：12月3日美股收盘，大盘涨跌互现、芯片股走强（2026-12-03）",
+          "level": "媒体转述",
+          "url": "https://vistapglobal.com/stocks-traded-choppy-finish-mixed-as-encryption-fears-rattled-crypto-and-lifted-cybersecurity-daily-market-summary-for-thursday-december-3-2026-amd-amzn-ant-biib-crm-eprx-googl/"
+        },
+        {
+          "label": "FRED：ICE 美银美国高收益债期权调整利差（2026-12-04 读取，最新为12月2日3.48%）",
+          "level": "第三方可核实",
+          "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+        }
+      ],
+      "status": "mixed",
+      "statusLabel": "各有支撑：大盘利差收窄，新云债仍承压",
+      "when": "",
+      "whenLabel": "持续"
+    },
+    {
+      "con": "修正或承认期限错配、许可成本等论点",
+      "group": "readings",
+      "history": [
+        {
+          "date": "11 月 2 日",
+          "text": "最近一篇为《从 Anthropic 和新云看 AI 供需的健康度》。"
+        }
+      ],
+      "id": "chen-new",
+      "latest": {
+        "date": "11 月 15 日",
+        "text": "为溪进化派、为溪商业 11 月 15 日 17:57 发表陈龙、郑凯文、邵翔、吕珏玉《英伟达的「黄仁勋效应」，以及 AI 产业的「英伟达效应」》：认为黄仁勋离任后英伟达会变得更保守、增长放缓但财务更稳健，对新云的融资支持会收缩，全球供应链的需求可见度和投资意愿受冲击，美国对华先进算力限制会加速；结语把选举后数据中心建设受限和黄仁勋离任并列为供给侧的两只「黑天鹅」，认为 AI 长期趋势不变。部分回应了本刊的问题：承认许可约束和英伟达表外融资带来的隐性信用压力，但没有回应期限错配，也没有更新他 8 月五项指标的读数。"
+      },
+      "name": "为溪与陈龙的新文章",
+      "pro": "给出新证据，说明龙头的健康可以外推到供应链",
+      "question": "正方如何回应期限错配与许可成本",
+      "sources": [
+        {
+          "label": "为溪商业：陈龙、郑凯文、吕珏玉《从 Anthropic 和新云看 AI 供需的健康度》（2026-11-02）",
+          "level": "第三方估算",
+          "url": "https://mp.weixin.qq.com/s/YHu7WrfoVE-T-RRR9cndgw"
+        },
+        {
+          "label": "为溪商业：陈龙、郑凯文、邵翔、吕珏玉《英伟达的「黄仁勋效应」，以及 AI 产业的「英伟达效应」》（2026-11-15）",
+          "level": "第三方估算",
+          "url": "https://mp.weixin.qq.com/s/-EOkAmXxkXBVFysy3EHidQ"
+        }
+      ],
+      "status": "con",
+      "statusLabel": "读数偏向反方：11 月 15 日新文承认选举后数据中心建设受限、英伟达表外融资有隐性信用压力，未回应期限错配",
+      "when": "",
+      "whenLabel": "持续"
+    },
+    {
+      "con": "资本开支继续超过经营现金流，自由现金流为负的公司增多",
+      "group": "readings",
+      "history": [],
+      "id": "cloud-cash",
+      "latest": {
+        "date": "前三季度",
+        "text": "据路透统计，五大科技公司前三季度资本开支约 5569 亿美元，首次超过约 5429 亿美元的经营现金流；三季度 Alphabet 自由现金流约 −90.7 亿美元，Meta 约 −21.2 亿美元。陈龙给的期限是持续运行数年，下一次读数在 2027 年 1—2 月的四季报。"
+      },
+      "name": "大厂现金流与资本开支",
+      "pro": "经营现金流增速重新跑赢资本开支增速",
+      "question": "营收和现金流能跟上资本开支吗（陈龙 8 月第 3 项指标）",
+      "sources": [
+        {
+          "label": "AI Weekly 汇总路透：五大科技公司资本开支首超经营现金流（2026-10-30）",
+          "level": "媒体转述",
+          "url": "https://aiweekly.co/ai-news-today"
+        },
+        {
+          "label": "Alphabet：2026 年三季度业绩（SEC 附件 99.1，2026-10-28）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm"
+        },
+        {
+          "label": "Meta：2026 年三季度业绩（SEC 附件 99.1）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm"
+        }
+      ],
+      "status": "con",
+      "statusLabel": "读数偏向反方",
+      "when": "",
+      "whenLabel": "持续"
+    },
+    {
+      "con": "用量增长而支出持平，单价继续下降",
+      "group": "readings",
+      "history": [
+        {
+          "date": "10 月 14 日",
+          "text": "Ramp 样本：Token 用量仍在增长，每百万 Token 有效价格比 5 月峰值低约 47%，8—9 月 Token 支出几乎没有增长；样本仅限 Ramp 客户，价格下降也包含用户换用便宜模型。下一份月报约在 11 月中旬。"
+        },
+        {
+          "date": "11 月 1 日当周",
+          "text": "Ramp AI 指数页最新读数（11 月 12 日读取）：10 月为 AI 付费的企业占比 56.8%，环比升 1.0 个百分点；截至 11 月 1 日当周，Token 总支出比 10 月 4 日当周增 10.5%，Token 用量增 29.0%，OpenAI 与 Anthropic 的混合有效价格为每百万 Token 0.53 美元，降 14.8%。支出恢复增长是正方读数，单价继续下降是反方读数；Token 数据只来自接入 Ramp Token 支出管理的客户，不代表其全部样本。"
+        },
+        {
+          "date": "11 月 15 日当周",
+          "text": "Ramp AI 指数页最新读数（12月1日读取）：截至11月15日当周，企业 Token 总支出比上月同周（10月18日当周）增长12.0%，用量增长27.2%，OpenAI 与 Anthropic 的每百万 Token 混合价格为0.45美元，下降11.2%；10月为 AI 付费的企业占比56.8%。据 Ramp 11月指数，10月企业 AI 支出创新高，但环比只增1.65%，每百万 Token 均价环比降21%。支出增长是正方读数，单价继续下降是反方读数；Token 数据只来自接入 Ramp Token 支出管理的客户，不代表其全部样本。"
+        }
+      ],
+      "id": "token-value",
+      "latest": {
+        "date": "11 月 27 日当周",
+        "text": "Ramp AI 指数页最新读数（12月3日读取）：截至11月27日当周，企业 Token 总支出比上月同周（10月30日当周）下降10.6%，用量增长8.1%，OpenAI 与 Anthropic 的每百万 Token 混合价格为0.42美元，下降16.2%（OpenAI 下降30.1%，Anthropic 下降7.7%）；当周含感恩节假期。月度口径仍为10月：为 AI 付费的企业占比56.8%，AI 支出创新高但环比只增1.65%。用量增长而支出下降是反方读数，月度支出创新高是正方读数；Token 数据只来自使用 Ramp AI 支出管理产品的客户，不代表其全部样本。"
+      },
+      "name": "Token 用量与付费价值",
+      "pro": "Token 支出恢复增长，有效价格企稳",
+      "question": "用量在涨，付费跟上了吗（陈龙 8 月第 2 项指标）",
+      "sources": [
+        {
+          "label": "Ramp：AI 指数 2026 年 10 月（2026-10-14）",
+          "level": "第三方估算",
+          "url": "https://ramp.com/data/ai-index-oct-2026"
+        },
+        {
+          "label": "Ramp：2026年11月 AI 指数，10月企业 AI 支出与 Token 价格（2026-11-11）",
+          "level": "第三方估算",
+          "url": "https://ramp.com/data/ai-index-nov-2026"
+        },
+        {
+          "label": "Ramp：AI 指数（2026-12-03 读取，Token 数据截至11月27日当周）",
+          "level": "第三方估算",
+          "url": "https://ramp.com/data/ai-index"
+        }
+      ],
+      "status": "mixed",
+      "statusLabel": "各有支撑",
+      "when": "",
+      "whenLabel": "持续"
+    },
+    {
+      "con": "担保或残值担保继续增加",
+      "group": "readings",
+      "history": [
+        {
+          "date": "10 月 24 日",
+          "text": "截至 7 月 26 日的 10-Q 列示土地、电力与机房担保名义金额约 35.3 亿美元，即陈龙 8 月所说的约 35 亿美元；据 CNBC，此后另有俄亥俄项目最高约 1050 亿美元担保和最高约 1250 亿美元残值担保。这些是触发上限，不是预计损失，也不相加。"
+        },
+        {
+          "date": "10 月 25 日",
+          "text": "英伟达三季度 CFO 评论列示，截至 10 月 25 日各项担保的最高总敞口约 1180 亿美元（公司合计）：为 SB Energy 俄亥俄园区（约 4.25 吉瓦、9 栋楼，20 年租给 OpenAI）提供的信用支持最高 1050 亿美元，8 月签订，随各栋楼投用逐步生效；电力与系统信用支持 95 亿美元；为新云提供的土地、电力与机房担保 35 亿美元（7 月末 10-Q 约 35.3 亿美元）。公司称迄今未因担保付款；电话会上 CFO 称担保在项目开工后才生效、建设延误时可以失效，今后的融资支持会更有选择（据电话会纪要）。另有新云协议承诺 320 亿美元，只在新云取得融资后生效，不在上述担保之内；CFO 评论未单列 CNBC 此前所报的残值担保。这些是触发上限，不是预计损失。"
+        }
+      ],
+      "id": "nvda-guarantee",
+      "latest": {
+        "date": "11 月 18 日",
+        "text": "核对上一份 10-Q：截至 7 月 26 日季度的 10-Q（8 月提交）已列示 8 月签订的 SB Energy 俄亥俄园区担保（上限 1050 亿美元），连同为新云提供的土地、电力与机房担保约 35 亿美元，最高总敞口约 1085 亿美元，另有为约 3.8 吉瓦后续容量提供信用支持的选择权，由英伟达自行决定是否行使（公司披露）。三季度 CFO 评论列示截至 10 月 25 日约 1180 亿美元，比上一份 10-Q 多约 95 亿美元，即新列的电力与系统信用支持（公司披露）。据 FourWeekMBA 转引路透 11 月 16 日报道，美银分析师估计英伟达提供的财务担保约 2300 亿美元，含 1050 亿美元俄亥俄担保，算法未披露（第三方估算）。这些是触发上限，不是预计损失；三季度 10-Q 尚未查到。"
+      },
+      "name": "英伟达担保敞口",
+      "pro": "担保上限不再扩大，触发条件和托管保护清楚",
+      "question": "英伟达在卖芯片之外，又承担了多少租价风险",
+      "sources": [
+        {
+          "label": "英伟达：截至 2026 年 7 月 26 日季度报告（10-Q，8 月提交），担保附注，含 8 月签订的 SB Energy 担保",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+        },
+        {
+          "label": "CNBC：新云受挫，英伟达的 AI 金融角色迎来首次大考（2026-10-24）",
+          "level": "媒体转述",
+          "url": "https://www.cnbc.com/2026/10/24/nvidias-role-as-ai-financier-faces-first-big-test-as-neoclouds-take-market-hit.html"
+        },
+        {
+          "label": "为溪进化派：陈龙、郑凯文《AI 泡沫之辨》（2026-08-17）",
+          "level": "第三方估算",
+          "url": "https://mp.weixin.qq.com/s/Vk2Poe7zWqf_z-mrODy5iw"
+        },
+        {
+          "label": "英伟达：2027 财年三季度 CFO 评论（经 MarketScreener，2026-11-17）",
+          "level": "企业披露",
+          "url": "https://www.marketscreener.com/news/nvidia-third-quarter-2027-cfo-commentary-ce785edcdc81f420"
+        },
+        {
+          "label": "SingjuPost：英伟达 2027 财年三季度电话会纪要（2026-11-17）",
+          "level": "媒体转述",
+          "url": "https://singjupost.com/nvidia-q3-fy27-earnings-call-transcript/"
+        },
+        {
+          "label": "FourWeekMBA：英伟达 10-Q 列示 1085 亿美元担保，美银估计 2300 亿美元（转引路透，2026-11-16）",
+          "level": "第三方估算",
+          "url": "https://fourweekmba.com/ai-nvidias-10-q-shows-108-5b-of-guarantees-bofa-says-230b/"
+        }
+      ],
+      "status": "con",
+      "statusLabel": "读数偏向反方：担保最高敞口约 1180 亿美元，比上一份 10-Q 列示的约 1085 亿美元多出新列的电力与系统信用支持 95 亿美元（公司披露）",
+      "when": "",
+      "whenLabel": "下次：10-Q 附注与 2027 年 2 月四季报"
+    },
+    {
+      "con": "合约价涨幅继续收窄，扩产提速",
+      "group": "readings",
+      "history": [
+        {
+          "date": "9 月 30 日",
+          "text": "TrendForce 预测四季度标准型 DRAM 合约价环比涨 10%—15%，低于三季度的 13%—18%；新增 DRAM 产能预计 2027 年下半年爬坡、2028 年大量释放；长鑫月产能据报道从约 32 万片增至 2027 年约 42 万片。下一次读数：TrendForce 11 月月报、美光 12 月财报。"
+        },
+        {
+          "date": "11 月 11 日",
+          "text": "TrendForce 11 月 11 日预测，四季度 PC DRAM 合约价环比涨 13%—18%，涨幅比三季度放缓；PC 品牌的 DRAM 库存周数自三季度起逐步上升，部分品牌在调整四季度、可能还有 2027 年一季度的存储采购，原厂初步计划 2027 年减少 PC DRAM 供给。涨幅收窄是反方读数；扩产没有提速，不符合反方另一条。口径为 PC DRAM，与 9 月 30 日的标准型 DRAM 预测不同。下一次读数：美光 12 月财报。"
+        }
+      ],
+      "id": "memory-cycle",
+      "latest": {
+        "date": "12 月 1 日",
+        "text": "集邦咨询11月27日称，供应链自四季度初开始重估2027—2028年的产销计划，DRAM 采购动能略有放缓，原因包括美国中期选举结果可能影响数据中心建设节奏、英伟达对新云的融资政策可能调整，以及先进芯片的出口限制；基准情形下，常规 DRAM 合约价涨幅在2027年逐步收窄、下半年可能持平，2028年起下跌，供给端随新增产能和制程转进，2026—2028年位元供给保持较快增长。12月1日它预计四季度常规 DRAM 合约价环比上涨10%—15%，北美云厂商谈定多年期长约后追加订单，近一半采购量受长约价格上限约束。涨幅继续收窄是反方读数；报告没有说扩产提速。"
+      },
+      "name": "存储涨价与扩产",
+      "pro": "合约价涨幅企稳，扩产按现有计划推进",
+      "question": "存储短缺是结构性的，还是周期性的（陈龙 8 月第 4 项指标）",
+      "sources": [
+        {
+          "label": "TrendForce：2026 年四季度存储合约价预测（2026-09-30）",
+          "level": "第三方估算",
+          "url": "https://www.trendforce.com/presscenter/news/20260930-13258.html"
+        },
+        {
+          "label": "TrendForce（iConnect007 转载）：2027 年 DRAM 与 NAND 走势分化（2026-07-30）",
+          "level": "第三方估算",
+          "url": "https://iconnect007.com/article/150995/2027-memory-market-sees-diverging-dram-nand-trends/150992/ein"
+        },
+        {
+          "label": "TrendForce News：长鑫、长江存储扩产，中国需求或吸收新增供给（2026-09-24）",
+          "level": "媒体转述",
+          "url": "https://www.trendforce.com/news/?p=64555"
+        },
+        {
+          "label": "TrendForce：成品库存走高，部分 PC 品牌调整 2027 年存储采购计划（2026-11-11）",
+          "level": "第三方估算",
+          "url": "https://www.trendforce.com/presscenter/news/20261111-13303.html"
+        },
+        {
+          "label": "集邦咨询：需求能见度有限，2028年 DRAM 合约价有下跌风险（2026-11-27）",
+          "level": "第三方估算",
+          "url": "https://www.trendforce.com/presscenter/news/20261127-13327.html"
+        },
+        {
+          "label": "集邦咨询：三季度 DRAM 产业收入环比增24.5%，四季度合约价续涨（2026-12-01）",
+          "level": "第三方估算",
+          "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html"
+        }
+      ],
+      "status": "mixed",
+      "statusLabel": "各有支撑",
+      "when": "",
+      "whenLabel": "持续"
+    }
+  ],
+  "log": [
+    {
+      "at": "11 月 18 日 08:24",
+      "text": "英伟达担保敞口：跟踪中 → 读数偏向反方，因为三季度 CFO 评论列示的担保最高总敞口约 1180 亿美元，包括 8 月签订的 SB Energy 俄亥俄园区信用支持最高 1050 亿美元和新列的电力与系统信用支持 95 亿美元，为新云的土地、电力与机房担保仍为 35 亿美元，合计比 7 月末 10-Q 的约 35.3 亿美元大幅增加，符合反方「担保或残值担保继续增加」。CFO 在电话会上说明了担保的生效与失效条件，接近正方「触发条件清楚」，但担保上限扩大，正方前一半不成立。10-Q 本次未查到，提交后核对附注。"
+    },
+    {
+      "at": "11 月 18 日 08:24",
+      "text": "读数更新：市场定价：芯片与新云补入美东 11 月 17 日收盘读数（纳指跌 0.74%，费城半导体指数涨 0.34%，英伟达跌 0.44%，CoreWeave 基本持平、Nebius 跌 1.02%）和英伟达盘后涨约 4.5%（盘后读数），FRED 高收益债利差仍没有 11 月 13 日之后的新数，新云债券仍无报价读数，单日读数看不出股价与信用同步修复，状态不变；Anthropic 路演与定价补入 11 月 17 日第 3 次修订稿（区间、股数和私募未变，已获准在纳斯达克上市）和彭博、《华尔街日报》关于按区间上限或以上定价的报道（媒体转述），仍待定价。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 18 日 16:21",
+      "text": "英伟达担保敞口、英伟达三季报：更正比较口径。核对截至 7 月 26 日季度的 10-Q 原文（8 月提交），其担保附注已列示 8 月签订的 SB Energy 担保（上限 1050 亿美元），最高总敞口约 1085 亿美元，并非只有约 35 亿美元；11 月 18 日 08:24 两条记录把三季度的约 1180 亿美元与 7 月末的约 35.3 亿美元相比，口径不当，改为与上一份 10-Q 的约 1085 亿美元相比：新增约 95 亿美元，即新列的电力与系统信用支持。担保上限仍在扩大，符合反方「担保或残值担保继续增加」，英伟达担保敞口仍为读数偏向反方、英伟达三季报仍为各有支撑，只改写 statusLabel；英伟达担保敞口补入美银约 2300 亿美元的估计（据 FourWeekMBA 转引路透，第三方估算，算法未披露）。"
+    },
+    {
+      "at": "11 月 18 日 16:21",
+      "text": "读数更新：市场定价：芯片与新云补入北京时间 11 月 18 日亚洲收盘（台股涨 0.26%、台积电涨 5 元新台币，KOSPI 涨 1.99%、SK 海力士涨 4.19%）和 FRED 11 月 16 日高收益债利差 3.34%（11 月 13 日 3.23%）：芯片股在亚洲反弹，整体信用利差却走阔，新云债券仍无报价读数，不符合正方「信用利差同步收窄」，状态不变。美联储 12 月议息补入市场读数（加息 25 基点概率约 96%），仍待发生。Anthropic 路演与定价未见新的确定信息，仍预计美东 11 月 18 日收盘后定价（北京时间 11 月 19 日早间）。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 19 日 08:21",
+      "text": "Anthropic 路演与定价：待发生 → 读数偏向正方，因为公司美东 11 月 18 日公告按每股 83 美元定价、高于区间，发行 9.8 亿股（招股书 8.25 亿股），公开发行额约 813.4 亿美元（本刊推算），高于此前按区间上限算的约 643.5 亿美元，符合正方「价格区间与募资额符合预期」，不符合反方「募资额明显低于市场预期」。260 亿美元私募待交割，挂牌首日记在 Anthropic 上市面板。"
+    },
+    {
+      "at": "11 月 19 日 08:21",
+      "text": "读数更新：市场定价：芯片与新云补入美东 11 月 18 日收盘（纳指涨 0.42%，英伟达跌 2.89%、CoreWeave 跌 4.13%）和 FRED 11 月 17 日高收益债利差 3.43%（11 月 16 日 3.34%），芯片与新云股价和信用利差同向走弱，仍为读数偏向反方。美联储 12 月议息补入 10 月会议纪要（少数人可考虑 12 月加息超过 25 个基点）和纪要公布后的市场读数（加息 25 基点约 91.7%，媒体转述），仍待发生。英伟达三季度 10-Q 本次未查到。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 19 日 16:21",
+      "text": "读数更新：市场定价：芯片与新云补入北京时间 11 月 19 日亚洲收盘（台股加权指数跌 4.40%，KOSPI 涨 1.39%、SK 海力士涨 3.41%），两地方向相反；FRED 高收益债利差仍没有 11 月 17 日之后的新数，新云债券仍无报价读数，美股尚未开盘，读数不足以改变判断，仍为读数偏向反方。英伟达三季度 10-Q 本次未查到。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 20 日 08:22",
+      "text": "读数更新：Anthropic 路演与定价补入美东11月19日挂牌首日读数（收盘97.17美元，比发行价高约17.1%），仍为读数偏向正方；市场定价：芯片与新云更新为美东11月19日收盘（英伟达跌3.30%、CoreWeave 跌6.11%、Nebius 跌9.39%），FRED 高收益债利差仍没有11月17日之后的新数，仍为读数偏向反方。美联储12月议息无新的确定信息，据路透，CME FedWatch 计入12月加息25个基点的概率约96.4%。英伟达三季度10-Q 本次仍未查到。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 20 日 16:23",
+      "text": "读数更新：市场定价：芯片与新云补入北京时间11月20日亚洲收盘（台股加权指数跌6.23%、台积电跌4.76%，KOSPI 跌5.21%、三星电子跌7.01%、SK 海力士跌5.92%），芯片股继续下跌；FRED 高收益债利差仍没有11月17日之后的新数，仍为读数偏向反方。Anthropic 最终招股书（424B4）本次读到发行概况，记在 Anthropic 上市面板；260亿美元私募本次更新时未见交割公告。英伟达三季度10-Q 本次仍未查到。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 23 日 08:23",
+      "text": "读数更新：市场定价：芯片与新云更新为美东11月20日收盘（纳指跌5.28%，英伟达跌14.01%、CoreWeave 跌12.02%、Nebius 跌16.11%）和 FRED 11月19日高收益债利差3.52%（11月18日3.47%），股价与信用利差同向走弱，仍为读数偏向反方；补入路透11月20日关于证交会审查英伟达可能存在的会计问题的报道（援引知情人士，具体事项不详）。美联储12月议息补入路透所报 CME FedWatch 读数（加息25个基点接近确定）和理事库克的表态，仍待发生。Anthropic 发行与260亿美元私募截至本次更新未见交割公告。英伟达三季度10-Q 本次仍未查到。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 23 日 16:20",
+      "text": "读数更新：Anthropic 路演与定价补入公司美东11月20日公告：IPO 与260亿美元同步私募均已交割，超额配售1.47亿股全额行使，公开发行募资总额约935亿美元，两者合计约1195亿美元；这份公告11月20日16:23和11月23日08:23两次更新漏查，均写作「未见交割公告」，本次更正，状态不变。市场定价：芯片与新云补入北京时间11月23日亚洲收盘（台股加权指数涨2.16%、台积电涨1.5%，KOSPI 跌3.31%、三星电子跌3.06%、SK 海力士跌2.52%，日本休市），两地方向相反；美股尚未开盘，FRED 高收益债利差仍没有11月19日之后的新数，仍为读数偏向反方。英伟达三季度10-Q 本次仍未查到（TechTarget 11月18日所报约1180亿美元担保的构成取自 CFO 评论）。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 24 日 08:22",
+      "text": "读数更新：市场定价：芯片与新云更新为美东11月23日收盘：英伟达当天公告恢复黄仁勋的职务，据美联社，纳指涨6.5%、标普500指数涨4.7%，据 Motley Fool，英伟达收涨31.48%至165.05美元；CoreWeave、Nebius 只取得盘中读数（一度涨约30%）。FRED 高收益债利差11月20日为3.76%，比前一日走阔24个基点，反弹当天的利差尚未公布。股价单日反弹与信用利差走阔方向相反，且利差读数早于反弹，按标准判不出新方向，状态保持读数偏向反方，待下一次利差读数。CoreWeave 债券与新增融资成本补入 Stocktwits 引彭博数据的11月12日读数（2031年到期债券价格升至面值的82.25%，违约保护成本下降，未给收益率），此前几次更新漏记，状态不变。英伟达三季度10-Q 本次仍未查到。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 24 日 16:19",
+      "text": "读数更新：市场定价：芯片与新云补入美东11月23日收盘（CoreWeave 收涨22.32%、Nebius 收涨20.28%，上次只取得盘中读数）和北京时间11月24日亚洲收盘（台股加权指数涨8.99%、台积电涨停，KOSPI 涨6.32%、三星电子涨6.70%、SK 海力士涨6.73%），芯片与新云股价同步回升；FRED 高收益债利差仍没有11月20日之后的新数，股价回升与最新利差走阔方向相反，按标准判不出新方向，仍为读数偏向反方，待反弹后的利差读数。英伟达三季度10-Q 本次仍未查到。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 25 日 08:22",
+      "text": "读数更新：市场定价：芯片与新云更新为美东11月24日收盘（英伟达收跌5.86%、费城半导体指数收跌7.88%、纳指收跌1.48%）和 FRED 11月23日高收益债利差3.63%（比11月20日收窄13个基点）。11月23日股价反弹与利差收窄同向，符合正方一条；但利差仍高于11月17日的3.43%，英伟达收盘价与11月17日基本持平，24日芯片股再度回落，按标准看不出已经转向，状态保持读数偏向反方，待更多利差读数。数据中心地方投票与州级审批补入得州 TCEQ 11月16日恢复数据中心许可审查（ERCOT 完整结论12月10日公布），这组事实11月16日至19日已见报，此前几次更新漏记；现任州长任内的暂停结束，但当选州长表示就职后恢复暂停，审批规则仍不可预期，状态不变。美联储12月议息无新的确定信息，几家媒体所引期货和预测市场定价显示加息25个基点的概率在93%—97%之间。英伟达三季度10-Q 本次仍未查到。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 25 日 16:23",
+      "text": "读数更新：市场定价：芯片与新云更新为北京时间11月25日亚洲收盘（台股加权指数跌4.80%、台积电跌3.59%，KOSPI 跌6.16%、SK 海力士跌11.05%，日经225跌2.78%）和美东11月24日 CoreWeave 收跌约11.8%、其债券跌至发行以来最低；股价与 CoreWeave 信用读数同步走弱，FRED 高收益债利差仍没有11月23日之后的新数，仍为读数偏向反方。CoreWeave 债券与新增融资成本补入11月24日读数（2031年到期9.75%债券跌至面值的76.3%，未给收益率），符合反方「收益率继续走高」，状态不变。H100 租价补入英伟达11月17日电话会表态（Hopper 多年期续约价最高为原价两倍），此前几次更新漏记，符合正方方向，状态不变，statusLabel 改写。数据中心地方投票与州级审批补入得州 SB 338 号法案和伊诺霍萨11月19日的表态（11月19日至20日已见报，此前漏记），法案尚未审议，状态不变。美联储12月议息无新的确定信息（CME FedWatch 11月23日计入加息25个基点约96.1%，据长桥转述智通财经）。英伟达三季度10-Q：据 MarketWatch 11月18日报道，公司称将在未来几周提交，本次仍未查到。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 26 日 08:24",
+      "text": "读数更新：市场定价：芯片与新云更新为美东11月25日收盘（纳指收跌0.62%，英伟达收跌3.91%至149.30美元，盘中一度跌约8%）和 FRED 11月24日高收益债利差3.72%（比11月23日走阔9个基点）；同日标普全球把英伟达 AA 评级列入负面观察名单，理由是管理与治理；股价与信用利差同步走弱，仍为读数偏向反方。CoreWeave 债券与新增融资成本补入11月25日读数：据 Invezz 援引路透，2031年到期债券收益率接近18%，标普全球市场财智估算的五年期违约概率约68%，符合反方「收益率继续走高」，状态不变。美联储12月议息补入10月核心 PCE 同比3.3%（高于预期）和 CME 计入加息约98%的盘中读数（据雅虎财经），仍待发生。英伟达三季度10-Q 本次仍未查到（据 FourWeekMBA 按40天期限推算，应在12月4日前提交）。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 26 日 16:19",
+      "text": "读数更新：市场定价：芯片与新云更新为北京时间11月26日亚洲收盘（台股加权指数涨2.50%、台积电跌0.23%，KOSPI 涨0.29%、SK 海力士涨2.23%；日经225收盘读数本次未查到）；美股11月26日感恩节休市，FRED 高收益债利差仍只到11月24日的3.72%，股价部分回升而信用读数没有更新，按标准判不出同步改善，仍为读数偏向反方。美联储12月议息、新州长就职与新国会等事件节点无新的确定信息。英伟达三季度10-Q 本次仍未查到。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 27 日 08:18",
+      "text": "读数更新：美股11月26日感恩节休市，芯片与新云股价、CoreWeave 债券都没有新的收盘读数；FRED 高收益债利差最新仍为11月24日的3.72%，市场定价一项不变，仍为读数偏向反方。日经225指数11月26日的收盘读数，Trading Economics 两篇报道分别写收涨1.41%（57816点）和收涨0.86%（57489点），互不一致，本次不采用。美联储12月议息、新州长就职与新国会等事件节点无新的确定信息。英伟达三季度10-Q 本次仍未查到。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 27 日 16:18",
+      "text": "读数更新：市场定价：芯片与新云更新为北京时间11月27日亚洲收盘（KOSPI 涨4.34%、SK 海力士涨5.41%，日经225涨2.11%，台股加权指数涨0.4%、台积电涨1.63%）；美股11月26日休市、27日本次更新时尚未开盘，FRED 高收益债利差仍只到11月24日的3.72%，股价回升而信用读数没有更新，按标准判不出同步改善，仍为读数偏向反方。日经225指数11月26日的收盘读数，按 Media-IR 所载两日累计涨1699.49点推算约57499点（本刊推算），不补入 history。美联储12月议息、新州长就职与新国会等事件节点无新的确定信息。英伟达三季度10-Q 本次仍未查到。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 30 日 08:19",
+      "text": "读数更新：市场定价：芯片与新云更新为美东11月27日半日交易收盘（纳指涨2.31%、全周涨6.68%，费城半导体指数涨4.69%，英伟达涨0.80%，CoreWeave 涨3.71%，据 CappNotes、TradingKey）；FRED 高收益债利差11月25日、26日均为3.77%，比11月24日走阔5个基点。股价回升而信用利差没有收窄，既不符合正方的同步改善，也不是反方所说的同步恶化，按「看不出来就保持原状」仍为读数偏向反方。CoreWeave 债券与新增融资成本本次未见11月25日以后的新读数。美联储12月议息：据 CappNotes，11月27日 CME FedWatch 计入12月加息25个基点的概率约97.4%，议息结果以12月9日声明为准，仍待发生。英伟达三季度10-Q 本次仍未查到。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "11 月 30 日 16:20",
+      "text": "读数更新：市场定价：芯片与新云更新为北京时间11月30日亚洲收盘（KOSPI 涨6.21%、SK 海力士涨11.44%，日经225涨2.32%，台股加权指数涨4.61%、台积电涨4.59%，据 TradingKey、中央社）；美股尚未开盘，FRED 高收益债利差最新仍为11月26日的3.77%，股价回升而信用利差没有收窄，按「看不出来就保持原状」仍为读数偏向反方。数据中心地方投票与州级审批补入《每日来电》援引 Cleanview 的九州统计和新墨西哥的暂停法案草案，未见新的州级暂停落地，仍为读数偏向反方。CoreWeave 债券与新增融资成本本次未见11月25日以后的新读数。美联储12月议息、新州长就职与新国会等事件节点无新的确定信息。英伟达三季度10-Q 本次仍未查到。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "12 月 1 日 08:22",
+      "text": "读数更新：市场定价：芯片与新云更新为美东11月30日收盘（纳指涨1.45%、11月累计跌约3.8%，费城半导体指数涨2.74%、11月跌约11.7%，英伟达涨1.37%、11月跌约25.5%，CoreWeave 涨8.6%，据 TECHi 等）；FRED 高收益债利差最新仍为11月26日的3.77%，股价回升而信用利差没有收窄，既不是正方的同步改善，也不是反方的同步恶化，按「看不出来就保持原状」仍为读数偏向反方。CoreWeave 债券与新增融资成本：Chip Dispatch 援引路透所引 Tradeweb 数据，给出11月25日2031年10月到期债券价格74.23美分、收益率17.91%，与现有读数为同一天，此后未见新读数，状态不变。美联储12月议息、新州长就职与新国会等事件节点无新的确定信息；黄仁勋美东12月1日接受众议院三个委员会的闭门问询、3日在参议院银行委员会公开作证，属本届国会。英伟达三季度10-Q 本次仍未查到。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章（检到的36氪、钛媒体、人人都是产品经理三篇英伟达相关文章作者均非为溪团队）；其他各项无新读数。"
+    },
+    {
+      "at": "12 月 1 日 17:40",
+      "text": "读数更新：CoreWeave 债券与新增融资成本补入彭博11月30日的报道：2032年到期债券收益率约16.7%，五年期 CDS 上周创新高；43亿美元有担保贷款当天起推介，报价为基准利率加3.25个百分点，下单截止12月3日，尚未定价；报价利差低于8月 DDTL 5.5，但担保结构不同，待定价确认，仍为读数偏向反方。H100 租价补入 Silicon Data 新云租价指数（H100 11月1日2.93美元、11月30日3.04美元），与 AI 基建担忧面板读数相同，仍为读数偏向正方。Token 用量与付费价值更新为 Ramp 截至11月15日当周读数，存储涨价与扩产补入集邦咨询11月27日和12月1日的报告，均仍为各有支撑。美联储12月议息补入11月30日 FedWatch 读数，仍待发生。市场定价更新为12月1日亚洲收盘；高收益债利差11月27日收窄9个基点，当天芯片股与新云同步回升，但只有一天读数，CoreWeave 债券仍在困境价位，按「看不出来就保持原状」仍为读数偏向反方。英伟达三季度10-Q 仍未见。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "12 月 2 日 08:22",
+      "text": "读数更新：市场定价：芯片与新云更新为美东12月1日收盘（纳指涨1.31%，英伟达涨2.7%，SMH 涨约4.0%，CoreWeave 盘中一度涨7.3%）；FRED 高收益债利差11月27日以后没有新读数，股价回升而信用利差没有同步收窄的新证据，10年期美债收益率升至约5.05%，按「看不出来就保持原状」仍为读数偏向反方。数据中心地方投票与州级审批：联邦许可改革法案12月1日获众议院照参议院文本通过、待总统签署，要求数据中心承担新增输电成本，不涉及州级暂停，状态不变。新州长就职与新国会：黄仁勋12月1日接受众议院闭门问询，属本届国会，未见针对循环融资的听证安排，仍待发生。CoreWeave 43亿美元有担保贷款仍在推介，下单截止12月3日，尚未定价，CoreWeave 债券与新增融资成本无新读数。英伟达三季度10-Q 截至美东12月1日晚 EDGAR 上仍未见。美联储12月议息无新的确定信息。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "12 月 2 日 16:21",
+      "text": "读数更新：市场定价：芯片与新云更新为北京时间12月2日亚洲收盘（韩国综合指数收涨1.22%、盘中一度涨逾3%，日经225指数收涨0.46%，台股加权指数收跌0.69%、台积电收涨1.32%）；FRED 高收益债利差最新仍为11月27日的3.68%，股价与信用利差同步改善的新证据仍未出现，按「看不出来就保持原状」仍为读数偏向反方。H100 租价更新为 Silicon Data 12月1日读数（H100 3.10美元、B200 7.48美元），与 AI 基建担忧面板读数相同，仍为读数偏向正方。CoreWeave 债券与新增融资成本补入彭博12月1日报道：43亿美元有担保贷款按报价折算全部收益率至少约7.6%，下单截止12月3日，尚未定价，仍为读数偏向反方。英伟达三季度10-Q：EDGAR 申报记录显示截至北京时间12月2日下午仍未提交，也没有延期通知；克雷斯12月1日称接近完成。美联储12月议息、新州长就职与新国会等事件节点无新的确定信息。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "12 月 3 日 08:23",
+      "text": "市场定价：芯片与新云：读数偏向反方 → 各有支撑，因为 FRED 高收益债利差11月27日、30日和12月1日连续三个读数收窄（3.77%降至3.51%），同期芯片股和新云在11月27日至12月1日回升，正方标准「芯片与新云回升，信用利差同步收窄」有了读数支撑；反方标准「股价与信用利差同步恶化」目前不成立，但 CoreWeave 2032年到期债券仍在困境价位，12月2日芯片股回落（费城半导体指数跌2.59%、英伟达跌约3%），按两边都有支撑改为各有支撑。"
+    },
+    {
+      "at": "12 月 3 日 08:23",
+      "text": "读数更新：市场定价更新为美东12月2日收盘并补入高收益债利差11月30日、12月1日读数（见上一条）。CoreWeave 债券与新增融资成本补入彭博12月2日报道：43亿美元有担保贷款认购订单超过80亿美元，下单截止提前至美东12月3日中午，尚未定价，仍为读数偏向反方。H100 租价更新为 Silicon Data 12月2日读数（H100 3.12美元、B200 7.49美元），与 AI 基建担忧面板读数相同，仍为读数偏向正方。Token 用量与付费价值更新为 Ramp 截至11月27日当周读数（支出降10.6%、用量增8.1%），与 AI 基建担忧面板读数相同，仍为各有支撑。英伟达三季度10-Q：EDGAR 申报记录显示截至北京时间12月3日上午仍未提交，也没有延期通知。美联储12月议息、新州长就职与新国会等事件节点无新的确定信息。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "12 月 3 日 16:20",
+      "text": "读数更新：市场定价：芯片与新云更新为北京时间12月3日亚洲收盘（韩国综合指数收涨3.17%，日经225指数收涨1.61%，台股加权指数收涨1.92%），英伟达美东12月2日盘后再跌约0.9%（盘后读数），FRED 高收益债利差最新仍为12月1日的3.51%，仍为各有支撑。数据中心地方投票与州级审批补入佛罗里达州奥兰治县12个月暂停、得州丹顿市90天暂停（均为美东12月1日表决）和纽约 S10642 法案待州长处理，限制性措施在地方继续落地，仍为读数偏向反方。英伟达三季度10-Q：EDGAR 申报记录显示截至北京时间12月3日下午仍未提交，也没有延期通知（12月2日的新文件是黄仁勋复职后的 Form 3）。CoreWeave 43亿美元有担保贷款下单截止为美东12月3日中午，截至本次更新尚未定价。H100 租价、Token 用量 Silicon Data 和 Ramp 页面没有新读数。美联储12月议息、新州长就职与新国会等事件节点无新的确定信息。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "12 月 4 日 08:17",
+      "text": "读数更新：CoreWeave 债券与新增融资成本补入彭博12月3日报道：43亿美元有担保贷款订单超过100亿美元，拟议利差下调至基准利率加3个百分点、发行价98.75美分，仍未见最终定价，仍为读数偏向反方。H100 租价更新为 Silicon Data 12月3日读数（H100 3.21美元、B200 7.68美元），与 AI 基建担忧面板读数相同，仍为读数偏向正方。市场定价：芯片与新云更新为美东12月3日收盘（纳指涨0.34%，英伟达早盘一度跌约4%后收复大部分跌幅）和 FRED 高收益债利差12月2日3.48%，仍为各有支撑。数据中心地方投票与州级审批补入特朗普12月3日签署 H.R. 2347（数据中心承担发电和输电成本），州级暂停令仍未签署，仍为读数偏向反方。美联储12月议息补入期货隐含加息概率约92%—93%，仍待发生。英伟达三季度10-Q：据 Investing.com 美东12月3日下午报道仍未提交，法定期限12月4日。新州长就职与新国会无新的确定信息（黄仁勋12月3日参议院作证属本届国会）。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    },
+    {
+      "at": "12 月 4 日 16:15",
+      "text": "读数更新：CoreWeave 债券与新增融资成本补入贷款定价结果：据 Briefs、智通财经转述彭博报道，43.5亿美元有担保贷款美东12月3日完成定价，利差为基准利率加3个百分点、发行价98.75美分，订单超过100亿美元；本刊推算收益率约7.3%—7.4%，与 AI 基建担忧面板读数相同，新增融资成本下降，仍为读数偏向反方。英伟达三季度10-Q 截至本次更新检索未见提交，法定期限美东12月4日。H100 租价、市场定价等其他持续读数无新数；美联储12月议息、新州长就职与新国会无新的确定信息。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
+    }
+  ],
+  "note": "每个交易日北京时间约 08:13（美股收盘后）和 16:13（亚洲收盘后）更新。本面板只呈现可检验的读数，不预测股价，不提供投资建议。本刊写作与编辑使用 Anthropic 的 Claude；Anthropic 相关节点只依据其公开文件和媒体报道。",
+  "special": "bull-case-check",
+  "title": "陈龙看多逻辑 · 关键节点监测",
+  "updatedAt": "2026-12-04T16:15:53+08:00"
+}

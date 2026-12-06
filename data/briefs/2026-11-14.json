@@ -1,0 +1,149 @@
+{
+  "asOf": "北京时间 11 月 14 日 07:22",
+  "date": "2026年11月14日",
+  "day": "2026-11-14",
+  "figure": {
+    "src": {
+      "label": "澎湃新闻：中芯国际三季度业绩说明会（2026-11-13）",
+      "level": "企业披露",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34465782"
+    },
+    "text": "中芯国际三季度产能利用率，环比提高 3.6 个百分点；公司称 AI 配套芯片需求快于预期，明年晶圆供应将非常紧张。",
+    "unit": "%",
+    "value": "97.3"
+  },
+  "generated": {
+    "at": "2026-11-13T23:22:35Z",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "sec-chips",
+        "label": "行业分析 02—03 · 芯片、存储与网络",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "应用材料：四季度及 2026 财年业绩（2026-11-12）",
+          "level": "企业披露",
+          "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026"
+        },
+        {
+          "label": "Investing.com：应用材料四季度电话会实录（2026-11-13）",
+          "level": "媒体转述",
+          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-applied-materials-tops-q4-2026-forecasts-as-ai-demand-lifts-outlook-93CH-5023634"
+        }
+      ],
+      "tag": "芯片设备",
+      "text": "应用材料 11 月 12 日（美东）公布截至 10 月的四季度业绩：收入 104.1 亿美元，同比增 53%；其中半导体设备收入约 80 亿美元。公司给出下季度收入指引 111 亿美元（上下浮动 5 亿）。管理层在电话会上称，2027 年晶圆厂设备需求将增长 30% 以上，DRAM 和先进封装产能仍然紧张。",
+      "title": "应用材料季度收入增53%，预计明年设备需求增三成以上",
+      "why": "设备商是 AI 资本开支传导链上较早的一环，它的订单说明芯片厂在为明后年的需求扩产。值得注意的是，中国收入占比从一年前的 29% 降到 25%，公司预计明年低于 25%，增长重心在 AI 相关的先进制程和 HBM。设备需求能否兑现，仍取决于云厂商明年的资本开支是否如期落地。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "澎湃新闻：中芯国际称 AI 配套芯片需求提速，全年收入有望超 120 亿美元（2026-11-13）",
+          "level": "企业披露",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34465782"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "中芯国际 11 月 13 日公布三季度业绩：收入 31.9 亿美元，同比增 33.9%，创单季新高；毛利率 29.9%，产能利用率 97.3%。公司称，客户对 BCD、专用存储、控制器等 AI 配套芯片的需求增长快于预期，预计四季度收入环比增 4%—6%，全年收入超过 120 亿美元。联席 CEO 赵海军称，明年晶圆供应将非常紧张。",
+      "title": "中芯国际三季度收入创新高，产能利用率97.3%",
+      "why": "AI 拉动的不只是 GPU，电源管理、存储控制等配套芯片也在吃紧，国内成熟制程因此受益。产能利用率接近满载，意味着扩产速度成为瓶颈；公司也提示，设备交期拉长可能影响资本开支执行。"
+    },
+    {
+      "link": {
+        "anchor": "m-second",
+        "label": "资本市场 · 二级市场",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "The Motley Fool：11 月 13 日美股，AMD 跌 8.75%（2026-11-13）",
+          "level": "第三方可核实",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/13/stock-market-today-nov-13-amd-sinks-8-75-on-sector-ai-chip-sell-off-after-early-gains-reverse/"
+        },
+        {
+          "label": "雅虎财经：汇丰以 CEO 不确定为由下调英伟达评级（2026-11-13）",
+          "level": "媒体转述",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-13-222002466.html"
+        }
+      ],
+      "tag": "资本市场",
+      "text": "11 月 13 日美股收盘，纳指跌 0.91%，标普 500 跌 0.40%。AMD 早盘冲高后回落，收跌 8.75% 至 534.06 美元；英伟达跌 2.01% 至 162.85 美元，英特尔跌 2.52%。据报道，汇丰将英伟达评级从“买入”降为“持有”，目标价降至 170 美元，认为在任命正式 CEO 之前股价难有表现。",
+      "title": "AI芯片股周五回落，AMD跌8.75%，汇丰下调英伟达评级",
+      "why": "黄仁勋离职后，市场对英伟达的担心从个人事件转向治理和战略延续性，并波及整个 AI 芯片板块。下周三季报是临时 CEO 克雷斯的第一次公开检验，数据中心收入和指引能否稳住预期，还不确定。"
+    },
+    {
+      "link": {
+        "anchor": "sec-cloud",
+        "label": "行业分析 04 · 云与新云",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "澳大利亚广播公司：微软全球故障影响 Teams、Outlook 和 Copilot（2026-11-13）",
+          "level": "媒体转述",
+          "url": "https://www.abc.net.au/news/2026-11-13/microsoft-outage-affects-users-worldwide/107381050"
+        }
+      ],
+      "tag": "云与新云",
+      "text": "微软 365 服务自北京时间 11 月 13 日凌晨起出现全球性故障，持续近 24 小时，Outlook、Teams、Copilot 聊天等功能无法正常使用，亚太先恢复，美国仍有间歇性问题。微软称，服务器上建立安全连接的进程过载，正在回滚一项网络配置变更，没有迹象显示是网络攻击。故障监测网站上 Outlook 的报障一度接近 14 万条。",
+      "title": "微软365全球故障近24小时，Copilot等服务受影响",
+      "why": "企业正把 AI 助手嵌进邮件、日程和文档，一家云厂商出问题，办公和 AI 功能会一起停摆。这类事故会让企业客户更重视多云备份和服务等级赔偿，也可能抬高 AI 落地的隐性成本。根因尚未查明。"
+    },
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "Claims Journal：OpenAI、谷歌、Anthropic 被诉，原告要求叫停前沿 AI 研发（2026-11-13）",
+          "level": "媒体转述",
+          "url": "https://www.claimsjournal.com/news/national/2026/11/13/341283.htm"
+        }
+      ],
+      "tag": "监管",
+      "text": "据报道，Public Citizen 等多家非营利组织 11 月 12 日在旧金山起诉 OpenAI、Anthropic、谷歌、Meta 和 SpaceX 旗下 AI 部门，依据加州不正当竞争法和“公共妨害”主张，请求法院禁止被告继续开发更先进的 AI 模型。此前佛罗里达州和另外八个州已分别起诉 OpenAI，也提出限制新模型开发的请求。Meta 拒绝置评，其他公司未立即回应。",
+      "title": "美国非营利组织起诉五家AI公司，要求叫停前沿模型研发",
+      "why": "诉讼要求直接冻结研发，法院支持的可能性如何尚难判断，但诉讼数量在增加，合规和法律成本正在成为模型公司的固定开支。这也会成为正在上市的 Anthropic 招股风险因素的现实注脚。利益披露：本刊编辑工作使用 Anthropic 的 Claude。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "SmartBrief for CFOs",
+      "src": {
+        "label": "《财富》：克雷斯接任英伟达临时 CEO，接班问题仍在（2026-11-13）",
+        "level": "媒体转述",
+        "url": "https://fortune.com/2026/11/13/nvidia-cfo-colette-kress-takes-over-as-interim-ceobut-the-succession-question-remains/"
+      },
+      "text": "《财富》11 月 13 日分析：克雷斯任 CFO 13 年并兼任临时 CEO，公司此前无公开接班计划；猎头人士预计董事会将寻找技术背景的正式人选。",
+      "title": "英伟达临时CEO克雷斯：接班问题仍悬而未决"
+    }
+  ],
+  "watch": [
+    {
+      "text": "英伟达三季报电话会：临时 CEO 克雷斯首次主持，看数据中心收入、下季指引，以及继任人选和对华出口的说法。",
+      "when": "北京时间 11 月 18 日 06:00"
+    },
+    {
+      "text": "Anthropic IPO 定价：看最终价格是否突破每股 70—78 美元区间上沿；据报道 19 日在纳斯达克挂牌。",
+      "when": "11 月 18 日（据报道）"
+    },
+    {
+      "text": "腾讯公布三季报：看资本开支是否回升，以及国产芯片供应对算力采购的影响。",
+      "when": "11 月 18 日"
+    }
+  ],
+  "weekday": "周六"
+}

@@ -1,0 +1,98 @@
+{
+  "alt": "横条图：2026年11月27日黑色星期五，经AI工具进入美国零售网站的访问与社交媒体、付费搜索等其他来源相比的差距。单次访问收入高126%，停留时间长84%，转化率高68%，加入购物车的可能性高61%，浏览页数多43%，跳出率低51%。一年前黑五的转化率差距为38%。",
+  "asOf": "北京时间 11 月 30 日 08:50",
+  "caption": "来源：CMSWire：Adobe黑五数据显示经AI进店的购物者转化领先（2026-11-28）〔媒体转述〕；Marketing Newsroom：美国黑五线上消费131亿美元，AI来源访问翻倍（2026-11-29）〔媒体转述〕；Adobe：2026年假日购物报告，黑五线上消费与网络星期一预测（2026-11-30查阅）〔第三方估算〕；Adobe：2025年假日购物回顾，黑五AI来源转化率高38%、访问增805%（2026-01）〔第三方估算〕。各项差距均为Adobe公布的AI来源与其他来源之比的相对差。",
+  "checks": [
+    "126%",
+    "68%",
+    "84%",
+    "38%"
+  ],
+  "date": "2026年11月30日",
+  "day": "2026-11-30",
+  "file": "d20261130-ai-shopper-gap.svg",
+  "generated": {
+    "at": "2026-11-30T00:50:16Z",
+    "by": "Claude（定时任务）"
+  },
+  "link": {
+    "anchor": "sec-apps",
+    "label": "行业分析 06 · 应用与入口",
+    "view": "industry"
+  },
+  "read": [
+    "据CMSWire转述Adobe Analytics 11月28日公布的数据，黑五（11月27日）从AI聊天工具和AI搜索点进美国零售网站的访问，单次访问收入比社交媒体、付费搜索等来源高126%，转化率高68%，停留时间长84%。一年前黑五的转化率差距为38%。当天美国线上消费131亿美元，增长11.1%。",
+    "每次访问更值钱，零售商就更愿意为AI入口付导流费或广告费，聊天助手由此可能在订阅之外找到第二份收入。不确定之处在于：Adobe未披露AI来源占全部访问的比重；AI来源访问同比增长100%，远低于去年黑五的805%；主动用AI比价的人本来购买意愿就强。",
+    "下一个检验点是Adobe 12月1日前后公布的网络星期一数据（预测151亿美元）：转化率差距若仍在60%以上，说明黑五读数不是单日现象。"
+  ],
+  "spec": {
+    "alt": "横条图：2026年11月27日黑色星期五，经AI工具进入美国零售网站的访问与社交媒体、付费搜索等其他来源相比的差距。单次访问收入高126%，停留时间长84%，转化率高68%，加入购物车的可能性高61%，浏览页数多43%，跳出率低51%。一年前黑五的转化率差距为38%。",
+    "data": [
+      {
+        "label": "单次访问收入",
+        "text": "+126%",
+        "value": 126
+      },
+      {
+        "label": "停留时间",
+        "text": "+84%",
+        "value": 84
+      },
+      {
+        "label": "转化率",
+        "text": "+68%",
+        "value": 68
+      },
+      {
+        "label": "加入购物车",
+        "text": "+61%",
+        "value": 61
+      },
+      {
+        "label": "浏览页数",
+        "text": "+43%",
+        "value": 43
+      },
+      {
+        "label": "跳出率",
+        "text": "−51%",
+        "value": -51
+      }
+    ],
+    "file": "d20261130-ai-shopper-gap.svg",
+    "highlight": [
+      "单次访问收入",
+      "转化率"
+    ],
+    "note": "数据为Adobe Analytics统计的美国零售网站黑色星期五单日读数，经CMSWire、Marketing Newsroom转述。AI来源指从AI聊天工具、AI搜索等点击进入零售网站的访问，对照组为社交媒体、付费搜索等其他来源。跳出率为负，表示AI来源访客进站即走的比例更低。一年前的黑五，转化率差距为38%。Adobe未披露AI来源占全部访问的比重。",
+    "type": "hbar",
+    "unit": "经AI工具进店的访问与其他来源相比（%），美国零售网站，2026年11月27日",
+    "width": "wide"
+  },
+  "srcs": [
+    {
+      "label": "CMSWire：Adobe黑五数据显示经AI进店的购物者转化领先（2026-11-28）",
+      "level": "媒体转述",
+      "url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/"
+    },
+    {
+      "label": "Marketing Newsroom：美国黑五线上消费131亿美元，AI来源访问翻倍（2026-11-29）",
+      "level": "媒体转述",
+      "url": "https://marketingnewsroom.com/ecommerce/us-black-friday-online-spend-adobe-ai-traffic/"
+    },
+    {
+      "label": "Adobe：2026年假日购物报告，黑五线上消费与网络星期一预测（2026-11-30查阅）",
+      "level": "第三方估算",
+      "url": "https://business.adobe.com/resources/holiday-shopping-report.html"
+    },
+    {
+      "label": "Adobe：2025年假日购物回顾，黑五AI来源转化率高38%、访问增805%（2026-01）",
+      "level": "第三方估算",
+      "url": "https://business.adobe.com/assets/pdfs/resources/sdk/adobe-holiday-shopping-recap/2025-holiday-shopping-recap.pdf"
+    }
+  ],
+  "tag": "AI应用",
+  "title": "黑五经AI进店的访客，单次访问收入高126%",
+  "url": "/_blob/bc9ce8b4ae490cec2c888d544e2db5df",
+  "weekday": "周一"
+}

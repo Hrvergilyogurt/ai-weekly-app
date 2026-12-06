@@ -1,0 +1,805 @@
+{
+  "ahead": [
+    {
+      "date": "12.7",
+      "event": "摩尔线程约1.86亿股限售股解禁，按11月27日收盘价计约567亿元",
+      "watch": "解禁后股价、成交额，以及国产GPU板块的估值变化"
+    },
+    {
+      "date": "12.9",
+      "event": "英伟达截至10月25日季度报告的延期提交期限",
+      "watch": "能否按期提交，审计师对财务内控出具何种意见，评级机构有无动作"
+    },
+    {
+      "date": "12.9",
+      "event": "美联储公布议息决议（北京时间10日凌晨3时），附经济预测和点阵图",
+      "watch": "是否加息25个基点，以及对2027年利率路径的指引"
+    },
+    {
+      "date": "12.9",
+      "event": "博通公布2026财年第四季度及全年业绩（美股盘后）",
+      "watch": "定制AI芯片收入和下一财年指引，与迈威尔数据中心收入增速对照"
+    },
+    {
+      "date": "12.10",
+      "event": "美国劳工统计局公布11月CPI",
+      "watch": "核心通胀能否回落，10年期美债收益率能否回到5%以下"
+    },
+    {
+      "date": "12.11",
+      "event": "富时罗素称若符合快速纳入标准，将于当日收盘后把Anthropic纳入指数",
+      "watch": "被动资金买盘与12月15日起首批限售股解禁的叠加影响"
+    }
+  ],
+  "briefDays": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+  ],
+  "bubble": {
+    "asOf": "2026.12.05",
+    "dims": [
+      {
+        "id": "val",
+        "key": "标普远期17.1倍 / 前三权重18.7%",
+        "name": "估值",
+        "src": [
+          {
+            "label": "FactSet：Earnings Insight（2026-11-20）",
+            "level": "第三方可核实",
+            "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+          }
+        ],
+        "status": "观察",
+        "text": "FactSet远期市盈率降至17.1倍，低于长期均值；权重集中度仍在纪录区间。"
+      },
+      {
+        "id": "debt",
+        "key": "甲骨文5年期CDS 384.87基点纪录",
+        "name": "债务与信用",
+        "src": [
+          {
+            "label": "ROIC：甲骨文信用违约互换创纪录，债券持有人起诉与AI支出施压（2026-12-04）",
+            "level": "媒体转述",
+            "url": "https://www.roic.ai/news/oracles-credit-default-swaps-hit-record-high-as-bondholder-lawsuit-and-ai-spending-weigh-12-04-2026"
+          },
+          {
+            "label": "路透（Investing.com转载）：AI债券抛售暴露融资分化（2026-12-02）",
+            "level": "媒体转述",
+            "url": "https://www.investing.com/news/stock-market-news/analysisai-debtselloff-exposes-growing-divide-in-financing-its-growth-5060354"
+          }
+        ],
+        "status": "警示",
+        "text": "甲骨文CDS再创纪录，新云和项目债利差快速走阔，云厂商利差变化不大。"
+      },
+      {
+        "id": "crowd",
+        "key": "A股两融余额回到2.2万亿元",
+        "name": "拥挤与杠杆",
+        "src": [
+          {
+            "label": "上海证券报（同花顺转载）：新规实施首日两融余额回升近578亿元（2026-12-02）",
+            "level": "第三方可核实",
+            "url": "https://stock.10jqka.com.cn/20261202/c682428798.shtml"
+          },
+          {
+            "label": "财联社（东方财富转载）：两融余额重回2.2万亿元（2026-12-01）",
+            "level": "第三方可核实",
+            "url": "https://finance.eastmoney.com/a/202612013943977250.html"
+          }
+        ],
+        "status": "观察",
+        "text": "融资保证金新规首日两融余额增578亿元，电子行业融资净买入居首；美国读数待更新。"
+      },
+      {
+        "id": "cash",
+        "key": "云厂商新增债务快于新增EBITDA",
+        "name": "现金流与回本",
+        "src": [
+          {
+            "label": "《财富》：谁为AI革命买单（景顺布里尔撰文，2026-11-30）",
+            "level": "第三方估算",
+            "url": "https://fortune.com/2026/11/30/ai-debt-hyperscalers-investment-grade-credit-bonds-invesco-matt-brill/"
+          },
+          {
+            "label": "雅虎财经：OpenAI收入担忧冲击AI交易，芯片和新云股走低（2026-12-04）",
+            "level": "媒体转述",
+            "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html"
+          }
+        ],
+        "status": "警示",
+        "text": "本周没有云厂商新季报；OpenAI收入据报低于目标，下游回款能力受到质疑。"
+      }
+    ],
+    "items": [
+      {
+        "date": "2026.11.20",
+        "dim": "val",
+        "name": "席勒市盈率（CAPE）",
+        "note": "本周没有查到新读数，沿用11月20日；标普500本周基本持平。",
+        "reading": "36.44倍",
+        "ref": "上期同（11.20）；11.12为40.09倍；纪录44.2倍（1999.12）",
+        "src": [
+          {
+            "label": "multpl：标普500席勒市盈率（2026-11-20）",
+            "level": "第三方可核实",
+            "url": "https://www.multpl.com/shiller-pe/table"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.11.20",
+        "dim": "val",
+        "name": "标普 500 远期市盈率",
+        "note": "FactSet 11月20日读数降至17.1倍，低于5年和10年均值；12月4日版未取得。",
+        "reading": "17.1倍",
+        "ref": "上期18.3倍（11.13）；5年均值19.8、10年均值19.1",
+        "src": [
+          {
+            "label": "FactSet：Earnings Insight（2026-11-20）",
+            "level": "第三方可核实",
+            "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+          }
+        ],
+        "status": "平稳"
+      },
+      {
+        "date": "2026.11.21",
+        "dim": "val",
+        "name": "英伟达远期市盈率",
+        "note": "本周没有新读数，沿用上期；周五股价收跌7.8%，读数可能更低。",
+        "reading": "约8倍",
+        "ref": "上期不到10倍（11.10）；9.25约14倍",
+        "src": [
+          {
+            "label": "The Motley Fool：遭遇18年来最差一周后，英伟达又面临证监会调查（2026-11-21）",
+            "level": "第三方可核实",
+            "url": "https://www.fool.com/investing/2026/11/21/after-its-worst-week-in-18-years-nvidia-now-faces-an-sec-investigation-what-it-means-for-investors/"
+          }
+        ],
+        "status": "平稳"
+      },
+      {
+        "date": "2026.11.07",
+        "dim": "val",
+        "name": "前三大权重股占标普 500",
+        "note": "本周查询数字与上期相同，页面无日期，沿用上期日期。",
+        "reading": "约18.7%（前十约38.2%）",
+        "ref": "上期约18.7%（同口径）；此前纪录13.4%",
+        "src": [
+          {
+            "label": "Slickcharts：标普500成分股权重（2026-11-28查询）",
+            "level": "第三方可核实",
+            "url": "https://www.slickcharts.com/sp500"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.11.13",
+        "dim": "debt",
+        "name": "AI 相关债务年内新增",
+        "note": "路透援引LSEG称今年AI相关发债超5000亿美元，口径不同，不相加。",
+        "reading": "逾6800亿美元（截至10月，美联储口径）",
+        "ref": "上期近6000亿美元（高盛口径，11.11）；2023年约1300亿",
+        "src": [
+          {
+            "label": "《财富》：美联储首次细看AI建设，发现3万亿美元表外承诺（2026-11-17）",
+            "level": "媒体转述",
+            "url": "https://fortune.com/2026/11/17/fed-financial-stability-report-ai-data-center-3-trillion-off-balance-sheet-nvidia/"
+          },
+          {
+            "label": "路透（Investing.com转载）：AI债券抛售暴露融资分化（2026-12-02）",
+            "level": "媒体转述",
+            "url": "https://www.investing.com/news/stock-market-news/analysisai-debtselloff-exposes-growing-divide-in-financing-its-growth-5060354"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.11.13",
+        "dim": "debt",
+        "name": "五大云厂商表内债务＋表外承诺",
+        "note": "本周没有新的读数，沿用上期；布里尔称2024年底以来大型云厂商债务增加3650亿美元。",
+        "reading": "表内年底预计逾8000亿；表外最高逾3万亿美元",
+        "ref": "上期约1.35万亿＋1.65万亿美元（2026.7，福布斯口径）",
+        "src": [
+          {
+            "label": "《财富》：美联储首次细看AI建设，发现3万亿美元表外承诺（2026-11-17）",
+            "level": "媒体转述",
+            "url": "https://fortune.com/2026/11/17/fed-financial-stability-report-ai-data-center-3-trillion-off-balance-sheet-nvidia/"
+          },
+          {
+            "label": "Forbes：AI债务热潮（2026-10-22）",
+            "level": "媒体转述",
+            "url": "https://www.forbes.com/sites/mayrarodriguezvalladares/2026/10/22/the-half-trillion-dollar-silicon-gamble-inside-the-ai-debt-boom/"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.12.04",
+        "dim": "debt",
+        "name": "甲骨文 5 年期 CDS",
+        "note": "12月4日创纪录，OpenAI收入低于目标的报道和债券持有人诉讼叠加；维持警示。",
+        "reading": "384.87基点",
+        "ref": "上期约298基点（11.6）；11.25约356基点",
+        "src": [
+          {
+            "label": "ROIC：甲骨文信用违约互换创纪录，债券持有人起诉与AI支出施压（2026-12-04）",
+            "level": "媒体转述",
+            "url": "https://www.roic.ai/news/oracles-credit-default-swaps-hit-record-high-as-bondholder-lawsuit-and-ai-spending-weigh-12-04-2026"
+          },
+          {
+            "label": "StockAnalysis：甲骨文跌9.5%，年内腰斩，债务成本创纪录（2026-12-04）",
+            "level": "媒体转述",
+            "url": "https://stockanalysis.com/news/oracle-worst-year-since-2001-debt-costs-record/"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.11.20",
+        "dim": "debt",
+        "name": "CoreWeave 5 年期 CDS",
+        "note": "11月20日为本刊查到的最新读数；路透称其无担保债收益率约17.5%（12.2）。",
+        "reading": "约1233基点",
+        "ref": "上期约1155基点（11.6）；10.15为1194.5基点",
+        "src": [
+          {
+            "label": "AI Weekly（转述彭博）：CoreWeave五年期CDS走阔至1233基点（2026-11-20）",
+            "level": "媒体转述",
+            "url": "https://aiweekly.co/alerts/coreweave-five-year-cds-blows-out-to-1233bp-as-ai-credit-trade-cracks-oracle"
+          },
+          {
+            "label": "路透（Investing.com转载）：AI债券抛售暴露融资分化（2026-12-02）",
+            "level": "媒体转述",
+            "url": "https://www.investing.com/news/stock-market-news/analysisai-debtselloff-exposes-growing-divide-in-financing-its-growth-5060354"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.11.26",
+        "dim": "debt",
+        "name": "美国高收益债整体利差",
+        "note": "本周没有查到新读数，沿用11月26日；周五美股大跌后的读数待更新。",
+        "reading": "3.77%",
+        "ref": "上期3.47%（11.18）；11.20为3.76%",
+        "src": [
+          {
+            "label": "美联储圣路易斯分行 FRED：ICE美银美国高收益债利差（2026-11-26）",
+            "level": "第三方可核实",
+            "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.12.04",
+        "dim": "debt",
+        "name": "美国 10 年期国债收益率",
+        "note": "周中升破5%，周五非农减少6000人后下行6个基点，仍在5%上方。",
+        "reading": "5.02%",
+        "ref": "上期4.94%（11.27）；11.25一度4.81%",
+        "src": [
+          {
+            "label": "Capital Digest：11月非农意外减少，美债收益率下行（2026-12-04）",
+            "level": "媒体转述",
+            "url": "https://capitaldigest.com/treasury-yields-slip-after-november-payrolls-unexpectedly-fall-ahead-of-fed-meeting/"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.11",
+        "dim": "crowd",
+        "name": "美银基金经理调查：最拥挤交易",
+        "note": "本周没有新调查，沿用11月读数；12月调查预计月中发布。",
+        "reading": "做多全球半导体（39%）",
+        "ref": "7月有82%的受访者选它；第二为做空中国股票（14%）",
+        "src": [
+          {
+            "label": "《南华早报》：做空中国股票成第二拥挤交易（2026-11-18）",
+            "level": "媒体转述",
+            "url": "https://www.scmp.com/business/china-business/article/3374837/shorting-chinese-stocks-seen-second-most-crowded-trade-survey-fund-managers-finds"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.11",
+        "dim": "crowd",
+        "name": "基金经理超配科技",
+        "note": "本周没有新调查，沿用11月读数。",
+        "reading": "净12%",
+        "ref": "10月净37%；降幅为2006年6月以来最大",
+        "src": [
+          {
+            "label": "StockTwits：美银称AI狂热结束，基金经理减配科技创2006年来最大降幅（2026-11-17）",
+            "level": "媒体转述",
+            "url": "https://stocktwits.com/news-articles/markets/equity/bofa-says-ai-euphoria-is-over-after-fund-managers-cut-tech-exposure-by-most-since-2006/cNbawnMR9WF"
+          }
+        ],
+        "status": "平稳"
+      },
+      {
+        "date": "2026.10",
+        "dim": "crowd",
+        "name": "美国保证金债务（FINRA）",
+        "note": "11月数据预计12月第三周发布，沿用10月读数。",
+        "reading": "1.448万亿美元",
+        "ref": "上期1.48万亿（9月）；6月纪录约1.50万亿；同比+22.4%",
+        "src": [
+          {
+            "label": "FINRA：保证金统计（2026年10月数据）",
+            "level": "第三方可核实",
+            "url": "https://www.finra.org/investors/margin-statistics"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.9",
+        "dim": "crowd",
+        "name": "AI 相关公司 CDS 周均交易额",
+        "note": "本周没有查到新读数，沿用上期。",
+        "reading": "超过90亿美元",
+        "ref": "7月不到20亿美元",
+        "src": [
+          {
+            "label": "Forbes：AI债务热潮（2026-10-22）",
+            "level": "媒体转述",
+            "url": "https://www.forbes.com/sites/mayrarodriguezvalladares/2026/10/22/the-half-trillion-dollar-silicon-gamble-inside-the-ai-debt-boom/"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.11.30",
+        "dim": "crowd",
+        "name": "A 股两市融资余额",
+        "note": "融资保证金比例降至80%的新规首日，两融余额增577.79亿元；电子行业融资净买入192.45亿元。",
+        "reading": "约2.20万亿元",
+        "ref": "上期约2.11万亿元（11.25）；6.25峰值3.03万亿元",
+        "src": [
+          {
+            "label": "上海证券报（同花顺转载）：新规实施首日两融余额回升近578亿元（2026-12-02）",
+            "level": "第三方可核实",
+            "url": "https://stock.10jqka.com.cn/20261202/c682428798.shtml"
+          },
+          {
+            "label": "财联社（东方财富转载）：两融余额重回2.2万亿元（2026-12-01）",
+            "level": "第三方可核实",
+            "url": "https://finance.eastmoney.com/a/202612013943977250.html"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026 Q3",
+        "dim": "cash",
+        "name": "Meta 季度自由现金流",
+        "note": "本周没有新季报，沿用三季度。",
+        "reading": "−21.2亿美元",
+        "ref": "同季资本开支349.1亿美元",
+        "src": [
+          {
+            "label": "Meta：2026年第三季度业绩（2026-10-21）",
+            "level": "企业披露",
+            "url": "https://s21.q4cdn.com/399680738/files/doc_news/Meta-Reports-Third-Quarter-2026-Results-2026.pdf"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026 Q3",
+        "dim": "cash",
+        "name": "云厂商季度自由现金流",
+        "note": "本周没有新季报，沿用三季度；景顺布里尔预计云厂商自由现金流2027年触底约−2000亿美元。",
+        "reading": "微软+186.3亿；Alphabet −90.7亿美元",
+        "ref": "亚马逊过去12个月−423.6亿美元（一年前+147.9亿）",
+        "src": [
+          {
+            "label": "Alphabet：2026年三季度业绩公告（2026-10-28）",
+            "level": "企业披露",
+            "url": "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf"
+          },
+          {
+            "label": "《财富》：谁为AI革命买单（景顺布里尔撰文，2026-11-30）",
+            "level": "第三方估算",
+            "url": "https://fortune.com/2026/11/30/ai-debt-hyperscalers-investment-grade-credit-bonds-invesco-matt-brill/"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026 前三季度",
+        "dim": "cash",
+        "name": "五大科技公司资本开支 ÷ 经营现金流",
+        "note": "本周没有新读数，沿用上期（路透统计，含甲骨文）。",
+        "reading": "5569亿 ÷ 5429亿美元",
+        "ref": "首次超过1；回购同比−83%",
+        "src": [
+          {
+            "label": "AI Weekly 汇总路透、彭博：五大科技公司现金流（2026-10-30）",
+            "level": "媒体转述",
+            "url": "https://aiweekly.co/ai-news-today"
+          }
+        ],
+        "status": "警示"
+      }
+    ],
+    "note": "状态是本刊对每个指标相对历史区间和近期变化的判断：平稳＝在常态区间；观察＝偏离常态或快速变化；警示＝接近或刷新历史纪录。不合成单一指数，不构成投资建议。"
+  },
+  "day": "2026-12-05",
+  "generated": {
+    "at": "2026-12-05T00:24:08Z",
+    "by": "Claude（定时任务）"
+  },
+  "markets": {
+    "lines": [
+      {
+        "anchor": "m-second",
+        "lab": "二级市场 · 股价",
+        "n": 4,
+        "text": "费城半导体指数周涨1.9%，周五单日跌6.4%；英伟达、甲骨文周五分别收跌7.8%、9.5%，标普500周持平。",
+        "view": "markets"
+      },
+      {
+        "anchor": "m-credit",
+        "lab": "二级市场 · 信用",
+        "n": 4,
+        "text": "甲骨文5年期CDS升至384.87基点纪录；三个月内数据中心项目债利差中位数走阔118基点，云厂商仅18基点。",
+        "view": "markets"
+      },
+      {
+        "anchor": "m-primary",
+        "lab": "一级市场",
+        "n": 5,
+        "text": "Cognition以780亿美元估值融资逾30亿美元；据AI Funding统计，11月美元计价AI融资322亿美元。",
+        "view": "markets"
+      }
+    ],
+    "stats": [
+      {
+        "date": "2026.12.04",
+        "label": "费城半导体指数周涨跌",
+        "level": "本刊推算",
+        "sub": "11.27收9186.71点→12.4收9362.48点；周五跌6.4%",
+        "unit": "",
+        "value": "+1.9%"
+      },
+      {
+        "date": "2026.12.04",
+        "label": "甲骨文5年期CDS",
+        "level": "媒体转述",
+        "sub": "12.4单日升21.27基点，创纪录；11.6约298基点",
+        "unit": "基点",
+        "value": "384.87"
+      },
+      {
+        "date": "2026.12.04",
+        "label": "美国10年期国债收益率",
+        "level": "媒体转述",
+        "sub": "上周五4.94%；周五非农转负后下行6个基点",
+        "unit": "%",
+        "value": "5.02"
+      },
+      {
+        "date": "2026.12.03",
+        "label": "本周最大AI私募轮：Cognition",
+        "level": "媒体转述",
+        "sub": "估值780亿美元，较9月的480亿美元高六成以上",
+        "unit": "亿美元",
+        "value": "逾30"
+      }
+    ]
+  },
+  "news": [
+    {
+      "date": "12.04",
+      "field": "芯片",
+      "level": "媒体转述",
+      "next": "12月9日季报提交期限，看审计师是否出具否定意见，以及标普、穆迪的评级动作。",
+      "sources": [
+        {
+          "label": "StockAnalysis：英伟达推迟提交季报并披露财务内控重大缺陷（2026-12-04）",
+          "level": "媒体转述",
+          "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+        },
+        {
+          "label": "Investing.com（雅虎财经转载）：英伟达因黄仁勋调查推迟提交季报（2026-12-04）",
+          "level": "媒体转述",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-quarterly-filing-amid-222736785.html"
+        }
+      ],
+      "title": "英伟达推迟提交季报并披露财务内控重大缺陷",
+      "what": "英伟达12月4日美股收盘后提交延期申报通知，截至10月25日的季度报告将在5天宽限期内、即12月9日前提交。公司称，董事会自11月8日起对首席执行官黄仁勋与Megaspeed前高管关系等事项的调查，暴露出利益冲突申报和高层表率方面的==重大内控缺陷==；12月3日公司决定，此前年报和两份季报中的内控有效性结论不再可依赖，但已发布的财务报表没有错误。据StockAnalysis报道，这是英伟达自2006年9月以来首次延迟提交季报；当日股价收跌7.8%，盘后再跌约2.7%。",
+      "why": "内控结论被撤回会牵动审计意见、评级和机构投资者的合规持仓，标普11月已将英伟达AA评级列入负面观察。财务数字本身未被质疑，问题在于公司治理，市场需要看到季报按期提交和整改方案。"
+    },
+    {
+      "date": "12.04",
+      "field": "模型",
+      "level": "媒体转述",
+      "next": "甲骨文预计12月14日公布财季业绩，看剩余履约义务中OpenAI合同的确认节奏。",
+      "sources": [
+        {
+          "label": "雅虎财经：OpenAI收入担忧冲击AI交易，芯片和新云股走低（2026-12-04）",
+          "level": "媒体转述",
+          "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html"
+        },
+        {
+          "label": "CoinDesk：据FT OpenAI下调融资目标并推迟上市（2026-12-01）",
+          "level": "媒体转述",
+          "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation"
+        }
+      ],
+      "title": "据报OpenAI收入低于内部目标，AI股集体走低",
+      "what": "据《华尔街日报》12月4日援引知情人士报道，OpenAI 11月底的年化收入约500亿美元，与两个月前基本持平，比内部四季度目标低近20%。此前《金融时报》12月1日报道，OpenAI把私募融资目标从300亿美元降至最多200亿美元，目标估值降至1.25万亿美元。消息公布当日，甲骨文收跌9.5%，CoreWeave收跌12.2%，费城半导体指数下跌6.4%。",
+      "why": "OpenAI的收入是甲骨文、CoreWeave等算力供应商订单和债务的还款来源，收入增长放缓会直接传导到这些公司的股价和信用利差。本刊写作工具由Anthropic提供，与OpenAI存在竞争关系，请读者留意。"
+    },
+    {
+      "date": "12.03",
+      "field": "出口管制",
+      "level": "媒体转述",
+      "next": "看国防授权法最终文本中芯片追踪条款的写法，以及参议员提议传唤英伟达董事会能否落地。",
+      "sources": [
+        {
+          "label": "NPR（明尼苏达公共广播转载）：黄仁勋参院作证的几点要点（2026-12-03）",
+          "level": "媒体转述",
+          "url": "https://www.mprnews.org/story/2026/12/03/npr-takeaways-nvidia-jensen-huang-senate-testimony"
+        },
+        {
+          "label": "福克斯商业：黄仁勋称装有英伟达芯片的电脑正被走私入华（2026-12-03）",
+          "level": "媒体转述",
+          "url": "https://www.foxbusiness.com/politics/huang-believes-computers-nvidia-chips-being-smuggled-china"
+        }
+      ],
+      "title": "黄仁勋在参院听证会上首次承认芯片被走私入华",
+      "what": "英伟达首席执行官黄仁勋12月3日（美东）出席参议院银行委员会公开听证，历时约三小时。据NPR报道，他首次公开承认装有英伟达芯片的服务器正被走私进入中国，并称原因在于多层级供应链的漏洞；公司已于2025年6月把Megaspeed列入禁售名单。据福克斯商业报道，Megaspeed被指此前购买逾46亿美元英伟达硬件。前一日，美国司法部长布兰奇称英伟达不是司法部调查对象。",
+      "why": "英伟达此前否认芯片流入中国，这一表态可能成为国会收紧出货后追踪的依据，监管重点从卖什么转向最终用户是谁。参议院已把三项限制芯片流向中国的两党法案并入年度国防授权法。"
+    },
+    {
+      "date": "12.04",
+      "field": "信用",
+      "level": "媒体转述",
+      "next": "12月14日前后甲骨文财报，看资本开支指引和新增债务安排。",
+      "sources": [
+        {
+          "label": "路透（Investing.com转载）：AI债券抛售暴露融资分化（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://www.investing.com/news/stock-market-news/analysisai-debtselloff-exposes-growing-divide-in-financing-its-growth-5060354"
+        },
+        {
+          "label": "ROIC：甲骨文信用违约互换创纪录，债券持有人起诉与AI支出施压（2026-12-04）",
+          "level": "媒体转述",
+          "url": "https://www.roic.ai/news/oracles-credit-default-swaps-hit-record-high-as-bondholder-lawsuit-and-ai-spending-weigh-12-04-2026"
+        }
+      ],
+      "title": "甲骨文CDS创纪录，AI债券利差按融资结构分化",
+      "what": "据路透12月2日统计的110只AI相关债券，过去三个月数据中心项目债利差中位数走阔118个基点，大型云厂商仅走阔18个基点；CoreWeave四只无担保债利差走阔557个基点，收益率约17.5%。据ROIC援引Markit数据，甲骨文5年期信用违约互换12月4日升至==384.87个基点==，再创纪录；其2031年到期债券收益率升至8.47%。",
+      "why": "现金流充裕的云厂商仍能低成本借钱，依赖租约和项目融资的新云、数据中心开发商融资成本快速上升，这一轮建设的资金链正在分成两档。"
+    },
+    {
+      "date": "12.02",
+      "field": "中国",
+      "level": "媒体转述",
+      "next": "12月7日摩尔线程约1.86亿股解禁，看国产算力股的估值和成交。",
+      "sources": [
+        {
+          "label": "路透（雅虎财经转载）：腾讯、阿里、字节将英伟达预算转向国产芯片（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html"
+        }
+      ],
+      "title": "据路透，腾讯阿里字节将部分英伟达预算转向国产芯片",
+      "what": "路透12月2日援引四名知情人士报道，腾讯、阿里巴巴和字节跳动正把2027年购买和租用英伟达芯片的部分预算转向国产供应商。腾讯原计划明年在英伟达芯片上至少花费300亿元，正考虑把最多一半转给国内厂商；阿里巴巴加大对平头哥的投入，字节跳动继续采购华为、寒武纪产品。触发因素是美国商务部11月收紧中国企业远程使用海外英伟达算力的规定。",
+      "why": "远程访问通道收窄后，英伟达在华收入与国产芯片订单此消彼长；但国产产能受制于先进制程扩产，知情人士预计中国云厂商明年AI投资总额会放缓。"
+    },
+    {
+      "date": "12.03",
+      "field": "就业",
+      "level": "第三方可核实",
+      "next": "12月9日美联储议息决议，看点阵图对2027年利率路径的指引。",
+      "sources": [
+        {
+          "label": "CFO Dive：11月AI相关裁员重新抬头（2026-12-03）",
+          "level": "第三方可核实",
+          "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/"
+        },
+        {
+          "label": "Capital Digest：11月非农意外减少，美债收益率下行（2026-12-04）",
+          "level": "媒体转述",
+          "url": "https://capitaldigest.com/treasury-yields-slip-after-november-payrolls-unexpectedly-fall-ahead-of-fed-meeting/"
+        }
+      ],
+      "title": "美国11月归因于AI的裁员约2.1万人，非农就业转负",
+      "what": "再就业咨询公司Challenger, Gray & Christmas 12月3日的报告显示，美国雇主11月宣布裁员75321人，其中明确归因于AI的20992人，占28%，为5月以来单月最高；1至11月累计142393人。美国劳工统计局12月4日公布，11月非农就业减少6000人，市场此前预期增加约8.6万人，失业率为4.0%。",
+      "why": "AI已是仅次于市场与经济状况的第二大裁员原因，但Challenger数据依据企业自报理由，官方数据尚不能区分AI的影响。就业转弱与通胀偏高并存，加大了美联储加息的两难。"
+    }
+  ],
+  "no": 7,
+  "overview": [
+    {
+      "headline": "九州新任或现任州长承诺暂停新建数据中心，涉及全美41%规划容量；维斯特拉等在西得州建486兆瓦燃气自供电园区",
+      "reading": "暂停州规划容量158.6吉瓦（11.29）",
+      "seg": "能源与数据中心",
+      "sources": [
+        {
+          "label": "每日来电：哪些州长想冻结新建数据中心（2026-11-29）",
+          "level": "第三方估算",
+          "url": "https://dailycaller.com/2026/11/29/governors-data-center-pause-moratorium-hinojosa-bottoms-haaland-abbott/"
+        },
+        {
+          "label": "维斯特拉、响尾蛇能源与Helix：西得州数据中心园区合作公告（2026-12-02）",
+          "level": "企业披露",
+          "url": "https://globenewswire.com/news-release/2026/12/02/3413797/22886/en/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas.html"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "黄仁勋在参院首次承认芯片被走私入华；英伟达推迟提交季报并披露内控重大缺陷，周五收跌7.8%",
+      "reading": "英伟达12月4日收跌7.8%",
+      "seg": "计算芯片与制造",
+      "sources": [
+        {
+          "label": "StockAnalysis：英伟达推迟提交季报并披露财务内控重大缺陷（2026-12-04）",
+          "level": "媒体转述",
+          "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+        },
+        {
+          "label": "NPR（明尼苏达公共广播转载）：黄仁勋参院作证的几点要点（2026-12-03）",
+          "level": "媒体转述",
+          "url": "https://www.mprnews.org/story/2026/12/03/npr-takeaways-nvidia-jensen-huang-senate-testimony"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "迈威尔三季度收入增52%，数据中心占84%；TrendForce警告2028年DRAM合约价可能下跌",
+      "reading": "迈威尔季度收入31.55亿美元（+52%）",
+      "seg": "存储与网络",
+      "sources": [
+        {
+          "label": "迈威尔科技：2027财年第三季度业绩公告（2026-12-01）",
+          "level": "企业披露",
+          "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+        },
+        {
+          "label": "TrendForce：需求能见度有限，2028年DRAM合约价下跌风险上升（2026-11-27）",
+          "level": "第三方估算",
+          "url": "https://www.trendforce.com/presscenter/news/20261127-13327.html"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "CoreWeave无担保债收益率升至约17.5%，周五股价跌12.2%；亚马逊发布推理芯片Trainium3SR",
+      "reading": "CoreWeave债利差三个月走阔557基点",
+      "seg": "云与新云",
+      "sources": [
+        {
+          "label": "路透（Investing.com转载）：AI债券抛售暴露融资分化（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://www.investing.com/news/stock-market-news/analysisai-debtselloff-exposes-growing-divide-in-financing-its-growth-5060354"
+        },
+        {
+          "label": "亚马逊：re:Invent 2026新闻汇总（2026-12-01）",
+          "level": "企业披露",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "据报OpenAI融资目标降至200亿美元、11月年化收入低于内部目标约20%；Anthropic推迟下一代模型预训练",
+      "reading": "OpenAI年化收入约500亿美元（据华尔街日报）",
+      "seg": "模型与 Token 经济",
+      "sources": [
+        {
+          "label": "雅虎财经：OpenAI收入担忧冲击AI交易，芯片和新云股走低（2026-12-04）",
+          "level": "媒体转述",
+          "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html"
+        },
+        {
+          "label": "CoinDesk：据FT OpenAI下调融资目标并推迟上市（2026-12-01）",
+          "level": "媒体转述",
+          "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "Salesforce指引低于预期，Snowflake收入增43%；Cognition以780亿美元估值融资逾30亿美元",
+      "reading": "Snowflake三季度收入同比增43%",
+      "seg": "应用、软件与入口",
+      "sources": [
+        {
+          "label": "路透（KFGO转载）：Salesforce大跌、Snowflake大涨，投资者权衡AI回报（2026-12-03）",
+          "level": "媒体转述",
+          "url": "https://kfgo.com/2026/12/03/salesforce-tumbles-snowflake-surges-as-investors-weigh-ai-payoffs/"
+        },
+        {
+          "label": "路透（KFGO转载）：Cognition以780亿美元估值融资30亿美元（2026-12-03）",
+          "level": "媒体转述",
+          "url": "https://kfgo.com/2026/12/03/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "据路透，腾讯、阿里、字节把部分2027年英伟达预算转向国产芯片；A股算力股周初大涨后周五回落",
+      "reading": "创业板指12月4日收跌4.48%",
+      "seg": "中国 AI 产业链",
+      "sources": [
+        {
+          "label": "路透（雅虎财经转载）：腾讯、阿里、字节将英伟达预算转向国产芯片（2026-12-02）",
+          "level": "媒体转述",
+          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html"
+        },
+        {
+          "label": "21世纪经济报道：A股收评，上证指数跌1.24%（2026-12-04）",
+          "level": "第三方可核实",
+          "url": "https://m.21jingji.com/article/20261204/herald/fa2e6c3821af371b7ed52b7d7ed6404c.html"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "费城半导体指数周涨1.9%，但周五单日跌6.4%；甲骨文5年期CDS刷新纪录，AI债券利差按融资结构分化",
+      "reading": "甲骨文5年期CDS 384.87基点（12.04）",
+      "seg": "资本市场",
+      "sources": [
+        {
+          "label": "The Company Chronicle：OpenAI担忧拖累美股，芯片股单日跌6.4%（2026-12-04）",
+          "level": "媒体转述",
+          "url": "https://thecompanychronicle.com/story/stocks-close-openai-nvidia-nasdaq-chips-slide-sp-500-flat-week-december-4-2026"
+        },
+        {
+          "label": "ROIC：甲骨文信用违约互换创纪录，债券持有人起诉与AI支出施压（2026-12-04）",
+          "level": "媒体转述",
+          "url": "https://www.roic.ai/news/oracles-credit-default-swaps-hit-record-high-as-bondholder-lawsuit-and-ai-spending-weigh-12-04-2026"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "美国11月宣布裁员7.5万人，归因于AI的约2.1万人，占28%；高德纳称过半财务主管拟削减管理费用为AI增支",
+      "reading": "11月AI归因裁员20992人",
+      "seg": "就业与应用",
+      "sources": [
+        {
+          "label": "CFO Dive：11月AI相关裁员重新抬头（2026-12-03）",
+          "level": "第三方可核实",
+          "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "美国11月非农就业意外减少6000人，10年期收益率仍在5%上方；市场预计美联储12月9日加息25个基点",
+      "reading": "10年期美债收益率5.02%（12.04）",
+      "seg": "宏观与政策",
+      "sources": [
+        {
+          "label": "Capital Digest：11月非农意外减少，美债收益率下行（2026-12-04）",
+          "level": "媒体转述",
+          "url": "https://capitaldigest.com/treasury-yields-slip-after-november-payrolls-unexpectedly-fall-ahead-of-fed-meeting/"
+        },
+        {
+          "label": "FedRateCalc：2026年12月议息会议日程（2026-11-22）",
+          "level": "第三方可核实",
+          "url": "https://fedratecalc.com/fomc-meeting-schedule/december-2026/"
+        }
+      ],
+      "temp": "降温"
+    }
+  ],
+  "range": "11月28日—12月4日"
+}

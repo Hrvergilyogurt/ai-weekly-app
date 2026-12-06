@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="条形图：港股单日涨跌幅。11月17日（美国远程访问新规公布后的第一个交易日）华虹半导体涨8%，壁仞科技涨8.2%；11月25日（陈吉宁被查通报后的第一个交易日）华虹半导体跌17.3%，壁仞科技跌24.7%。">
+<rect x="0.0" y="0.0" width="1200.0" height="560.0" fill="#f6f8f6"></rect>
+<rect x="0.0" y="0.0" width="72.0" height="9.0" fill="#0d6a54"></rect>
+<text x="32.0" y="44.0" font-size="19" fill="#64717a" text-anchor="start" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">港股单日涨跌幅（%）</text>
+<rect x="650.6" y="29.0" width="22.0" height="14.0" fill="#9aa6ad"></rect>
+<text x="680.6" y="44.0" font-size="19" fill="#36434c" text-anchor="start" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">11月17日 美国新规公布后</text>
+<rect x="932.8" y="29.0" width="22.0" height="14.0" fill="#b0381f"></rect>
+<text x="962.8" y="44.0" font-size="19" fill="#36434c" text-anchor="start" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">11月25日 陈吉宁被查后</text>
+<line x1="230.0" y1="84.0" x2="230.0" y2="392.0" stroke="#d2d9d3" stroke-width="1.2"></line>
+<text x="230.0" y="418.0" font-size="17" fill="#64717a" text-anchor="middle" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">−30%</text>
+<line x1="460.0" y1="84.0" x2="460.0" y2="392.0" stroke="#d2d9d3" stroke-width="1.2"></line>
+<text x="460.0" y="418.0" font-size="17" fill="#64717a" text-anchor="middle" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">−20%</text>
+<line x1="690.0" y1="84.0" x2="690.0" y2="392.0" stroke="#d2d9d3" stroke-width="1.2"></line>
+<text x="690.0" y="418.0" font-size="17" fill="#64717a" text-anchor="middle" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">−10%</text>
+<line x1="920.0" y1="84.0" x2="920.0" y2="392.0" stroke="#121b22" stroke-width="2"></line>
+<text x="920.0" y="418.0" font-size="17" fill="#64717a" text-anchor="middle" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">0%</text>
+<line x1="1150.0" y1="84.0" x2="1150.0" y2="392.0" stroke="#d2d9d3" stroke-width="1.2"></line>
+<text x="1150.0" y="418.0" font-size="17" fill="#64717a" text-anchor="middle" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">+10%</text>
+<text x="32.0" y="158.0" font-size="22" fill="#121b22" text-anchor="start" font-weight="700" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">华虹半导体</text>
+<rect x="920.0" y="114.0" width="184.0" height="36.0" fill="#9aa6ad"></rect>
+<text x="1114.0" y="140.0" font-size="20" fill="#36434c" text-anchor="start" font-weight="700" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">+8%</text>
+<rect x="522.1" y="164.0" width="397.9" height="36.0" fill="#b0381f"></rect>
+<text x="512.1" y="190.0" font-size="20" fill="#b0381f" text-anchor="end" font-weight="700" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">−17.3%</text>
+<text x="32.0" y="308.0" font-size="22" fill="#121b22" text-anchor="start" font-weight="700" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">壁仞科技</text>
+<rect x="920.0" y="264.0" width="188.6" height="36.0" fill="#9aa6ad"></rect>
+<text x="1118.6" y="290.0" font-size="20" fill="#36434c" text-anchor="start" font-weight="700" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">+8.2%</text>
+<rect x="351.9" y="314.0" width="568.1" height="36.0" fill="#b0381f"></rect>
+<text x="341.9" y="340.0" font-size="20" fill="#b0381f" text-anchor="end" font-weight="700" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">−24.7%</text>
+<rect x="234.0" y="365.0" width="254.0" height="30.0" fill="#ffe24d"></rect><text x="242.0" y="386.0" font-size="17" fill="#121b22" text-anchor="start" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">一周之内，同一批股票方向相反</text>
+<line x1="32.0" y1="470.0" x2="1168.0" y2="470.0" stroke="#d2d9d3" stroke-width="1.2"></line>
+<text x="32.0" y="500.0" font-size="17" fill="#64717a" text-anchor="start" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">11月17日读数据星岛日报收市报道〔第三方可核实〕；11月25日读数据南华早报报道，经tech360转述〔媒体转述〕，本刊没有核对交易所收盘数据。</text>
+<text x="32.0" y="526.0" font-size="17" fill="#64717a" text-anchor="start" font-weight="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">天数智芯11月25日跌18.5%、中芯国际11月17日涨6.8%，另一天的读数缺失，未画入。</text>
+</svg>

@@ -1,0 +1,5 @@
+__pycache__/
+.DS_Store
+# 投票原始导出以 claude.ai 用户编号命名，不进公开仓库；App 里只用构建时去掉编号的票数
+data/votes/
+data/dvotes/

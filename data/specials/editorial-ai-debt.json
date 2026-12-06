@@ -1,0 +1,99 @@
+{
+  "asOf": "2026年11月7日",
+  "body": [
+    {
+      "t": "p",
+      "text": "数据截至 2026年11月6日（北京时间）。本文为第 03 期定稿的网站版。"
+    },
+    {
+      "t": "p",
+      "text": "先看事实。据路透统计，五家美国大厂前三季度资本开支约 5569 亿美元，首次超过约 5429 亿美元的经营现金流（媒体转述）。缺口靠借：高盛估算，2026 年年内 AI 相关发债约占美国投资级发行的 ==18%==（第三方估算）。价格已经分层：微软 250 亿美元新债获约 4.6 倍认购；11 月 4 日，新云（专门出租算力的云公司）CoreWeave 两只债券收益率超过 15%；11 月 6 日，软银 5 年期信用违约互换（CDS，相当于违约保险）升到 466 基点（均为媒体转述）。"
+    },
+    {
+      "t": "p",
+      "text": "本刊判断：借钱建 AI 本身不是问题。需求有订单和收入支撑时，用长期债建长期资产是正常的商业行为。要警惕的是两件事：期限错配，以及看不见的债。"
+    },
+    {
+      "t": "p",
+      "text": "理由一，期限对不上。堪萨斯城联储统计，2025 年至今年 8 月，超大厂发行的投资级债平均期限约 ==16 年==，全市场平均约 10 年（第三方估算）；而 GPU 在多数公司账上按 4—6 年折旧（各公司折旧政策，本刊归纳）。据 American Compute 统计，2023 年以来以 GPU 为抵押的贷款累计 668 亿美元，前 25 大里 19 笔签于今年（第三方估算）。债还没还到一半，抵押的芯片可能已被新一代产品压价。"
+    },
+    {
+      "t": "p",
+      "text": "理由二，有些债看不见。标普全球的 Habib 10 月 19 日说，可以合理假设还有没被看到的债务，来源之一是大厂对数据中心和小型 AI 公司的实际担保（媒体转述）。IMF 统计，2023 年以来 14 笔循环交易涉及约 3000 亿美元股权、6500 亿美元债务，换来约 1.4 万亿美元的未来收入承诺（第三方估算）。下游收入一旦落空，股、债和收入承诺会一起受损。"
+    },
+    {
+      "t": "p",
+      "text": "本刊建议："
+    },
+    {
+      "items": [
+        "大厂：季报里单列 AI 相关债务、数据中心租约和表外承诺，按到期年份分档。",
+        "评级机构：算杠杆时把长期租约和对项目公司的担保计入。",
+        "放款人：GPU 抵押贷款按芯片残值而不是合同面值定抵押率，新一代芯片发布时重估。",
+        "投资者：每季看外部融资（发债、增发、租赁和供应商融资）占资本开支的比例，它连续上升比开支本身更值得警惕。"
+      ],
+      "t": "list"
+    },
+    {
+      "t": "p",
+      "text": "怎样算本刊错了：如果到 2027 年二季度，新云新签 GPU 贷款的利差回到 SOFR（美国隔夜担保融资利率）加 3 个百分点以内（8 月为加 5.5 个），软银 5 年期 CDS 回落到 300 基点以下，而大厂租约和表外承诺照常增长，就说明芯片残值比本刊估计的耐用，期限错配的风险被高估了。"
+    }
+  ],
+  "column": "特别报道",
+  "day": "2026-11-07",
+  "deck": "AI 公司借钱的速度创下纪录，借钱的价格也开始分层。本刊认为，为确定的需求举债扩产是正常的商业行为；要警惕的，是平均十几年的债押在几年就换代的芯片上，以及看不见的表外债。本文为第 03 期（11 月 7 日）社论《借钱建 AI 不是原罪，期限错配才是》的网站版，与出刊定稿一致。",
+  "issueLabel": "网站先发 · 已编入第 03 期社论",
+  "minutes": 2,
+  "module": "课程模块四 · 4.6、4.7",
+  "projectDoc": "周刊稿件/第03期-20261107.md",
+  "section": "特别报道 · 网站先发",
+  "sources": [
+    {
+      "label": "The Next Web 转路透：AI 开支吞掉现金，大厂回购降 83%（2026-10-31）",
+      "level": "媒体转述",
+      "url": "https://thenextweb.com/news/big-tech-buybacks-fall-ai-spending-reuters"
+    },
+    {
+      "label": "高盛：AI 债务如何重塑信用市场（2026-08-05）",
+      "level": "第三方估算",
+      "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-debt-is-reshaping-the-credit-market"
+    },
+    {
+      "label": "堪萨斯城联储：估值之外，AI 建设的长期金融风险（2026-10-05）",
+      "level": "第三方估算",
+      "url": "https://www.kansascityfed.org/research/economic-bulletin/beyond-valuations-long-term-financial-risks-from-the-ai-build-out/"
+    },
+    {
+      "label": "Business Standard 转彭博：微软 250 亿美元债券获超额认购（2026-10-30）",
+      "level": "媒体转述",
+      "url": "https://www.business-standard.com/world-news/microsoft-s-25-billion-blowout-bond-puts-it-in-ai-winners-circle-126103000215_1.html"
+    },
+    {
+      "label": "雅虎财经转彭博：得州数据中心受关注，CoreWeave 债券跌至新低（2026-11-04）",
+      "level": "媒体转述",
+      "url": "https://uk.finance.yahoo.com/news/coreweave-bonds-hit-lows-texas-154016333.html"
+    },
+    {
+      "label": "Business Recorder：软银 CDS 升至 2022 年以来最高（2026-11-06）",
+      "level": "媒体转述",
+      "url": "https://www.brecorder.com/news/40447724/softbank-credit-risk-jumps-to-4-year-high-as-ai-fears-roil-market"
+    },
+    {
+      "label": "American Compute：最大的 GPU 贷款（2026-10-10）",
+      "level": "第三方估算",
+      "url": "https://www.amcompute.com/gpu-debt/largest-gpu-loans"
+    },
+    {
+      "label": "WBOW 转路透：标普称大厂 AI 相关债务可能多于已知（2026-10-19）",
+      "level": "媒体转述",
+      "url": "https://1027wbow.com/2026/10/19/top-hyperscalers-likely-to-have-more-ai-linked-debt-than-now-known-sp-global-warns/"
+    },
+    {
+      "label": "IMF 博客：全球金融市场面临 AI、债券收益率与网络攻击风险（2026-10-13）",
+      "level": "第三方估算",
+      "url": "https://www.imf.org/en/blogs/articles/2026/10/12/global-financial-markets-face-rising-risks-from-ai-bond-yields-and-cyberattacks"
+    }
+  ],
+  "title": "借钱建 AI 不是原罪，期限错配才是",
+  "updatedAt": "2026-11-07T13:01:11+08:00"
+}

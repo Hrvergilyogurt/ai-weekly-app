@@ -1,0 +1,123 @@
+{
+  "asOf": "北京时间 10 月 27 日 07:25",
+  "date": "2026年10月27日",
+  "day": "2026-10-27",
+  "figure": {
+    "src": {
+      "label": "美国证监会：Anthropic S-1 招股书（2026-10-26）",
+      "level": "企业披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
+    },
+    "text": "Anthropic 2026 年上半年收入，是 2025 年全年（45.9 亿美元）的约 3.6 倍；同期算力与基础设施支出 89.5 亿美元。",
+    "unit": "美元",
+    "value": "162.9 亿"
+  },
+  "generated": {
+    "at": "2026-10-27T07:25:00+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "sec-models",
+        "label": "行业分析 05 · 模型公司",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "美国证监会：Anthropic S-1 招股书（2026-10-26）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
+        },
+        {
+          "label": "半岛电视台转美联社、路透：Anthropic 招股书显示高增长与高成本（2026-10-26）",
+          "level": "媒体转述",
+          "url": "https://aljazeera.com/economy/2026/10/26/anthropics-ipo-filing-shows-explosive-growth-risks-and-staggering-costs"
+        }
+      ],
+      "tag": "模型公司",
+      "text": "Anthropic 于 10 月 26 日（美国时间）向美国证监会公开递交 S-1，拟在纳斯达克上市，代码 ANT；据路透和美联社报道，最快 11 月下旬感恩节前挂牌，发行股数和价格区间尚未披露。招股书显示，公司 2025 年收入 45.9 亿美元，2026 年上半年收入 162.9 亿美元，去年同期仅 11.6 亿美元。上半年经营亏损 6.9 亿美元，而 2025 全年为 80.6 亿美元；同期净亏损 807 亿美元，其中 724 亿美元来自可转债公允价值变动，属于账面亏损。截至 6 月 30 日，现金及短期投资约 1317 亿美元。",
+      "title": "Anthropic 招股书：上半年收入 163 亿美元",
+      "why": "这是头部模型公司第一次完整摊开账本。上半年算力与基础设施支出 89.5 亿美元，约占收入的 55%，而 2025 年这一比例约 160%（本刊推算）：收入第一次跑在算力账单前面。但招股书自己也提示增速可能放缓、HBM 供给可能跟不上；再叠加 OpenAI 的降价抢客，这份毛利改善能否持续，要看接下来几个季度。"
+    },
+    {
+      "link": {
+        "label": "回本看板",
+        "view": "board"
+      },
+      "srcs": [
+        {
+          "label": "美国证监会：Meta 发行自由书写招股说明书（2026-10-26）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001326801/000119312526431036/d116268dfwp.htm"
+        },
+        {
+          "label": "SiliconANGLE：Meta 拟出售最多 950 亿美元股票支持 AI 基建（2026-10-26）",
+          "level": "媒体转述",
+          "url": "https://siliconangle.com/2026/10/26/meta-to-sell-up-to-95b-in-stock-to-finance-ai-infrastructure-buildout/"
+        }
+      ],
+      "tag": "资本市场",
+      "text": "Meta 10 月 26 日向美国证监会提交发行文件：一是 225 亿美元 A 类普通股，以远期出售方式发行，资金最晚 2027 年 11 月 19 日前到账；二是约 125 亿美元强制可转换优先股，2029 年 8 月 15 日转为普通股。两项合计约 350 亿美元。公司还计划在 2027 年一季度无投票权 C 类股上市后，启动最多 600 亿美元的按市价发行，但规模、时间和条款都尚未确定。英伟达、AMD、博通合计表示有意认购最多 50 亿美元，意向不具约束力。",
+      "title": "Meta 启动 350 亿美元增发，另拟发 600 亿",
+      "why": "前两期写到 Meta 自由现金流转负、未来承诺超 8000 亿美元，这次是它给出的答案：从靠自有现金流转向找股东要钱。供应商反过来认购客户股票，钱在产业链里绕了一圈，芯片厂的订单和客户的融资能力绑得更紧。600 亿美元部分还没落地，要看明年股价和市场的承接力。"
+    },
+    {
+      "link": {
+        "anchor": "m-credit",
+        "label": "资本市场 · 信用",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "论坛快报转路透：SpaceX 与阿波罗达成 400 亿美元 AI 芯片融资（2026-10-26）",
+          "level": "媒体转述",
+          "url": "https://tribune.com.pk/story/2637029/spacex-enters-40-billion-deal-with-apollo-for-ai-chip-financing"
+        },
+        {
+          "label": "FPS Review：Anthropic 招股书披露最高 1650 亿美元英伟达算力合同（2026-10-26）",
+          "level": "媒体转述",
+          "url": "https://thefpsreview.com/2026/10/26/anthropic-files-for-ipo-revealing-up-to-165-billion-in-nvidia-gpu-compute-deals-and-a-warning-about-memory-supply"
+        }
+      ],
+      "tag": "算力融资",
+      "text": "据路透 10 月 26 日援引 SpaceX 的监管文件报道，阿波罗旗下一家关联公司将买入 AI 芯片和服务器，再租给 SpaceX，租赁本金合计约 400 亿美元。每笔租约从设备到货起算，期限五年多，预计 2027 年上半年开始起租，双方争取年底前敲定全部条款。SpaceX 首席财务官称，四季度资本开支仍预计 350 亿至 400 亿美元。",
+      "title": "SpaceX 获阿波罗约 400 亿美元芯片租赁融资",
+      "why": "同一天公开的 Anthropic 招股书显示，它向 SpaceXAI 采购的英伟达算力最高达 1205 亿美元。一条链就此连起来：私募信贷出钱买 GPU，SpaceX 租来再卖算力给模型公司。五年租期要靠下游合同来还，一旦模型公司需求或价格不及预期，风险会沿链条传到放贷方。新云已在为融资发愁，这类结构能否复制，要看信用市场的胃口。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "21 世纪经济报道：DeepSeek 全球调用量第一（2026-10-26）",
+          "level": "第三方可核实",
+          "url": "https://21jingji.com/article/20261026/herald/432ebe860ba8f7fcac58645e8237ad81.html"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "据 21 世纪经济报道 10 月 26 日引述模型聚合平台 OpenRouter 数据，10 月 19 日至 25 日这一周，DeepSeek V4.1-Flash 调用量 33.6 万亿 Token，环比增长 801%，排名全球第一，前五名全是中国模型。当周中国模型合计 93.5 万亿 Token，美国模型 22.5 万亿 Token；平台总量 188 万亿 Token。报道称，中国模型的周调用量已连续 26 周超过美国。",
+      "title": "DeepSeek 新模型周调用 33.6 万亿 Token 居首",
+      "why": "低价加开放权重，让中国模型在开发者的“比价货架”上占了大头，这是 Token 价格战的另一面。但 OpenRouter 只是一个第三方平台，用户偏向价格敏感的开发者，OpenAI、Anthropic 的大企业客户多走直连接口，不在统计里。调用量也不等于收入：Token 单价越低，换成收入越少。"
+    }
+  ],
+  "label": "",
+  "watch": [
+    {
+      "text": "SK 海力士发布三季报：市场预期营业利润约 77 万亿韩元，看 HBM4 出货是否再次不及预期，以及长期供货协议进展",
+      "when": "10 月 28 日"
+    },
+    {
+      "text": "微软、Alphabet 发布季报：看资本开支指引和云收入增速，以及会不会像 Meta 一样转向外部融资",
+      "when": "北京时间 29 日凌晨"
+    },
+    {
+      "text": "美联储公布利率决议：利率路径直接影响 SpaceX、新云这类靠举债买 GPU 的融资成本",
+      "when": "北京时间 29 日 02:00"
+    }
+  ],
+  "weekday": "周二"
+}

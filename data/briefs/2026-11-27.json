@@ -1,0 +1,120 @@
+{
+  "asOf": "北京时间 11 月 27 日 07:21",
+  "date": "2026年11月27日",
+  "day": "2026-11-27",
+  "figure": {
+    "src": {
+      "label": "Investing.com（转述彭博）：SAP据报考虑裁员至少1万人（2026-11-26）",
+      "level": "媒体转述",
+      "url": "https://www.investing.com/news/company-news/sap-reportedly-weighs-at-least-10000-job-cuts-in-ai-restructuring-5052712"
+    },
+    "text": "据彭博报道，SAP考虑裁减的至少1万个岗位约占其全球员工（113076人）的9%，与2024年那一轮重组的规模相当。",
+    "unit": "全球员工占比",
+    "value": "9%"
+  },
+  "generated": {
+    "at": "2026-11-26T23:21:45Z",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "sec-energy",
+        "label": "行业分析 01 · 能源与数据中心",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "路透（World Online转载）：日经称JERA与Anthropic、Meta洽谈建数据中心（2026-11-26）",
+          "level": "媒体转述",
+          "url": "https://www.wol.com/2026/11/26/japans-jera-enters-talks-anthropic-meta-build-data-centres-nikkei-reports-6586021/"
+        }
+      ],
+      "tag": "数据中心",
+      "text": "据路透11月26日援引日经新闻报道，日本最大发电企业JERA正与Anthropic、Meta等美国科技公司洽谈，在东京周边电厂附近建设数据中心，以电厂直供方式解决用电。JERA全球首席执行官可儿行夫在采访中称，公司也在与亚马逊、微软和谷歌接触。今年10月，JERA已与戴尔及英国公司RHAELM签署备忘录，首个项目为千叶县一座约150亿美元的超大规模数据中心。相关公司未回应路透置评请求。",
+      "title": "据报日本JERA洽谈为Anthropic和Meta建数据中心",
+      "why": "日本电网接入排队时间长，发电企业直接把算力搬到电厂旁，说明数据中心的瓶颈正从芯片转向通电土地。洽谈尚无金额、装机容量和时间表，能否落地还要看合同。本刊写作工具由Anthropic提供，读者可据此判断本条的利益关联。"
+    },
+    {
+      "link": {
+        "anchor": "t-memory",
+        "label": "热点话题 · 存储涨价",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "首尔经济日报：铠侠与英伟达合作测试SSD承担AI内存角色（2026-11-27）",
+          "level": "媒体转述",
+          "url": "https://en.sedaily.com/world/2026/11/27/kioxia-teams-with-nvidia-to-test-ssds-for-ai-memory-role"
+        }
+      ],
+      "tag": "存储",
+      "text": "据首尔经济日报11月27日援引日经报道，铠侠11月26日表示，已在英伟达AI服务器中装入144块高性能固态硬盘，测试由SSD直接向GPU供数，以扩充高带宽内存（HBM）的容量。铠侠称将于明年送样新一代面向GPU的SSD，处理性能为现有产品的两倍。据Counterpoint统计，2026年二季度铠侠NAND闪存市场份额为14%，居第四，三星为28%。",
+      "title": "铠侠与英伟达测试用SSD扩充AI服务器内存",
+      "why": "HBM产能集中在SK海力士和三星，价格持续上涨；用更便宜的闪存分担部分内存需求，是英伟达分散存储供应的一个办法。SSD在速度上无法替代HBM，能分担多少工作负载、能否进入量产机型，仍有待验证。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "The Next Web（转述彭博）：华为预告新一代AI内存芯片（2026-11-26）",
+          "level": "媒体转述",
+          "url": "https://thenextweb.com/news/huawei-hbm-ai-memory-samsung-sk-hynix-isscc"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "据彭博11月26日报道，华为将于2027年2月在旧金山一场芯片学术会议上发表论文，介绍一种高带宽内存（HBM）设计，数据引脚密度是三星、SK海力士量产产品的两倍。报道称，三星、SK海力士和美光被禁止向中国客户销售HBM，中国库存的进口HBM正在减少；长鑫存储已开始生产HBM，但良率偏低。华为未回应彭博置评请求，三家韩美存储公司股价当日走低。",
+      "title": "据报华为将发布数据引脚翻倍的HBM设计",
+      "why": "HBM是国产AI芯片最紧的环节，昇腾的产量很大程度上取决于能拿到多少内存。会议论文可能只是设计方案，离量产还有距离；何时出货、良率多少，是判断国产替代进度的关键读数。"
+    },
+    {
+      "link": {
+        "label": "新职业观察",
+        "view": "newjobs"
+      },
+      "srcs": [
+        {
+          "label": "Investing.com（转述彭博）：SAP据报考虑裁员至少1万人（2026-11-26）",
+          "level": "媒体转述",
+          "url": "https://www.investing.com/news/company-news/sap-reportedly-weighs-at-least-10000-job-cuts-in-ai-restructuring-5052712"
+        }
+      ],
+      "tag": "就业",
+      "text": "据彭博11月26日援引知情人士报道，德国软件公司SAP正考虑裁减至少1万个岗位，约占全球员工的9%；截至10月30日，SAP员工为113076人。报道称最终人数尚未确定，可能随劳资谈判调整。若成行，这将是SAP两年内第二轮大规模裁员，2024年1月的重组计划涉及约8000个岗位，后上调至9000—10000个。公司未就报道置评。",
+      "title": "据报SAP考虑裁减至少1万个岗位以推进AI重组",
+      "why": "智能体压低了企业软件的估值，软件公司开始用裁员换取AI投入的空间，岗位影响首先落在软件业自身。这一数字来自匿名信源，SAP尚未确认，要看公司正式公告和德国劳资协商的结果。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "Nikkei Asia",
+      "src": {
+        "label": "Tech Times：日本AI法草案要求核验高风险AI用户身份（2026-11-26）",
+        "level": "媒体转述",
+        "url": "https://www.techtimes.com/articles/331574/20261126/japan-ai-law-draft-would-make-providers-verify-identities-cyber-capable-ai-users.htm"
+      },
+      "text": "据读卖新闻11月26日报道，日本拟修订《AI促进法》，前沿模型提供商须核验网络攻击能力模型的用户，拒不整改可处罚；OpenAI、Anthropic等外国公司同样适用。",
+      "title": "日本拟修法，对安全措施不足的AI企业实施检查"
+    }
+  ],
+  "watch": [
+    {
+      "text": "黄仁勋接受众议院三个委员会闭门问询：回任后问询是否如期进行，两党议员会后如何表态。",
+      "when": "12月1日（美东）"
+    },
+    {
+      "text": "迈威尔（Marvell）公布2027财年第三季度业绩：看定制AI芯片与光互连收入，与本周存储、芯片股的走势对照。",
+      "when": "北京时间12月2日清晨"
+    },
+    {
+      "text": "Salesforce公布2027财年第三季度业绩：看智能体产品Agentforce的收入与订单，与SAP据报裁员对照软件业的AI账。",
+      "when": "北京时间12月3日清晨"
+    }
+  ],
+  "weekday": "周五"
+}

@@ -1,0 +1,1242 @@
+{
+  "asOf": "2026-11-04",
+  "changelog": [
+    {
+      "date": "2026-11-04",
+      "text": "首期评估"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-10-31",
+      "segment": "equipment",
+      "src": {
+        "label": "第一财经：半导体设备企业三季报，部分龙头三季度增速放缓（2026-10-31）",
+        "level": "企业披露",
+        "url": "https://www.yicai.com/news/103419463.html"
+      },
+      "text": "北方华创前三季度营收 314.67 亿元、同比 +15.26%，但三季度单季仅增 1.31%；中微称交付已排至 2027 年上半年。"
+    },
+    {
+      "date": "2026-10-29",
+      "segment": "servers",
+      "src": {
+        "label": "新华财经：工业富联三季度净利同比增 60.35%（2026-10-29）",
+        "level": "企业披露",
+        "url": "https://www.cnfin.com/yw-lb/detail/20261029/4488226_1.html"
+      },
+      "text": "工业富联前三季度营收 9414.14 亿元（+55.88%），三季度 AI-ASIC 服务器出货同比增长 1.5 倍。"
+    },
+    {
+      "date": "2026-10-28",
+      "segment": "ai-chips",
+      "src": {
+        "label": "第一财经：摩尔线程第三季度扭亏，季末存货超过前三季度营收（2026-10-28）",
+        "level": "企业披露",
+        "url": "https://www.yicai.com/news/103413752.html"
+      },
+      "text": "摩尔线程三季度营收 15.5 亿元、单季扭亏，但季末存货达 33.63 亿元，前三季度经营现金流 −33.09 亿元。"
+    },
+    {
+      "date": "2026-10-28",
+      "segment": "servers",
+      "src": {
+        "label": "每日经济新闻：浪潮信息三季度净利同比增 43%（2026-10-28）",
+        "level": "企业披露",
+        "url": "https://www.mrjjxw.com/articles/2026-10-28/4625856.html"
+      },
+      "text": "浪潮信息三季度营收 449.50 亿元、归母净利 9.80 亿元，均较二季度下滑。"
+    },
+    {
+      "date": "2026-10-23",
+      "segment": "ai-chips",
+      "src": {
+        "label": "深圳商报·读创（东方财富转载）：寒武纪前三季度净利同比增超 131%（2026-10-23）",
+        "level": "企业披露",
+        "url": "https://wap.eastmoney.com/a/202610233906694215.html"
+      },
+      "text": "寒武纪前三季度营收 95.26 亿元、同比翻倍，归母净利 37.15 亿元，9 月末存货升至 116.65 亿元。"
+    },
+    {
+      "date": "2026-10-23",
+      "segment": "llm",
+      "src": {
+        "label": "Let's Data Science：月之暗面发布 Kimi K3.1 Pro API，开放权重定于 11 月 4 日（2026-10）",
+        "level": "媒体转述",
+        "url": "https://letsdatascience.com/news/moonshot-releases-kimi-k31-pro-api-open-weights-due-nov-4-786e160c"
+      },
+      "text": "月之暗面上线 Kimi K3.1 Pro API（100 万 token 上下文），开放权重计划 11 月 4 日发布。"
+    },
+    {
+      "date": "2026-10-13",
+      "segment": "ai-chips",
+      "src": {
+        "label": "路透社（The Edge 转载）：IDC 报告显示英伟达在华 AI 芯片份额下滑、华为缩小差距（2026-10-13）",
+        "level": "第三方估算",
+        "url": "https://theedgemalaysia.com/node/821603"
+      },
+      "text": "IDC 数据显示，2026 年上半年英伟达在中国数据中心 AI 加速器出货份额降至 34%，华为升至 28%。"
+    },
+    {
+      "date": "2026-10-13",
+      "segment": "optical",
+      "src": {
+        "label": "Squire Patton Boggs：FCC 逻辑部件规则生效（2026-09）",
+        "level": "第三方可核实",
+        "url": "https://www.squirepattonboggs.com/insights/publications/fcc-logic-bearing-hardware-component-rules-take-effect/"
+      },
+      "text": "美国 FCC 关于含受管制清单实体所产逻辑部件设备的授权新规生效，未点名光模块。"
+    },
+    {
+      "date": "2026-10-01",
+      "segment": "materials",
+      "src": {
+        "label": "虎嗅转科创板日报：日系光刻胶巨头集体涨价，国内晶圆厂影响有限（2026-09-24）",
+        "level": "媒体转述",
+        "url": "https://www.huxiu.com/article/4893855.html"
+      },
+      "text": "据报道，日系光刻胶厂商新价格体系自 10 月 1 日起执行，新订单基础涨幅 15%，国内晶圆厂称影响有限。"
+    },
+    {
+      "date": "2026-09-24",
+      "segment": "optical",
+      "src": {
+        "label": "Digital Policy Alert：S.5548 法案提交参议院（2026-09-24）",
+        "level": "第三方可核实",
+        "url": "https://digitalpolicyalert.org/event/44377-securing-national-security-systems-from-chinese-optical-transceivers-act-of-2026-sb-5548-was-introduced-to-the-senate"
+      },
+      "text": "美国参议院提出 S.5548 法案，拟禁止行政机构采购含受管辖中国光模块的产品。"
+    },
+    {
+      "date": "2026-09-17",
+      "segment": "ai-chips",
+      "src": {
+        "label": "每日经济新闻：华为昇腾超节点已部署 1000 多套，下一代昇腾 960 提前亮相（2026-09-17）",
+        "level": "企业披露",
+        "url": "https://www.mrjjxw.com/articles/2026-09-17/4583975.html"
+      },
+      "text": "华为称昇腾超节点已部署 1000 多套、客户 370 多家，昇腾 960 提前至 2027 年一季度就绪。"
+    },
+    {
+      "date": "2026-09-11",
+      "segment": "ai-chips",
+      "src": {
+        "label": "凤凰网财经：燧原科技 9 月 11 日科创板上市（2026-09-09）",
+        "level": "企业披露",
+        "url": "https://finance.ifeng.com/c/8wIBWKSZImn"
+      },
+      "text": "燧原科技登陆科创板，募资约 61.19 亿元；2025 年对腾讯的销售约占营收 84%。"
+    },
+    {
+      "date": "2026-09-04",
+      "segment": "equipment",
+      "src": {
+        "label": "The Star 引 SEMI：二季度全球设备出货同比增 23%（2026-09-04）",
+        "level": "第三方可核实",
+        "url": "https://www.thestar.com.my/business/business-news/2026/09/04/global-semiconductor-equipment-billings-jump-23-in-2q26-on-ai-demand"
+      },
+      "text": "SEMI 数据显示，二季度中国大陆设备出货 119.1 亿美元，同比仅增 5%，仍居全球第一。"
+    },
+    {
+      "date": "2026-08-21",
+      "segment": "optical",
+      "src": {
+        "label": "经济导报（同花顺转载）：中际旭创半年报（2026-08-22）",
+        "level": "企业披露",
+        "url": "https://stock.10jqka.com.cn/20260822/c679192522.shtml"
+      },
+      "text": "中际旭创上半年营收 417.78 亿元（+182.49%），海外收入占比超九成，1.6T 硅光模块进入放量。"
+    },
+    {
+      "date": "2026-08-19",
+      "segment": "ai-chips",
+      "src": {
+        "label": "The Next Web 引《金融时报》：H200 终于抵达中国买家（2026-08-19）",
+        "level": "媒体转述",
+        "url": "https://thenextweb.com/news/nvidia-h200-china-shipments-bytedance-tencent-hong-kong"
+      },
+      "text": "据《金融时报》报道，英伟达 H200 开始运抵字节跳动、腾讯，各约 1 万颗；北京倾向让这类硬件留在内地以外。"
+    },
+    {
+      "date": "2026-08-19",
+      "segment": "nand-ssd",
+      "src": {
+        "label": "中国日报（上交所英文网转载）：存储芯片商通过上市辅导验收（2026-08-20）",
+        "level": "第三方可核实",
+        "url": "https://english.sse.com.cn/news/newsrelease/voice/c/c_20260821_10829630.shtml"
+      },
+      "text": "长江存储通过上市辅导验收；Counterpoint 数据显示其二季度 NAND 位元出货份额 14%，居全球第三。"
+    },
+    {
+      "date": "2026-08-13",
+      "segment": "foundry-advanced",
+      "src": {
+        "label": "新华财经：中芯国际单季销售收入首次突破 30 亿美元（2026-08-13）",
+        "level": "企业披露",
+        "url": "https://www.cnfin.com/yw-lb/detail/20260813/4454978_1.html"
+      },
+      "text": "中芯国际二季度收入 30.06 亿美元，首次单季突破 30 亿美元，产能利用率 93.7%。"
+    },
+    {
+      "date": "2026-08-05",
+      "segment": "dram-hbm",
+      "src": {
+        "label": "中央社：Counterpoint 二季度全球存储报告——长鑫营收份额 7% 居第四（2026-08-05）",
+        "level": "第三方估算",
+        "url": "https://www.cna.com.tw/news/acn/202608050180.aspx"
+      },
+      "text": "Counterpoint 数据显示，长鑫二季度 DRAM 收入份额约 7%，升至全球第四，营收同比增长 716%。"
+    },
+    {
+      "date": "2026-08-04",
+      "segment": "optical",
+      "src": {
+        "label": "Cignal AI：FCC 拟禁新的中国光模块（2026-08-04）",
+        "level": "媒体转述",
+        "url": "https://cignal.ai/2026/08/fcc-ban-on-new-chinese-optical-modules/"
+      },
+      "text": "路透社报道 FCC 拟禁止进口新的中国光模块；Cignal AI 估算中资厂商约占全球数通光器件收入六成。"
+    }
+  ],
+  "intro": "本页按 13 个环节追踪中国 AI 产业链的国产替代进度，从芯片、制造设备到大模型与算力服务。每个环节按国内自给率、技术代差、规模与良率、生态与采用四个维度打 1—5 分（0 为证据不足、待评），分数为编辑部判断，所有数字均标注来源与证据等级。评分每月复核一次，关键事件随周刊每周更新。",
+  "method": {
+    "dims": [
+      {
+        "desc": "国产产品在中国市场的份额（按收入或出货，注明口径）",
+        "key": "share",
+        "name": "国内自给率"
+      },
+      {
+        "desc": "与全球最先进水平的差距",
+        "key": "gap",
+        "name": "技术代差"
+      },
+      {
+        "desc": "量产规模、良率、产能",
+        "key": "scale",
+        "name": "规模与良率"
+      },
+      {
+        "desc": "客户采用、软件生态、供应链配套",
+        "key": "eco",
+        "name": "生态与采用"
+      }
+    ],
+    "levels": [
+      "企业披露",
+      "第三方可核实",
+      "第三方估算",
+      "本刊推算",
+      "媒体转述"
+    ],
+    "scale": "每项 1—5 分：1 受制、2 起步、3 可用、4 主流可替代、5 自主或领先；评分为编辑部判断",
+    "stages": [
+      "受制",
+      "起步",
+      "替代中",
+      "基本自主",
+      "全球领先"
+    ]
+  },
+  "segments": [
+    {
+      "benchmark": "英伟达仍是中国市场出货第一（2026 上半年约 34%），其最新一代 GPU 依托台积电先进制程与 CoWoS 封装。",
+      "bottleneck": "中芯先进制程产能与良率、HBM 供给决定能出多少货；单芯片性能差距靠超节点系统规模弥补。",
+      "chain": "算力硬件",
+      "id": "ai-chips",
+      "indicators": [
+        {
+          "date": "2026-06",
+          "name": "中国数据中心 AI 加速器出货份额（按出货量，2026 上半年）",
+          "src": {
+            "label": "路透社（The Edge 转载）：IDC 报告显示英伟达在华 AI 芯片份额下滑、华为缩小差距（2026-10-13）",
+            "level": "第三方估算",
+            "url": "https://theedgemalaysia.com/node/821603"
+          },
+          "value": "英伟达 34%（67.8 万片，同比 −44%）；华为 28%（57.2 万片）"
+        },
+        {
+          "date": "2026-06",
+          "name": "国产厂商合计出货份额（按出货量，2026 上半年，IDC 分项加总）",
+          "src": {
+            "label": "C114 通信网：IDC 报告——英伟达中国市场 AI 芯片份额下滑（2026-10-13）",
+            "level": "本刊推算",
+            "url": "https://m.c114.com.cn/w16-1319048.html"
+          },
+          "value": "约 47%（华为 28%、平头哥 7%、寒武纪 5%、昆仑芯 4%、海光 3%；未含其余国产厂商）"
+        },
+        {
+          "date": "2025-12",
+          "name": "国产加速卡全年出货份额（按出货量，2025 年）",
+          "src": {
+            "label": "路透社（Khaleej Times 转载）：IDC 称中国芯片商拿下本土市场近半（2026-04-01）",
+            "level": "第三方估算",
+            "url": "https://www.khaleejtimes.com/business/tech/chinese-chipmakers-claim-nearly-half-of-of-local-market-as-nvidias-lead-shrinks-idc-says"
+          },
+          "value": "约 41%（165 万片，全市场约 400 万片）"
+        },
+        {
+          "date": "2026-09",
+          "name": "寒武纪前三季度营收（2026）",
+          "src": {
+            "label": "深圳商报·读创（东方财富转载）：寒武纪前三季度净利同比增超 131%（2026-10-23）",
+            "level": "企业披露",
+            "url": "https://wap.eastmoney.com/a/202610233906694215.html"
+          },
+          "value": "95.26 亿元，同比 +106.76%；归母净利 37.15 亿元；9 月末存货 116.65 亿元"
+        },
+        {
+          "date": "2026",
+          "name": "华为昇腾 950PR 2026 年产量目标（报道）",
+          "src": {
+            "label": "Tom's Hardware：华为预计今年 AI 芯片收入约 120 亿美元（2026-05-05）",
+            "level": "媒体转述",
+            "url": "https://www.tomshardware.com/tech-industry/huawei-expects-12-billion-in-ai-chip-revenue-this-year-as-nvidias-china-market-share-hits-zero"
+          },
+          "value": "约 75 万颗，报道称仍低于需求"
+        }
+      ],
+      "name": "AI 计算芯片（GPU / NPU）",
+      "nextCheck": [
+        {
+          "date": "2026-12",
+          "what": "昇腾 950 超节点能否批量交付；DeepSeek 称 V4-Pro 价格将随之大幅下调"
+        },
+        {
+          "date": "2027-04",
+          "what": "IDC 2026 全年中国加速器出货份额，看国产是否过半"
+        }
+      ],
+      "players": [
+        "华为昇腾",
+        "寒武纪",
+        "海光信息",
+        "平头哥",
+        "昆仑芯",
+        "摩尔线程",
+        "沐曦",
+        "燧原",
+        "壁仞"
+      ],
+      "scores": {
+        "eco": 3,
+        "gap": 2,
+        "scale": 3,
+        "share": 3
+      },
+      "stage": "替代中",
+      "trend": "up",
+      "verdict": "按出货量国产已占中国数据中心市场近半，但单芯片性能仍落后，出货量受制于先进制程与 HBM 供给。"
+    },
+    {
+      "benchmark": "三星、SK 海力士、美光二季度 DRAM 收入份额约 39%、26%、25%，并已量产 HBM3E。",
+      "bottleneck": "HBM 的堆叠、良率与无 EUV 条件下的工艺推进；国产昇腾等芯片的 HBM 来源有限。",
+      "chain": "算力硬件",
+      "id": "dram-hbm",
+      "indicators": [
+        {
+          "date": "2026-06",
+          "name": "长鑫 DRAM 全球收入份额（2026 年二季度）",
+          "src": {
+            "label": "TrendForce（Evertiq 转载）：2026 年二季度 DRAM 产业营收与排名（2026-09-07）",
+            "level": "第三方估算",
+            "url": "https://evertiq.com/news/2026-09-07-dram-industry-revenue-surges-595-in-q2-as-supply-lags-demand"
+          },
+          "value": "约 9.5%—10%，全球第四（TrendForce 9.5%；Counterpoint 9 月版 10%，8 月初版 7%）"
+        },
+        {
+          "date": "2026-06",
+          "name": "长鑫 DRAM 营收同比增速（2026 年二季度）",
+          "src": {
+            "label": "证券时报（同花顺转载）：机构发布二季度 DRAM 格局，长鑫增长迅速（2026-08-04）",
+            "level": "第三方估算",
+            "url": "https://stock.10jqka.com.cn/20260804/c678651642.shtml"
+          },
+          "value": "+716%"
+        },
+        {
+          "date": "2026-07",
+          "name": "长鑫 DRAM 位元出货份额（上市时点）",
+          "src": {
+            "label": "科技新报：TrendForce、Counterpoint 看长鑫上市（2026-07-16）",
+            "level": "第三方估算",
+            "url": "https://technews.tw/2026/07/16/trendforce-counterpoint-see-cxmt-ipo/"
+          },
+          "value": "约 9%（Counterpoint 预计 2028 年约 11%）"
+        },
+        {
+          "date": "2026-05",
+          "name": "长鑫 HBM3 量产时间表",
+          "src": {
+            "label": "Digital Today：中国低端 HBM 战线扩大（2026-05-21）",
+            "level": "媒体转述",
+            "url": "https://www.digitaltoday.co.kr/en/view/57201/china-led-low-spec-hbm-front-expands-raising-concerns-over-impact-on-korean-memory-profits"
+          },
+          "value": "业界目标 2026 年底前量产；DigiTimes 认为年内量产可能性不大"
+        }
+      ],
+      "name": "存储 · DRAM 与 HBM",
+      "nextCheck": [
+        {
+          "date": "2026-12",
+          "what": "长鑫 HBM3 是否如业界目标在年底前量产"
+        },
+        {
+          "date": "2026-11",
+          "what": "Counterpoint 三季度 DRAM 份额，长鑫能否守住第四"
+        }
+      ],
+      "players": [
+        "长鑫科技",
+        "长电科技（HBM 封装合作）",
+        "通富微电（HBM 封装合作）",
+        "武汉新芯"
+      ],
+      "scores": {
+        "eco": 2,
+        "gap": 2,
+        "scale": 3,
+        "share": 2
+      },
+      "stage": "起步",
+      "trend": "up",
+      "verdict": "通用 DRAM 已升至全球第四，但 AI 芯片所需 HBM3 仍处送样阶段，是国产算力最紧的环节之一。"
+    },
+    {
+      "benchmark": "三星、SK 海力士位元出货份额分别约 25%、22%，并主导企业级 SSD 市场。",
+      "bottleneck": "产品结构偏消费级，企业级 SSD 与主控、固件生态仍需在 AI 数据中心客户处验证。",
+      "chain": "算力硬件",
+      "id": "nand-ssd",
+      "indicators": [
+        {
+          "date": "2026-06",
+          "name": "长江存储 NAND 位元出货份额（2026 年二季度）",
+          "src": {
+            "label": "中国日报（上交所英文网转载）：存储芯片商通过上市辅导验收（2026-08-20）",
+            "level": "第三方估算",
+            "url": "https://english.sse.com.cn/news/newsrelease/voice/c/c_20260821_10829630.shtml"
+          },
+          "value": "14%，全球第三（三星 25%、SK 海力士 22%）"
+        },
+        {
+          "date": "2026-06",
+          "name": "长江存储 NAND 收入排名（2026 年二季度）",
+          "src": {
+            "label": "TweakTown：长江存储 NAND 位元出货升至全球第三（引 Counterpoint 2026-08-12 数据）",
+            "level": "第三方估算",
+            "url": "https://tweaktown.com/news/113106/chinas-ymtc-has-climbed-to-third-place-in-global-nand-flash-shipments/index.html"
+          },
+          "value": "全球第五（位元第三，收入落后于美光、铠侠）"
+        },
+        {
+          "date": "2026-08",
+          "name": "量产层数",
+          "src": {
+            "label": "中国日报（上交所英文网转载）：存储芯片商通过上市辅导验收（2026-08-20）",
+            "level": "媒体转述",
+            "url": "https://english.sse.com.cn/news/newsrelease/voice/c/c_20260821_10829630.shtml"
+          },
+          "value": "267 层（Xtacking 4.0），300 层以上在研"
+        },
+        {
+          "date": "2026-06",
+          "name": "企业级 SSD 占全球 NAND 出货（行业口径，2026 年二季度）",
+          "src": {
+            "label": "Counterpoint：服务器需求推升企业级 SSD 占 NAND 出货 48%（2026-08-12）",
+            "level": "第三方估算",
+            "url": "https://counterpointresearch.com/cn/insights/server-led-essds-hit-48-percent-of-nand-shipments"
+          },
+          "value": "48%"
+        }
+      ],
+      "name": "存储 · NAND 与企业级 SSD",
+      "nextCheck": [
+        {
+          "date": "2026-11",
+          "what": "Counterpoint 三季度 NAND 份额与收入排名"
+        },
+        {
+          "date": "2027",
+          "what": "300 层以上产品量产与 IPO 申报进展"
+        }
+      ],
+      "players": [
+        "长江存储"
+      ],
+      "scores": {
+        "eco": 3,
+        "gap": 3,
+        "scale": 3,
+        "share": 3
+      },
+      "stage": "替代中",
+      "trend": "up",
+      "verdict": "长江存储位元出货已居全球第三，但收入仅排第五，产品偏消费级，企业级 SSD 是下一步。"
+    },
+    {
+      "benchmark": "台积电、三星已量产比 5nm 更先进的节点；TechInsights 认为 N+3 与其商用 5nm 仍有明显差距。",
+      "bottleneck": "缺少 EUV，只能靠多重曝光，导致成本、周期（约为台积电两倍）与良率受限。",
+      "chain": "制造与设备",
+      "id": "foundry-advanced",
+      "indicators": [
+        {
+          "date": "2026-06",
+          "name": "中芯国际二季度收入（2026）",
+          "src": {
+            "label": "新华财经：中芯国际单季销售收入首次突破 30 亿美元（2026-08-13）",
+            "level": "企业披露",
+            "url": "https://www.cnfin.com/yw-lb/detail/20260813/4454978_1.html"
+          },
+          "value": "30.06 亿美元，同比 +36.1%；毛利率 25.3%"
+        },
+        {
+          "date": "2026-06",
+          "name": "中芯国际产能利用率与月产能（2026 年二季度）",
+          "src": {
+            "label": "新华财经：中芯国际单季销售收入首次突破 30 亿美元（2026-08-13）",
+            "level": "企业披露",
+            "url": "https://www.cnfin.com/yw-lb/detail/20260813/4454978_1.html"
+          },
+          "value": "93.7%；109.65 万片/月（折合 8 英寸）"
+        },
+        {
+          "date": "2025-12",
+          "name": "N+3 工艺水平",
+          "src": {
+            "label": "TechInsights：麒麟 9030 拆解确认中芯 N+3（2025-12-11）",
+            "level": "第三方可核实",
+            "url": "https://www.techinsights.com/blog/smic-n3-confirmed-kirin-9030-analysis-reveals-how-close-smic-5nm"
+          },
+          "value": "麒麟 9030 确认采用 N+3（7nm 级演进），微缩程度明显不及台积电、三星商用 5nm"
+        },
+        {
+          "date": "2025-09",
+          "name": "中芯先进节点月产能（估算）",
+          "src": {
+            "label": "Tom's Hardware 引摩根大通、SemiAnalysis：国产 AI 芯片扩产受制于 HBM 与晶圆产能（2025-09-10）",
+            "level": "第三方估算",
+            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinas-chip-champions-ramp-up-production-of-ai-accelerators-at-domestic-fabs-but-hbm-and-fab-production-capacity-are-towering-bottlenecks"
+          },
+          "value": "2025 年底约 4.5 万片、2026 年约 6 万片"
+        }
+      ],
+      "name": "晶圆制造 · 先进制程",
+      "nextCheck": [
+        {
+          "date": "2026-11",
+          "what": "中芯三季度业绩：毛利率 26%—28% 指引是否兑现、先进产能扩张口径"
+        }
+      ],
+      "players": [
+        "中芯国际",
+        "华虹半导体"
+      ],
+      "scores": {
+        "eco": 2,
+        "gap": 2,
+        "scale": 2,
+        "share": 0
+      },
+      "stage": "起步",
+      "trend": "up",
+      "verdict": "已在无 EUV 条件下量产 5nm 级 N+3，但微缩程度、先进产能与良率均明显受限。"
+    },
+    {
+      "benchmark": "ASML、应用材料、泛林、东京电子、KLA 主导全球市场；EUV 光刻机仅 ASML 可供。",
+      "bottleneck": "光刻（浸没式 DUV 仍在验证、EUV 空白）与量测检测；部分龙头三季度增速放缓、交付承压。",
+      "chain": "制造与设备",
+      "id": "equipment",
+      "indicators": [
+        {
+          "date": "2025-12",
+          "name": "中国晶圆厂设备国产化率（2025 年，按金额）",
+          "src": {
+            "label": "每日经济新闻引伯恩斯坦：国产化率跃升，自主替代加速（2026-06-11）",
+            "level": "第三方估算",
+            "url": "https://www.nbd.com.cn/articles/2026-06-11/4423339.html"
+          },
+          "value": "约 21%（2024 年约 16%）"
+        },
+        {
+          "date": "2025-12",
+          "name": "分环节国产化率（2025 年）",
+          "src": {
+            "label": "每日经济新闻引伯恩斯坦：国产化率跃升，自主替代加速（2026-06-11）",
+            "level": "第三方估算",
+            "url": "https://www.nbd.com.cn/articles/2026-06-11/4423339.html"
+          },
+          "value": "刻蚀 31%、薄膜沉积 27%、掺杂 13%、量测检测 10%、光刻不足 1%"
+        },
+        {
+          "date": "2026-06",
+          "name": "中国大陆半导体设备出货额（2026 年二季度）",
+          "src": {
+            "label": "The Star 引 SEMI：二季度全球设备出货同比增 23%（2026-09-04）",
+            "level": "第三方可核实",
+            "url": "https://www.thestar.com.my/business/business-news/2026/09/04/global-semiconductor-equipment-billings-jump-23-in-2q26-on-ai-demand"
+          },
+          "value": "119.1 亿美元，同比 +5%，全球第一"
+        },
+        {
+          "date": "2026-09",
+          "name": "北方华创前三季度营收（2026）",
+          "src": {
+            "label": "第一财经：半导体设备企业三季报，部分龙头三季度增速放缓（2026-10-31）",
+            "level": "企业披露",
+            "url": "https://www.yicai.com/news/103419463.html"
+          },
+          "value": "314.67 亿元，同比 +15.26%；三季度单季 +1.31%"
+        }
+      ],
+      "name": "半导体设备",
+      "nextCheck": [
+        {
+          "date": "2026-12",
+          "what": "SEMI 三季度中国大陆设备出货，看国产占比是否继续抬升"
+        },
+        {
+          "date": "2027-06",
+          "what": "国产浸没式 DUV 是否如报道向中芯、华虹、长鑫首批交付"
+        }
+      ],
+      "players": [
+        "北方华创",
+        "中微公司",
+        "拓荆科技",
+        "盛美上海",
+        "华海清科",
+        "中科飞测",
+        "上海微电子"
+      ],
+      "scores": {
+        "eco": 3,
+        "gap": 2,
+        "scale": 3,
+        "share": 2
+      },
+      "stage": "替代中",
+      "trend": "up",
+      "verdict": "整体国产化率约两成并逐年提升，刻蚀、薄膜沉积进展最快，光刻不足 1% 仍是最大短板。"
+    },
+    {
+      "benchmark": "新思、楷登、西门子 EDA 2024 年合计约占全球 74%（TrendForce）。",
+      "bottleneck": "数字后端与先进节点（5nm 以下）工具缺位，并购整合进展不顺。",
+      "chain": "制造与设备",
+      "id": "eda-ip",
+      "indicators": [
+        {
+          "date": "2025",
+          "name": "海外三巨头在中国 EDA 市场合计份额",
+          "src": {
+            "label": "TrendForce 引电子工程专辑：国产 EDA 企业芯华章筹备 IPO（2025-12-30）",
+            "level": "第三方估算",
+            "url": "https://www.trendforce.com/news/2025/12/30/news-five-year-old-chinese-eda-firm-univista-sets-sights-on-ipo-led-by-ex-synopsys-and-cadence-team/"
+          },
+          "value": "超过 80%"
+        },
+        {
+          "date": "2026-10",
+          "name": "国产 EDA 渗透率",
+          "src": {
+            "label": "同花顺财经引浙商证券：维持华大九天评级的行业判断（2026-10-15）",
+            "level": "第三方估算",
+            "url": "https://stock.10jqka.com.cn/20261015/c680724283.shtml"
+          },
+          "value": "约 18%"
+        },
+        {
+          "date": "2026-06",
+          "name": "华大九天上半年营收（2026）",
+          "src": {
+            "label": "格隆汇转华创证券：华大九天 2026 年半年报点评（2026-09-10）",
+            "level": "企业披露",
+            "url": "https://m.gelonghui.com/news/5309812"
+          },
+          "value": "5.66 亿元，同比 +12.95%；归母净利 −0.45 亿元"
+        },
+        {
+          "date": "2026-06",
+          "name": "华大九天 PDK 覆盖",
+          "src": {
+            "label": "格隆汇转华创证券：华大九天 2026 年半年报点评（2026-09-10）",
+            "level": "企业披露",
+            "url": "https://m.gelonghui.com/news/5309812"
+          },
+          "value": "覆盖国内晶圆厂 70% 以上工艺节点"
+        }
+      ],
+      "name": "EDA 与 IP",
+      "nextCheck": [
+        {
+          "date": "2027-04",
+          "what": "华大九天 2026 年报：收入增速与数字全流程工具落地"
+        }
+      ],
+      "players": [
+        "华大九天",
+        "概伦电子",
+        "广立微",
+        "芯和半导体",
+        "合见工软",
+        "芯华章"
+      ],
+      "scores": {
+        "eco": 2,
+        "gap": 2,
+        "scale": 2,
+        "share": 2
+      },
+      "stage": "起步",
+      "trend": "flat",
+      "verdict": "模拟与平板显示 EDA 已可用，数字全流程与先进工艺仍依赖海外三巨头。"
+    },
+    {
+      "benchmark": "日本企业占全球光刻胶七成以上、高端 EUV 光刻胶约 95%（工商时报，经 TrendForce 转引）。",
+      "bottleneck": "ArF/EUV 光刻胶及其树脂、光敏剂等原材料仍大多进口，客户验证周期长。",
+      "chain": "制造与设备",
+      "id": "materials",
+      "indicators": [
+        {
+          "date": "2026-07",
+          "name": "半导体光刻胶国产化率（中国电子材料行业协会口径）",
+          "src": {
+            "label": "智通财经转方正证券：光刻材料全链条国产提速（2026-07-02）",
+            "level": "第三方估算",
+            "url": "https://www.zhitongcaijing.com/content/detail/1462184.html"
+          },
+          "value": "g/i 线约 20%—25%、KrF 约 3%、ArF 不足 1%"
+        },
+        {
+          "date": "2025-12",
+          "name": "12 英寸硅片国产化率（2025 年）",
+          "src": {
+            "label": "虎嗅引集微咨询：国产 12 英寸大硅片进入三极时代（2026-07-27）",
+            "level": "第三方估算",
+            "url": "https://m.huxiu.com/article/4878499.html"
+          },
+          "value": "15%—20%"
+        },
+        {
+          "date": "2025-12",
+          "name": "中国硅片厂商全球产能份额",
+          "src": {
+            "label": "虎嗅引伯恩斯坦：国产 12 英寸大硅片进入三极时代（2026-07-27）",
+            "level": "第三方估算",
+            "url": "https://m.huxiu.com/article/4878499.html"
+          },
+          "value": "2025 年约 28%，预计 2026 年约 32%"
+        },
+        {
+          "date": "2026-10",
+          "name": "日系光刻胶调价（报道）",
+          "src": {
+            "label": "虎嗅转科创板日报：日系光刻胶巨头集体涨价，国内晶圆厂影响有限（2026-09-24）",
+            "level": "媒体转述",
+            "url": "https://www.huxiu.com/article/4893855.html"
+          },
+          "value": "2026-10-01 起新订单基础涨幅 15%，ArF 长协上调 16%—22%"
+        }
+      ],
+      "name": "关键材料（光刻胶、硅片、电子特气、靶材）",
+      "nextCheck": [
+        {
+          "date": "2026-12",
+          "what": "日系涨价后国产 ArF 光刻胶在主要晶圆厂的导入与批量供货"
+        }
+      ],
+      "players": [
+        "彤程新材",
+        "南大光电",
+        "鼎龙股份",
+        "沪硅产业",
+        "西安奕材"
+      ],
+      "scores": {
+        "eco": 2,
+        "gap": 2,
+        "scale": 3,
+        "share": 2
+      },
+      "stage": "起步",
+      "trend": "up",
+      "verdict": "12 英寸硅片产能快速扩张，高端 ArF 光刻胶国产化率仍处低个位数。"
+    },
+    {
+      "benchmark": "台积电 CoWoS 2026 年月产能估计 12 万—14 万片，外包封测伙伴另增 5 万—6 万片。",
+      "bottleneck": "国内 2.5D/3D 产能规模与良率缺少公开数据，新产线多在 2027—2028 年投产。",
+      "chain": "制造与设备",
+      "id": "advanced-packaging",
+      "indicators": [
+        {
+          "date": "2025-12",
+          "name": "盛合晶微营收与利润（2025 年）",
+          "src": {
+            "label": "投资界：今年科创板最大 IPO 敲钟，盛合晶微市值 1400 亿（2026-04-21）",
+            "level": "企业披露",
+            "url": "https://news.pedaily.cn/202604/562960.shtml"
+          },
+          "value": "营收 65.21 亿元；归母净利 9.23 亿元（2022 年亏损 3.29 亿元）"
+        },
+        {
+          "date": "2026-06",
+          "name": "长电科技临港先进封装基地",
+          "src": {
+            "label": "证券时报（同花顺转载）：国产先进封装掀扩产潮（2026-06-26）",
+            "level": "企业披露",
+            "url": "https://news.10jqka.com.cn/20260626/c677726061.shtml"
+          },
+          "value": "投资 78 亿元，分两期，计划 2028 年下半年建成"
+        },
+        {
+          "date": "2026-06",
+          "name": "通富微电定增投向",
+          "src": {
+            "label": "证券时报（同花顺转载）：国产先进封装掀扩产潮（2026-06-26）",
+            "level": "企业披露",
+            "url": "https://news.10jqka.com.cn/20260626/c677726061.shtml"
+          },
+          "value": "募资 42.2 亿元，其中 7.24 亿元用于高性能计算与通信封装"
+        },
+        {
+          "date": "2026-06",
+          "name": "台积电 CoWoS 月产能（对标，估算）",
+          "src": {
+            "label": "TrendForce 引经济日报：台积电 CoWoS 供需缺口有望收窄（2026-06-15）",
+            "level": "媒体转述",
+            "url": "https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands"
+          },
+          "value": "2026 年约 12 万—14 万片"
+        }
+      ],
+      "name": "先进封装（2.5D / 3D）",
+      "nextCheck": [
+        {
+          "date": "2027-04",
+          "what": "盛合晶微、长电 2026 年报中的 2.5D 收入与产能披露"
+        }
+      ],
+      "players": [
+        "盛合晶微",
+        "长电科技",
+        "通富微电",
+        "华天科技"
+      ],
+      "scores": {
+        "eco": 3,
+        "gap": 0,
+        "scale": 2,
+        "share": 0
+      },
+      "stage": "替代中",
+      "trend": "up",
+      "verdict": "2.5D 已在大陆量产并盈利，但主要扩产要到 2027—2028 年落地，产能是近期约束。"
+    },
+    {
+      "benchmark": "高速 EML 激光器与 DSP 主要来自博通、Marvell、Coherent、Lumentum 等海外厂商。",
+      "bottleneck": "光芯片与 DSP 进口依赖；对美收入占比高，美国 FCC 与国会动向构成市场准入风险。",
+      "chain": "网络与整机",
+      "id": "optical",
+      "indicators": [
+        {
+          "date": "2026-03",
+          "name": "中资厂商全球数通光器件份额（按收入，2026 年一季度）",
+          "src": {
+            "label": "Cignal AI：FCC 拟禁新的中国光模块（2026-08-04）",
+            "level": "第三方估算",
+            "url": "https://cignal.ai/2026/08/fcc-ban-on-new-chinese-optical-modules/"
+          },
+          "value": "合计约 60%；中际旭创约 34%（全球市场 77 亿美元）"
+        },
+        {
+          "date": "2026",
+          "name": "中国厂商全球光模块代工产能份额（2026 年）",
+          "src": {
+            "label": "I-Connect007 转 TrendForce：中国占光模块产出 56%，短期难脱钩（2026-08-06）",
+            "level": "第三方估算",
+            "url": "https://iconnect007.com/article/151083/china-holds-56-of-optical-module-output-shortterm-decoupling-unlikely/151080/smt"
+          },
+          "value": "约 56%"
+        },
+        {
+          "date": "2026-06",
+          "name": "中际旭创上半年营收（2026）",
+          "src": {
+            "label": "经济导报（同花顺转载）：中际旭创半年报（2026-08-22）",
+            "level": "企业披露",
+            "url": "https://stock.10jqka.com.cn/20260822/c679192522.shtml"
+          },
+          "value": "417.78 亿元，同比 +182.49%；海外收入占比超九成"
+        },
+        {
+          "date": "2026-04",
+          "name": "25G 以上高速光芯片国产化率",
+          "src": {
+            "label": "PhotonCap：中国光模块占全球前十中七席，为何赚钱的仍是芯片公司（2026-04-18）",
+            "level": "媒体转述",
+            "url": "https://photoncap.net/p/chinese-optical-modules-own-7-of"
+          },
+          "value": "低于 15%；DSP 由博通、Marvell 双寡头供应，暂无成熟国产替代"
+        }
+      ],
+      "name": "光模块与光芯片",
+      "nextCheck": [
+        {
+          "date": "2026-12",
+          "what": "FCC 是否发布针对中国光模块的规则；S.5548 法案审议进展"
+        },
+        {
+          "date": "2027-03",
+          "what": "国产 100G/200G EML 批量出货与在 1.6T 模块中的占比"
+        }
+      ],
+      "players": [
+        "中际旭创",
+        "新易盛",
+        "光迅科技",
+        "长光华芯",
+        "源杰科技"
+      ],
+      "scores": {
+        "eco": 2,
+        "gap": 3,
+        "scale": 4,
+        "share": 4
+      },
+      "stage": "替代中",
+      "trend": "up",
+      "verdict": "光模块制造全球领先，但 25G 以上光芯片与 DSP 仍主要依赖进口，需分开看。"
+    },
+    {
+      "benchmark": "英伟达机柜级系统是全球 AI 服务器标杆；华为以 1024 卡 Atlas 950 超节点对标。",
+      "bottleneck": "GPU、CPU、存储等核心器件依赖其他环节；工业富联的高增长主要来自全球云计算订单，不直接等同于国内替代。",
+      "chain": "网络与整机",
+      "id": "servers",
+      "indicators": [
+        {
+          "date": "2025-06",
+          "name": "中国加速服务器市场（2025 上半年）",
+          "src": {
+            "label": "老虎证券转 IDC：中国加速服务器市场上半年达 160 亿美元（2025-10-09）",
+            "level": "第三方估算",
+            "url": "https://www.itiger.com/news/1165230665"
+          },
+          "value": "160 亿美元，同比翻倍以上；浪潮、新华三、联想合计收入份额近 50%"
+        },
+        {
+          "date": "2026-09",
+          "name": "浪潮信息前三季度营收（2026）",
+          "src": {
+            "label": "每日经济新闻：浪潮信息三季度净利同比增 43%（2026-10-28）",
+            "level": "企业披露",
+            "url": "https://www.mrjjxw.com/articles/2026-10-28/4625856.html"
+          },
+          "value": "1293.29 亿元，同比 +7.18%；归母净利 39.32 亿元，同比 +165.32%"
+        },
+        {
+          "date": "2026-09",
+          "name": "工业富联前三季度营收（2026）",
+          "src": {
+            "label": "新华财经：工业富联三季度净利同比增 60.35%（2026-10-29）",
+            "level": "企业披露",
+            "url": "https://www.cnfin.com/yw-lb/detail/20261029/4488226_1.html"
+          },
+          "value": "9414.14 亿元，同比 +55.88%；三季度云计算业务营收同比 +75%"
+        },
+        {
+          "date": "2026-09",
+          "name": "昇腾超节点部署量",
+          "src": {
+            "label": "每日经济新闻：华为昇腾超节点已部署 1000 多套（2026-09-17）",
+            "level": "企业披露",
+            "url": "https://www.mrjjxw.com/articles/2026-09-17/4583975.html"
+          },
+          "value": "1000 多套，客户 370 多家"
+        },
+        {
+          "date": "2025-12",
+          "name": "液冷服务器渗透率",
+          "src": {
+            "label": "川观新闻引中商产业研究院：液冷数据中心走向规模化部署（2026-07-13）",
+            "level": "第三方估算",
+            "url": "https://cbgc.scol.com.cn/news/7755364"
+          },
+          "value": "2025 年约 20%，预计 2026 年约 37%"
+        }
+      ],
+      "name": "服务器、整机与配套",
+      "nextCheck": [
+        {
+          "date": "2027-06",
+          "what": "Atlas 960 超节点按计划上市（风冷 2027 年二季度、液冷三季度）"
+        }
+      ],
+      "players": [
+        "浪潮信息",
+        "工业富联",
+        "新华三",
+        "联想",
+        "宁畅",
+        "华为"
+      ],
+      "scores": {
+        "eco": 3,
+        "gap": 4,
+        "scale": 4,
+        "share": 4
+      },
+      "stage": "基本自主",
+      "trend": "up",
+      "verdict": "整机与超节点系统集成已基本自主，但内部核心芯片仍取决于其他环节的替代进度。"
+    },
+    {
+      "benchmark": "英伟达 CUDA 仍是全球 AI 训练与推理软件的事实标准。",
+      "bottleneck": "大规模训练的稳定性与工具链成熟度；各家国产芯片软件栈分散，迁移成本高。",
+      "chain": "软件与模型",
+      "id": "software-stack",
+      "indicators": [
+        {
+          "date": "2026-09",
+          "name": "CANN 社区月活开发者",
+          "src": {
+            "label": "Techzine：从基础设施到智能体，华为全面押注开源（2026-09-28）",
+            "level": "企业披露",
+            "url": "https://www.techzine.eu/blogs/infrastructure/144594/from-infrastructure-to-agents-huawei-goes-all-in-on-open-source/"
+          },
+          "value": "5200 多人，外部开发者占 61%"
+        },
+        {
+          "date": "2026-09",
+          "name": "基于昇腾与 CANN 原生预训练的模型",
+          "src": {
+            "label": "Techzine：从基础设施到智能体，华为全面押注开源（2026-09-28）",
+            "level": "企业披露",
+            "url": "https://www.techzine.eu/blogs/infrastructure/144594/from-infrastructure-to-agents-huawei-goes-all-in-on-open-source/"
+          },
+          "value": "40 多个"
+        },
+        {
+          "date": "2026-04",
+          "name": "DeepSeek V4 国产芯片适配（2026-04-24 发布）",
+          "src": {
+            "label": "DeepTech（搜狐转载）：DeepSeek V4 适配昇腾，去英伟达化走到哪一步（2026-10-03）",
+            "level": "企业披露",
+            "url": "https://m.sohu.com/a/1083707773_354973"
+          },
+          "value": "昇腾首日支持推理；寒武纪当日完成 vLLM 适配；智源 FlagOS 在 8 种以上芯片架构部署 V4-Flash"
+        },
+        {
+          "date": "2026-04",
+          "name": "DeepSeek V4 训练硬件",
+          "src": {
+            "label": "DeepTech（搜狐转载）：DeepSeek V4 适配昇腾，去英伟达化走到哪一步（2026-10-03）",
+            "level": "媒体转述",
+            "url": "https://m.sohu.com/a/1083707773_354973"
+          },
+          "value": "华为称部分训练使用昇腾；有媒体推测主体仍用英伟达，未获证实"
+        }
+      ],
+      "name": "软件栈与开发生态",
+      "nextCheck": [
+        {
+          "date": "2027-03",
+          "what": "昇腾 960 就绪，下一代头部国产模型是否以国产芯片完成主体训练"
+        }
+      ],
+      "players": [
+        "华为（CANN / MindSpore）",
+        "寒武纪",
+        "智源研究院（FlagOS）",
+        "DeepSeek（TileLang）"
+      ],
+      "scores": {
+        "eco": 3,
+        "gap": 2,
+        "scale": 2,
+        "share": 2
+      },
+      "stage": "起步",
+      "trend": "up",
+      "verdict": "主流开源模型已能首日适配国产芯片推理，但训练侧与开发者规模仍明显落后于 CUDA。"
+    },
+    {
+      "benchmark": "Google、Anthropic、OpenAI 的闭源模型占据 Artificial Analysis 智能指数 v5 前五。",
+      "bottleneck": "前沿训练算力（高端 GPU 获取受限）与闭源前沿差距；商业化收入远低于调用量份额。",
+      "chain": "软件与模型",
+      "id": "llm",
+      "indicators": [
+        {
+          "date": "2026-04",
+          "name": "中美头部模型差距（LMArena，2026 年 4 月）",
+          "src": {
+            "label": "Implicator 解读斯坦福 AI Index 2026：美国领先中国 2.7%（2026-04-13）",
+            "level": "第三方可核实",
+            "url": "https://www.implicator.ai/stanfords-2026-ai-index-puts-us-lead-over-china-at-2-7-as-deepseek-v4-stalls/"
+          },
+          "value": "39 Elo 分（约 2.7%）；14 个月前约 5 分"
+        },
+        {
+          "date": "2025-12",
+          "name": "中国模型落后美国前沿的时间（Epoch 能力指数）",
+          "src": {
+            "label": "Epoch AI：自 2023 年以来中国模型平均落后美国前沿 7 个月（2026-01-02）",
+            "level": "第三方可核实",
+            "url": "https://epoch.ai/data-insights/us-vs-china-eci"
+          },
+          "value": "2023 年以来平均约 7 个月（最短 4 个月、最长 14 个月）"
+        },
+        {
+          "date": "2026-11",
+          "name": "Artificial Analysis 智能指数 v5（2026-11-04 抓取）",
+          "src": {
+            "label": "Artificial Analysis：模型排行榜（2026-11-04 访问）",
+            "level": "第三方可核实",
+            "url": "https://artificialanalysis.ai/models"
+          },
+          "value": "总榜前五均为美国闭源模型（榜首 60 分）；开源权重前三均为中国模型（最高 33 分）"
+        },
+        {
+          "date": "2026-03",
+          "name": "中国日均 Token 调用量",
+          "src": {
+            "label": "新华网：我国日均词元调用量超 140 万亿（2026-03-24）",
+            "level": "第三方可核实",
+            "url": "https://www.news.cn/tech/20260324/050774b26bc54f429fce2d21e284949a/c.html"
+          },
+          "value": "超过 140 万亿（2024 年初约 1000 亿）"
+        },
+        {
+          "date": "2026-05",
+          "name": "中国开源权重模型在 OpenRouter 的 Token 份额",
+          "src": {
+            "label": "Wing VC：中国开源权重模型的接管（2026-06）",
+            "level": "第三方估算",
+            "url": "https://www.wing.vc/content/chinas-open-weight-takeover"
+          },
+          "value": "约 61%（窄口径约 56%，另有分析为 46%—56%）"
+        }
+      ],
+      "name": "大模型",
+      "nextCheck": [
+        {
+          "date": "2026-11",
+          "what": "Kimi K3.1 Pro 开放权重后的第三方评测排名"
+        },
+        {
+          "date": "2027-04",
+          "what": "斯坦福 AI Index 2027 的中美差距口径"
+        }
+      ],
+      "players": [
+        "DeepSeek",
+        "阿里千问",
+        "月之暗面 Kimi",
+        "智谱",
+        "MiniMax",
+        "字节跳动",
+        "小米 MiMo"
+      ],
+      "scores": {
+        "eco": 4,
+        "gap": 4,
+        "scale": 4,
+        "share": 4
+      },
+      "stage": "基本自主",
+      "trend": "flat",
+      "verdict": "开源权重模型居全球前列，与美国闭源前沿仍有数月差距，近一年未见明显收窄。"
+    },
+    {
+      "benchmark": "美国超大规模云厂商在单季资本开支和单集群规模上仍明显领先（本期未取得可比数字）。",
+      "bottleneck": "国产芯片产能不足以满足新建需求；H200 等进口芯片受中美双方许可约束。",
+      "chain": "算力服务",
+      "id": "compute-services",
+      "indicators": [
+        {
+          "date": "2026-06",
+          "name": "中国智能算力规模（FP16，2026 年 6 月末）",
+          "src": {
+            "label": "新华网：国新办发布会，我国智能算力规模达 2185 EFLOPS（2026-07-20）",
+            "level": "第三方可核实",
+            "url": "https://www.news.cn/tech/20260720/63025e398f234092b9876272271417fb/c.html"
+          },
+          "value": "2185 EFLOPS，同比 +177%"
+        },
+        {
+          "date": "2026-06",
+          "name": "云厂商二季度资本开支（2026）",
+          "src": {
+            "label": "金融投资报（川观新闻）：中美巨头重金押注 AI（2026-08-26）",
+            "level": "企业披露",
+            "url": "https://cbgc.scol.com.cn/news/7889463"
+          },
+          "value": "阿里 676.78 亿元（+75%）、腾讯 527.8 亿元（+176%）、百度 113.9 亿元"
+        },
+        {
+          "date": "2025-11",
+          "name": "国资数据中心国产芯片要求（报道）",
+          "src": {
+            "label": "路透社（Business Standard 转载）：中国禁止国资数据中心使用外国 AI 芯片（2025-11-05）",
+            "level": "媒体转述",
+            "url": "https://www.business-standard.com/world-news/china-bans-restricts-nvidia-foreign-ai-chips-data-centres-125110501115_1.html"
+          },
+          "value": "获国家资金的新建项目只能用国产 AI 芯片；完工不足 30% 的须拆除外国芯片"
+        },
+        {
+          "date": "2026-06",
+          "name": "全国算力网规划（草案，报道）",
+          "src": {
+            "label": "Tom's Hardware 引彭博：中国起草 2950 亿美元全国 AI 算力网计划（2026-06-10）",
+            "level": "媒体转述",
+            "url": "https://www.tomshardware.com/tech-industry/china-drafts-295-billion-plan-to-build-a-national-ai-data-center-grid-running-on-80-percent-domestic-chips"
+          },
+          "value": "约 2 万亿元、五年投入；底层技术含 AI 芯片至少 80% 国产"
+        }
+      ],
+      "name": "智算中心与算力服务",
+      "nextCheck": [
+        {
+          "date": "2026-11",
+          "what": "阿里、腾讯三季度资本开支与国产芯片采购表态"
+        },
+        {
+          "date": "2027-01",
+          "what": "工信部 2026 年末智能算力数据；赛迪预测智能算力占比超 35% 是否兑现"
+        }
+      ],
+      "players": [
+        "阿里云",
+        "腾讯云",
+        "百度智能云",
+        "中国移动",
+        "中国电信"
+      ],
+      "scores": {
+        "eco": 3,
+        "gap": 0,
+        "scale": 4,
+        "share": 3
+      },
+      "stage": "替代中",
+      "trend": "up",
+      "verdict": "智能算力一年增长近两倍，据报道国资新建项目须用国产芯片，但国产占比仍缺官方统计。"
+    }
+  ],
+  "summary": [
+    {
+      "text": "越靠近应用端进展越快：大模型、服务器整机已基本自主，光模块组装全球领先；越靠近制造底层越慢，先进制程、EDA、高端材料与 HBM 仍处起步。"
+    },
+    {
+      "text": "AI 芯片是近一年变化最大的环节：按出货量，国产加速器已占中国数据中心市场近半，英伟达降至约三分之一，这既有国产进步，也有中美双方管制与采购限制的作用。"
+    },
+    {
+      "text": "瓶颈正从芯片设计下移到制造：中芯先进产能与良率、HBM 供给决定国产芯片能出多少货，订单已不是主要约束。"
+    },
+    {
+      "text": "光模块呈结构性错配：中资厂商约占全球数通光器件收入六成，但 25G 以上光芯片与 DSP 依赖进口，美国监管动向又带来反向的市场准入风险。"
+    },
+    {
+      "text": "国产 GPU 公司收入普遍翻倍、多家开始盈利，但存货与预付款同步大增，下期起重点看出货能否转化为实际部署。"
+    }
+  ],
+  "title": "国产替代进度"
+}

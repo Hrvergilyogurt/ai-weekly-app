@@ -1,0 +1,124 @@
+{
+  "asOf": "北京时间 11 月 6 日 07:24",
+  "date": "2026年11月6日",
+  "day": "2026-11-06",
+  "figure": {
+    "src": {
+      "label": "雅虎财经：美股收盘，纳指跌入调整区间、芯片股重挫（2026-11-05）",
+      "level": "第三方可核实",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-5-dow-sp-500-nasdaq-plunge-chip-stocks-melt-down-193726491.html"
+    },
+    "text": "费城半导体指数 11 月 5 日的单日跌幅，是同日纳指跌幅（5.52%）的两倍多，跌在芯片和新云，不在整个科技业。",
+    "unit": "",
+    "value": "−12.25%"
+  },
+  "generated": {
+    "at": "2026-11-06T07:24:08+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "m-second",
+        "label": "资本市场 · 二级市场",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "雅虎财经：美股收盘，纳指跌入调整区间、芯片股重挫（2026-11-05）",
+          "level": "第三方可核实",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-5-dow-sp-500-nasdaq-plunge-chip-stocks-melt-down-193726491.html"
+        },
+        {
+          "label": "StockTitan：11 月 5 日美股收盘，AI 芯片股抛售（2026-11-05）",
+          "level": "第三方可核实",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-5-2026"
+        }
+      ],
+      "tag": "资本市场",
+      "text": "11 月 5 日美股大跌：纳斯达克综合指数收跌 5.52%，报 24315 点，较 10 月的纪录高点回落超过 10%；标普 500 跌 4.36%，是 2025 年 4 月以来最差的一天；费城半导体指数跌 12.25%。美光、AMD 各跌约 17%，英伟达跌约 9%，CoreWeave 跌近一成。据报道，市场担心民主党拿下国会后数据中心审批放慢，对冲基金也在锁定年内收益。",
+      "title": "费城半导体指数单日跌 12%，纳指进入调整",
+      "why": "跌得最深的是年内涨得最多、杠杆最集中的芯片和新云，终端付费数字目前没有明显降温。真正变化的是钱和地：融资更贵、审批更难，这决定基建能扩多快。是重新定价还是降温，要看高收益债利差和下周新云财报。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "21 财经：恒科涨 5.55%，大厂领跑、算力产业链回调（2026-11-05）",
+          "level": "第三方可核实",
+          "url": "https://m.21jingji.com/article/20261105/herald/2bda51ba421b0ce62efefb0155f15056.html"
+        },
+        {
+          "label": "新浪财经：港股收评，恒指涨 3.67%、科指大涨 5.55%（2026-11-05）",
+          "level": "第三方可核实",
+          "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-11-05/doc-inixsmiy9504161.shtml"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "11 月 5 日，恒生科技指数收涨 5.55%，报 4154 点，恒生指数涨 3.67%，大市成交 3567 亿港元，比前一日多五成。网易、小米、阿里涨 8%—9%，腾讯涨约 7%。算力硬件股反向下跌，建滔积层板、长飞光纤各跌约 12%。南向资金当天净卖出约 213 亿港元。",
+      "title": "恒生科技指数涨 5.55%，港股算力链个股逆势回调",
+      "why": "资金在从卖算力硬件的公司，转向能把 AI 用进自家业务的平台公司；腾讯、阿里近期都有新模型和新入口。但内地资金在借涨获利了结，持续性要看平台公司三季报能否拿出 AI 带来的收入。"
+    },
+    {
+      "link": {
+        "anchor": "m-credit",
+        "label": "资本市场 · 信用",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "IREN 公告：2027 财年第一季度业绩（2026-11-05）",
+          "level": "企业披露",
+          "url": "https://www.globenewswire.com/news-release/2026/11/05/3397020/0/en/iren-reports-q1-fy27-results.html"
+        },
+        {
+          "label": "雅虎财经：报道称微软开支延后与 IREN 有关，新云股下跌（2026-11-05）",
+          "level": "媒体转述",
+          "url": "https://finance.yahoo.com/technology/ai/articles/iren-sinks-9-report-links-145050332.html"
+        }
+      ],
+      "tag": "数据中心",
+      "text": "新云公司 IREN 11 月 5 日公布截至 9 月 30 日的季度业绩：总收入 2.28 亿美元，环比增 66%；AI 云收入 2 亿美元，环比增 182%。公司称，合同年化收入超 40 亿美元的目标从今年底推迟到明年 1 月，可能延至 2 月，原因是客户要求改设计和供应商进度。另据报道，微软上季度资本开支比计划少约 50 亿美元，部分因 IREN 得州站点延期。",
+      "title": "IREN AI 云季度收入 2 亿美元，微软算力交付推迟",
+      "why": "新云的收入在兑现，但晚一两个月就要多扛一两个月的利息。IREN 本财年剩余约 150 亿美元资本开支中，约 60 亿美元还要视市场条件融资，净债务已从约 2 亿美元升到 44 亿美元，正是融资收紧时最敏感的一层。"
+    },
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "Tech Insider：OpenAI 发布社区承诺，停用数据中心保密协议（2026-11-05）",
+          "level": "媒体转述",
+          "url": "https://tech-insider.org/openai-community-compact-data-center-nda-ban-41-ballot-measures-2026/"
+        }
+      ],
+      "tag": "监管",
+      "text": "据报道，OpenAI 11 月 5 日发布面向社区的数据中心承诺，适用于今后自有自营的算力园区：自付电力和配套设施成本，开工前提供财务担保，用电高峰时减少用电，优先用闭环冷却，并不再与地方官员签保密协议。公司同时提出一份政策建议，希望监管把这些做法变成全行业要求。承诺没有给出金额和电力指标。",
+      "title": "OpenAI 承诺自建数据中心自付电费、不再签保密协议",
+      "why": "中期选举后，多地投票倾向限制数据中心，地方同意正在变成一项新成本。自付电费和财务担保会抬高每座园区的前期投入；若推成行业规则，资金薄的开发商压力最大。具体怎么执行、花多少钱，还要看各园区的协议。"
+    }
+  ],
+  "label": "",
+  "watch": [
+    {
+      "text": "美国 10 月就业报告：数据偏强，12 月加息概率会回升，AI 借款人的融资成本跟着走",
+      "when": "北京时间 11 月 6 日 21:30"
+    },
+    {
+      "text": "CoreWeave 三季报电话会：看交付是否延期、新增融资的利差和订单储备",
+      "when": "北京时间 11 月 11 日 06:00"
+    },
+    {
+      "text": "Nebius 三季报：继 IREN 之后，再看一家新云的交付进度和融资安排",
+      "when": "11 月 12 日（美国时间）"
+    }
+  ],
+  "weekday": "周五"
+}

@@ -1,0 +1,125 @@
+{
+  "asOf": "北京时间 11 月 7 日 07:23",
+  "date": "2026年11月7日",
+  "day": "2026-11-07",
+  "figure": {
+    "src": {
+      "label": "Investing.com：彭博称 Anthropic 上市估值讨论降至 1.3 万亿美元（2026-11-06）",
+      "level": "媒体转述",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-ipo-valuation-discussions-fall-to-13-trillion-bloomberg-reports-5008125"
+    },
+    "text": "据彭博，部分投资者对 Anthropic 上市估值的最新讨论区间，比此前向承销商传达的 1.4 万亿—1.5 万亿美元低约一成半。",
+    "unit": "美元",
+    "value": "1.2—1.3 万亿"
+  },
+  "generated": {
+    "at": "2026-11-07T07:23:37+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "sec-chips",
+        "label": "行业分析 02—03 · 芯片、存储与网络",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "中央社：台股收跌 1873 点跌破四万，台积电收跌 4.69%（2026-11-06）",
+          "level": "第三方可核实",
+          "url": "https://focustaiwan.tw/business/202611060016"
+        },
+        {
+          "label": "Coinpaper：韩股盘中跌 8.8% 触发熔断，收跌 6.02%（2026-11-06）",
+          "level": "第三方可核实",
+          "url": "https://coinpaper.com/38442/south-korea-s-kospi-crashes-6-after-8-8-intraday-plunge-triggers-trading-halt"
+        }
+      ],
+      "tag": "芯片与存储",
+      "text": "11 月 6 日，美股前一晚的 AI 抛售传到亚洲。台湾加权指数收跌 4.51% 至 39701 点，台积电盘中一度跌停（10%），收跌 4.69%；外资净卖超 911 亿新台币。韩国综合指数开盘不久跌逾 8%，触发 20 分钟熔断，收跌 6.02%，全周累计跌 11.7%；SK 海力士收跌 10.44%，三星电子跌 6.35%。当晚美股反弹，AMD 收涨 11%，英伟达涨 2.8%。",
+      "title": "台股跌 4.51%、韩股熔断，亚洲芯片股集体失血",
+      "why": "台韩是 HBM、先进制程和代工的集中地，这轮下跌是在给美国数据中心可能放缓定价：工地慢下来，芯片订单就会往后推。但目前还只是预期，尚无云厂商宣布砍单；台湾金管会和稳定基金已表态可能出手，后续要看订单数据而不是指数。"
+    },
+    {
+      "link": {
+        "anchor": "m-primary",
+        "label": "资本市场 · 一级市场",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "TechCrunch：据报 OpenAI 以 1.25 万亿美元估值再融 110 亿美元（2026-11-06）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
+        },
+        {
+          "label": "Investing.com：彭博称 Anthropic 上市估值讨论降至 1.3 万亿美元（2026-11-06）",
+          "level": "媒体转述",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-ipo-valuation-discussions-fall-to-13-trillion-bloomberg-reports-5008125"
+        }
+      ],
+      "tag": "模型公司",
+      "text": "据彭博 11 月 6 日报道，OpenAI 已完成 110 亿美元融资，估值 1.25 万亿美元；整轮可能达约 200 亿美元，低于 9 月传出的“300 亿美元、1.4 万亿估值”目标，公司未置评。同日彭博称，部分潜在投资者对 Anthropic 上市估值的讨论已降到 1.2 万亿—1.3 万亿美元，此前向承销商传达的区间是 1.4 万亿—1.5 万亿。华尔街日报此前报道，有大投资人认为应接近 1 万亿美元。",
+      "title": "OpenAI以1.25万亿估值融资，Anthropic遭压价",
+      "why": "两家头部模型公司的价格同时往下走，说明二级市场的回调已传到一级市场。估值降一成多不改变它们的收入，但会影响能募到多少钱，进而影响已承诺的算力合同（Anthropic 招股书披露的算力与基础设施承诺超 8000 亿美元）。上市是否推迟、规模是否缩小，尚无定论。"
+    },
+    {
+      "link": {
+        "anchor": "m-credit",
+        "label": "资本市场 · 信用",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "Startup Fortune：5 亿美元数据中心贷款挂牌竞价（援引彭博，2026-11-06）",
+          "level": "媒体转述",
+          "url": "https://startupfortune.com/a-500-million-pile-of-data-center-loans-just-hit-the-auction-block/"
+        },
+        {
+          "label": "NewsBeep：据报 ING 为数据中心贷款寻找买家（2026-11-06）",
+          "level": "媒体转述",
+          "url": "https://www.newsbeep.com/us/908147/"
+        }
+      ],
+      "tag": "资本市场",
+      "text": "据彭博报道，荷兰国际集团（ING）正以竞价方式出售约 12 笔、合计约 5 亿美元的数据中心贷款，涉及 Vantage、CyrusOne，以及新墨西哥州“星际之门”项目的一笔 2500 万美元份额；单笔出价不低于 1000 万美元，11 月 19 日截止。报道还称，摩根大通、摩根士丹利、三井住友、三菱日联也在悄悄转让自己承销的部分 AI 债务，ING 未置评。",
+      "title": "据报 ING 挂牌出售 5 亿美元数据中心贷款",
+      "why": "银行把刚放出去的建设贷款往外卖，意味着数据中心的钱正从银行转向私募信贷等非银买家，风险没有消失，只是换了持有人。要看的是成交折价有多深：折价越大，后续新项目的融资成本越高。目前只是挂牌，成交价未出。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "新浪财经：A 股收盘沪指跌 1.1%，算力硬件股跌幅居前（2026-11-06）",
+          "level": "第三方可核实",
+          "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908tv08.html"
+        },
+        {
+          "label": "上海证券报（新浪转载）：芯片龙头拉升，多家公司公布大额回购（2026-11-06）",
+          "level": "媒体转述",
+          "url": "https://finance.sina.com.cn/wm/2026-11-06/doc-inixuqhs8217444.shtml"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "11 月 6 日，A 股受外围半导体下跌拖累低开，沪指收跌 1.1%，深成指跌 2.57%，创业板指跌 3.96%，两市成交 1.66 万亿元，比前一日少约 4600 亿元。光模块、PCB 等算力硬件股跌幅居前，剑桥科技等跌停；华虹、中微等代工和设备股低开高走，中芯国际午后涨约 2%。长鑫科技、新易盛、海光信息分别公布 50 亿、10 亿、8 亿元回购方案。",
+      "title": "A 股算力硬件股领跌，晶圆代工股低开走强",
+      "why": "A 股内部也在分化：跟美国数据中心订单绑得紧的光模块、PCB 跌得最重，靠国产替代逻辑的代工和设备相对抗跌。这和本刊关心的问题一致——中国 AI 链里谁的收入来自海外资本开支、谁来自国内替代，风险并不相同。回购和稳市政策能托住情绪，改变不了订单。"
+    }
+  ],
+  "label": "",
+  "watch": [
+    {
+      "text": "Anthropic 上市路演原定下周启动：看是否如期开始、估值区间定在多少，还是推迟或缩小发行规模。",
+      "when": "11 月 9 日当周"
+    },
+    {
+      "text": "美国公布 10 月 CPI：通胀数据影响利率预期，而利率直接决定数据中心债务的融资成本。",
+      "when": "北京时间 11 月 10 日 21:30"
+    }
+  ],
+  "weekday": "周六"
+}

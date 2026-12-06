@@ -1,0 +1,820 @@
+{
+  "asOf": "2026年12月5日",
+  "cards": {
+    "GPU 租金指数：按代际": {
+      "date": "11 月 29 日查阅（页面未标具体日期）",
+      "note": "H100 年初约 2.20 美元，11 月 29 日查阅约 3.08 美元、7 天涨 5.5%；B200 约 7.21 美元、7 天涨 8.6%，H200 3.56 美元、A100 1.64 美元。页面未标具体日期（按工作日更新），页面内另有与主读数不一致的数字，以主读数为准。长期合同价比现货温和。",
+      "sources": [
+        "gpu29"
+      ],
+      "sub": "美元 / 卡 / 小时；新云按需价格"
+    },
+    "_page": {
+      "kicker": "行业数据 · 第 01 期",
+      "lede": "六组数据：算力投入、供应链、模型公司、用量与价格、市场格局、资本与宏观。每张图都标注来源、日期和证据等级，并可展开数据表。10 年期美债和费城半导体指数截至 2026 年 12 月 4 日；OpenAI 年化收入截至 11 月底（媒体转述）；英伟达营收为截至 10 月 25 日的季度（11 月 17 日公布）；Anthropic 年化收入截至 10 月 31 日；GPU 租金为 11 月 29 日查阅；台积电 10 月营收截至 11 月 10 日，应用材料为截至 10 月 25 日的季度；云厂商、SK 海力士、云市场、风投和联邦基金利率截至 10 月 30 日；台积电季度数据、阿斯麦截至 10 月 15 日；其余读数见各图日期。"
+    },
+    "中国日均词元调用量": {
+      "date": "2026.3",
+      "sources": [
+        "nda"
+      ],
+      "sub": "对数刻度；两年增长超过一千倍"
+    },
+    "云厂商积压订单（RPO）": {
+      "date": "2026 Q3",
+      "sources": [
+        "backlogQ3",
+        "backlog"
+      ],
+      "sub": "亿美元；微软为商业剩余履约义务，谷歌云为 Google Cloud 部分；甲骨文为截至 8 月的财季（下次财报 12 月）。四家合计约 2.45 万亿（本刊推算）"
+    },
+    "全球 AI 风险投资": {
+      "date": "2026 H1",
+      "note": "超大轮次主导：Anthropic H 轮 650 亿美元，OpenAI 融资 1220 亿美元。另据 Crunchbase，2026 年三季度全球 AI 融资约 1020 亿美元，占风投总额 64%（口径与上图不同，不相加）。",
+      "sources": [
+        "pitchbook",
+        "crunchbase"
+      ],
+      "sub": "亿美元；2026 年上半年已超过 2025 年全年"
+    },
+    "全球云基础设施市场份额": {
+      "date": "2026 Q3",
+      "note": "AI 专用云服务约占整个市场的三分之一；CoreWeave、Nebius 等新云增速最快，正在蚕食老牌厂商的份额。",
+      "sources": [
+        "synergy"
+      ],
+      "sub": "2026 年第三季度；市场规模约 1677 亿美元，同比 +55%"
+    },
+    "全球数据中心用电": {
+      "date": "IEA，2026",
+      "note": "2030 年约占全球用电 3%。电网接入、变压器和燃气轮机是扩产最慢的环节。",
+      "sources": [
+        "iea"
+      ],
+      "sub": "太瓦时（TWh）；2030 年为 IEA 预测"
+    },
+    "单价减半，支出翻倍": {
+      "date": "2025.12",
+      "note": "单价和用量来自贝恩；支出 = 单价 × 用量，为本刊推算。降价并没有让账单变小。",
+      "sources": [
+        "bain"
+      ],
+      "sub": "指数，2024 年 12 月 = 100；时点为 2025 年 12 月"
+    },
+    "台积电 2026 年第三季度晶圆收入：按制程": {
+      "date": "2026.10.15",
+      "sources": [
+        "tsmcQ3"
+      ],
+      "sub": "占晶圆收入比例；7 纳米及以下合计 79%"
+    },
+    "四大云厂商 2026 年资本开支指引": {
+      "date": "2026 年 10 月三季报后",
+      "sources": [
+        "platformonomics",
+        "msft"
+      ],
+      "sub": "亿美元；区间为公司给出的指引上下限"
+    },
+    "国产 AI 加速卡在中国出货中的占比": {
+      "date": "2026.9",
+      "note": "华为昇腾约占 2025 年出货的 20%。",
+      "sources": [
+        "chips"
+      ],
+      "sub": "2025 年为 IDC 统计，2026 年为 TrendForce 预测"
+    },
+    "年化收入：Anthropic 与 OpenAI 分开看": {
+      "date": "Anthropic 截至 2026.10.31；OpenAI 截至 2026.9",
+      "note_Anthropic": "2026.5 为官方披露的超 470 亿，2026.10 约 810 亿为招股书披露的 10 月 31 日年化收入（公司运营指标，不是会计收入）；其余为媒体报道。招股书另披露：2026 年三季度收入 169.56 亿（季度收入，不是年化）",
+      "note_OpenAI": "2026.9 约 500 亿为可比口径，此前流传的约 700 亿含云伙伴销售毛额 11 月底约 500 亿美元，与两个月前基本持平，比内部四季度目标低近两成（据《华尔街日报》12 月 4 日援引知情人士，媒体转述）。",
+      "sources": [
+        "antSacra",
+        "ant30",
+        "antH",
+        "ant65",
+        "oai20",
+        "oai50",
+        "bbgArr",
+        "antS1"
+      ],
+      "sub": "亿美元；两图同一刻度。Anthropic 对经云伙伴的销售按毛额入账，OpenAI 按净额入账，不宜直接比较高低"
+    },
+    "用量份额与支出份额": {
+      "date": "2026.9",
+      "sources": [
+        "clsa",
+        "openrouter"
+      ],
+      "sub": "同一批模型，在用量和支出里的占比"
+    },
+    "美国企业大模型 API 支出份额": {
+      "date": "2025 年底",
+      "note": "Menlo Ventures 是 Anthropic 的投资方。企业侧开源模型只占约 11%。",
+      "sources": [
+        "menlo"
+      ],
+      "sub": "2025 年底；约 500 家美国企业调查与模型估算"
+    },
+    "超大规模云厂商发债": {
+      "date": "2026.10.29",
+      "note": "前三季度的发债量已是 2025 年全年的约 2 倍（本刊推算）。微软 10 月 29 日又定价 250 亿美元债，是 2017 年以来首次发债。另据报道，美联储 11 月 13 日《金融稳定报告》称今年 1—10 月与数据中心和 AI 有关的发债超过 6800 亿美元，含银行贷款和项目融资，口径更宽，不与上图相加。",
+      "sources": [
+        "bonds",
+        "fedFsr"
+      ],
+      "sub": "亿美元；投资级公司债，2026 年统计到 10 月初"
+    }
+  },
+  "data": {
+    "ant_rev": [
+      {
+        "label": "2025.12",
+        "m": 1,
+        "text": "约 90",
+        "v": 90
+      },
+      {
+        "label": "2026.4",
+        "m": 5,
+        "text": "约 300",
+        "v": 300
+      },
+      {
+        "label": "2026.5",
+        "m": 6,
+        "text": "超 470",
+        "v": 470
+      },
+      {
+        "label": "2026.7",
+        "m": 8,
+        "text": "约 650",
+        "v": 650
+      },
+      {
+        "label": "2026.10",
+        "m": 11,
+        "text": "约 810",
+        "v": 810
+      }
+    ],
+    "api_share": [
+      {
+        "label": "Anthropic",
+        "value": 40
+      },
+      {
+        "label": "OpenAI",
+        "value": 27
+      },
+      {
+        "label": "谷歌",
+        "value": 21
+      },
+      {
+        "label": "其他",
+        "value": 12
+      }
+    ],
+    "bonds": [
+      {
+        "label": "2025 年全年",
+        "text": "1073",
+        "value": 1073
+      },
+      {
+        "label": "2026 年截至 10 月初",
+        "text": "2181",
+        "value": 2181
+      }
+    ],
+    "capex": [
+      {
+        "label": "亚马逊",
+        "text": "约 2200",
+        "value": 2200
+      },
+      {
+        "label": "谷歌",
+        "max": 2050,
+        "min": 1950,
+        "text": "1950—2050",
+        "value": 2000
+      },
+      {
+        "label": "微软",
+        "note": "日历年口径；三季报由约 1750 下调",
+        "text": "约 1700",
+        "value": 1700
+      },
+      {
+        "label": "Meta",
+        "max": 1450,
+        "min": 1350,
+        "note": "三季报把下限由 1300 上调",
+        "text": "1350—1450",
+        "value": 1400
+      }
+    ],
+    "cloud_share": [
+      {
+        "label": "AWS",
+        "value": 26
+      },
+      {
+        "label": "微软",
+        "value": 19
+      },
+      {
+        "label": "谷歌",
+        "value": 16
+      },
+      {
+        "label": "其他",
+        "value": 39
+      }
+    ],
+    "cn_chips": [
+      {
+        "label": "2025 年",
+        "text": "约 41%",
+        "value": 41
+      },
+      {
+        "forecast": true,
+        "label": "2026 年",
+        "text": "接近 80%",
+        "value": 80
+      }
+    ],
+    "cn_tokens": [
+      {
+        "label": "2024 年初",
+        "text": "约 1000 亿",
+        "value": 1000
+      },
+      {
+        "label": "2025 年底",
+        "text": "约 100 万亿",
+        "value": 1000000
+      },
+      {
+        "label": "2026 年 3 月",
+        "text": "超 140 万亿",
+        "value": 1400000
+      }
+    ],
+    "gpu_rent": [
+      {
+        "label": "A100",
+        "note": "较 7 天前 +5.1%（11 月 29 日查阅）",
+        "text": "1.64",
+        "value": 1.64
+      },
+      {
+        "label": "H100",
+        "note": "年初约 2.20；较 7 天前 +5.5%（11 月 29 日查阅）",
+        "text": "3.08",
+        "value": 3.08
+      },
+      {
+        "label": "H200",
+        "note": "较 7 天前 +2.3%（11 月 29 日查阅）",
+        "text": "3.56",
+        "value": 3.56
+      },
+      {
+        "label": "B200",
+        "note": "较 7 天前 +8.6%（11 月 29 日查阅）",
+        "text": "7.21",
+        "value": 7.21
+      }
+    ],
+    "oai_rev": [
+      {
+        "label": "2025.11",
+        "m": 0,
+        "text": "约 200",
+        "v": 200
+      },
+      {
+        "label": "2026.9",
+        "m": 10,
+        "text": "接近 500",
+        "v": 500
+      },
+      {
+        "label": "2026.11",
+        "m": 12,
+        "text": "约 500（据华尔街日报）",
+        "v": 500
+      }
+    ],
+    "power": [
+      {
+        "label": "2025 年",
+        "text": "约 485",
+        "value": 485
+      },
+      {
+        "forecast": true,
+        "label": "2030 年",
+        "text": "约 950",
+        "value": 950
+      }
+    ],
+    "rpo": [
+      {
+        "label": "微软",
+        "text": "6770",
+        "value": 6770
+      },
+      {
+        "label": "甲骨文",
+        "text": "6380",
+        "value": 6380
+      },
+      {
+        "label": "AWS",
+        "text": "5780",
+        "value": 5780
+      },
+      {
+        "label": "谷歌云",
+        "text": "5608",
+        "value": 5608
+      }
+    ],
+    "share_pairs": [
+      {
+        "a": 65,
+        "aText": "65%",
+        "b": 30,
+        "bText": "30%",
+        "label": "中国模型（全球）",
+        "note": "里昂证券，2026.9"
+      },
+      {
+        "a": 62,
+        "aText": "≥62%",
+        "b": 27,
+        "bText": "27%",
+        "label": "开放权重模型（OpenRouter）",
+        "note": "OpenRouter，2026.9；支出份额由闭源 73% 推算"
+      }
+    ],
+    "stats_macro": [
+      {
+        "date": "2026.10.28",
+        "label": "联邦基金利率",
+        "level": "媒体转述",
+        "src": "fed",
+        "sub": "10 月 28 日维持不变，两票主张加息；9 月 16 日曾加息 25 个基点",
+        "value": "3.75%—4.00%"
+      },
+      {
+        "date": "2026.12.04",
+        "label": "10 年期美债收益率",
+        "level": "媒体转述",
+        "src": "tenYear1204",
+        "sub": "12 月 4 日收盘；12 月 2 日曾升至 5.07%，11 月非农转负后回落；11 月 27 日约 4.94%",
+        "value": "约 5.02%"
+      },
+      {
+        "date": "2026.12.04",
+        "label": "费城半导体指数",
+        "level": "媒体转述",
+        "src": "sox1204",
+        "sub": "12 月 4 日收于 9362.48 点，当日跌 6.4%；12 月 3 日曾收于 10002.29 点；全周上涨约 1.9%（本刊推算）",
+        "value": "约 9362"
+      }
+    ],
+    "stats_supply": [
+      {
+        "date": "2026.10.15",
+        "label": "台积电 Q4 营收指引中值",
+        "level": "企业披露",
+        "src": "tsmcGuide",
+        "sub": "全年增速指引约 44%",
+        "unit": "亿美元",
+        "value": "533"
+      },
+      {
+        "date": "2026.10.15",
+        "label": "台积电 2026 年资本开支",
+        "level": "企业披露",
+        "src": "tsmcGuide",
+        "sub": "维持区间不变",
+        "unit": "亿美元",
+        "value": "600—640"
+      },
+      {
+        "date": "2026.9",
+        "label": "美光 FY26 Q4 毛利率",
+        "level": "企业披露",
+        "src": "micron",
+        "sub": "营业利润率 80.7%",
+        "value": "86.8%"
+      },
+      {
+        "date": "2026.10.27",
+        "label": "SK 海力士营业利润率",
+        "level": "企业披露",
+        "src": "hynix",
+        "sub": "2026 Q3，单季纪录；Q2 为 76%",
+        "value": "80%"
+      },
+      {
+        "date": "2026.10.14",
+        "label": "阿斯麦 2026 年第三季度营收",
+        "level": "企业披露",
+        "src": "asml",
+        "sub": "单季纪录，毛利率 57.5%",
+        "unit": "亿欧元",
+        "value": "117"
+      },
+      {
+        "date": "2026.10.14",
+        "label": "阿斯麦 2026 年全年营收指引",
+        "level": "企业披露",
+        "src": "asml",
+        "sub": "Q4 指引 142—152 亿欧元",
+        "unit": "亿欧元",
+        "value": "440—450"
+      },
+      {
+        "date": "2026.11.10",
+        "label": "台积电 10 月营收",
+        "level": "企业披露",
+        "src": "tsmcOct",
+        "sub": "同比 +59.7%，环比 +14.7%；1—10 月累计 +43.3%",
+        "unit": "亿新台币",
+        "value": "5868.9"
+      },
+      {
+        "date": "2026.11.12",
+        "label": "应用材料 FY26 Q4 营收",
+        "level": "企业披露",
+        "src": "amat",
+        "sub": "截至 10 月 25 日的季度，同比 +53%；来自中国大陆的收入占 25%（上年同期 29%）",
+        "unit": "亿美元",
+        "value": "104.09"
+      }
+    ],
+    "stats_top": [
+      {
+        "date": "2026.10",
+        "label": "四大云厂商 2026 年资本开支指引",
+        "level": "企业披露",
+        "src": "platformonomics",
+        "sub": "三季报后：微软下调、Meta 上调下限；比 2025 年约 4130 亿增长约七成五（本刊推算）",
+        "unit": "亿美元",
+        "value": "7200—7400"
+      },
+      {
+        "date": "2026.11.17",
+        "label": "英伟达 FY27 第三季度营收",
+        "level": "企业披露",
+        "src": "nvidiaQ3",
+        "sub": "同比 +103%，数据中心 1076 亿；四季度指引 1300 亿",
+        "unit": "亿美元",
+        "value": "1158"
+      },
+      {
+        "date": "2026.10.15",
+        "label": "台积电 2026 年第三季度营收",
+        "level": "企业披露",
+        "src": "tsmcQ3",
+        "sub": "同比 +41.2%，毛利率 66.4%",
+        "unit": "亿美元",
+        "value": "467.2"
+      },
+      {
+        "date": "2026.3",
+        "label": "中国日均词元调用量",
+        "level": "第三方可核实",
+        "src": "nda",
+        "sub": "两年增长超过一千倍",
+        "unit": "Token",
+        "value": "140万亿+"
+      }
+    ],
+    "token_econ": [
+      {
+        "label": "Token 单价",
+        "text": "50",
+        "value": 50
+      },
+      {
+        "label": "Token 用量",
+        "text": "450",
+        "value": 450
+      },
+      {
+        "label": "Token 支出",
+        "note": "单价 × 用量，本刊推算",
+        "text": "225",
+        "value": 225
+      }
+    ],
+    "tsmc_nodes": [
+      {
+        "label": "2 纳米",
+        "text": "8%",
+        "value": 8
+      },
+      {
+        "label": "3 纳米",
+        "text": "33%",
+        "value": 33
+      },
+      {
+        "label": "5 纳米",
+        "text": "28%",
+        "value": 28
+      },
+      {
+        "label": "7 纳米",
+        "text": "10%",
+        "value": 10
+      },
+      {
+        "label": "7 纳米以上",
+        "note": "由\"7 纳米及以下合计 79%\"推算",
+        "text": "21%",
+        "value": 21
+      }
+    ],
+    "vc": [
+      {
+        "label": "2025 年全年",
+        "text": "2641",
+        "value": 2641
+      },
+      {
+        "label": "2026 年上半年",
+        "text": "4070",
+        "value": 4070
+      }
+    ]
+  },
+  "sources": {
+    "amat": {
+      "label": "应用材料：2026 财年四季度业绩（SEC 8-K 附件 99.1，2026-11-12）",
+      "level": "企业披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000006951/000162828026073360/exhibit991q42026earningsre.htm"
+    },
+    "ant30": {
+      "label": "VentureBeat：Anthropic 年化收入 300 亿美元",
+      "level": "媒体转述",
+      "url": "https://venturebeat.com/technology/anthropic-says-it-hit-a-30-billion-revenue-run-rate-after-crazy-80x-growth"
+    },
+    "ant65": {
+      "label": "TechCrunch：Anthropic 年化收入约 650 亿美元（2026-08-17）",
+      "level": "媒体转述",
+      "url": "https://techcrunch.com/2026/08/17/anthropics-annualized-revenue-surges-to-65b/"
+    },
+    "antH": {
+      "label": "Anthropic：H 轮融资公告（2026-05-28）",
+      "level": "企业披露",
+      "url": "https://www.anthropic.com/news/series-h"
+    },
+    "antS1": {
+      "label": "美国证交会 EDGAR：Anthropic, PBC 第 2 次修订招股书 S-1/A，10 月 31 日年化收入与三季度收入（2026-11-10）",
+      "level": "企业披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    },
+    "antSacra": {
+      "label": "Sacra：Anthropic 收入与客户",
+      "level": "第三方估算",
+      "url": "https://sacra.com/c/anthropic/"
+    },
+    "asml": {
+      "label": "东方财富：阿斯麦 2026 年第三季度业绩（2026-10-14）",
+      "level": "企业披露",
+      "url": "https://fund.eastmoney.com/a/202610143895385839.html"
+    },
+    "backlog": {
+      "label": "Cloud Wars：四大云厂商积压订单（2026-08-11）",
+      "level": "第三方可核实",
+      "url": "https://cloudwars.com/cloud/hyperscaler-backlog-soars-to-2-33-trillion-can-we-stop-the-panic-please/"
+    },
+    "backlogQ3": {
+      "label": "Luminix：三家云厂商三季度积压订单汇总（2026-10）",
+      "level": "第三方可核实",
+      "url": "https://www.useluminix.com/reports/industry-analysis/hyperscaler-capex-q3-2026"
+    },
+    "bain": {
+      "label": "贝恩公司：Token 经济将如何改变运营开支",
+      "level": "第三方估算",
+      "url": "https://www.bain.com/insights/how-token-economics-will-change-opex/"
+    },
+    "bbgArr": {
+      "label": "Bloomberg：两家公司的收入算法让投资者困惑（2026-10-09）",
+      "level": "媒体转述",
+      "url": "https://www.bloomberg.com/news/articles/2026-10-09/anthropic-and-openai-s-revenue-calculations-confuse-investors"
+    },
+    "bonds": {
+      "label": "LSEG 富时罗素：AI 借贷热潮对债券指数意味着什么（2026-10-29）",
+      "level": "第三方可核实",
+      "url": "https://www.lseg.com/en/insights/ftse-russell/ais-borrowing-boom-what-it-means-for-bond-indices"
+    },
+    "chips": {
+      "label": "投中网：国产 AI 加速卡占比（IDC、TrendForce）",
+      "level": "第三方估算",
+      "url": "https://m.chinaventure.com.cn/news/78-20260908-393147.html"
+    },
+    "clsa": {
+      "label": "富途引里昂证券：中国模型的 Token 份额与支出份额",
+      "level": "第三方估算",
+      "url": "https://news.futunn.com/en/post/1000866539/major-banks-clsa-china-s-ai-models-share-of-token"
+    },
+    "crunchbase": {
+      "label": "Crunchbase：2026 年三季度全球风投（2026-10-05）",
+      "level": "第三方可核实",
+      "url": "https://news.crunchbase.com/venture/q3-2026-global-startup-funding-ai-billion-dollar-rounds-exits-data/"
+    },
+    "fed": {
+      "label": "Admiral Markets：美联储 10 月议息（2026-10-28）",
+      "level": "媒体转述",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/fomc-october-2026-fed-holds-rates"
+    },
+    "fedFsr": {
+      "label": "Poland Insight：数据中心与 AI 相关发债超过 6800 亿美元，美联储提示风险（2026-11-13）",
+      "level": "媒体转述",
+      "url": "https://polandinsight.com/ai-data-centre-debt-fed-risks-97062/"
+    },
+    "gpu": {
+      "label": "Silicon Data：GPU 租金指数（2026-11-15 查阅，页面未标具体日期）",
+      "level": "第三方可核实",
+      "url": "https://www.silicondata.com/products/silicon-index?gpu=h100"
+    },
+    "gpu20": {
+      "label": "Silicon Data：GPU 租金指数（2026-11-20 读取，页面未标具体日期）",
+      "level": "第三方估算",
+      "url": "https://www.silicondata.com/products/silicon-index?gpu=h100"
+    },
+    "gpu23": {
+      "label": "Silicon Data：GPU 租金指数（2026-11-23 查阅，页面未标具体日期）",
+      "level": "第三方可核实",
+      "url": "https://www.silicondata.com/products/silicon-index?gpu=h100"
+    },
+    "gpu27": {
+      "label": "Silicon Data：GPU 租金指数（2026-11-27 查阅，页面未标具体日期）",
+      "level": "第三方可核实",
+      "url": "https://www.silicondata.com/products/silicon-index?gpu=h100"
+    },
+    "gpu29": {
+      "label": "Silicon Data：GPU 租金指数（2026-11-29 查阅，页面未标具体日期）",
+      "level": "第三方可核实",
+      "url": "https://www.silicondata.com/products/silicon-index/h100"
+    },
+    "hynix": {
+      "label": "SK 海力士：2026 年第三季度业绩（2026-10-27）",
+      "level": "企业披露",
+      "url": "https://www.placera.se/pressmeddelanden/sk-hynix-announces-3q26-financial-results-20261028"
+    },
+    "iea": {
+      "label": "IEA：Energy and AI",
+      "level": "第三方估算",
+      "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+    },
+    "menlo": {
+      "label": "Menlo Ventures：2025 企业生成式 AI 报告",
+      "level": "第三方估算",
+      "url": "https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/"
+    },
+    "micron": {
+      "label": "美光 FY2026 第四季度财报",
+      "level": "企业披露",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx"
+    },
+    "msft": {
+      "label": "微软 FY27 Q1 业绩（2026-10-28，经 Let's Data Science 转引）",
+      "level": "企业披露",
+      "url": "https://letsdatascience.com/news/microsoft-reports-19-revenue-growth-and-48-azure-growth-in-q-bd5ee9a7"
+    },
+    "nda": {
+      "label": "国家数据局（转载新华社）：日均词元调用量",
+      "level": "第三方可核实",
+      "url": "https://www.nda.gov.cn/sjj/swdt/mtsy/0325/20260325113132934906079_pc.html"
+    },
+    "nvidia": {
+      "label": "英伟达 FY2027 第二季度财报",
+      "level": "企业披露",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027"
+    },
+    "nvidiaQ3": {
+      "label": "英伟达：2027 财年第三季度业绩新闻稿（2026-11-17）",
+      "level": "企业披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm"
+    },
+    "oai20": {
+      "label": "TechCrunch：Altman 称 OpenAI 年化收入 200 亿美元（2025-11-06）",
+      "level": "媒体转述",
+      "url": "https://techcrunch.com/2025/11/06/sam-altman-says-openai-has-20b-arr-and-about-1-4-trillion-in-data-center-commitments/"
+    },
+    "oai50": {
+      "label": "Reuters：OpenAI 年化收入接近 500 亿美元（2026-10-08）",
+      "level": "媒体转述",
+      "url": "https://www.reuters.com/business/openais-annualized-revenue-20-billion-less-than-previously-signaled-ft-reports-2026-10-08/"
+    },
+    "oaiWsj1204": {
+      "label": "雅虎财经：OpenAI收入担忧冲击AI交易，芯片和新云股走低（2026-12-04）",
+      "level": "媒体转述",
+      "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html"
+    },
+    "openrouter": {
+      "label": "OpenRouter：The Token State of Play（2026-09-22）",
+      "level": "第三方可核实",
+      "url": "https://openrouter.ai/data/newsletter/the-token-state-of-play"
+    },
+    "pitchbook": {
+      "label": "PitchBook：2026 Q2 AI 报告",
+      "level": "第三方可核实",
+      "url": "https://pitchbook.com/news/reports/q2-2026-ai-report-407-billion-raised-as-megadeals-dominate"
+    },
+    "platformonomics": {
+      "label": "Luminix：四大云厂商三季度资本开支与指引汇总（2026-10）",
+      "level": "第三方可核实",
+      "url": "https://www.useluminix.com/reports/industry-analysis/hyperscaler-capex-q3-2026"
+    },
+    "sox": {
+      "label": "FRED：费城半导体指数（2026-11-09 读取，最新为 11 月 6 日）",
+      "level": "第三方可核实",
+      "url": "https://fred.stlouisfed.org/series/NASDAQSOX"
+    },
+    "sox1204": {
+      "label": "The Company Chronicle：OpenAI担忧拖累美股，芯片股单日跌6.4%（2026-12-04）",
+      "level": "媒体转述",
+      "url": "https://thecompanychronicle.com/story/stocks-close-openai-nvidia-nasdaq-chips-slide-sp-500-flat-week-december-4-2026"
+    },
+    "sox13": {
+      "label": "东方财富：11 月 13 日美股收盘，费城半导体指数跌 3.43%（2026-11-14）",
+      "level": "第三方可核实",
+      "url": "https://finance.eastmoney.com/a/202611143931085731.html"
+    },
+    "sox20": {
+      "label": "The Motley Fool：11 月 20 日美股收盘，费城半导体指数跌 10.73%（2026-11-20）",
+      "level": "第三方可核实",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/20/stock-market-today-nov-20-nvidia-s-usd2-5-trillion-rout-deepens-as-sec-accounting-probe-adds-to-wall-street-s-ai-sell-off/"
+    },
+    "sox27": {
+      "label": "FRED：费城半导体指数日度收盘（2026-11-27）",
+      "level": "第三方可核实",
+      "url": "https://fred.stlouisfed.org/series/NASDAQSOX"
+    },
+    "synergy": {
+      "label": "Synergy Research：2026 Q3 云市场（2026-10-29）",
+      "level": "第三方可核实",
+      "url": "https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion"
+    },
+    "tenYear": {
+      "label": "美联储 H.15：国债收益率",
+      "level": "第三方可核实",
+      "url": "https://www.federalreserve.gov/releases/h15/"
+    },
+    "tenYear1204": {
+      "label": "Capital Digest：11月非农意外减少，美债收益率下行（2026-12-04）",
+      "level": "媒体转述",
+      "url": "https://capitaldigest.com/treasury-yields-slip-after-november-payrolls-unexpectedly-fall-ahead-of-fed-meeting/"
+    },
+    "tenYear13": {
+      "label": "雅虎财经：11 月 13 日美股收盘直播，10 年期美债收益率 5.15%（2026-11-13）",
+      "level": "第三方可核实",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-13-dow-sp-500-nasdaq-nvidia-ppi-141451558.html"
+    },
+    "tenYear20": {
+      "label": "雅虎财经：11 月 20 日美股收盘直播，10 年期美债收益率约 4.92%（2026-11-20）",
+      "level": "第三方可核实",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html"
+    },
+    "tenYear27": {
+      "label": "雅虎财经转Investopedia：11 月 27 日美股收盘，10 年期美债收益率升至 4.94%（2026-11-27）",
+      "level": "第三方可核实",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-140450439.html"
+    },
+    "tenYear6": {
+      "label": "Capp Notes：11 月 6 日美股与美债收盘数据（2026-11-06）",
+      "level": "第三方可核实",
+      "url": "https://cappnotes.substack.com/p/closing-look-friday-november-6-2026"
+    },
+    "tsmcGuide": {
+      "label": "华尔街见闻：台积电 Q4 指引与资本开支（2026-10-15）",
+      "level": "企业披露",
+      "url": "https://wallstreetcn.com/articles/3783751"
+    },
+    "tsmcOct": {
+      "label": "台积电：2026 年 10 月营收报告（2026-11-10）",
+      "level": "企业披露",
+      "url": "https://pr.tsmc.com/english/news/3349"
+    },
+    "tsmcQ3": {
+      "label": "中新经纬（新浪财经）：台积电 2026 年第三季度业绩（2026-10-15）",
+      "level": "企业披露",
+      "url": "https://cj.sina.com.cn/articles/view/5993531560/1653e08a802001ppbo"
+    }
+  },
+  "updatedAt": "2026-12-05T01:48:08Z"
+}

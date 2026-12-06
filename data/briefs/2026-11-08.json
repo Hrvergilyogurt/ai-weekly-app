@@ -1,0 +1,132 @@
+{
+  "asOf": "北京时间 11 月 8 日 07:24",
+  "date": "2026年11月8日",
+  "day": "2026-11-08",
+  "figure": {
+    "src": {
+      "label": "24/7 Wall St.：Microchip 称 AI 客户挤走其他买家，芯片短缺重现（2026-11-07）",
+      "level": "企业披露",
+      "url": "https://247wallst.com/investing/2026/11/07/the-chip-shortage-is-back-and-microchip-says-ai-customers-are-crowding-everyone-out/"
+    },
+    "text": "Microchip 标准芯片现在的交货周期，此前只要 4—8 周；原因是 AI 客户包下了外部封测产能。",
+    "unit": "周",
+    "value": "6—32"
+  },
+  "generated": {
+    "at": "2026-11-08T07:24:51+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "sec-chips",
+        "label": "行业分析 02—03 · 芯片、存储与网络",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "24/7 Wall St.：Microchip 称 AI 客户挤走其他买家，芯片短缺重现（2026-11-07）",
+          "level": "企业披露",
+          "url": "https://247wallst.com/investing/2026/11/07/the-chip-shortage-is-back-and-microchip-says-ai-customers-are-crowding-everyone-out/"
+        }
+      ],
+      "tag": "芯片与供应链",
+      "text": "美国芯片厂商 Microchip 11 月 5 日公布 7—9 月季度业绩，净销售额 16.22 亿美元，同比增长 42.2%。公司称，数据中心客户包下了外部封装测试厂的产线，部分基板缺货，成熟制程产能也偏紧，标准品交期从 4—8 周拉长到 6—32 周。公司估计把这部分工作转回自有工厂或换供应商约需六个月。股价 11 月 5、6 日两个交易日累计下跌约 23%。",
+      "title": "Microchip：AI 客户挤占封测产能，交期拉到 32 周",
+      "why": "AI 的瓶颈正从 GPU 和 HBM 向下游的封测、基板扩散，工业、汽车等非 AI 芯片被挤到队尾。利润更多流向手握产能的封测厂和基板商；这是一两个季度的短缺还是更长的结构性问题，要看公司 3 月季度的指引。"
+    },
+    {
+      "link": {
+        "anchor": "sec-energy",
+        "label": "行业分析 01 · 能源与数据中心",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "Startup Fortune：谷歌买下 Crusoe 没能独力建成的怀俄明数据中心（2026-11-07）",
+          "level": "媒体转述",
+          "url": "https://startupfortune.com/google-buys-the-wyoming-data-center-crusoe-couldnt-finish-on-its-own/"
+        }
+      ],
+      "tag": "数据中心",
+      "text": "数据中心开发商 Crusoe 11 月 6 日宣布，把怀俄明州夏延附近的园区出售给谷歌旗下子公司，价格未披露。园区规划容量 2.7 吉瓦，紧邻一座约 70 亿美元的天然气发电枢纽；据彭博此前报道，谷歌计划投入约 170 亿美元建设。据报道，谷歌今年 6 月起因成本和工期分歧把 Crusoe 挤出开发商角色，Crusoe 只完成了选址、审批和供电方案等前期工作。",
+      "title": "谷歌接手 Crusoe 怀俄明园区，规划容量 2.7 吉瓦",
+      "why": "大租户把项目直接收归自建，说明在电力和土地紧缺时，前期拿地拿电的开发商议价力有限，利润更多留在云巨头手里。选举后多州酝酿限制数据中心，已获批的电力和园区反而更值钱；园区何时投产、170 亿美元能否全额落地仍待观察。"
+    },
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "AI Weekly：《纽约时报》称获美方许可的 H200 中国买家办公室空置（2026-11-07）",
+          "level": "媒体转述",
+          "url": "https://aiweekly.co/alerts/nyt-us-cleared-nvidia-h200-firms-in-china-have-empty-offices"
+        },
+        {
+          "label": "耶路撒冷邮报：英伟达对华芯片许可的买家审查引发安全疑虑（2026-11-07）",
+          "level": "媒体转述",
+          "url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-914132"
+        }
+      ],
+      "tag": "监管",
+      "text": "据《纽约时报》11 月 7 日的调查报道，美国商务部已批准约两打中国企业购买或处理英伟达 H200 芯片，包括百度、比亚迪等。报道称，至少两家获批企业的办公地点空置，并被分析人士与美国实体清单上的公司联系起来；报道没有证实芯片流向军方。英伟达此前称，7 月所在季度对华 H200 出货不到其数据中心收入的 1%。",
+      "title": "据报道，获批采购 H200 的部分中国企业办公室空置",
+      "why": "对英伟达，中国已是很小的一块收入，但许可审查若因此收紧，剩下的空间会更小。对中国云厂商，进口高端卡的不确定性上升，转向昇腾等国产算力的动力更强；美国国会是否借此推动收紧立法，要看后续。"
+    },
+    {
+      "link": {
+        "anchor": "t-memory",
+        "label": "热点话题 · 存储涨价",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "新浪财经转财联社：长鑫新设投资平台、加速产业资本布局（2026-11-07）",
+          "level": "媒体转述",
+          "url": "https://finance.sina.com.cn/roll/2026-11-07/doc-inixxkcw8061035.shtml"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "据财联社《科创板日报》11 月 7 日报道，国产 DRAM 厂商长鑫科技 10 月 30 日新设全资投资平台，注册资本 9 亿元；原有投资主体长鑫芯聚 10 月下旬注册资本从 63.8 亿元增至 78.8 亿元，今年累计增约 40%。长鑫还在多只产业基金中出资，其中包括一只与佰维存储相关、规模不超过 5 亿元的基金。",
+      "title": "长鑫新设 9 亿元投资平台，加码存储产业链布局",
+      "why": "存储涨价让长鑫有钱、也有动力去绑定材料、设备和模组伙伴，这是三星、SK 海力士走过的路。国产存储能否借这轮 AI 紧缺扩大份额，关键仍在产能爬坡和 HBM 进展，投资平台本身补不上技术差距。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "McKinsey",
+      "src": {
+        "label": "McKinsey：AI 替人购物，谁是赢家（2026-10-28）",
+        "level": "第三方估算",
+        "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/who-wins-when-ai-does-the-shopping-new-evidence-on-agentic-commerce"
+      },
+      "text": "麦肯锡调查：美国 AI 用户中由 AI 完成购买的比例，从 2025 年 12 月的 10% 升至 2026 年 6 月的 17%",
+      "title": "麦肯锡：美国 17% 的 AI 用户已让 AI 代为下单"
+    },
+    {
+      "from": "Noahpinion",
+      "src": {
+        "label": "Noahpinion：我为什么开始看空中国（2026-11-07）",
+        "level": "媒体转述",
+        "url": "https://www.noahpinion.blog/p/why-im-becoming-a-china-bear"
+      },
+      "text": "Noah Smith 11 月 7 日撰文称，中国体制为制造业时代而设，难以适应 AI 带来的全面变革",
+      "title": "经济学者 Noah Smith 转向看空中国，主因是 AI"
+    }
+  ],
+  "watch": [
+    {
+      "text": "美国公布 10 月 CPI：通胀高低影响加息预期，进而影响数据中心债务的融资成本。",
+      "when": "北京时间 11 月 10 日 21:30"
+    },
+    {
+      "text": "CoreWeave 三季报电话会：选举后新云股大跌，看交付进度、订单储备和新增融资的利差。",
+      "when": "北京时间 11 月 11 日 06:00"
+    }
+  ],
+  "weekday": "周日"
+}

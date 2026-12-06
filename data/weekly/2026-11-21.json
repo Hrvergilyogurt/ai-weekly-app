@@ -1,0 +1,791 @@
+{
+  "ahead": [
+    {
+      "date": "11.24",
+      "event": "小米集团公布三季度业绩",
+      "watch": "存储涨价对手机毛利的影响，大模型和算力投入的规模"
+    },
+    {
+      "date": "11.24",
+      "event": "戴尔、惠普、Workday公布季报（美东盘后）",
+      "watch": "AI服务器订单与积压、PC涨价对需求的影响、企业软件客户的AI付费"
+    },
+    {
+      "date": "11.25",
+      "event": "财政部要求英伟达董事会说明对华销售的10天期限届满（本刊按11月15日起算推算）",
+      "watch": "董事会和外部律师的答复内容、正式CEO人选，以及10-Q（最晚约12月4日）的提交时间"
+    },
+    {
+      "date": "11.26",
+      "event": "美股感恩节休市，27日提前收盘",
+      "watch": "交易日缩短后芯片股能否企稳，英伟达是否就证监会审查报道发声"
+    }
+  ],
+  "briefDays": [
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21"
+  ],
+  "bubble": {
+    "asOf": "2026.11.21",
+    "dims": [
+      {
+        "id": "val",
+        "key": "CAPE 36.4倍 / 远期18.3倍",
+        "name": "估值",
+        "src": [
+          {
+            "label": "multpl：标普500席勒市盈率（2026-11-20）",
+            "level": "第三方可核实",
+            "url": "https://www.multpl.com/shiller-pe/table"
+          },
+          {
+            "label": "FactSet：Earnings Insight（2026-11-13）",
+            "level": "第三方可核实",
+            "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf"
+          }
+        ],
+        "status": "观察",
+        "text": "席勒市盈率一周回落约3.7倍，离纪录拉开距离；远期市盈率仍低于均值，英伟达估值继续下移。"
+      },
+      {
+        "id": "debt",
+        "key": "美联储：AI表外承诺最高逾3万亿美元",
+        "name": "债务与信用",
+        "src": [
+          {
+            "label": "《财富》：美联储首次细看AI建设，发现3万亿美元表外承诺（2026-11-17）",
+            "level": "媒体转述",
+            "url": "https://fortune.com/2026/11/17/fed-financial-stability-report-ai-data-center-3-trillion-off-balance-sheet-nvidia/"
+          },
+          {
+            "label": "美联储圣路易斯分行 FRED：ICE美银美国高收益债利差（2026-11-18）",
+            "level": "第三方可核实",
+            "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+          }
+        ],
+        "status": "警示",
+        "text": "监管首次单列AI建设杠杆；高收益利差一周走阔约17个基点，项目贷款出现折价转让。"
+      },
+      {
+        "id": "crowd",
+        "key": "基金经理超配科技由净37%降至12%",
+        "name": "拥挤与杠杆",
+        "src": [
+          {
+            "label": "StockTwits：美银称AI狂热结束，基金经理减配科技创2006年来最大降幅（2026-11-17）",
+            "level": "媒体转述",
+            "url": "https://stocktwits.com/news-articles/markets/equity/bofa-says-ai-euphoria-is-over-after-fund-managers-cut-tech-exposure-by-most-since-2006/cNbawnMR9WF"
+          },
+          {
+            "label": "证券时报·数据宝（东方财富转载）：两融余额三连降（2026-11-18）",
+            "level": "第三方可核实",
+            "url": "https://wap.eastmoney.com/a/202611183933809073.html"
+          }
+        ],
+        "status": "观察",
+        "text": "由警示降为观察：美银调查显示科技仓位大幅下降，保证金债务和A股两融余额同步回落。"
+      },
+      {
+        "id": "cash",
+        "key": "腾讯单季资本开支同比增527%",
+        "name": "现金流与回本",
+        "src": [
+          {
+            "label": "21世纪经济报道：腾讯前三季度资本开支超千亿元（2026-11-20）",
+            "level": "企业披露",
+            "url": "https://m.21jingji.com/article/20261120/5559c3e129fdca4d077a2567311d0f72.html"
+          },
+          {
+            "label": "MarketWatch（Longbridge 转载）：英伟达为何一反惯例推迟提交季报（2026-11-18）",
+            "level": "媒体转述",
+            "url": "https://longbridge.com/news/305948432"
+          }
+        ],
+        "status": "警示",
+        "text": "中国大厂资本开支跟上、自由现金流转负；英伟达对数据中心建设的担保约1180亿美元。"
+      }
+    ],
+    "items": [
+      {
+        "date": "2026.11.20",
+        "dim": "val",
+        "name": "席勒市盈率（CAPE）",
+        "note": "由警示降为观察：一周回落约3.7倍，离纪录拉开距离，仍处历史高位。",
+        "reading": "36.44倍",
+        "ref": "上期40.09倍（11.12）；纪录44.2倍（1999.12）",
+        "src": [
+          {
+            "label": "multpl：标普500席勒市盈率（2026-11-20）",
+            "level": "第三方可核实",
+            "url": "https://www.multpl.com/shiller-pe/table"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.11.13",
+        "dim": "val",
+        "name": "标普 500 远期市盈率",
+        "note": "读数在本周大跌前；三季度利润增速31.9%，仍低于长期均值。",
+        "reading": "18.3倍",
+        "ref": "上期17.7倍（11.5）；5年均值19.8、10年均值19.1",
+        "src": [
+          {
+            "label": "FactSet：Earnings Insight（2026-11-13）",
+            "level": "第三方可核实",
+            "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf"
+          }
+        ],
+        "status": "平稳"
+      },
+      {
+        "date": "2026.11.10",
+        "dim": "val",
+        "name": "英伟达远期市盈率",
+        "note": "本周没有新的可靠读数，沿用上期；股价一周又跌约23%，估值只会更低。",
+        "reading": "不到10倍",
+        "ref": "上期同；9.25约14倍，十年来最低",
+        "src": [
+          {
+            "label": "investingLive：瑞穗称英伟达市盈率已跌破10倍（2026-11-10）",
+            "level": "媒体转述",
+            "url": "https://investinglive.com/stocks/mizuho-s-klein-calls-nvidia-silly-cheap-below-10x-earnings-despite-huang-uncertainty/"
+          }
+        ],
+        "status": "平稳"
+      },
+      {
+        "date": "2026.11.07",
+        "dim": "val",
+        "name": "前三大权重股占标普 500",
+        "note": "本周查询权重与上期几乎相同，疑页面未更新，沿用上期日期。",
+        "reading": "约18.7%（前十约38.2%）",
+        "ref": "上期约18.7%（同口径）；此前纪录13.4%",
+        "src": [
+          {
+            "label": "Slickcharts：标普500成分股权重（2026-11-21查询）",
+            "level": "第三方可核实",
+            "url": "https://www.slickcharts.com/sp500"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.11.13",
+        "dim": "debt",
+        "name": "AI 相关债务年内新增",
+        "note": "美联储称先进计算占非金融投资级发行约31%；口径不同，不与上期相加。",
+        "reading": "逾6800亿美元（截至10月，美联储口径）",
+        "ref": "上期近6000亿美元（高盛口径，11.11）；2023年约1300亿",
+        "src": [
+          {
+            "label": "《财富》：美联储首次细看AI建设，发现3万亿美元表外承诺（2026-11-17）",
+            "level": "媒体转述",
+            "url": "https://fortune.com/2026/11/17/fed-financial-stability-report-ai-data-center-3-trillion-off-balance-sheet-nvidia/"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.11.13",
+        "dim": "debt",
+        "name": "五大云厂商表内债务＋表外承诺",
+        "note": "改用美联储口径，覆盖七家公司（含英伟达、博通、甲骨文），表外数未折现，与上期不可比。",
+        "reading": "表内年底预计逾8000亿；表外最高逾3万亿美元",
+        "ref": "上期约1.35万亿＋1.65万亿美元（2026.7，福布斯口径）",
+        "src": [
+          {
+            "label": "《财富》：美联储首次细看AI建设，发现3万亿美元表外承诺（2026-11-17）",
+            "level": "媒体转述",
+            "url": "https://fortune.com/2026/11/17/fed-financial-stability-report-ai-data-center-3-trillion-off-balance-sheet-nvidia/"
+          },
+          {
+            "label": "Forbes：AI债务热潮（2026-10-22）",
+            "level": "媒体转述",
+            "url": "https://www.forbes.com/sites/mayrarodriguezvalladares/2026/10/22/the-half-trillion-dollar-silicon-gamble-inside-the-ai-debt-boom/"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.11.06",
+        "dim": "debt",
+        "name": "甲骨文 5 年期 CDS",
+        "note": "本周没有查到新数值，更新为11月6日读数；汇丰折价转让星门贷款，压力仍在项目融资端。",
+        "reading": "约298基点",
+        "ref": "上期约275基点（10.30）；1月约141基点",
+        "src": [
+          {
+            "label": "FourWeekMBA 汇总CNBC、IFR：CoreWeave的CDS是英伟达的8倍（2026-11-06数据）",
+            "level": "媒体转述",
+            "url": "https://fourweekmba.com/ai-coreweave-cds-is-8x-nvidias-139bp-as-credit-prices-ai-risk/"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.11.06",
+        "dim": "debt",
+        "name": "CoreWeave 5 年期 CDS",
+        "note": "本周没有查到新数值，更新为11月6日读数；周四新云股跌5%—8%。",
+        "reading": "约1155基点",
+        "ref": "上期约1066基点（10.21）；11.5一度超1289基点",
+        "src": [
+          {
+            "label": "FourWeekMBA 汇总CNBC、IFR：CoreWeave的CDS是英伟达的8倍（2026-11-06数据）",
+            "level": "媒体转述",
+            "url": "https://fourweekmba.com/ai-coreweave-cds-is-8x-nvidias-139bp-as-credit-prices-ai-risk/"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.11.18",
+        "dim": "debt",
+        "name": "美国高收益债整体利差",
+        "note": "一周走阔约17个基点，仍低于4%的困境线；周五读数未出。",
+        "reading": "3.47%",
+        "ref": "上期3.30%（11.11）；11.13为3.23%",
+        "src": [
+          {
+            "label": "美联储圣路易斯分行 FRED：ICE美银美国高收益债利差（2026-11-18）",
+            "level": "第三方可核实",
+            "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.11.20",
+        "dim": "debt",
+        "name": "美国 10 年期国债收益率",
+        "note": "股市大跌带动避险买盘，一周下行约15个基点（Trading Economics口径）。",
+        "reading": "4.94%",
+        "ref": "上期5.15%（11.13）；周四一度约5.07%",
+        "src": [
+          {
+            "label": "Trading Economics：美国10年期国债收益率（2026-11-20）",
+            "level": "第三方可核实",
+            "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.11",
+        "dim": "crowd",
+        "name": "美银基金经理调查：最拥挤交易",
+        "note": "由警示降为观察：仍居首位，但选择比例大降；本周半导体指数跌约17%，仓位在出清。",
+        "reading": "做多全球半导体（39%）",
+        "ref": "7月有82%的受访者选它；第二为做空中国股票（14%）",
+        "src": [
+          {
+            "label": "《南华早报》：做空中国股票成第二拥挤交易（2026-11-18）",
+            "level": "媒体转述",
+            "url": "https://www.scmp.com/business/china-business/article/3374837/shorting-chinese-stocks-seen-second-most-crowded-trade-survey-fund-managers-finds"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.11",
+        "dim": "crowd",
+        "name": "基金经理超配科技",
+        "note": "由观察降为平稳：超配比例回到常态区间；净38%认为企业过度投资AI，创纪录。",
+        "reading": "净12%",
+        "ref": "10月净37%；降幅为2006年6月以来最大",
+        "src": [
+          {
+            "label": "StockTwits：美银称AI狂热结束，基金经理减配科技创2006年来最大降幅（2026-11-17）",
+            "level": "媒体转述",
+            "url": "https://stocktwits.com/news-articles/markets/equity/bofa-says-ai-euphoria-is-over-after-fund-managers-cut-tech-exposure-by-most-since-2006/cNbawnMR9WF"
+          }
+        ],
+        "status": "平稳"
+      },
+      {
+        "date": "2026.10",
+        "dim": "crowd",
+        "name": "美国保证金债务（FINRA）",
+        "note": "10月环比降约2.1%，同比增速从9月的31%放缓。",
+        "reading": "1.448万亿美元",
+        "ref": "上期1.48万亿（9月）；6月纪录约1.50万亿；同比+22.4%",
+        "src": [
+          {
+            "label": "FINRA：保证金统计（2026年10月数据）",
+            "level": "第三方可核实",
+            "url": "https://www.finra.org/investors/margin-statistics"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.9",
+        "dim": "crowd",
+        "name": "AI 相关公司 CDS 周均交易额",
+        "note": "本周没有查到新读数，沿用上期（摩根士丹利数据，经媒体转述）。",
+        "reading": "超过90亿美元",
+        "ref": "7月不到20亿美元",
+        "src": [
+          {
+            "label": "Forbes：AI债务热潮（2026-10-22）",
+            "level": "媒体转述",
+            "url": "https://www.forbes.com/sites/mayrarodriguezvalladares/2026/10/22/the-half-trillion-dollar-silicon-gamble-inside-the-ai-debt-boom/"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.11.17",
+        "dim": "crowd",
+        "name": "A 股两市融资余额",
+        "note": "两融余额三连降、合计减少562.59亿元；同期电子行业融资余额减少167.14亿元。",
+        "reading": "约2.22万亿元",
+        "ref": "上期约2.27万亿元（11.12，同口径）；6.25两融峰值3.03万亿元",
+        "src": [
+          {
+            "label": "证券时报·数据宝（东方财富转载）：两融余额三连降（2026-11-18）",
+            "level": "第三方可核实",
+            "url": "https://wap.eastmoney.com/a/202611183933809073.html"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026 Q3",
+        "dim": "cash",
+        "name": "Meta 季度自由现金流",
+        "note": "本周没有新季报，沿用三季度。",
+        "reading": "−21.2亿美元",
+        "ref": "同季资本开支349.1亿美元",
+        "src": [
+          {
+            "label": "Meta：2026年第三季度业绩（2026-10-21）",
+            "level": "企业披露",
+            "url": "https://s21.q4cdn.com/399680738/files/doc_news/Meta-Reports-Third-Quarter-2026-Results-2026.pdf"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026 Q3",
+        "dim": "cash",
+        "name": "云厂商季度自由现金流",
+        "note": "美国大厂沿用三季度；本周腾讯三季度自由现金流约−691亿元，阿里净流出344.7亿元。",
+        "reading": "微软+186.3亿；Alphabet −90.7亿美元",
+        "ref": "亚马逊过去12个月−423.6亿美元（一年前+147.9亿）",
+        "src": [
+          {
+            "label": "Alphabet：2026年三季度业绩公告（2026-10-28）",
+            "level": "企业披露",
+            "url": "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf"
+          },
+          {
+            "label": "21世纪经济报道：腾讯前三季度资本开支超千亿元（2026-11-20）",
+            "level": "企业披露",
+            "url": "https://m.21jingji.com/article/20261120/5559c3e129fdca4d077a2567311d0f72.html"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026 前三季度",
+        "dim": "cash",
+        "name": "五大科技公司资本开支 ÷ 经营现金流",
+        "note": "本周没有新读数，沿用上期（路透统计，含甲骨文）。",
+        "reading": "5569亿 ÷ 5429亿美元",
+        "ref": "首次超过1；回购同比−83%",
+        "src": [
+          {
+            "label": "AI Weekly 汇总路透、彭博：五大科技公司现金流（2026-10-30）",
+            "level": "媒体转述",
+            "url": "https://aiweekly.co/ai-news-today"
+          }
+        ],
+        "status": "警示"
+      }
+    ],
+    "note": "状态是本刊对每个指标相对历史区间和近期变化的判断：平稳＝在常态区间；观察＝偏离常态或快速变化；警示＝接近或刷新历史纪录。不合成单一指数，不构成投资建议。"
+  },
+  "day": "2026-11-21",
+  "generated": {
+    "at": "2026-11-21T00:24:10Z",
+    "by": "Claude（定时任务）"
+  },
+  "markets": {
+    "lines": [
+      {
+        "anchor": "m-second",
+        "lab": "二级市场 · 股价",
+        "n": 4,
+        "text": "费城半导体指数一周约跌17%，英伟达约跌23%至125.53美元；纳指约跌10%，抹去年内涨幅。",
+        "view": "markets"
+      },
+      {
+        "anchor": "m-credit",
+        "lab": "二级市场 · 信用",
+        "n": 4,
+        "text": "汇丰以约85美分转让星门项目贷款；高收益债利差升至3.47%（11.18）；10年期美债回落至4.94%。",
+        "view": "markets"
+      },
+      {
+        "anchor": "m-primary",
+        "lab": "一级市场",
+        "n": 5,
+        "text": "Anthropic上市募资约813亿美元、首日收涨17%；Isomorphic Labs融资50亿美元，为本周最大私募轮。",
+        "view": "markets"
+      }
+    ],
+    "stats": [
+      {
+        "date": "2026.11.20",
+        "label": "费城半导体指数周涨跌",
+        "level": "本刊推算",
+        "sub": "11.13收10146点→11.20约8409点；周五单日跌10.73%",
+        "unit": "",
+        "value": "−17.1%"
+      },
+      {
+        "date": "2026.11.16",
+        "label": "星门项目贷款转让价",
+        "level": "媒体转述",
+        "sub": "每1美元面值，汇丰转让约3亿美元；9月报价89—91美分",
+        "unit": "美分",
+        "value": "约85"
+      },
+      {
+        "date": "2026.11.20",
+        "label": "美国10年期国债收益率",
+        "level": "第三方可核实",
+        "sub": "一周下行约15个基点；周四一度在5.07%附近",
+        "unit": "%",
+        "value": "4.94"
+      },
+      {
+        "date": "2026.11.17",
+        "label": "本周最大AI私募轮：Isomorphic Labs",
+        "level": "媒体转述",
+        "sub": "C轮，Greenoaks、红杉领投；估值未披露",
+        "unit": "亿美元",
+        "value": "50"
+      }
+    ]
+  },
+  "news": [
+    {
+      "date": "11.20",
+      "field": "芯片与资本",
+      "level": "媒体转述",
+      "next": "英伟达10-Q须在季度结束后40天内提交，即最晚12月4日前后，看客户集中度、担保和收入确认的披露。",
+      "sources": [
+        {
+          "label": "The Motley Fool：11月20日美股收盘，证监会会计审查加剧英伟达抛售（2026-11-20）",
+          "level": "第三方可核实",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/20/stock-market-today-nov-20-nvidia-s-usd2-5-trillion-rout-deepens-as-sec-accounting-probe-adds-to-wall-street-s-ai-sell-off/"
+        },
+        {
+          "label": "MarketWatch（Longbridge 转载）：英伟达为何一反惯例推迟提交季报（2026-11-18）",
+          "level": "媒体转述",
+          "url": "https://longbridge.com/news/305948432"
+        }
+      ],
+      "title": "据报美证监会审查英伟达会计问题，费城半导体指数单日跌10.73%",
+      "what": "据路透11月20日援引知情人士报道，美国证券交易委员会执法人员正在审查英伟达可能存在的会计问题，证监会不予置评。当日英伟达收跌14.01%至125.53美元，费城半导体指数跌10.73%，30只成分股全部下跌，纳斯达克综合指数跌5.28%。据本刊按收盘价测算，英伟达本周累计==下跌约23%==。",
+      "why": "英伟达三天前刚交出超预期季报，股价却连续下跌，市场在为治理、合规和信息披露重新定价。据MarketWatch报道，英伟达一反惯例尚未提交10-Q，而审查若涉及收入确认，会直接影响市场对AI芯片需求读数的信任。"
+    },
+    {
+      "date": "11.19",
+      "field": "模型公司",
+      "level": "媒体转述",
+      "next": "看上市后第一周成交与股价相对83美元发行价的位置，以及2027年初首份季报的收入增速。",
+      "sources": [
+        {
+          "label": "TechCrunch：Anthropic据报以每股83美元定价，高于预期区间（2026-11-18）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/"
+        },
+        {
+          "label": "Yahoo Finance：美股收盘行情与Anthropic首日交易（2026-11-19）",
+          "level": "第三方可核实",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html"
+        }
+      ],
+      "title": "Anthropic以每股83美元上市，首日收涨17%",
+      "what": "Anthropic美东11月18日定价每股83美元，高于70—78美元的区间上限，发行9.8亿股，募资约813亿美元，据报道是史上募资最多的IPO。19日以代码ANT在纳斯达克挂牌，开盘111.50美元，收于97.17美元，较发行价涨17.07%。英伟达、微软、台积电等七方另按发行价认购260亿美元股份。",
+      "why": "这是公开市场第一次给前沿模型公司定价，也给OpenAI等后来者设了估值参照。同一天芯片股大跌，说明资金在AI产业链内部从硬件转向模型层。利益披露：本刊使用的Claude由Anthropic开发。"
+    },
+    {
+      "date": "11.17",
+      "field": "芯片",
+      "level": "企业披露",
+      "next": "11月25日前后是财政部要求英伟达董事会说明对华销售的10天期限（本刊推算），看董事会如何答复。",
+      "sources": [
+        {
+          "label": "英伟达：公布2027财年第三季度财务业绩（2026-11-17）",
+          "level": "企业披露",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+        },
+        {
+          "label": "路透（Business Recorder 转载）：英伟达停止向中国发运获批AI芯片（2026-11-18）",
+          "level": "媒体转述",
+          "url": "https://www.brecorder.com/news/40449576/nvidia-stops-shipping-us-approved-ai-chips-to-china?v=TKxsu5fb5EzdSl7afkpGtgx6"
+        }
+      ],
+      "title": "英伟达三季度收入1158亿美元，四季度指引1300亿美元不计中国",
+      "what": "英伟达财报显示，截至10月25日的季度收入1158亿美元，同比增103%，数据中心收入1076亿美元。公司预计四季度收入1300亿美元，毛利率降至71%—72%，不计任何对华数据中心算力收入。据路透，临时首席执行官科莱特·克雷斯（Colette Kress）在电话会上表示，公司已停止向中国发运获许可的Hopper产品，上季度这类收入约24亿美元。",
+      "why": "需求读数仍在加速，中国收入则已从指引中归零，英伟达的增长完全取决于美国和盟友市场。据MarketWatch报道，截至10月25日英伟达为数据中心建设提供的担保约1180亿美元，现金流质量成为新的检验点。"
+    },
+    {
+      "date": "11.16",
+      "field": "出口管制",
+      "level": "媒体转述",
+      "next": "新规意见征集期内，看东南亚数据中心运营商申请许可的进度和中国商务部是否公布反制措施。",
+      "sources": [
+        {
+          "label": "TechCrunch：美国收紧AI芯片出口管制，阻止中国公司远程获取算力（2026-11-16）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/"
+        },
+        {
+          "label": "美国众议院外交事务委员会：马斯特公开对华AI芯片许可信息（2026-11-19）",
+          "level": "第三方可核实",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-brian-mast-exercises-legislative-authority-to-publicly-release-ai-chip-license-information-for-china"
+        }
+      ],
+      "title": "美国收紧AI算力远程访问，众议院公开对华芯片许可记录",
+      "what": "美国商务部11月16日发布暂行最终规则，境外数据中心若可能向中国等受限国家的公司提供算力，出口AI芯片和服务器须先获许可，门槛为总处理性能1200万TPP，TechCrunch估算约相当于750块H100；向马来西亚、新加坡、印尼、泰国、巴西出口先进芯片也须申请许可。众议院外交事务委员会11月19日公开的记录显示，英伟达和AMD申请对华出售约340万颗AI芯片，商务部批准逾87.9万颗。",
+      "why": "管制对象从芯片的去向扩展到算力的使用者，东南亚数据中心和租用海外算力的中国企业首当其冲。特朗普11月20日又称将对在海外建数据中心的美企征重税，但未说明税率和法律依据。"
+    },
+    {
+      "date": "11.19",
+      "field": "中国云",
+      "level": "企业披露",
+      "next": "小米11月24日公布三季报，看存储涨价对手机毛利的影响和大模型投入规模。",
+      "sources": [
+        {
+          "label": "21世纪经济报道：腾讯前三季度资本开支超千亿元（2026-11-20）",
+          "level": "企业披露",
+          "url": "https://m.21jingji.com/article/20261120/5559c3e129fdca4d077a2567311d0f72.html"
+        },
+        {
+          "label": "上海证券报（21经济网转载）：阿里云单季收入突破600亿元（2026-11-19）",
+          "level": "企业披露",
+          "url": "https://www.21jingji.com/article/20261119/herald/92fb0c8f64c8672b4041659dc56b36a0.html"
+        }
+      ],
+      "title": "腾讯资本开支同比增527%，阿里云收入增53%，两家自由现金流均为负",
+      "what": "腾讯三季报显示，当季资本开支814.33亿元，同比增527%，自由现金流为负691亿元；财报发布次日港股跌逾6%。阿里巴巴截至9月30日的季度AI云与算力服务收入609.7亿元，同比增53%，资本开支504.77亿元，自由现金流净流出344.7亿元。阿里管理层在电话会上表示，2027年以后新增的AI芯片产能将以国产芯片为主。",
+      "why": "中国大厂的投入节奏开始接近美国同行，现金流也随之转负，市场对回本周期的追问从美国扩展到中国。国产芯片成为新增算力的主要来源，也意味着采购受美国管制的影响在下降。"
+    },
+    {
+      "date": "11.17",
+      "field": "信用",
+      "level": "媒体转述",
+      "next": "看12月甲骨文季报对资本开支和融资安排的说明，以及数据中心贷款转让价格是否继续走低。",
+      "sources": [
+        {
+          "label": "《财富》：美联储首次细看AI建设，发现3万亿美元表外承诺（2026-11-17）",
+          "level": "媒体转述",
+          "url": "https://fortune.com/2026/11/17/fed-financial-stability-report-ai-data-center-3-trillion-off-balance-sheet-nvidia/"
+        },
+        {
+          "label": "FinanceFeeds：汇丰以80多美分出售180亿美元数据中心贷款中的3亿美元（2026-11-17）",
+          "level": "媒体转述",
+          "url": "https://financefeeds.com/oracle-stock-hsbc-sold-its-300-million-slice-of-an-18-billion-data-center-loan-in-the-mid-80s/"
+        }
+      ],
+      "title": "美联储报告列出逾3万亿美元AI表外承诺，银行折价转让数据中心贷款",
+      "what": "据《财富》报道，美联储11月金融稳定报告首次单列数据中心建设的杠杆：亚马逊、Alphabet、微软、英伟达、甲骨文等七家公司有逾1万亿美元未起租租约和逾2万亿美元照付不议合同与残值担保，理事巴尔称最高名义值超过3万亿美元。据彭博报道，汇丰以每1美元面值约85美分出售了星门扩建项目180亿美元建设贷款中约3亿美元的份额，9月报价还在89—91美分。",
+      "why": "监管机构开始把AI建设当作金融稳定议题，承诺规模远大于表内债务。贷款二级市场的折价说明，风险首先体现在边际借款人和项目融资上，而不是大厂本身。"
+    }
+  ],
+  "no": 5,
+  "overview": [
+    {
+      "headline": "肯塔基电力拟建28亿美元燃气电厂供1吉瓦园区；特朗普称将对在海外建数据中心的美企征重税",
+      "reading": "新电厂最高769兆瓦，2031年投运",
+      "seg": "能源与数据中心",
+      "sources": [
+        {
+          "label": "WCLU 电台：肯塔基电力申请为大型数据中心建28亿美元电厂（2026-11-18）",
+          "level": "媒体转述",
+          "url": "https://www.wcluradio.com/2026/11/18/kentucky-power-asks-permission-to-build-a-2-8-billion-power-plant-for-big-data-center/"
+        },
+        {
+          "label": "路透（Investing.com 转载）：特朗普称将惩罚在海外建数据中心的企业（2026-11-20）",
+          "level": "媒体转述",
+          "url": "https://www.investing.com/news/world-news/trump-says-us-to-penalize-firms-building-data-centers-abroad-5042390"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "英伟达三季度收入同比增103%，但停止对华发货H200、10-Q推迟，周五因证监会审查报道跌14%",
+      "reading": "英伟达三季度收入1158亿美元（11.17）",
+      "seg": "计算芯片与制造",
+      "sources": [
+        {
+          "label": "英伟达：公布2027财年第三季度财务业绩（2026-11-17）",
+          "level": "企业披露",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+        },
+        {
+          "label": "The Motley Fool：11月20日美股收盘，证监会会计审查加剧英伟达抛售（2026-11-20）",
+          "level": "第三方可核实",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/20/stock-market-today-nov-20-nvidia-s-usd2-5-trillion-rout-deepens-as-sec-accounting-probe-adds-to-wall-street-s-ai-sell-off/"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "美国法院让DRAM合谋诉讼继续；据路透，FCC推进禁止进口中国新型光模块；周五美光跌13.86%",
+      "reading": "美光11月20日收跌13.86%",
+      "seg": "存储与网络",
+      "sources": [
+        {
+          "label": "LitNews：Garciaguirre 诉三星等DRAM合谋案驳回撤诉动议（2026-11-14）",
+          "level": "媒体转述",
+          "url": "https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal"
+        },
+        {
+          "label": "路透（Investing.com 转载）：限制中国数据中心设备的措施在巨头游说下仍在推进（2026-11-17）",
+          "level": "媒体转述",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivetrumps-china-data-center-curb-advances-despite-amazon-google-meta-lobbying-5032280"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "阿里云收入增53%；汇丰据报以约85美分转让星门项目贷款，新云股周四跌5%—8%",
+      "reading": "阿里云季度收入609.7亿元，同比增53%",
+      "seg": "云与新云",
+      "sources": [
+        {
+          "label": "上海证券报（21经济网转载）：阿里云单季收入突破600亿元（2026-11-19）",
+          "level": "企业披露",
+          "url": "https://www.21jingji.com/article/20261119/herald/92fb0c8f64c8672b4041659dc56b36a0.html"
+        },
+        {
+          "label": "FinanceFeeds：汇丰以80多美分出售180亿美元数据中心贷款中的3亿美元（2026-11-17）",
+          "level": "媒体转述",
+          "url": "https://financefeeds.com/oracle-stock-hsbc-sold-its-300-million-slice-of-an-18-billion-data-center-loan-in-the-mid-80s/"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "Anthropic以83美元定价上市，首日收涨17%；OpenAI把GPT-6.2旗舰接口价下调20%",
+      "reading": "Anthropic募资约813亿美元（11.19）",
+      "seg": "模型与 Token 经济",
+      "sources": [
+        {
+          "label": "TechCrunch：Anthropic据报以每股83美元定价，高于预期区间（2026-11-18）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/"
+        },
+        {
+          "label": "Yahoo Finance：美股收盘行情与Anthropic首日交易（2026-11-19）",
+          "level": "第三方可核实",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html"
+        }
+      ],
+      "temp": "升温"
+    },
+    {
+      "headline": "AT&T近500个智能体流程投产；纽约梅隆与微软用智能体完成一笔美债议价",
+      "reading": "AT&T每天处理约450亿Token（11.14）",
+      "seg": "应用、软件与入口",
+      "sources": [
+        {
+          "label": "SiliconANGLE：AT&T用智能体重塑业务流程（2026-11-14）",
+          "level": "媒体转述",
+          "url": "https://siliconangle.com/2026/11/14/att-uses-agentic-ai-to-reinvent-business-processes-from-the-ground-up/"
+        },
+        {
+          "label": "纽约梅隆：与微软完成首笔美国国债智能体议价（2026-11-17）",
+          "level": "企业披露",
+          "url": "https://www.bny.com/corporate/global/en/about-us/newsroom/press-release/bny-and-microsoft-complete-first-agentic-negotiation-of-a-us-treasury-trade.html"
+        }
+      ],
+      "temp": "升温"
+    },
+    {
+      "headline": "腾讯、阿里资本开支高增、自由现金流转负；阿里称2027年后新增芯片以国产为主，A股半导体周五领跌",
+      "reading": "腾讯三季度资本开支814.33亿元，同比增527%",
+      "seg": "中国 AI 产业链",
+      "sources": [
+        {
+          "label": "21世纪经济报道：腾讯前三季度资本开支超千亿元（2026-11-20）",
+          "level": "企业披露",
+          "url": "https://m.21jingji.com/article/20261120/5559c3e129fdca4d077a2567311d0f72.html"
+        },
+        {
+          "label": "新京报（新浪转载）：A股收评，创业板指收跌3.54%（2026-11-20）",
+          "level": "第三方可核实",
+          "url": "https://k.sina.cn/article_1644114654_61ff32de02002dpbi.html"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "费城半导体指数一周约跌17%，英伟达跌约23%；纳指约跌10%，抹去年内全部涨幅",
+      "reading": "费城半导体指数周跌约17%（本刊推算）",
+      "seg": "资本市场",
+      "sources": [
+        {
+          "label": "The Motley Fool：11月20日美股收盘，证监会会计审查加剧英伟达抛售（2026-11-20）",
+          "level": "第三方可核实",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/20/stock-market-today-nov-20-nvidia-s-usd2-5-trillion-rout-deepens-as-sec-accounting-probe-adds-to-wall-street-s-ai-sell-off/"
+        },
+        {
+          "label": "美联储圣路易斯分行 FRED：费城半导体指数日度收盘（2026-11-19）",
+          "level": "第三方可核实",
+          "url": "https://fred.stlouisfed.org/series/NASDAQSOX"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "中国10月城镇调查失业率降至5.1%；高盛认为AI对美国就业的较大冲击推迟到2027年以后",
+      "reading": "10月城镇调查失业率5.1%（11.16发布）",
+      "seg": "就业与应用",
+      "sources": [
+        {
+          "label": "国家统计局：10月份国民经济运行（2026-11-16）",
+          "level": "第三方可核实",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html"
+        },
+        {
+          "label": "《财富》：2026年AI裁员潮没有到来，高盛称只是推迟（2026-11-16）",
+          "level": "第三方估算",
+          "url": "https://fortune.com/2026/11/16/why-no-ai-layoff-wave-goldman-sachs-outlook-recession-jobs/"
+        }
+      ],
+      "temp": "持平"
+    },
+    {
+      "headline": "美国商务部收紧AI算力远程访问并对五国出口设许可；众议院公开对华芯片许可，获批逾87.9万颗",
+      "reading": "远程访问门槛1200万TPP（11.16）",
+      "seg": "宏观与政策",
+      "sources": [
+        {
+          "label": "TechCrunch：美国收紧AI芯片出口管制，阻止中国公司远程获取算力（2026-11-16）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/"
+        },
+        {
+          "label": "美国众议院外交事务委员会：马斯特公开对华AI芯片许可信息（2026-11-19）",
+          "level": "第三方可核实",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-brian-mast-exercises-legislative-authority-to-publicly-release-ai-chip-license-information-for-china"
+        }
+      ],
+      "temp": "降温"
+    }
+  ],
+  "range": "11月14日—20日"
+}
