@@ -1,0 +1,97 @@
+{
+  "asOf": "北京时间 12 月 6 日 07:19",
+  "date": "2026年12月6日",
+  "day": "2026-12-06",
+  "figure": {
+    "src": {
+      "label": "长桥（转载智通财经）：OpenAI增长放缓，软银CDS升至2009年以来最高（2026-12-07）",
+      "level": "媒体转述",
+      "url": "https://longbridge.com/en/news/307889603"
+    },
+    "text": "据报道，截至12月5日软银集团五年期CDS利差约585个基点，为2009年8月以来最高，11月25日才首次突破500个基点。",
+    "unit": "个基点",
+    "value": "585"
+  },
+  "generated": {
+    "at": "2026-12-07T23:39:08+08:00",
+    "by": "Claude（补跑）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "m-credit",
+        "label": "资本市场 · 信用",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "长桥（转载智通财经）：OpenAI增长放缓，软银CDS升至2009年以来最高（2026-12-07）",
+          "level": "媒体转述",
+          "url": "https://longbridge.com/en/news/307889603"
+        },
+        {
+          "label": "Wisevoter：软银信用违约互换利差创2009年以来新高（2026-12-06）",
+          "level": "媒体转述",
+          "url": "https://wisevoter.com/world/2026/12/07/softbank-cds-spread-highest-since-2009"
+        }
+      ],
+      "tag": "信用市场",
+      "text": "据智通财经等媒体报道，截至东京时间12月5日上午6时30分，软银集团五年期信用违约互换（CDS）利差升至约585个基点，为2009年8月以来最高；该指标11月25日首次突破500个基点。报道称，软银9月发行、2033年到期的日元债券对日本国债的利差12月4日走阔至约236个基点，为发行以来最大。市场担忧来自OpenAI收入增长放缓，软银股价较6月高点下跌约六成。",
+      "title": "据报软银五年期CDS升至约585个基点，为2009年以来最高",
+      "why": "软银是OpenAI最大的外部出资方之一，其信用成本是OpenAI融资链条的压力读数：OpenAI收入不及预期，正通过软银传导到日本信用市场。报道未指明CDS数据的一手来源，软银也未就此回应。"
+    },
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "Business Insider：Anthropic联合创始人披露训练算力数据（2026-12）",
+          "level": "媒体转述",
+          "url": "https://www.businessinsider.com/anthropic-claude-ai-training-compute-threshold-cofounder-2026-12"
+        },
+        {
+          "label": "Analytics India Magazine：多数Claude模型训练算力低于1e26（2026-12-05）",
+          "level": "媒体转述",
+          "url": "https://analyticsindiamag.com/ai-news/most-claude-models-trained-below-10-flops-says-anthropic-co-founder"
+        }
+      ],
+      "tag": "监管",
+      "text": "12月4日至5日，Anthropic联合创始人萨姆·麦坎德利什公开表示，公司今年发布的多数Claude模型，包括能力处于前沿的模型，训练算力都低于10的26次方次浮点运算。这一数值正是加州SB 53法案界定“前沿模型”的门槛。公司称近期进步主要来自算法改进，并主张把监管门槛改为结合收入或研发投入的标准。",
+      "title": "Anthropic称多数Claude模型训练算力低于加州门槛",
+      "why": "如果前沿能力不再依赖更大规模的训练，以算力划线的监管会漏掉部分强模型，同时也意味着单位能力所需的训练开支在下降，对算力需求的长期预期有影响。公司没有公布单个模型的具体算力和统计口径，说法暂无法独立核对。本刊写作工具由Anthropic提供，涉及该公司及其竞争对手的报道请读者留意这一关联。"
+    },
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "OpenAI：OpenAI与Anthropic关于密码学新进展的联合声明（2026-12-05）",
+          "level": "企业披露",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        }
+      ],
+      "tag": "模型公司",
+      "text": "12月5日，OpenAI与Anthropic发表联合声明称，两家公司研究人员在测试尚未发布的模型时，各自发现互联网部分加密算法在数学层面存在弱点，已报告美国政府，并称不影响美国国家标准与技术研究院的后量子标准。两家公司表示，将把自身向后量子密码的迁移由数年之后提前至2027年上半年完成，并收紧最强模型的访问权限。声明未公布方法和发现时间。",
+      "title": "OpenAI与Anthropic称未发布模型发现密码学弱点，提前迁移后量子加密",
+      "why": "前沿模型的能力开始直接改变网络安全的成本结构，银行、云厂商和政府系统可能被迫提前投入加密升级，这是AI带来的一笔新增支出。弱点的范围和严重程度外界无法独立核对，两家公司也未说明受影响的具体算法。本刊写作工具由Anthropic提供，涉及该公司及其竞争对手的报道请读者留意这一关联。"
+    }
+  ],
+  "label": "补发",
+  "watch": [
+    {
+      "text": "摩尔线程约1.86亿股限售股解禁：看解禁后股价和成交额变化。",
+      "when": "12月7日"
+    },
+    {
+      "text": "英伟达延期申报的宽限期截止：看三季度10-Q能否按时提交。",
+      "when": "12月9日（美东）"
+    }
+  ],
+  "weekday": "周日"
+}

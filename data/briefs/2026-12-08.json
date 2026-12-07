@@ -1,0 +1,108 @@
+{
+  "asOf": "北京时间 12 月 8 日 07:22",
+  "date": "2026年12月8日",
+  "day": "2026-12-08",
+  "figure": {
+    "src": {
+      "label": "The Next Web：CoreWeave称已为2027年前的AI云合同筹足资金（2026-12-07）",
+      "level": "媒体转述",
+      "url": "https://thenextweb.com/news/coreweave-jane-street-3b-equity-offering-4-3b-loan"
+    },
+    "text": "简街认购CoreWeave股份的每股价格，较前一交易日收盘价溢价25%，但不到其4月入股价109美元的六成。",
+    "unit": "美元",
+    "value": "60"
+  },
+  "generated": {
+    "at": "2026-12-08T07:22:50+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "m-credit",
+        "label": "资本市场 · 信用",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "The Next Web：CoreWeave称已为2027年前的AI云合同筹足资金（2026-12-07）",
+          "level": "媒体转述",
+          "url": "https://thenextweb.com/news/coreweave-jane-street-3b-equity-offering-4-3b-loan"
+        }
+      ],
+      "tag": "信用市场",
+      "text": "据The Next Web 12月7日报道，量化交易公司简街（Jane Street）将以每股60美元认购CoreWeave30亿美元股票及预融资认股权证，较其上一交易日约48美元的收盘价溢价25%，另获5000万份行权价95美元的认股权证。CoreWeave同时完成定价一笔以客户合同为担保的43亿美元贷款，本季度还通过市价发行出售约6.5亿美元股票，并预计一名新客户将预付逾15亿美元。公司称，这些资金足以覆盖2027年底前已签合同的建设需求。",
+      "title": "简街以较市价溢价25%认购CoreWeave30亿美元股份",
+      "why": "CoreWeave此前表示不会在当前利率下发行无担保债券，转向股权和合同担保贷款，说明新云公司的融资成本已明显抬高；简街4月入股价为109美元，此次价格不到其六成。公司1325亿美元的订单储备能否按期变成收入，仍取决于OpenAI等大客户的付款能力。"
+    },
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "The Next Web：据CBS报道，司法部以外国代理人嫌疑调查Alice Huang（2026-12-07）",
+          "level": "媒体转述",
+          "url": "https://thenextweb.com/news/alice-huang-doj-foreign-agent-probe-cbs"
+        }
+      ],
+      "tag": "芯片与监管",
+      "text": "据The Next Web援引CBS新闻12月6日（美东）报道，美国司法部正调查Megaspeed前高管、与黄仁勋有私人关系的Alice Huang是否涉嫌充当外国政府代理人，此案独立于既有的对华出口管制调查，目前未提起诉讼。参议院情报委员会资深民主党人华纳称，英伟达4.2万名员工中仅有26名合规人员。司法部长布兰奇此前表示，没有证据显示英伟达或黄仁勋犯罪。",
+      "title": "据CBS报道，美司法部以外国代理人嫌疑调查Megaspeed前高管",
+      "why": "调查范围从芯片转运扩大到反间谍层面，英伟达的合规体系与治理正成为国会追问的重点，可能影响其对华业务许可和出口审查节奏。黄仁勋12月10日将出席众议院情报委员会闭门听证，英伟达也需在12月9日前补交季报，两件事都会给出新的信息。"
+    },
+    {
+      "link": {
+        "anchor": "m-primary",
+        "label": "资本市场 · 一级市场",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "tech.eu：波兰AI创业公司Viktor以20亿美元估值融资1亿美元（2026-12-07）",
+          "level": "媒体转述",
+          "url": "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/"
+        }
+      ],
+      "tag": "一级市场",
+      "text": "据欧洲科技媒体tech.eu 12月7日报道，总部位于华沙的Viktor完成1亿美元B轮融资，估值20亿美元，由DST Global领投，Accel、Balderton等跟投；公司5月刚完成7500万美元A轮融资。Viktor的产品是嵌入Slack和Teams的“AI员工”，可连接企业现有系统自动生成报表、看板和定时任务，公司称已有逾8万家企业使用，未披露收入。",
+      "title": "波兰AI智能体公司Viktor以20亿美元估值融资1亿美元",
+      "why": "资本继续追捧直接替代办公室事务性工作的智能体，这类产品的定价对标的是人力成本而非软件席位，对初级白领岗位的影响最直接。公司未公布收入和付费客户数，8万家用户中有多少付费、留存如何，仍无法判断估值是否合理。"
+    },
+    {
+      "link": {
+        "label": "回本看板",
+        "view": "board"
+      },
+      "srcs": [
+        {
+          "label": "Exponential View：周一数据，AI收入达到3720亿美元（2026-12-07）",
+          "level": "第三方估算",
+          "url": "https://www.exponentialview.co/p/monday-data-7-dec-2026"
+        }
+      ],
+      "tag": "回本看板",
+      "text": "科技研究通讯Exponential View 12月7日发布数据称，AI产业过去12个月收入约2120亿美元，11月的年化收入达到3720亿美元，约为一年前的4倍；该机构认为AI收入大约每6个月翻一番。该估算的分层口径刊载于其付费研究简报，公开部分未列明计算方法。",
+      "title": "Exponential View估算AI产业年化收入升至3720亿美元",
+      "why": "收入增速是检验这一轮资本开支能否回本的核心读数：按此估算，AI收入增长仍快于多数机构对资本开支增速的预测，但与同周OpenAI收入据报低于内部目标的消息方向相反。年化收入按单月外推，口径和覆盖范围无法独立核对，只宜作为趋势参考。"
+    }
+  ],
+  "label": "",
+  "watch": [
+    {
+      "text": "英伟达延期申报的宽限期截止：看三季度10-Q能否按时提交，以及对内控缺陷和整改计划的披露。",
+      "when": "12月9日（美东）"
+    },
+    {
+      "text": "博通公布2026财年第四季度业绩并召开电话会：看定制AI芯片收入和下一季指引。",
+      "when": "北京时间12月10日早间"
+    },
+    {
+      "text": "黄仁勋出席众议院情报委员会闭门听证：看会后议员是否公开新的调查信息。",
+      "when": "12月10日（美东）"
+    }
+  ],
+  "weekday": "周二"
+}

@@ -1,6 +1,10 @@
 {
-  "asOf": "2026年12月4日",
+  "asOf": "2026年12月8日",
   "changelog": [
+    {
+      "date": "2026-12-08",
+      "text": "新增 3 家（Eon：12/1 融资 2.5 亿美元、估值 70 亿美元；Aikido Security：12/3 据报融资 3.7 亿美元、估值 40 亿美元，两家按主编 12/5 决定由未列入移回名录；DatologyAI：美国训练数据整理工具，12/7 B 轮 1 亿美元、估值 10 亿美元，Bain Capital Ventures、NEA 联合领投）；估值更新 0 家；毕业 0 家；核查旧榜单估值 10 家（Lambda、MatX、Nuro、Reflection AI、SandboxAQ、Scale AI、Superhuman、Writer、d-Matrix、Avride 未见新的定价一轮或上市新进展，估值不变）；另：周一核对 Crunchbase 上周十大融资，TerraFirma（工程机械远程操控施工，估值 29 亿美元）是否以 AI 为核心业务待主编定，暂记入未列入；Covenant（导弹制造，估值 40 亿美元）AI 非核心，记入未列入；Panthalassa 未披露估值；DeepSeek 入股成立 4 个月的具身智能公司温宇瓦力（持股约 1.25%），估值未披露；Pragmatik Labs、原力无限、doubleAI 进入名录满 14 天，由新晋转为在册；week 范围改为 11月30日—12月7日，DatologyAI、Aikido Security、Eon 替换智元机器人、哩布哩布（LiblibAI）"
+    },
     {
       "date": "2026-12-04",
       "text": "新增 1 家（Method Security：美国 AI 网络攻防演练平台，12/3 宣布 B 轮 1.4 亿美元、估值 14 亿美元，Elad Gil、Thrive Capital 领投）；估值更新 2 家（Cognition 由 2026.9 的 480 亿美元更新为 12/3 公司宣布超过 30 亿美元新一轮后的 780 亿美元；Baseten 由 2026.6 的 130 亿美元更新为 12/3 公司宣布 G 轮 30 亿美元后的 300 亿美元，两档估值 260 亿/300 亿美元，按较高一档计，进入前 20）；毕业 0 家；核查旧榜单估值 10 家（Figure AI、Abnormal Security、Zyphra Technologies、Dataiku、Poolside、Runway、特斯联、爱笔智能、Standard AI、Aaru 未见新的定价一轮或上市新进展，估值不变）；另：Waymo 补记据彭博 12/3 洽谈约 5 亿美元员工老股要约、估值约 1400 亿美元，不计入排序；Aikido Security（应用安全平台，12/3 据报估值 40 亿美元）是否以 AI 为核心业务待主编定，暂记入未列入；Antidote Health（AI 健康保险）、Chaos Industries（国防雷达与拦截无人机硬件）AI 非核心，记入未列入；week 范围改为 11月27日—12月3日，Cognition、Baseten、Method Security 替换 Marlowe、至简动力、ElevenLabs"
@@ -116,19 +120,15 @@
     {
       "date": "2026-11-06",
       "text": "新增 9 家（新晋 3 家：Traversal、Future Secure AI、Sand.ai；补录 6 家：World Labs、Apptronik、d-Matrix、Writer、Isomorphic Labs、登临科技）；估值更新 10 家（Waymo、Shield AI、Zipline、Fal、Applied Compute、Physical Intelligence、Decagon、Lambda、Glean、Poolside），另有 Fireworks AI、Baseten、SambaNova 估值不变、换为最新一轮来源，可灵 AI 增资交割、Anthropic 递交 S-1 修订稿；毕业 5 家（Agility Robotics 11 月 5 日上市；xAI、Modular、Hugging Face、OpenRouter 由未列入移入已毕业）；核查旧榜单估值 12 家（Scale AI、Figure AI、Perplexity、Thinking Machines Lab 无新一轮）。缺口核查：World Labs（补录，据报约 50 亿美元）；1X（2026 年估值未披露，记入未列入）；Apptronik（补录，据报约 53 亿美元）；Agility Robotics（11 月 5 日经 SPAC 在纳斯达克上市，记入已毕业）；d-Matrix（补录，20 亿美元）；Writer（补录，19 亿美元）；Hebbia（约 7 亿美元，未达门槛）；Isomorphic Labs（补录，估值未披露）；Waymo（投后 1260 亿美元）；xAI（2026 年 2 月 2 日并入 SpaceX，记入已毕业）；Hugging Face（英伟达 9 月 3 日宣布收购，记入已毕业）；Modular（高通 7 月 29 日完成收购，记入已毕业）；OpenRouter（Stripe 8 月 19 日宣布收购，记入已毕业）"
-    },
-    {
-      "date": "2026-11-05",
-      "text": "名录扩为全量：由网站原 27 家扩为 360 家（汇总 CB Insights、Crunchbase、Dealroom、胡润、维基与本刊跟踪的融资报道）；网站名录改读数据库并提供 Excel 下载。"
     }
   ],
-  "count": 369,
+  "count": 372,
   "download": {
-    "at": "2026-12-04T04:30:26Z",
-    "id": "e8aa3e98749c4c5abba5b23ca260c164",
-    "name": "AI独角兽名录-20261204.xlsx",
-    "sizeBytes": 178237,
-    "url": "/_blob/e8aa3e98749c4c5abba5b23ca260c164"
+    "at": "2026-12-07T16:08:22Z",
+    "id": "ab324156eec285d0ec8e9b135756d76c",
+    "name": "AI独角兽名录-20261208.xlsx",
+    "sizeBytes": 180015,
+    "url": "/_blob/ab324156eec285d0ec8e9b135756d76c"
   },
   "fx": {
     "CAD": 0.702,
@@ -535,10 +535,43 @@
     }
   ],
   "note": "名录汇总 CB Insights、Crunchbase、Dealroom、胡润、维基等榜单与本刊跟踪的融资报道，按最近一轮估值折算美元排序；榜单估值多为最近一轮的旧数，以公司公告和最新报道为准。",
-  "rosterAsset": "5ef49d5cd984330941fe2c46344b3311",
-  "updatedAt": "2026-12-04T04:30:05Z",
+  "rosterAsset": "93651595d02ee7a881d63c11ae9f6895",
+  "updatedAt": "2026-12-07T16:08:06Z",
   "week": {
     "items": [
+      {
+        "deal": "B 轮 1 亿美元，Bain Capital Ventures、NEA 联合领投，估值 10 亿美元（12/7）",
+        "name": "DatologyAI",
+        "src": {
+          "label": "路透（Investing.com 转载）：AI 数据公司 Datology 以 10 亿美元估值融资 1 亿美元（2026-12-07）",
+          "level": "企业披露",
+          "url": "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305"
+        },
+        "tag": "新晋",
+        "what": "为企业整理模型训练数据"
+      },
+      {
+        "deal": "据《金融时报》，3.7 亿美元，PSG 领投，估值 40 亿美元，约为 1 月的 4 倍（12/3）",
+        "name": "Aikido Security",
+        "src": {
+          "label": "RC Labs 融资追踪：12 月初大额融资汇总（2026-12-03）",
+          "level": "媒体转述",
+          "url": "https://daily.rclabs.in/trackers/funding"
+        },
+        "tag": "新晋",
+        "what": "代码与云安全平台"
+      },
+      {
+        "deal": "2.5 亿美元，Georgian 领投，估值 70 亿美元（12/1）",
+        "name": "Eon",
+        "src": {
+          "label": "TechCrunch：AI 数据公司 Eon 融资 2.5 亿美元，估值 70 亿美元（2026-12-01）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+        },
+        "tag": "新晋",
+        "what": "把云备份数据转为 AI 可用数据"
+      },
       {
         "deal": "新一轮超过 30 亿美元，估值 780 亿美元，较 9 月的 480 亿美元高六成以上；年化收入超过 14 亿美元（12/3）",
         "name": "Cognition",
@@ -593,41 +626,8 @@
         },
         "tag": "洽谈中",
         "what": "数据与 AI 平台"
-      },
-      {
-        "deal": "据报近期完成数十亿元新一轮，估值超过 600 亿元，10 月据报约 500 亿元；公司未回应（12/1）",
-        "name": "智元机器人",
-        "src": {
-          "label": "21 世纪经济报道（国际金融报）：传智元完成新一轮数十亿元融资，估值升至 600 亿元（2026-12-01）",
-          "level": "媒体转述",
-          "url": "https://www.21jingji.com/article/20261201/herald/c0d96f0c4e9157d78549d582a217d073.html"
-        },
-        "tag": "估值跃升",
-        "what": "人形机器人与具身大模型"
-      },
-      {
-        "deal": "据智通财经，新一轮近 2 亿美元，投后估值 32 亿美元，较 6 月 B+ 轮的 20.5 亿美元涨约六成（11/27）",
-        "name": "哩布哩布（LiblibAI）",
-        "src": {
-          "label": "证券之星转载智通财经：LiblibAI 母公司完成近 2 亿美元融资，投后估值 32 亿美元（2026-11-27）",
-          "level": "媒体转述",
-          "url": "https://stock.stockstar.com/IG2026112700031366.shtml"
-        },
-        "tag": "估值跃升",
-        "what": "AI 图像/视频创作社区与工具"
-      },
-      {
-        "deal": "A 轮超过 2 亿美元，Coatue 领投、Arm 战略投资，公司称交割后估值超过 22 亿美元（11/30）",
-        "name": "Nuvacore",
-        "src": {
-          "label": "Nuvacore 新闻稿：将融资超过 2 亿美元，为 AI 时代重塑 CPU 性能（2026-11-30）",
-          "level": "企业披露",
-          "url": "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era"
-        },
-        "tag": "新晋",
-        "what": "面向 AI 数据中心的高性能 CPU 芯片"
       }
     ],
-    "range": "11月27日—12月3日"
+    "range": "11月30日—12月7日"
   }
 }

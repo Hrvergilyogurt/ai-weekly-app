@@ -1,0 +1,135 @@
+{
+  "asOf": "北京时间 12 月 5 日 07:19",
+  "date": "2026年12月5日",
+  "day": "2026-12-05",
+  "figure": {
+    "src": {
+      "label": "华尔街日报中文网：OpenAI年末力促增收，营收仍低于内部目标（2026-12-04）",
+      "level": "媒体转述",
+      "url": "https://cn.wsj.com/articles/WP-WSJS-0004113984"
+    },
+    "text": "据《华尔街日报》报道，OpenAI截至11月底的年化收入约500亿美元，比其四季度内部目标低近20%。",
+    "unit": "美元",
+    "value": "500亿"
+  },
+  "generated": {
+    "at": "2026-12-07T23:39:08+08:00",
+    "by": "Claude（补跑）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "华尔街日报中文网：英伟达未能按期向SEC提交季度报告（2026-12-04）",
+          "level": "媒体转述",
+          "url": "https://cn.wsj.com/articles/WP-WSJS-0004117222"
+        },
+        {
+          "label": "The Motley Fool：英伟达承认财务内控失效并推迟10-Q（2026-12-04）",
+          "level": "媒体转述",
+          "url": "https://www.fool.com/investing/2026/12/04/nvidia-just-admitted-its-financial-controls-failed-and-delayed-its-10-q-here-s-what-investors-should-do/"
+        }
+      ],
+      "tag": "芯片与监管",
+      "text": "12月4日（美东），英伟达向美国证监会提交延期申报通知，未按期提交本财年第三季度的10-Q季报，计划在宽限期内、即12月9日前补交。公司称，部分高管未按利益冲突政策披露相关关系，且缺乏把这类信息传递给财务报告人员的控制，构成财务报告内部控制的“重大缺陷”。审计委员会12月3日认定，此前年报中关于内控有效的结论不再可依赖；公司称以往财务数据没有错报。",
+      "title": "英伟达因内控存在重大缺陷推迟提交三季度报告",
+      "why": "英伟达是这一轮AI资本开支的最大受益者，其财报可信度是整条产业链估值的锚。公司称不涉及重述，但若缺陷到明年1月财年末仍未整改，审计机构普华永道可能出具否定意见，监管与董事会对黄仁勋的调查结论仍未公布。"
+    },
+    {
+      "link": {
+        "label": "回本看板",
+        "view": "board"
+      },
+      "srcs": [
+        {
+          "label": "华尔街日报中文网：OpenAI年末力促增收，营收仍低于内部目标（2026-12-04）",
+          "level": "媒体转述",
+          "url": "https://cn.wsj.com/articles/WP-WSJS-0004113984"
+        },
+        {
+          "label": "24/7 Wall St.：OpenAI收入报道拖累AI云股，CoreWeave跌11%（2026-12-04）",
+          "level": "媒体转述",
+          "url": "https://247wallst.com/investing/2026/12/04/coreweave-plunges-11-as-openais-revenue-report-hits-ai-cloud-stocks-heres-what-it-means-for-a-65-year-old-with-100000-in-coreweave/"
+        }
+      ],
+      "tag": "模型公司",
+      "text": "据《华尔街日报》12月3日报道，OpenAI截至11月底的年化收入约500亿美元，比内部设定的四季度目标低近20%，原因之一是GPT-6.2推出后需求不及预期。消息拖累AI基础设施股，12月4日（美东）CoreWeave收跌12.23%，Nebius收跌11.49%，纳斯达克指数当日下跌2.4%。OpenAI未就报道公开回应。",
+      "title": "据报OpenAI四季度收入落后内部目标约两成，新云股重挫",
+      "why": "OpenAI是甲骨文、CoreWeave等算力合同的最大买方之一，CoreWeave与其合同总额上限约224亿美元，其收入增速决定这些长期合同能否按期回款。年化收入只是按当月推算的口径，四季度实际收入要到年底结账后才能确认。"
+    },
+    {
+      "link": {
+        "anchor": "sec-energy",
+        "label": "行业分析 01 · 能源与数据中心",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "宾夕法尼亚州政府：与亚马逊和QTS达成具法律约束力的数据中心协议（2026-12-04）",
+          "level": "第三方可核实",
+          "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts"
+        },
+        {
+          "label": "费城询问报：亚马逊和QTS率先接受州长的数据中心规则（2026-12-04）",
+          "level": "媒体转述",
+          "url": "https://www.inquirer.com/politics/pennsylvania/josh-shapiro-amazon-data-center-rules-20261204.html"
+        }
+      ],
+      "tag": "数据中心",
+      "text": "12月4日，宾夕法尼亚州环境保护部与亚马逊数据服务公司和QTS签署四份具有法律约束力的同意令，覆盖四个已获地方批准的数据中心项目。州政府公告称，亚马逊承诺五年内出资3亿美元，用于降低当地两家电力公司用户的电费；违约方每天将被处以2.5万美元罚款。协议还要求到2036年项目用电的32%来自清洁能源。",
+      "title": "宾夕法尼亚州与亚马逊、QTS签数据中心约束性协议",
+      "why": "这是美国州政府首次以约束性协议把数据中心的电网成本转回给开发商，电价上涨正在成为数据中心选址和审批的硬约束。这类附加成本会推高每兆瓦的建设成本，其他州是否跟进仍待观察。"
+    },
+    {
+      "link": {
+        "label": "新职业观察",
+        "view": "newjobs"
+      },
+      "srcs": [
+        {
+          "label": "StockAnalysis：美国11月意外减少6000个就业岗位，失业率降至4.0%（2026-12-04）",
+          "level": "第三方可核实",
+          "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/"
+        },
+        {
+          "label": "Stateline：政府报告显示上月全国就业减少（2026-12-04）",
+          "level": "第三方可核实",
+          "url": "https://stateline.org/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/"
+        }
+      ],
+      "tag": "就业",
+      "text": "美国劳工统计局12月4日公布，11月非农就业人数减少约6000人，而据道琼斯调查，经济学家预期增加8.6万人；失业率由4.1%降至4.0%，主要因劳动力人数减少17.8万。9月和10月数据合计下修7.8万人，9月新增仅3000人。平均时薪环比增长0.2%，同比增长3.0%；医疗保健增加1.7万人，休闲酒店业减少3.1万人。",
+      "title": "美国11月非农就业意外减少6000人，前两月合计下修7.8万",
+      "why": "这是美国今年第三个就业负增长的月份，招聘放缓与企业宣布的AI相关裁员同时出现，但官方数据按行业统计，无法直接区分AI替代与经济周期的影响。就业走弱叠加通胀，会影响美联储12月的利率决定，进而影响AI基础设施的融资成本。"
+    }
+  ],
+  "label": "补发",
+  "picks": [
+    {
+      "from": "Pekingnology",
+      "src": {
+        "label": "凤凰网科技：字节Seed首次系统披露AGI路线（2026-12-04）",
+        "level": "媒体转述",
+        "url": "https://tech.ifeng.com/c/8ya66ZHFiIE"
+      },
+      "text": "12月3日字节Seed负责人朱文佳称将集中资源押注扩大规模，下一代模型参数规模将显著更大。",
+      "title": "字节Seed首次系统披露AGI路线：不蒸馏、不投外部模型公司"
+    }
+  ],
+  "watch": [
+    {
+      "text": "摩尔线程约1.86亿股限售股解禁：看解禁后股价和成交额变化。",
+      "when": "12月7日"
+    },
+    {
+      "text": "英伟达延期申报的宽限期截止：看三季度10-Q能否按时提交，以及文件对内控缺陷和整改计划的披露。",
+      "when": "12月9日（美东）"
+    }
+  ],
+  "weekday": "周六"
+}
