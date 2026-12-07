@@ -1,6 +1,6 @@
 {
-  "asOf": "2026年11月30日",
-  "report": "数据周报 2026-11-30",
+  "asOf": "2026年12月7日",
+  "report": "数据周报 2026-12-07",
   "rows": [
     {
       "evidence": "第三方可核实",
@@ -159,18 +159,18 @@
       "value": 66775
     },
     {
-      "evidence": "第三方可核实",
+      "evidence": "第三方可核实（经媒体转述 BLS；12/4 由 6.0 万下修）",
       "group": "us",
       "id": "us_payrolls_2026-09",
       "indicator": "美国非农新增就业",
       "label": "9 月",
       "period": "2026-09",
       "region": "美国",
-      "report": "数据周报 2026-10-26",
+      "report": "数据周报 2026-12-07",
       "ring": "⑤ 劳动力市场",
-      "source_url": "https://www.foxbusiness.com/economy/us-jobs-report-september-2026.amp",
+      "source_url": "https://stockanalysis.com/news/us-jobs-report-november-2026/",
       "unit": "万人",
-      "value": 2.9
+      "value": 0.3
     },
     {
       "evidence": "第三方可核实",
@@ -271,18 +271,18 @@
       "value": 121401
     },
     {
-      "evidence": "第三方可核实（经 Fox Business 转述 BLS；9 月已上修至 6.0 万）",
+      "evidence": "第三方可核实（经媒体转述 BLS；12/4 下修，初值 16.5 万）",
       "group": "us",
       "id": "us_payrolls_2026-10",
       "indicator": "美国非农新增就业",
       "label": "10 月",
       "period": "2026-10",
       "region": "美国",
-      "report": "数据周报 2026-11-09",
+      "report": "数据周报 2026-12-07",
       "ring": "⑤ 劳动力市场",
-      "source_url": "https://www.foxbusiness.com/economy/us-jobs-report-october-2026",
+      "source_url": "https://stockanalysis.com/news/us-jobs-report-november-2026/",
       "unit": "万人",
-      "value": 16.5
+      "value": 14.4
     },
     {
       "evidence": "第三方可核实（经 Fox Business 转述 BLS）",
@@ -509,16 +509,91 @@
       "group": "ramp",
       "id": "ramp_token_price_2026-11",
       "indicator": "Ramp 每百万词元混合价格",
-      "label": "截至 11/15 当周",
-      "note": "比一个月前 −11.2%；OpenAI 0.38、Anthropic 0.50 美元；总词元支出 +12.0%、用量 +27.2%",
+      "label": "截至 11/27 当周",
+      "note": "比一个月前 −16.2%；OpenAI 0.32、Anthropic 0.48 美元；总词元支出 −10.6%、用量 +8.1%（感恩节当周）",
       "period": "2026-11",
       "region": "美国（Ramp 客户）",
-      "report": "数据周报 2026-11-30",
+      "report": "数据周报 2026-12-07",
       "ring": "② 采用",
       "source_url": "https://ramp.com/data/ai-index",
       "unit": "美元",
-      "value": 0.45
+      "value": 0.42
+    },
+    {
+      "evidence": "第三方可核实",
+      "group": "challenger",
+      "id": "challenger_ai_2026-11",
+      "indicator": "Challenger 以 AI 为由的裁员",
+      "label": "11 月",
+      "note": "占 11 月裁员公告 28%；主要来自消费品与保险业（12/3 发布）",
+      "period": "2026-11",
+      "region": "美国",
+      "report": "数据周报 2026-12-07",
+      "ring": "④ 岗位",
+      "source_url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+      "unit": "人",
+      "value": 20992
+    },
+    {
+      "evidence": "第三方可核实",
+      "group": "challenger",
+      "id": "challenger_total_2026-11",
+      "indicator": "Challenger 宣布裁员总数",
+      "label": "11 月",
+      "note": "环比 +71%，2022 年以来最高的 11 月",
+      "period": "2026-11",
+      "region": "美国",
+      "report": "数据周报 2026-12-07",
+      "ring": "④ 岗位",
+      "source_url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+      "unit": "人",
+      "value": 75321
+    },
+    {
+      "evidence": "第三方可核实",
+      "group": "challenger",
+      "id": "challenger_ai_ytd_2026-11",
+      "indicator": "Challenger 以 AI 为由的裁员（年内累计）",
+      "label": "1—11 月",
+      "note": "约占全部裁员公告 21%，同比 +160%",
+      "period": "2026-01 至 11",
+      "region": "美国",
+      "report": "数据周报 2026-12-07",
+      "ring": "④ 岗位",
+      "source_url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+      "unit": "人",
+      "value": 142393
+    },
+    {
+      "evidence": "第三方可核实（经媒体转述 BLS）",
+      "group": "us",
+      "id": "us_payrolls_2026-11",
+      "indicator": "美国非农新增就业",
+      "label": "11 月",
+      "note": "预期约 +8.6 万；9、10 月合计下修 7.8 万（12/4 发布）",
+      "period": "2026-11",
+      "region": "美国",
+      "report": "数据周报 2026-12-07",
+      "ring": "⑤ 劳动力市场",
+      "source_url": "https://stockanalysis.com/news/us-jobs-report-november-2026/",
+      "unit": "万人",
+      "value": -0.6
+    },
+    {
+      "evidence": "第三方可核实（经媒体转述 BLS）",
+      "group": "us",
+      "id": "us_unemp_2026-11",
+      "indicator": "美国失业率",
+      "label": "11 月",
+      "note": "10 月 4.1%；时薪同比 +3.0%",
+      "period": "2026-11",
+      "region": "美国",
+      "report": "数据周报 2026-12-07",
+      "ring": "⑤ 劳动力市场",
+      "source_url": "https://stockanalysis.com/news/us-jobs-report-november-2026/",
+      "unit": "%",
+      "value": 4
     }
   ],
-  "updatedAt": "2026-11-29T23:57:39Z"
+  "updatedAt": "2026-12-06T23:55:32Z"
 }

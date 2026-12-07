@@ -1,6 +1,6 @@
 {
-  "asOf": "2026年11月30日",
-  "report": "数据周报 2026-11-30",
+  "asOf": "2026年12月7日",
+  "report": "数据周报 2026-12-07",
   "rows": [
     {
       "provider": "Anthropic",
@@ -57,7 +57,21 @@
       "share_pct": 37.2,
       "source_url": "https://ramp.com/data/ai-index",
       "week_ending": "2026-11-15"
+    },
+    {
+      "provider": "Anthropic",
+      "report": "数据周报 2026-12-07",
+      "share_pct": 60.7,
+      "source_url": "https://ramp.com/data/ai-index",
+      "week_ending": "2026-11-27"
+    },
+    {
+      "provider": "OpenAI",
+      "report": "数据周报 2026-12-07",
+      "share_pct": 35.2,
+      "source_url": "https://ramp.com/data/ai-index",
+      "week_ending": "2026-11-27"
     }
   ],
-  "updatedAt": "2026-11-29T23:57:39Z"
+  "updatedAt": "2026-12-06T23:55:32Z"
 }

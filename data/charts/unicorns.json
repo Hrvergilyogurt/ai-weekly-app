@@ -1,6 +1,6 @@
 {
-  "asOf": "2026年11月30日",
-  "report": "数据周报 2026-11-30",
+  "asOf": "2026年12月7日",
+  "report": "数据周报 2026-12-07",
   "rows": [
     {
       "amount_yi": 1.08,
@@ -477,7 +477,7 @@
       "report": "数据周报 2026-11-23",
       "round": "A 轮",
       "source_url": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
-      "status": "新晋",
+      "status": "名录动态",
       "valuation_basis": "10 亿美元，投前/投后未披露，已宣布",
       "valuation_yi": 10,
       "what": "网络安全防御 AI 模型与智能体"
@@ -492,7 +492,7 @@
       "report": "数据周报 2026-11-23",
       "round": "B 轮",
       "source_url": "https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics/",
-      "status": "新晋",
+      "status": "名录动态",
       "valuation_basis": "15 亿美元，投前/投后未说明，已宣布",
       "valuation_yi": 15,
       "what": "投行与咨询业的 AI 平台"
@@ -507,7 +507,7 @@
       "report": "数据周报 2026-11-23",
       "round": "A 轮",
       "source_url": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html",
-      "status": "新晋",
+      "status": "名录动态",
       "valuation_basis": "投后 35 亿美元，公司新闻稿，已宣布",
       "valuation_yi": 35,
       "what": "通用机器人与灵巧操作基础模型"
@@ -522,7 +522,7 @@
       "report": "数据周报 2026-11-23",
       "round": "Pre-B 轮",
       "source_url": "https://www.36kr.com/p/4075109837149321",
-      "status": "新晋",
+      "status": "名录动态",
       "valuation_basis": "据硬氪估值近百亿元人民币，投前/投后未披露；本轮金额数千万元",
       "valuation_yi": null,
       "what": "具身大脑与世界模型"
@@ -573,18 +573,18 @@
       "what": "数据与 AI 平台"
     },
     {
-      "amount_yi": null,
+      "amount_yi": 30,
       "country": "美国",
-      "date": "2026-11-20",
-      "evidence": "媒体转述",
-      "lead": "未披露",
+      "date": "2026-12-03",
+      "evidence": "媒体转述（路透）",
+      "lead": "Founders Fund、General Catalyst、Lightspeed、Khosla、Avenir",
       "name": "Cognition",
-      "report": "数据周报 2026-11-23",
-      "round": "洽谈中",
-      "source_url": "https://thenextweb.com/news/cognition-funding-75bn-valuation-bloomberg-devin",
+      "report": "数据周报 2026-12-07",
+      "round": "新一轮（30 多亿美元）",
+      "source_url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round",
       "status": "名录动态",
-      "valuation_basis": "据彭博洽谈以 750 亿美元估值融资 20 亿美元以上，洽谈中；9 月 E 轮 480 亿美元",
-      "valuation_yi": 750,
+      "valuation_basis": "投后（含新资金），已宣布完成；9 月 480 亿、5 月 260 亿",
+      "valuation_yi": 780,
       "what": "AI 编程智能体 Devin"
     },
     {
@@ -676,7 +676,37 @@
       "valuation_basis": "据彭博约 75 亿美元，双方未确认",
       "valuation_yi": 75,
       "what": "AI 推理优化与实时生成模型"
+    },
+    {
+      "amount_yi": 30,
+      "country": "美国",
+      "date": "2026-12-03",
+      "evidence": "媒体转述（彭博）",
+      "lead": "Sands Capital、Altimeter（联合领投），英伟达参投",
+      "name": "Baseten",
+      "report": "数据周报 2026-12-07",
+      "round": "新一轮（两档）",
+      "source_url": "https://news.bloombergtax.com/payroll/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai",
+      "status": "名录动态",
+      "valuation_basis": "两档估值 260 亿与 300 亿美元，投前/投后未说明，已宣布；约为上一轮两倍",
+      "valuation_yi": 300,
+      "what": "AI 推理基础设施"
+    },
+    {
+      "amount_yi": null,
+      "country": "中国",
+      "date": "2026-12-01",
+      "evidence": "媒体转述（《财经》）",
+      "lead": "未披露",
+      "name": "智元机器人",
+      "report": "数据周报 2026-12-07",
+      "round": "新一轮（约数十亿元人民币）",
+      "source_url": "https://finance.sina.cn/2026-12-01/detail-inkarhhe3064967.d.html",
+      "status": "名录动态",
+      "valuation_basis": "超过 600 亿元人民币，投前/投后未披露，交割未确认，公司未回应",
+      "valuation_yi": null,
+      "what": "具身智能人形机器人整机"
     }
   ],
-  "updatedAt": "2026-11-29T23:57:39Z"
+  "updatedAt": "2026-12-06T23:55:32Z"
 }
