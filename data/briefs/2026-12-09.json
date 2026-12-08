@@ -1,0 +1,118 @@
+{
+  "asOf": "北京时间 12 月 9 日 07:21",
+  "date": "2026年12月9日",
+  "day": "2026-12-09",
+  "figure": {
+    "src": {
+      "label": "21世纪经济报道：华尔街唱多中国AI股，DeepSeek加码具身智能（2026-12-08）",
+      "level": "媒体转述",
+      "url": "https://www.21jingji.com/article/20261208/herald/bf906b1539fcf4e375df9c28f92c9cb4.html"
+    },
+    "text": "伯恩斯坦估算的2030年中国AI资本开支，约为2025年810亿美元的6.8倍。",
+    "unit": "美元",
+    "value": "5470亿"
+  },
+  "generated": {
+    "at": "2026-12-09T07:21:51+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": {
+        "anchor": "t-regulation",
+        "label": "热点话题 · 监管",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "财富杂志：美司法部起诉三名科技高管，涉Megaspeed英伟达芯片走私（2026-12-08）",
+          "level": "媒体转述",
+          "url": "https://fortune.com/2026/12/08/doj-charges-chinese-tech-executives-in-nvidia-chip-smuggling-scheme-involving-megaspeed"
+        },
+        {
+          "label": "半岛电视台：美国政府指控一名高管向中国转运英伟达AI芯片（2026-12-08）",
+          "level": "媒体转述",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china"
+        }
+      ],
+      "tag": "芯片与监管",
+      "text": "12月8日（美东），美国纽约南区联邦检察官办公室公布替代起诉书，指控中国籍高管邵书伟（Shuwei Shao）、超微电脑联合创始人廖益贤（Yih-Shyan Liaw）和台湾籍人士张瑞仓（Ruei-Tsang Chang）合谋规避美国出口管制。检方称，三人为Megaspeed及其客户（包括与中国军方有关联者）采购并转运搭载英伟达GPU的服务器。起诉书未公开涉案芯片数量和金额，也未指控英伟达或黄仁勋直接参与；据半岛电视台报道，邵书伟和张瑞仓尚未归案。",
+      "title": "美司法部追加起诉三人，指控其经Megaspeed向中国转运英伟达GPU",
+      "why": "这是Megaspeed案首次进入刑事程序，此前黄仁勋已在参院承认芯片被走私入华，起诉将为国会追问英伟达合规体系提供证据。案件会推动美方收紧服务器整机和第三方集成商的出口审查，英伟达是否因此承担责任仍待调查结论。"
+    },
+    {
+      "link": {
+        "anchor": "sec-china",
+        "label": "行业分析 07 · 中国",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "21世纪经济报道：华尔街唱多中国AI股，DeepSeek加码具身智能（2026-12-08）",
+          "level": "媒体转述",
+          "url": "https://www.21jingji.com/article/20261208/herald/bf906b1539fcf4e375df9c28f92c9cb4.html"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "据21世纪经济报道12月8日援引伯恩斯坦（Bernstein）研究报告，中国AI资本开支将由2025年的约810亿美元增至2030年的5470亿美元，年均复合增长率约46%，高于其对美国同期约29%的预测。同日A股物理AI概念走高，企查查显示DeepSeek母公司新增入股一家上海具身智能公司，报道称这是其三个月内第三次投资该领域。",
+      "title": "伯恩斯坦估算中国AI资本开支2030年将达5470亿美元",
+      "why": "按这一估算，中国AI投资增速将显著快于美国，但起点仅为美国的一小部分，绝对差距短期内难以缩小。估算依赖国产芯片供给能否跟上，在高端GPU受限、国产卡产能有限的情况下，资本开支能否按计划落地仍不确定。"
+    },
+    {
+      "link": {
+        "anchor": "sec-models",
+        "label": "行业分析 05 · 模型公司",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "21世纪经济报道：华尔街唱多中国AI股，DeepSeek加码具身智能（2026-12-08）",
+          "level": "媒体转述",
+          "url": "https://www.21jingji.com/article/20261208/herald/bf906b1539fcf4e375df9c28f92c9cb4.html"
+        }
+      ],
+      "tag": "模型价格",
+      "text": "据21世纪经济报道，阿里巴巴12月8日凌晨发布视频生成模型HappyWan，单次可直接生成45秒视频；标准版API按分辨率计价，480P、720P和1080P分别为每秒0.3元、0.6元和1.2元，生成一段45秒1080P视频约27元，报道称约为字节Seedance 2.5的三分之一。IDC数据显示，今年上半年视频生成调用收入占中国模型即服务市场的32.7%，火山引擎占其中45.1%。",
+      "title": "阿里发布45秒视频生成模型，每秒定价0.3元至1.2元",
+      "why": "视频生成是国内模型调用中收入占比仅次于大语言模型的品类，阿里以低价切入字节份额最大的市场，可能触发新一轮价格竞争，压缩模型厂商的毛利。价格优势能否换来份额，取决于生成质量和稳定性，目前缺少独立测评。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "SmartBrief for CFOs",
+      "src": {
+        "label": "国际清算银行：AI企业的外币借款（第142期公报，2026-12-04）",
+        "level": "第三方估算",
+        "url": "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing"
+      },
+      "text": "国际清算银行12月4日公报称，AI企业外币借款快速扩张，外币债务占比高的企业CDS利差上升更明显。",
+      "title": "国际清算银行：AI企业大举借外币债，或推高其他借款人成本"
+    },
+    {
+      "from": "SmartBrief for CFOs",
+      "src": {
+        "label": "welcome.ai（摘要IBM研究）：IBM预计2027年AI支出和决策权限上升（2026-12-04）",
+        "level": "第三方估算",
+        "url": "https://welcome.ai/content/ibm-forecasts-rising-ai-spending-and-decision-authority-in-2027"
+      },
+      "text": "IBM商业价值研究院12月初发布的调查显示，受访高管预计2027年AI Token支出增长49%，63%的组织计划扩大AI决策权限。",
+      "title": "IBM调查：高管预计2027年AI Token支出增长49%"
+    }
+  ],
+  "watch": [
+    {
+      "text": "英伟达延期申报的宽限期截止：看三季度10-Q能否按时提交，以及对内控缺陷和整改计划的披露。",
+      "when": "12月9日（美东）"
+    },
+    {
+      "text": "博通公布2026财年第四季度业绩并召开电话会：看定制AI芯片收入和下一季指引。",
+      "when": "北京时间12月10日早间"
+    },
+    {
+      "text": "黄仁勋出席众议院情报委员会闭门听证：看会后议员是否公开新的调查信息。",
+      "when": "12月10日（美东）"
+    }
+  ],
+  "weekday": "周三"
+}

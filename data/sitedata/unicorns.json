@@ -3,6 +3,10 @@
   "changelog": [
     {
       "date": "2026-12-08",
+      "text": "（12:26 例行运行）新增 1 家（Viktor：波兰 AI 员工智能体公司，12/7 宣布 B 轮 1 亿美元、估值 20 亿美元，DST Global 领投）；估值更新 0 家；毕业 0 家；核查旧榜单估值 10 家（Black Forest Labs、Hippocratic AI、Lightmatter、Luma AI、Unconventional AI、Ambience Healthcare、DataRobot、Distyl AI、G42、Gamma 未见新的定价一轮或上市新进展，估值不变）；另：TerraFirma 按主编 12/7 决定不算 AI 核心，留在未列入；雷鸟创新（消费级 AR/AI 眼镜，12/8 宣布 C 轮、据报估值超过 10 亿美元）是否以 AI 为核心业务待主编定，暂记入未列入；蓝色起源（航天）不属 AI；week 范围改为 12月1日—12月8日，Viktor 替换 Databricks；补记：雷鸟创新按主编 12/8 决定由未列入移入名录，week 替换 Discovery Loop"
+    },
+    {
+      "date": "2026-12-08",
       "text": "新增 3 家（Eon：12/1 融资 2.5 亿美元、估值 70 亿美元；Aikido Security：12/3 据报融资 3.7 亿美元、估值 40 亿美元，两家按主编 12/5 决定由未列入移回名录；DatologyAI：美国训练数据整理工具，12/7 B 轮 1 亿美元、估值 10 亿美元，Bain Capital Ventures、NEA 联合领投）；估值更新 0 家；毕业 0 家；核查旧榜单估值 10 家（Lambda、MatX、Nuro、Reflection AI、SandboxAQ、Scale AI、Superhuman、Writer、d-Matrix、Avride 未见新的定价一轮或上市新进展，估值不变）；另：周一核对 Crunchbase 上周十大融资，TerraFirma（工程机械远程操控施工，估值 29 亿美元）是否以 AI 为核心业务待主编定，暂记入未列入；Covenant（导弹制造，估值 40 亿美元）AI 非核心，记入未列入；Panthalassa 未披露估值；DeepSeek 入股成立 4 个月的具身智能公司温宇瓦力（持股约 1.25%），估值未披露；Pragmatik Labs、原力无限、doubleAI 进入名录满 14 天，由新晋转为在册；week 范围改为 11月30日—12月7日，DatologyAI、Aikido Security、Eon 替换智元机器人、哩布哩布（LiblibAI）"
     },
     {
@@ -116,19 +120,15 @@
     {
       "date": "2026-11-07",
       "text": "新增 0 家；估值更新 3 家（Applied Intuition 由榜单 60 亿美元更正为 150 亿美元、Wayve 90→86 亿美元、Runway 53.2→53 亿美元）；毕业 1 家（World Labs：AMD 于 9 月 28 日宣布以约 82 亿美元全股票收购，移入已毕业）；核查旧榜单估值 11 家（VAST Data、Fluidstack、Nscale、Skild AI、Mercor、Replit、Reflection AI、Wonderful 估值不变、换为最新一轮来源，另 3 家见估值更新）；OpenAI 据报首批约 110 亿美元到账、换为最新来源，Anthropic、Thinking Machines Lab 更新洽谈中估值。缺口核查：World Labs（更正 11 月 6 日结论：已被 AMD 宣布收购，移入已毕业）"
-    },
-    {
-      "date": "2026-11-06",
-      "text": "新增 9 家（新晋 3 家：Traversal、Future Secure AI、Sand.ai；补录 6 家：World Labs、Apptronik、d-Matrix、Writer、Isomorphic Labs、登临科技）；估值更新 10 家（Waymo、Shield AI、Zipline、Fal、Applied Compute、Physical Intelligence、Decagon、Lambda、Glean、Poolside），另有 Fireworks AI、Baseten、SambaNova 估值不变、换为最新一轮来源，可灵 AI 增资交割、Anthropic 递交 S-1 修订稿；毕业 5 家（Agility Robotics 11 月 5 日上市；xAI、Modular、Hugging Face、OpenRouter 由未列入移入已毕业）；核查旧榜单估值 12 家（Scale AI、Figure AI、Perplexity、Thinking Machines Lab 无新一轮）。缺口核查：World Labs（补录，据报约 50 亿美元）；1X（2026 年估值未披露，记入未列入）；Apptronik（补录，据报约 53 亿美元）；Agility Robotics（11 月 5 日经 SPAC 在纳斯达克上市，记入已毕业）；d-Matrix（补录，20 亿美元）；Writer（补录，19 亿美元）；Hebbia（约 7 亿美元，未达门槛）；Isomorphic Labs（补录，估值未披露）；Waymo（投后 1260 亿美元）；xAI（2026 年 2 月 2 日并入 SpaceX，记入已毕业）；Hugging Face（英伟达 9 月 3 日宣布收购，记入已毕业）；Modular（高通 7 月 29 日完成收购，记入已毕业）；OpenRouter（Stripe 8 月 19 日宣布收购，记入已毕业）"
     }
   ],
-  "count": 372,
+  "count": 374,
   "download": {
-    "at": "2026-12-07T16:08:22Z",
-    "id": "ab324156eec285d0ec8e9b135756d76c",
+    "at": "2026-12-08T17:45:12Z",
+    "id": "7516ed45d29266762cb50bdbe8b12f62",
     "name": "AI独角兽名录-20261208.xlsx",
-    "sizeBytes": 180015,
-    "url": "/_blob/ab324156eec285d0ec8e9b135756d76c"
+    "sizeBytes": 181136,
+    "url": "/_blob/7516ed45d29266762cb50bdbe8b12f62"
   },
   "fx": {
     "CAD": 0.702,
@@ -535,10 +535,32 @@
     }
   ],
   "note": "名录汇总 CB Insights、Crunchbase、Dealroom、胡润、维基等榜单与本刊跟踪的融资报道，按最近一轮估值折算美元排序；榜单估值多为最近一轮的旧数，以公司公告和最新报道为准。",
-  "rosterAsset": "93651595d02ee7a881d63c11ae9f6895",
-  "updatedAt": "2026-12-07T16:08:06Z",
+  "rosterAsset": "56c9013e83690ca18e1a7f17a8402bbe",
+  "updatedAt": "2026-12-08T17:45:00Z",
   "week": {
     "items": [
+      {
+        "deal": "C 轮数亿元，公司称跻身独角兽，据报估值超过 10 亿美元（12/8）",
+        "name": "雷鸟创新",
+        "src": {
+          "label": "网易转载 36 氪：雷鸟创新完成 C 轮融资，跻身独角兽（2026-12-08）",
+          "level": "媒体转述",
+          "url": "https://www.163.com/dy/article/LDKDB38505118DFD.html"
+        },
+        "tag": "新晋",
+        "what": "消费级 AR/AI 眼镜"
+      },
+      {
+        "deal": "B 轮 1 亿美元，DST Global 领投，估值 20 亿美元（12/7）",
+        "name": "Viktor",
+        "src": {
+          "label": "SiliconANGLE：AI 员工公司 Viktor 以 20 亿美元估值融资 1 亿美元（2026-12-07）",
+          "level": "企业披露",
+          "url": "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/"
+        },
+        "tag": "新晋",
+        "what": "企业 AI 员工智能体"
+      },
       {
         "deal": "B 轮 1 亿美元，Bain Capital Ventures、NEA 联合领投，估值 10 亿美元（12/7）",
         "name": "DatologyAI",
@@ -604,30 +626,8 @@
         },
         "tag": "新晋",
         "what": "用 AI 智能体模拟攻击的网络防御平台"
-      },
-      {
-        "deal": "种子轮 12 亿美元，Radical Ventures、Khosla Ventures 联合领投，估值未披露（12/2）",
-        "name": "Discovery Loop",
-        "src": {
-          "label": "TechCrunch：杰夫·迪恩的新公司 Discovery Loop 完成 12 亿美元种子轮（2026-12-02）",
-          "level": "媒体转述",
-          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
-        },
-        "tag": "新晋",
-        "what": "杰夫·迪恩创办的 AI 科研自动化实验室"
-      },
-      {
-        "deal": "据彭博，洽谈融资 20 亿—30 亿美元，投前估值约 2320 亿美元，TPG 拟领投；8 月为 1900 亿美元（12/2）",
-        "name": "Databricks",
-        "src": {
-          "label": "金融界转载智通财经：Databricks 洽谈新一轮融资，投前估值或达 2320 亿美元（2026-12-03）",
-          "level": "媒体转述",
-          "url": "https://finance.jrj.com.cn/2026/12/03071859365810.shtml"
-        },
-        "tag": "洽谈中",
-        "what": "数据与 AI 平台"
       }
     ],
-    "range": "11月30日—12月7日"
+    "range": "12月1日—12月8日"
   }
 }
