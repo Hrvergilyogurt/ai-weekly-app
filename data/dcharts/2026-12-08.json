@@ -1,0 +1,89 @@
+{
+  "alt": "横条图：CoreWeave 2026年第三季度财报后宣布的资金来源。客户预付90亿美元，有担保定期贷款43亿美元，简街认购股权30亿美元，新增客户预付逾15亿美元，第四季度市价发行股票约6.5亿美元。",
+  "asOf": "北京时间 12 月 8 日 09:00",
+  "caption": "来源：CoreWeave：推进融资安排，为2027年前的已签订单筹足资金（2026-12-07）〔企业披露〕；CoreWeave：30亿美元股权发行定价（2026-12-07）〔企业披露〕；The Next Web：简街认购CoreWeave 30亿美元股份（2026-12-07）〔媒体转述〕。预付款合计为本刊推算。",
+  "checks": [
+    "90亿",
+    "43亿",
+    "30亿",
+    "105亿"
+  ],
+  "date": "2026年12月8日",
+  "day": "2026-12-08",
+  "file": "d20261208-coreweave-funding.svg",
+  "generated": {
+    "at": "2026-12-08T08:44:52+08:00",
+    "by": "Claude（定时任务）"
+  },
+  "link": {
+    "anchor": "sec-cloud",
+    "label": "行业分析 · 云与数据中心",
+    "view": "industry"
+  },
+  "read": [
+    "CoreWeave 12月7日公告，以每股60美元发行30亿美元股票及预融资认股权证，全部由量化交易公司简街认购，价格较12月4日收盘价溢价约25%；同时获得一笔43亿美元、以客户合同为担保的定期贷款，利率为SOFR加300个基点。公司还称，预计将收到逾15亿美元的新增客户预付，加上三季报时宣布的90亿美元，预付款合计逾105亿美元。",
+    "图上最大的一块资金来自客户预付，而不是股市或银行。这说明在算力紧张时，大客户愿意先付钱锁定产能，新云公司的扩张一部分是由客户出资的。风险在于客户集中：预付方是谁、合同能否如期执行，公告没有披露。",
+    "公司称资金已足以覆盖2027年底前已签合同的建设需求。下一个检验点是明年2月的四季报，看资本开支是否落在370亿至390亿美元的全年指引内。"
+  ],
+  "spec": {
+    "alt": "横条图：CoreWeave 2026年第三季度财报后宣布的资金来源。客户预付90亿美元，有担保定期贷款43亿美元，简街认购股权30亿美元，新增客户预付逾15亿美元，第四季度市价发行股票约6.5亿美元。",
+    "data": [
+      {
+        "label": "客户预付（三季报时宣布）",
+        "text": "90",
+        "value": 90
+      },
+      {
+        "label": "有担保定期贷款",
+        "text": "43",
+        "value": 43
+      },
+      {
+        "label": "股权发行（简街认购）",
+        "text": "30",
+        "value": 30
+      },
+      {
+        "label": "新增客户预付",
+        "text": "逾15",
+        "value": 15
+      },
+      {
+        "label": "市价发行股票（四季度）",
+        "text": "6.5",
+        "value": 6.5
+      }
+    ],
+    "decimals": 1,
+    "file": "d20261208-coreweave-funding.svg",
+    "highlight": [
+      "客户预付（三季报时宣布）",
+      "新增客户预付"
+    ],
+    "note": "股权按每股60美元发行，较12月4日收盘价溢价约25%；贷款利率为SOFR加300个基点。各项性质不同，未相加。",
+    "type": "hbar",
+    "unit": "亿美元（2026年第三季度财报后宣布的各项资金）",
+    "width": "wide"
+  },
+  "srcs": [
+    {
+      "label": "CoreWeave：推进融资安排，为2027年前的已签订单筹足资金（2026-12-07）",
+      "level": "企业披露",
+      "url": "https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027"
+    },
+    {
+      "label": "CoreWeave：30亿美元股权发行定价（2026-12-07）",
+      "level": "企业披露",
+      "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Announces-the-Pricing-of-a-3-0-Billion-Equity-Offering/default.aspx"
+    },
+    {
+      "label": "The Next Web：简街认购CoreWeave 30亿美元股份，另获43亿美元贷款（2026-12-07）",
+      "level": "媒体转述",
+      "url": "https://thenextweb.com/news/coreweave-jane-street-3b-equity-offering-4-3b-loan"
+    }
+  ],
+  "tag": "新云",
+  "title": "CoreWeave最大一笔资金来自客户预付",
+  "url": "/_blob/a2c51d9ed41203369e93288107fca7a4",
+  "weekday": "周二"
+}
