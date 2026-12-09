@@ -1,6 +1,10 @@
 {
-  "asOf": "2026年12月8日",
+  "asOf": "2026年12月9日",
   "changelog": [
+    {
+      "date": "2026-12-09",
+      "text": "新增 1 家（Mecka：美国机器人训练数据公司，12/8 宣布 C 轮 1.26 亿美元、估值 14 亿美元，Lightspeed 领投）；估值更新 0 家；毕业 0 家；核查旧榜单估值 10 家（Harmonic、Invisible Technologies、Lila Sciences、Liquid AI、Turing、Augment Code、Dataminr、DeepL、Eve、EvenUp 未见可核实的新定价一轮，估值不变；Augment Code 见到据报 14 亿美元的汇编条目但原页打不开，暂不改）；另：语用科技 补记据虎嗅转载 11 月估值升至 50 亿美元，未见轮次信息，不计入排序；DeepSeek 新入股的温宇瓦力未披露估值；Marlowe 进入名录满 14 天，由新晋转为在册；week 范围改为 12月2日—12月9日，Mecka 替换 Method Security"
+    },
     {
       "date": "2026-12-08",
       "text": "（12:26 例行运行）新增 1 家（Viktor：波兰 AI 员工智能体公司，12/7 宣布 B 轮 1 亿美元、估值 20 亿美元，DST Global 领投）；估值更新 0 家；毕业 0 家；核查旧榜单估值 10 家（Black Forest Labs、Hippocratic AI、Lightmatter、Luma AI、Unconventional AI、Ambience Healthcare、DataRobot、Distyl AI、G42、Gamma 未见新的定价一轮或上市新进展，估值不变）；另：TerraFirma 按主编 12/7 决定不算 AI 核心，留在未列入；雷鸟创新（消费级 AR/AI 眼镜，12/8 宣布 C 轮、据报估值超过 10 亿美元）是否以 AI 为核心业务待主编定，暂记入未列入；蓝色起源（航天）不属 AI；week 范围改为 12月1日—12月8日，Viktor 替换 Databricks；补记：雷鸟创新按主编 12/8 决定由未列入移入名录，week 替换 Discovery Loop"
@@ -116,19 +120,15 @@
     {
       "date": "2026-11-08",
       "text": "新增 0 家；估值更新 3 家（Etched 由榜单 103 亿美元更新为 2026.8 一轮的 210 亿美元；Safe Superintelligence 补入 2025.4 据报 320 亿美元估值、参与排序；SandboxAQ 56→57.5 亿美元）；毕业 0 家；核查旧榜单估值 10 家（Etched、SandboxAQ 见上；Higgsfield、Firmus、Saronic Technologies、Nuro、Synthesia、Luma AI 估值不变、换为最新一轮来源；Superhuman、MatX 未见新的定价一轮）；另补备注：Firmus 10 月撤回澳交所上市，松延动力据报秘密递交港股上市申请；Northwood Space（卫星地面站）记入未列入"
-    },
-    {
-      "date": "2026-11-07",
-      "text": "新增 0 家；估值更新 3 家（Applied Intuition 由榜单 60 亿美元更正为 150 亿美元、Wayve 90→86 亿美元、Runway 53.2→53 亿美元）；毕业 1 家（World Labs：AMD 于 9 月 28 日宣布以约 82 亿美元全股票收购，移入已毕业）；核查旧榜单估值 11 家（VAST Data、Fluidstack、Nscale、Skild AI、Mercor、Replit、Reflection AI、Wonderful 估值不变、换为最新一轮来源，另 3 家见估值更新）；OpenAI 据报首批约 110 亿美元到账、换为最新来源，Anthropic、Thinking Machines Lab 更新洽谈中估值。缺口核查：World Labs（更正 11 月 6 日结论：已被 AMD 宣布收购，移入已毕业）"
     }
   ],
-  "count": 374,
+  "count": 375,
   "download": {
-    "at": "2026-12-08T17:45:12Z",
-    "id": "7516ed45d29266762cb50bdbe8b12f62",
-    "name": "AI独角兽名录-20261208.xlsx",
-    "sizeBytes": 181136,
-    "url": "/_blob/7516ed45d29266762cb50bdbe8b12f62"
+    "at": "2026-12-09T04:28:09Z",
+    "id": "6268a55e0c126933dde163aea046029a",
+    "name": "AI独角兽名录-20261209.xlsx",
+    "sizeBytes": 181388,
+    "url": "/_blob/6268a55e0c126933dde163aea046029a"
   },
   "fx": {
     "CAD": 0.702,
@@ -535,10 +535,21 @@
     }
   ],
   "note": "名录汇总 CB Insights、Crunchbase、Dealroom、胡润、维基等榜单与本刊跟踪的融资报道，按最近一轮估值折算美元排序；榜单估值多为最近一轮的旧数，以公司公告和最新报道为准。",
-  "rosterAsset": "56c9013e83690ca18e1a7f17a8402bbe",
-  "updatedAt": "2026-12-08T17:45:00Z",
+  "rosterAsset": "065488e6f25bfdb692af242e117ed207",
+  "updatedAt": "2026-12-09T04:27:53Z",
   "week": {
     "items": [
+      {
+        "deal": "C 轮 1.26 亿美元，Lightspeed 领投，估值 14 亿美元，距上一轮约两个月（12/8）",
+        "name": "Mecka",
+        "src": {
+          "label": "TechCrunch：机器人数据公司 Mecka 以 14 亿美元估值融资 1.26 亿美元（2026-12-08）",
+          "level": "企业披露",
+          "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+        },
+        "tag": "新晋",
+        "what": "机器人训练数据"
+      },
       {
         "deal": "C 轮数亿元，公司称跻身独角兽，据报估值超过 10 亿美元（12/8）",
         "name": "雷鸟创新",
@@ -615,19 +626,8 @@
         },
         "tag": "估值跃升",
         "what": "AI 模型推理部署平台"
-      },
-      {
-        "deal": "B 轮 1.4 亿美元，Elad Gil、Thrive Capital 领投，估值 14 亿美元（12/3）",
-        "name": "Method Security",
-        "src": {
-          "label": "The Next Web：Method Security 以 14 亿美元估值融资 1.4 亿美元（2026-12-03）",
-          "level": "企业披露",
-          "url": "https://thenextweb.com/news/method-security-140m-series-b-1-4b-valuation-thrive-elad-gil"
-        },
-        "tag": "新晋",
-        "what": "用 AI 智能体模拟攻击的网络防御平台"
       }
     ],
-    "range": "12月1日—12月8日"
+    "range": "12月2日—12月9日"
   }
 }

@@ -9,6 +9,21 @@
       ],
       "sub": "美元 / 卡 / 小时；新云按需价格"
     },
+    "Token 价格篮子：人民币计价": {
+      "date": "2026.12.9",
+      "sources": [
+        "dsPrice"
+      ]
+    },
+    "Token 价格篮子：美元计价": {
+      "date": "2026.12.9",
+      "sources": [
+        "oaiPrice",
+        "antPrice",
+        "gooCarbon",
+        "kimiPrice"
+      ]
+    },
     "_page": {
       "kicker": "行业数据 · 第 01 期",
       "lede": "六组数据：算力投入、供应链、模型公司、用量与价格、市场格局、资本与宏观。每张图都标注来源、日期和证据等级，并可展开数据表。10 年期美债和费城半导体指数截至 2026 年 12 月 4 日；OpenAI 年化收入截至 11 月底（媒体转述）；英伟达营收为截至 10 月 25 日的季度（11 月 17 日公布）；Anthropic 年化收入截至 10 月 31 日；GPU 租金为 11 月 29 日查阅；台积电 10 月营收截至 11 月 10 日，应用材料为截至 10 月 25 日的季度；Marvell 为截至 11 月初的季度（12 月 1 日公布）；云厂商、SK 海力士、云市场、风投和联邦基金利率截至 10 月 30 日；台积电季度数据、阿斯麦截至 10 月 15 日；其余读数见各图日期。"
@@ -115,6 +130,12 @@
         "menlo"
       ],
       "sub": "2025 年底；约 500 家美国企业调查与模型估算"
+    },
+    "订阅套餐折算的 Token 单价": {
+      "date": "2026.7—8",
+      "sources": [
+        "caijingToken"
+      ]
     },
     "超大规模云厂商发债": {
       "date": "2026.10.29",
@@ -509,6 +530,125 @@
         "value": "140万亿+"
       }
     ],
+    "sub_implied": [
+      {
+        "label": "阿里云套餐（旗舰）",
+        "text": "101",
+        "value": 101
+      },
+      {
+        "label": "月之暗面套餐（旗舰）",
+        "text": "95",
+        "value": 95
+      },
+      {
+        "label": "火山引擎套餐（旗舰）",
+        "text": "50",
+        "value": 50
+      },
+      {
+        "label": "智谱套餐（旗舰）",
+        "text": "25",
+        "value": 25
+      },
+      {
+        "label": "DeepSeek-V4-Pro",
+        "text": "17.5",
+        "value": 17.5
+      },
+      {
+        "label": "ChatGPT / Codex 200 美元套餐",
+        "note": "不到 API 目录价的 2%（《财经》测算）",
+        "text": "12.5",
+        "value": 12.5
+      },
+      {
+        "label": "DeepSeek-V4-Flash",
+        "text": "6.2",
+        "value": 6.2
+      }
+    ],
+    "token_basket_cny": [
+      {
+        "chat": "1,350",
+        "label": "DeepSeek V4-Pro（高峰）",
+        "note": "目录价 9 / 0.3 / 27（输入 / 缓存读取 / 输出，元/百万Token）",
+        "text": "82.8",
+        "value": 82.8
+      },
+      {
+        "chat": "675",
+        "label": "DeepSeek V4-Pro（空闲）",
+        "note": "目录价 4.5 / 0.15 / 13.5（输入 / 缓存读取 / 输出，元/百万Token）",
+        "text": "41.4",
+        "value": 41.4
+      },
+      {
+        "chat": "350",
+        "label": "DeepSeek Flash（高峰）",
+        "note": "目录价 2 / 0.04 / 8（输入 / 缓存读取 / 输出，元/百万Token）",
+        "text": "17.8",
+        "value": 17.84
+      },
+      {
+        "chat": "175",
+        "label": "DeepSeek Flash（空闲）",
+        "note": "目录价 1 / 0.02 / 4（输入 / 缓存读取 / 输出，元/百万Token）",
+        "text": "8.92",
+        "value": 8.92
+      }
+    ],
+    "token_basket_usd": [
+      {
+        "chat": "1,600",
+        "label": "OpenAI GPT-6.2 Astra",
+        "note": "目录价 8 / 0.4 / 40（输入 / 缓存读取 / 输出，美元/百万Token）",
+        "text": "102",
+        "value": 102.4
+      },
+      {
+        "chat": "1,600",
+        "label": "Anthropic Claude Fable 5.2",
+        "note": "目录价 8 / 0.2 / 40（输入 / 缓存读取 / 输出，美元/百万Token）",
+        "text": "83.2",
+        "value": 83.2
+      },
+      {
+        "chat": "600",
+        "label": "月之暗面 Kimi K3",
+        "note": "目录价 3 / 0.3 / 15（输入 / 缓存读取 / 输出，美元/百万Token）；中国模型，官方只列美元价",
+        "text": "52.8",
+        "value": 52.8
+      },
+      {
+        "chat": "800",
+        "label": "Google Gemini 4 Argon",
+        "note": "目录价 4 / 0.2 / 20（输入 / 缓存读取 / 输出，美元/百万Token）；12 月 1 日限时价结束后的价格，按 11 月 30 日复核的公告",
+        "text": "51.2",
+        "value": 51.2
+      },
+      {
+        "chat": "800",
+        "label": "Anthropic Claude Opus 5.5",
+        "note": "目录价 4 / 0.2 / 20（输入 / 缓存读取 / 输出，美元/百万Token）",
+        "text": "51.2",
+        "value": 51.2
+      },
+      {
+        "chat": "400",
+        "label": "OpenAI GPT-6.2 Sol",
+        "note": "目录价 2 / 0.1 / 10（输入 / 缓存读取 / 输出，美元/百万Token）",
+        "text": "25.6",
+        "value": 25.6
+      },
+      {
+        "chat": "20.0",
+        "label": "OpenAI GPT-6 Luna",
+        "note": "目录价 0.1 / 0.01 / 0.5（输入 / 缓存读取 / 输出，美元/百万Token）",
+        "text": "1.76",
+        "value": 1.76
+      }
+    ],
     "token_econ": [
       {
         "label": "Token 单价",
@@ -589,6 +729,11 @@
       "level": "企业披露",
       "url": "https://www.anthropic.com/news/series-h"
     },
+    "antPrice": {
+      "label": "Anthropic 价目表（2026-11-10 复核）",
+      "level": "企业披露",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
     "antS1": {
       "label": "美国证交会 EDGAR：Anthropic, PBC 第 2 次修订招股书 S-1/A，10 月 31 日年化收入与三季度收入（2026-11-10）",
       "level": "企业披露",
@@ -629,6 +774,11 @@
       "level": "第三方可核实",
       "url": "https://www.lseg.com/en/insights/ftse-russell/ais-borrowing-boom-what-it-means-for-bond-indices"
     },
+    "caijingToken": {
+      "label": "《财经》：Token经济，中国账本（2026-08-17）",
+      "level": "媒体转述",
+      "url": "https://mp.weixin.qq.com/s/43301nUmYBrFeFt8EBw5-A"
+    },
     "chips": {
       "label": "投中网：国产 AI 加速卡占比（IDC、TrendForce）",
       "level": "第三方估算",
@@ -644,6 +794,11 @@
       "level": "第三方可核实",
       "url": "https://news.crunchbase.com/venture/q3-2026-global-startup-funding-ai-billion-dollar-rounds-exits-data/"
     },
+    "dsPrice": {
+      "label": "DeepSeek 官方价格文档（2026-12-09 读取）",
+      "level": "企业披露",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing"
+    },
     "fed": {
       "label": "Admiral Markets：美联储 10 月议息（2026-10-28）",
       "level": "媒体转述",
@@ -653,6 +808,11 @@
       "label": "Poland Insight：数据中心与 AI 相关发债超过 6800 亿美元，美联储提示风险（2026-11-13）",
       "level": "媒体转述",
       "url": "https://polandinsight.com/ai-data-centre-debt-fed-risks-97062/"
+    },
+    "gooCarbon": {
+      "label": "谷歌：Gemini 4 Carbon 开放公告与限时价说明（2026-11-10）",
+      "level": "企业披露",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
     },
     "gpu": {
       "label": "Silicon Data：GPU 租金指数（2026-11-15 查阅，页面未标具体日期）",
@@ -688,6 +848,11 @@
       "label": "IEA：Energy and AI",
       "level": "第三方估算",
       "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+    },
+    "kimiPrice": {
+      "label": "月之暗面：Kimi K3 价格说明（2026-12-08 更新）",
+      "level": "企业披露",
+      "url": "https://www.kimi.com/zh-cn/resources/kimi-k3-pricing"
     },
     "marvellQ3": {
       "label": "Let's Data Science：Marvell 三季度创纪录，四季度营收指引 39 亿美元（2026-12-01）",
@@ -733,6 +898,11 @@
       "label": "Reuters：OpenAI 年化收入接近 500 亿美元（2026-10-08）",
       "level": "媒体转述",
       "url": "https://www.reuters.com/business/openais-annualized-revenue-20-billion-less-than-previously-signaled-ft-reports-2026-10-08/"
+    },
+    "oaiPrice": {
+      "label": "OpenAI 开发者价目表（2026-11-19 复核）",
+      "level": "企业披露",
+      "url": "https://developers.openai.com/api/docs/pricing"
     },
     "oaiWsj1204": {
       "label": "雅虎财经：OpenAI收入担忧冲击AI交易，芯片和新云股走低（2026-12-04）",
@@ -830,5 +1000,5 @@
       "url": "https://cj.sina.com.cn/articles/view/5993531560/1653e08a802001ppbo"
     }
   },
-  "updatedAt": "2026-12-06T23:56:37Z"
+  "updatedAt": "2026-12-09T17:53:00Z"
 }
