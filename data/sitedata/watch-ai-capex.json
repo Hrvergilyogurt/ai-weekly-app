@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 10 日 08:15",
+  "asOf": "北京时间 2026 年 12 月 10 日 16:14",
   "groups": [
     {
       "id": "events",
@@ -722,12 +722,16 @@
         {
           "date": "2026-12-07",
           "text": "美国财政部数据（经 FRED）显示，10年期美债收益率12月3日为5.08%，12月2日为5.07%，12月1日为5.06%；据 Motley Fool，12月7日回落至约5.01%（财政部12月4日、7日读数本次未查到）。仍在5%以上，自12月1日起尚不满两周。"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "美国财政部数据（经 FRED）显示，10年期美债收益率12月4日为5.01%，12月3日为5.08%，12月2日为5.07%，12月1日为5.06%；自12月1日起连续四个交易日在5%以上。正方标准要求升破5%并维持两周以上，尚不满两周。"
         }
       ],
       "id": "rates",
       "latest": {
-        "date": "2026-12-04",
-        "text": "美国财政部数据（经 FRED）显示，10年期美债收益率12月4日为5.01%，12月3日为5.08%，12月2日为5.07%，12月1日为5.06%；自12月1日起连续四个交易日在5%以上。正方标准要求升破5%并维持两周以上，尚不满两周。"
+        "date": "2026-12-09",
+        "text": "据 Vista Partners 收盘数据，10年期美债收益率美东12月9日收于约4.94%，跌约7个基点，美联储加息当天回落到5%以下（路透所报收盘前读数约4.93%）。财政部数据（经 FRED）显示，12月1日至4日连续四个交易日在5%以上（12月4日5.01%）。连续高于5%的读数在不满两周时中断，未达到正方标准；也未回落到4.5%以下的反方标准。"
       },
       "name": "利率：10 年期美债",
       "pro": "10 年期美债收益率升破 5% 并维持两周以上",
@@ -744,18 +748,18 @@
           "url": "https://chipdispatch.com/articles/ai-stocks-lift-nasdaq-1-31-as-10-year-yield-tops-5"
         },
         {
-          "label": "Motley Fool：12月7日美股收盘，英伟达风波与 Anthropic 放缓表态拖累纳指（2026-12-07）",
-          "level": "媒体转述",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/"
-        },
-        {
           "label": "FRED（美国财政部数据）：10年期美债固定期限收益率（2026-12-08 读取，最新为12月4日5.01%）",
           "level": "第三方可核实",
           "url": "https://fred.stlouisfed.org/series/DGS10"
+        },
+        {
+          "label": "Vista Partners：12月9日美股收盘，美联储释放继续加息信号后三大指数基本持平（2026-12-09）",
+          "level": "媒体转述",
+          "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
         }
       ],
       "status": "watching",
-      "statusLabel": "跟踪中：连续四日高于5%",
+      "statusLabel": "跟踪中：回落至约4.94%",
       "when": "",
       "whenLabel": "每日"
     },
@@ -928,10 +932,14 @@
     {
       "at": "12 月 10 日 08:15",
       "text": "读数更新：英伟达三季度10-Q 于美东12月9日提交，事件有了结果：财务数字不变、无重述，披露控制无效，多家机构调查；担保最高敞口约1180亿美元，比上一份10-Q 增加约95亿美元，供应链与产能承诺、未起租租约大幅增加（据媒体转述10-Q），仍为读数偏向正方，statusLabel 与 whenLabel 改写。其他各项无新读数。"
+    },
+    {
+      "at": "12 月 10 日 16:14",
+      "text": "读数更新：10年期美债补入美东12月9日收盘约4.94%（据 Vista Partners），连续高于5%的读数在不满两周时中断，仍为跟踪中，statusLabel 改写。美联储12月议息已有结果（见上午更新）。其他各项无新读数。"
     }
   ],
   "note": "每个交易日北京时间约 08:13（美股收盘后）和 16:13（亚洲收盘后）更新，12 月 11 日以后随任务改为每周一更新。本面板只呈现可检验的读数，不预测股价，不提供投资建议。利益披露：本刊借助 Anthropic 开发的 AI 助手 Claude 检索资料、起草本文并维护本面板；面板涉及 Anthropic 的投资方、供应商和客户（英伟达、微软、谷歌、亚马逊等）以及竞争对手 OpenAI，只依据公开文件和媒体报道。",
   "special": "ai-capex-worries",
   "title": "关键节点监测：AI 基建的五种担忧",
-  "updatedAt": "2026-12-10T08:15:42+08:00"
+  "updatedAt": "2026-12-10T16:14:13+08:00"
 }

@@ -1,6 +1,10 @@
 {
-  "asOf": "2026年12月9日",
+  "asOf": "2026年12月10日",
   "changelog": [
+    {
+      "date": "2026-12-10",
+      "text": "新增 2 家（Valkai：美国药物试验与注册申报 AI，12/9 公司确认 B 轮、估值 15 亿美元，Index Ventures 领投；Brain Co.：美国行政文书 AI，12/10 B 轮 1.5 亿美元、估值 10 亿美元，Kleiner Perkins 领投）；估值更新 1 家（Exa 由 2026.5 的 22 亿美元更新为据《财富》12/9 D 轮 5 亿美元后的 70 亿美元，Menlo Ventures 领投，翻倍以上）；毕业 0 家；核查旧榜单估值 10 家（Fireflies.ai、Gong、Sourcegraph、Uniphore、WEKA、AI21 Labs、Dexterity、Eightfold.ai、Exotec、Hive 未见新的定价一轮或上市新进展，估值不变）；week 范围改为 12月3日—12月10日，Exa、Valkai、Brain Co. 替换 Eon、Cognition、Baseten"
+    },
     {
       "date": "2026-12-09",
       "text": "新增 1 家（Mecka：美国机器人训练数据公司，12/8 宣布 C 轮 1.26 亿美元、估值 14 亿美元，Lightspeed 领投）；估值更新 0 家；毕业 0 家；核查旧榜单估值 10 家（Harmonic、Invisible Technologies、Lila Sciences、Liquid AI、Turing、Augment Code、Dataminr、DeepL、Eve、EvenUp 未见可核实的新定价一轮，估值不变；Augment Code 见到据报 14 亿美元的汇编条目但原页打不开，暂不改）；另：语用科技 补记据虎嗅转载 11 月估值升至 50 亿美元，未见轮次信息，不计入排序；DeepSeek 新入股的温宇瓦力未披露估值；Marlowe 进入名录满 14 天，由新晋转为在册；week 范围改为 12月2日—12月9日，Mecka 替换 Method Security"
@@ -116,19 +120,15 @@
     {
       "date": "2026-11-09",
       "text": "新增 0 家；估值更新 2 家（UniPat 据投中网报道完成 3 亿美元新一轮，由投前 10 亿美元更新为投前 25 亿美元；Recursive Superintelligence 由榜单 47 亿美元更正为 46.5 亿美元）；毕业 0 家；核查旧榜单估值 10 家（Hark、Positron、Humans&、Nexthop AI、Ricursive Intelligence、Genspark、AMI Labs、Lightmatter、Black Forest Labs 估值不变、换为最新一轮来源，Recursive Superintelligence 见上）；另：Hark 改归应用层，Black Forest Labs 国家更正为德国；CesiumAstro、Upwind 记入未列入；week 改为 11月2日—11月8日，UniPat 替换 Isomorphic Labs（洽谈中）"
-    },
-    {
-      "date": "2026-11-08",
-      "text": "新增 0 家；估值更新 3 家（Etched 由榜单 103 亿美元更新为 2026.8 一轮的 210 亿美元；Safe Superintelligence 补入 2025.4 据报 320 亿美元估值、参与排序；SandboxAQ 56→57.5 亿美元）；毕业 0 家；核查旧榜单估值 10 家（Etched、SandboxAQ 见上；Higgsfield、Firmus、Saronic Technologies、Nuro、Synthesia、Luma AI 估值不变、换为最新一轮来源；Superhuman、MatX 未见新的定价一轮）；另补备注：Firmus 10 月撤回澳交所上市，松延动力据报秘密递交港股上市申请；Northwood Space（卫星地面站）记入未列入"
     }
   ],
-  "count": 375,
+  "count": 377,
   "download": {
-    "at": "2026-12-09T04:28:09Z",
-    "id": "6268a55e0c126933dde163aea046029a",
-    "name": "AI独角兽名录-20261209.xlsx",
-    "sizeBytes": 181388,
-    "url": "/_blob/6268a55e0c126933dde163aea046029a"
+    "at": "2026-12-10T04:27:45Z",
+    "id": "d9f08bbbb66b973169f3fd2a008c6892",
+    "name": "AI独角兽名录-20261210.xlsx",
+    "sizeBytes": 182434,
+    "url": "/_blob/d9f08bbbb66b973169f3fd2a008c6892"
   },
   "fx": {
     "CAD": 0.702,
@@ -535,10 +535,43 @@
     }
   ],
   "note": "名录汇总 CB Insights、Crunchbase、Dealroom、胡润、维基等榜单与本刊跟踪的融资报道，按最近一轮估值折算美元排序；榜单估值多为最近一轮的旧数，以公司公告和最新报道为准。",
-  "rosterAsset": "065488e6f25bfdb692af242e117ed207",
-  "updatedAt": "2026-12-09T04:27:53Z",
+  "rosterAsset": "ee54e15ecb7df466b6c0f34a538ea6cc",
+  "updatedAt": "2026-12-10T04:27:29Z",
   "week": {
     "items": [
+      {
+        "deal": "据《财富》，D 轮 5 亿美元，Menlo Ventures 领投，估值 70 亿美元，约为 5 月的三倍（12/9）",
+        "name": "Exa",
+        "src": {
+          "label": "《财富》独家：AI 智能体搜索引擎 Exa 完成 5 亿美元 D 轮（2026-12-09）",
+          "level": "媒体转述",
+          "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/"
+        },
+        "tag": "估值跃升",
+        "what": "面向 AI 智能体的搜索引擎"
+      },
+      {
+        "deal": "B 轮，Index Ventures 领投，估值 15 亿美元（12/9）",
+        "name": "Valkai",
+        "src": {
+          "label": "TechCrunch：AI 制药公司 Valkai 估值达 15 亿美元（2026-12-09）",
+          "level": "企业披露",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+        },
+        "tag": "新晋",
+        "what": "药物试验与申报的 AI 系统"
+      },
+      {
+        "deal": "B 轮 1.5 亿美元，Kleiner Perkins 领投，估值 10 亿美元（12/10）",
+        "name": "Brain Co.",
+        "src": {
+          "label": "Emergent 转述：Brain Co. 以 10 亿美元估值完成 1.5 亿美元 B 轮（2026-12-10）",
+          "level": "媒体转述",
+          "url": "https://emergent.sh/news/brain-co-raises-150m-series-b-1b-valuation"
+        },
+        "tag": "新晋",
+        "what": "行政文书 AI"
+      },
       {
         "deal": "C 轮 1.26 亿美元，Lightspeed 领投，估值 14 亿美元，距上一轮约两个月（12/8）",
         "name": "Mecka",
@@ -593,41 +626,8 @@
         },
         "tag": "新晋",
         "what": "代码与云安全平台"
-      },
-      {
-        "deal": "2.5 亿美元，Georgian 领投，估值 70 亿美元（12/1）",
-        "name": "Eon",
-        "src": {
-          "label": "TechCrunch：AI 数据公司 Eon 融资 2.5 亿美元，估值 70 亿美元（2026-12-01）",
-          "level": "媒体转述",
-          "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
-        },
-        "tag": "新晋",
-        "what": "把云备份数据转为 AI 可用数据"
-      },
-      {
-        "deal": "新一轮超过 30 亿美元，估值 780 亿美元，较 9 月的 480 亿美元高六成以上；年化收入超过 14 亿美元（12/3）",
-        "name": "Cognition",
-        "src": {
-          "label": "TechCrunch：Cognition 估值三个月内由 480 亿美元升至 780 亿美元（2026-12-03）",
-          "level": "企业披露",
-          "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
-        },
-        "tag": "估值跃升",
-        "what": "AI 编程智能体（Devin、Windsurf）"
-      },
-      {
-        "deal": "G 轮 30 亿美元，分两档估值 260 亿和 300 亿美元，较 6 月的 130 亿美元翻倍有余（12/3）",
-        "name": "Baseten",
-        "src": {
-          "label": "Baseten 新闻稿：完成 30 亿美元融资（2026-12-03）",
-          "level": "企业披露",
-          "url": "https://globenewswire.com/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html"
-        },
-        "tag": "估值跃升",
-        "what": "AI 模型推理部署平台"
       }
     ],
-    "range": "12月2日—12月9日"
+    "range": "12月3日—12月10日"
   }
 }

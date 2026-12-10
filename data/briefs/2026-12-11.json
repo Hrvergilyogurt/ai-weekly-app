@@ -1,0 +1,106 @@
+{
+  "asOf": "北京时间 12 月 11 日 07:25",
+  "date": "2026年12月11日",
+  "day": "2026-12-11",
+  "figure": {
+    "src": {
+      "label": "TrendForce：国防授权法案将付众议院表决，拟禁售Blackwell 18个月（2026-12-10）",
+      "level": "媒体转述",
+      "url": "https://www.trendforce.com/news/2026/12/10/news-u-s-ndaa-heads-for-house-vote-eyes-18-month-blackwell-ban-on-china-and-tighter-curbs-on-asml/"
+    },
+    "text": "美国国防授权法案拟禁止向中国出口Blackwell级芯片的最短期限。",
+    "unit": "个月",
+    "value": "18"
+  },
+  "generated": {
+    "at": "2026-12-10T23:25:00Z",
+    "by": "Claude（定时任务）"
+  },
+  "items": [
+    {
+      "link": "board",
+      "srcs": [
+        {
+          "label": "GSM Global News：黄仁勋致众议院情报委员会书面陈述全文（2026-12-10）",
+          "level": "媒体转述",
+          "url": "https://gsmglobalnews.com/article/d20261210-huangintel2.html"
+        }
+      ],
+      "tag": "芯片与合规",
+      "text": "英伟达首席执行官黄仁勋12月10日出席美国众议院情报委员会闭门听证。据GSM Global News援引Punchbowl News公布的书面陈述，黄仁勋承认近期报道显示英伟达芯片确曾被转运至中国，并宣布面向区域云服务商的新合规模式：整机系统由英伟达在整个使用寿命内保留所有权，定期实地检查并核验芯片身份与位置，客户须向英伟达披露最终用户。公司称已量产的Vera Rubin即日起只按这一框架向区域云供货。",
+      "title": "黄仁勋称英伟达芯片确曾流入中国，区域云改为英伟达持有设备",
+      "why": "英伟达从卖设备转向对部分客户保留资产所有权，等于把出口合规成本和资产负债表风险揽到自己身上，区域云的毛利和英伟达的收入确认方式都可能随之改变。陈述未经英伟达官网发布，听证本身没有公开记录。"
+    },
+    {
+      "link": "t-regulation",
+      "srcs": [
+        {
+          "label": "TrendForce：国防授权法案将付众议院表决，拟禁售Blackwell 18个月（2026-12-10）",
+          "level": "媒体转述",
+          "url": "https://www.trendforce.com/news/2026/12/10/news-u-s-ndaa-heads-for-house-vote-eyes-18-month-blackwell-ban-on-china-and-tighter-curbs-on-asml/"
+        },
+        {
+          "label": "The Inference：阿斯麦称出口管制或反助中国，股价盘中跌4%（2026-12-10）",
+          "level": "媒体转述",
+          "url": "https://theinference.org/article/asml-says-chip-export-curbs-could-help-china-dutch-pm-takes-it-to-trump-as-shares-fell-as-much-as-4"
+        }
+      ],
+      "tag": "监管",
+      "text": "据TrendForce12月10日报道，美国2027财年国防授权法案纳入三项出口管制条款，其中一项拟禁止向中国出口Blackwell级芯片至少18个月，H200等较低性能芯片对华出货量不得超过对美国客户供货量的50%；另一项要求盟友收紧对华半导体设备管制，否则美国将单方面限制，维修受限设备也须经美方许可。据The Inference报道，阿斯麦股价12月10日在阿姆斯特丹盘中一度下跌4%，公司对法案可能带来的意外后果表示关切，荷兰首相称该法案极不明智。",
+      "title": "美国防授权法案拟禁售Blackwell 18个月，阿斯麦承压",
+      "why": "设备管制若从光刻扩展到维修和先进封装，阿斯麦、东京电子等公司的在华装机服务收入会受影响，美国银行估计受影响的浸没式DUV设备约占阿斯麦2026年销售额的一成至一成半。法案仍须众参两院通过并经总统签署。"
+    },
+    {
+      "link": "sec-china",
+      "srcs": [
+        {
+          "label": "21世纪经济报道：AI芯片需求再获验证，国产集群交付推进（2026-12-10）",
+          "level": "媒体转述",
+          "url": "https://www.21jingji.com/article/20261210/herald/94b905bc3f55bcbad5b2af86a2141198.html"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "据21世纪经济报道12月10日报道，中证科创创业人工智能指数当日盘中涨超3%。报道援引财联社称，中科曙光即将推出基于新国产GPU的超节点产品，海光信息计划本月发布深算四号。",
+      "title": "国产AI芯片链走强，海光拟本月推出深算四号",
+      "why": "美国拟进一步收紧对华芯片和设备出口，国内大厂采购向国产芯片倾斜的预期增强，但国产芯片的产能仍受制于中芯国际的先进制程供给，新品能否按时量产是下一步要看的。"
+    },
+    {
+      "link": "m-primary",
+      "srcs": [
+        {
+          "label": "SiliconANGLE：Conduct以13.5亿美元估值融资1亿美元（2026-12-10）",
+          "level": "媒体转述",
+          "url": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/"
+        }
+      ],
+      "tag": "一级市场",
+      "text": "据SiliconANGLE 12月10日报道，用AI智能体改造企业ERP系统的Conduct完成1亿美元B轮融资，估值13.5亿美元，由ICONIQ领投，Index Ventures和Creandum跟投。公司称其平台可将旧ERP系统梳理时间缩短80%，项目成本降低约30%，今年以来收入增长25倍，客户包括DHL、戴姆勒卡车和大陆集团。",
+      "title": "ERP迁移公司Conduct融资1亿美元，估值13.5亿美元",
+      "why": "SAP S/4HANA迁移是大企业IT预算里最大的单项工程之一，智能体先在这类边界清楚、按项目付费的场景落地，说明企业愿意为能算清省多少钱的AI付费。收入增速的基数未披露。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "华尔街日报中文版",
+      "src": {
+        "label": "Oninvest：华尔街日报称用户转向低价中国模型（2026-12-09）",
+        "level": "媒体转述",
+        "url": "https://en.oninvest.com/article/wsj-anthropic-and-openai-lose-market-share-as-users-turn-to-cheaper-chinese-ai"
+      },
+      "text": "据华尔街日报报道，OpenRouter开放模型Token份额从约两成升至八成，闭源模型仍占七成支出。",
+      "title": "OpenRouter上的Token大部分流向中国开放模型"
+    }
+  ],
+  "watch": [
+    {
+      "text": "甲骨文公布2027财年第二季度业绩，看6640亿美元剩余履约义务的转化和资本开支指引。",
+      "when": "12月14日（美东）"
+    },
+    {
+      "text": "谷歌停用Gemini 4 Argon模型，Meta的Muse Ember免费API期同日结束。",
+      "when": "12月15日"
+    }
+  ],
+  "weekday": "周五"
+}
