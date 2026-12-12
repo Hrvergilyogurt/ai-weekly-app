@@ -2,7 +2,7 @@
    - 页面（./）和数据目录 feed.json：先走网络，4 秒拿不到就用缓存。
    - 数据文件 feed/、图片和文件 _blob/、字体 fonts/：文件名随内容变，先用缓存，跨版本保留。
    - 其余（图标、清单等）：先用缓存，随版本更新。 */
-const VERSION = "8e43fa1ff100";
+const VERSION = "50db3e445d33";
 const CACHE = "aiw-" + VERSION;
 const FILES = "aiw-files";
 const CORE = ["./", "feed.json", "manifest.webmanifest", "fonts/mast.woff2", "icons/icon-192.png", "icons/apple-touch-icon.png"];
