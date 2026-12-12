@@ -1027,37 +1027,46 @@ def build_html(
 
     /* --- ARTICLES --- */
     .article {{
-      margin-bottom: 8mm;
-      padding-bottom: 4mm;
+      margin-bottom: 6mm;
+      padding-bottom: 3mm;
+    }}
+    .article + .article {{
+      break-before: page;
+      page-break-before: always;
     }}
     .sec-banner-article {{
-      margin-top: 4mm;
+      margin-top: 0;
     }}
     .art-header {{
-      margin-bottom: 4mm;
+      margin-bottom: 4.5mm;
+      padding-bottom: 3.2mm;
+      border-bottom: 0.6pt solid #d2d9d3;
+      break-inside: avoid;
       break-after: avoid;
+      page-break-after: avoid;
     }}
     .art-kicker {{
       font-size: 7.8pt;
       font-weight: 700;
       color: #b0381f;
-      margin-bottom: 1.2mm;
+      letter-spacing: 0.03em;
+      margin-bottom: 1.4mm;
     }}
     .art-title {{
       font-family: 'Noto Serif CJK SC', 'Noto Serif SC', serif;
-      font-size: 15.5pt;
+      font-size: 16pt;
       font-weight: 900;
-      line-height: 1.3;
-      margin: 0 0 2.5mm 0;
+      line-height: 1.32;
+      margin: 0 0 2.6mm 0;
       color: #121b22;
     }}
     .art-deck {{
       font-size: 8.8pt;
-      line-height: 1.58;
+      line-height: 1.6;
       color: #2c3840;
-      border-left: 2pt solid #b0381f;
-      padding: 0.5mm 0 0.5mm 3.5mm;
-      margin-bottom: 2.5mm;
+      border-left: 2.2pt solid #b0381f;
+      padding: 0.6mm 0 0.6mm 3.5mm;
+      margin-bottom: 2.6mm;
     }}
     .art-meta {{
       font-size: 7.2pt;
@@ -1082,23 +1091,27 @@ def build_html(
     /* 2-column body */
     .art-body {{
       column-count: 2;
-      column-gap: 7mm;
+      column-gap: 7.5mm;
       column-fill: balance;
     }}
     .b-p {{
       margin: 0 0 2.6mm 0;
       font-size: 8.6pt;
-      line-height: 1.66;
+      line-height: 1.68;
       text-align: justify;
-      orphans: 2;
-      widows: 2;
+      orphans: 3;
+      widows: 3;
     }}
     .b-h {{
-      font-size: 9.8pt;
+      font-size: 9.6pt;
       font-weight: 700;
       color: #121b22;
-      margin: 3.5mm 0 1.8mm 0;
+      border-left: 2pt solid #0d6a54;
+      padding-left: 2.2mm;
+      margin: 4.2mm 0 1.8mm 0;
+      break-inside: avoid;
       break-after: avoid;
+      page-break-after: avoid;
     }}
     .b-note {{
       column-span: all;
@@ -1115,9 +1128,11 @@ def build_html(
       margin: 0 0 2.8mm 0;
       padding-left: 4.5mm;
       font-size: 8.5pt;
-      line-height: 1.62;
+      line-height: 1.64;
+      orphans: 3;
+      widows: 3;
     }}
-    .b-list li {{ margin-bottom: 1.4mm; text-align: justify; }}
+    .b-list li {{ margin-bottom: 1.5mm; text-align: justify; break-inside: avoid; }}
     .b-quote {{
       margin: 3mm 0;
       padding: 1mm 0 1mm 3.5mm;
@@ -1221,7 +1236,11 @@ def build_html(
     /* Embedded figures */
     .art-figure {{
       column-span: all;
-      margin: 4mm 0;
+      margin: 4.5mm 0;
+      padding: 2.5mm 3mm;
+      background: #fbfcfb;
+      border: 0.6pt solid #dde3de;
+      border-radius: 0.8mm;
       break-inside: avoid;
     }}
     .fig-title {{
@@ -1233,21 +1252,21 @@ def build_html(
     .fig-img-wrap img {{
       display: block;
       width: 100%;
-      max-height: 108mm;
+      max-height: 105mm;
       object-fit: contain;
     }}
     .fig-cap {{
       font-size: 7pt;
       color: #64717a;
-      margin-top: 1.2mm;
+      margin-top: 1.4mm;
       line-height: 1.45;
     }}
 
     /* Sources */
     .art-sources {{
-      margin-top: 4mm;
-      padding-top: 2.5mm;
-      border-top: 0.8pt solid #d2d9d3;
+      margin-top: 5mm;
+      padding-top: 2.8mm;
+      border-top: 0.8pt solid #121b22;
     }}
     .src-heading {{
       font-size: 7.8pt;
@@ -1255,6 +1274,7 @@ def build_html(
       color: #121b22;
       margin-bottom: 2mm;
       break-after: avoid;
+      page-break-after: avoid;
     }}
     .src-grid {{
       column-count: 2;
@@ -1262,6 +1282,8 @@ def build_html(
       font-size: 6.8pt;
       line-height: 1.45;
       color: #36434c;
+      orphans: 3;
+      widows: 3;
     }}
     .src-item {{
       margin-bottom: 1.6mm;
