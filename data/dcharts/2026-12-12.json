@@ -1,0 +1,100 @@
+{
+  "alt": "横条图：全美规划及在建超大规模AI智算园区电力容量Top 8（吉瓦）。Fermi America Project Matador（德克萨斯州）17.0吉瓦，SB Energy·软银·OpenAI PORTS-Pike（俄亥俄州）10.0吉瓦，Creekstone Energy Delta Gigasite（犹他州）10.0吉瓦，Nscale Monarch Campus（西弗吉尼亚州）8.0吉瓦，Pacifico Energy GW Ranch（德克萨斯州）7.65吉瓦，SpaceX Colossus 3（亚利桑那州）6.0吉瓦，Meta Hyperion（路易斯安那州）5.0吉瓦，Related Digital Project Star（德克萨斯州）5.0吉瓦。",
+  "asOf": "北京时间 12 月 12 日 09:17",
+  "caption": "来源：Electric Choice：U.S. Data Center Tracker: Power, Facilities & Growth（2026-11-30）〔第三方可核实〕；ConstructConnect：Cochise County Commission Advances SpaceX's 6GW, $50B Arizona Supercomputing Campus（2026-12-10）〔第三方可核实〕；Nscale：Monarch Compute Campus, West Virginia（2026-12-11）〔企业披露〕。统计全美已完成选址、进入土地或电力审批阶段或已动工的单体吉瓦级AI数据中心项目终期规划电力容量。",
+  "checks": [
+    "17.0GW",
+    "10.0GW",
+    "8.0GW",
+    "6.0GW"
+  ],
+  "date": "2026年12月12日",
+  "day": "2026-12-12",
+  "file": "d20261212-gw-datacenter.svg",
+  "generated": {
+    "at": "2026-12-12T09:17:32+08:00",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "link": {
+    "anchor": "m-infra",
+    "label": "基础设施 · 数据中心",
+    "view": "markets"
+  },
+  "read": [
+    "北美AI算力基础设施建设已全面跨过百兆瓦级门槛，进入吉瓦（GW）竞争阶段。全美终期规划容量排名前八的超大规模园区规划电力均在5GW至17GW之间，单体体量已逼近中型核电站或州级电网负荷。但各项目推进分化严重：SpaceX投资500亿美元的亚利桑那6GW园区刚获特别用地许可，而手握Anthropic长协的Nscale西弗吉尼亚8GW园区因首期310亿美元资本开支面临融资断裂、被迫停工并研判资产处置。",
+    "万卡乃至十万卡集群的集中训练需求逼近传统电网承载上限，传统枢纽如北弗吉尼亚的并网排队周期拉长至5年以上，倒逼资本向德克萨斯、犹他等能源与土地资源充裕的腹地迁移。这一批吉瓦级园区普遍不再依赖单纯的公用电网供电，而是转向自备天然气发电、表后微电网与数吉瓦时储能系统的重资产闭环开发。",
+    "接下来需检验两个关键指标：一是Nscale等新云算力厂商能否获得主权基金或芯片厂商注资完成过桥融资，还是被迫将资产折价转手；二是各州公用事业委员会对吉瓦级园区长期购电协议与水资源消耗审查的实质通关进度。"
+  ],
+  "spec": {
+    "alt": "横条图：全美规划及在建超大规模AI智算园区电力容量Top 8（吉瓦）。Fermi America Project Matador（德克萨斯州）17.0吉瓦，SB Energy·软银·OpenAI PORTS-Pike（俄亥俄州）10.0吉瓦，Creekstone Energy Delta Gigasite（犹他州）10.0吉瓦，Nscale Monarch Campus（西弗吉尼亚州）8.0吉瓦，Pacifico Energy GW Ranch（德克萨斯州）7.65吉瓦，SpaceX Colossus 3（亚利桑那州）6.0吉瓦，Meta Hyperion（路易斯安那州）5.0吉瓦，Related Digital Project Star（德克萨斯州）5.0吉瓦。",
+    "data": [
+      {
+        "label": "Fermi America / Matador（德州）",
+        "note": "在建",
+        "value": 17.0
+      },
+      {
+        "label": "SB Energy·软银·OpenAI / PORTS（俄亥俄州）",
+        "note": "在建",
+        "value": 10.0
+      },
+      {
+        "label": "Creekstone Energy / Delta（犹他州）",
+        "note": "在建",
+        "value": 10.0
+      },
+      {
+        "label": "Nscale / Monarch（西弗吉尼亚州）",
+        "note": "融资停工",
+        "value": 8.0
+      },
+      {
+        "label": "Pacifico Energy / GW Ranch（德州）",
+        "note": "在建",
+        "value": 7.65
+      },
+      {
+        "label": "SpaceX / Colossus 3（亚利桑那州）",
+        "note": "许可获批",
+        "value": 6.0
+      },
+      {
+        "label": "Meta / Hyperion（路易斯安那州）",
+        "note": "在建",
+        "value": 5.0
+      },
+      {
+        "label": "Related Digital / Project Star（德州）",
+        "note": "部分投产/扩建",
+        "value": 5.0
+      }
+    ],
+    "decimals": 1,
+    "file": "d20261212-gw-datacenter.svg",
+    "note": "截至2026年12月全美单体终期规划电力容量口径（IT与辅助负荷总额），数据基于环境审查文件、地方规划许可及并网协议申报口径。",
+    "type": "hbar",
+    "unit": "吉瓦（GW，终期规划电力容量）",
+    "width": "wide"
+  },
+  "srcs": [
+    {
+      "label": "Electric Choice：U.S. Data Center Tracker: Power, Facilities & Growth（2026-11-30）",
+      "level": "第三方可核实",
+      "url": "https://www.electricchoice.com/data-center-tracker/"
+    },
+    {
+      "label": "ConstructConnect：Cochise County Commission Advances SpaceX's 6GW, $50B Arizona Supercomputing Campus（2026-12-10）",
+      "level": "第三方可核实",
+      "url": "https://news.constructconnect.com"
+    },
+    {
+      "label": "Nscale：Monarch Compute Campus, West Virginia（2026-12-11）",
+      "level": "企业披露",
+      "url": "https://www.nscale.com"
+    }
+  ],
+  "tag": "数据中心",
+  "title": "全美八大智算园区规划电力均超5吉瓦",
+  "url": "/_blob/9814b8d100a9baa7598268776d220cef",
+  "weekday": "周六"
+}
