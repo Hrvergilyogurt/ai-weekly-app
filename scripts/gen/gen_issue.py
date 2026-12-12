@@ -514,14 +514,24 @@ def _sanitize_article(
     for blk in art.get("body") or []:
         if not isinstance(blk, dict):
             continue
-        t = blk.get("t")
+        t = str(blk.get("t") or blk.get("type") or "").strip().lower()
+        if t in ("heading", "h2", "h3", "title"):
+            t = "h"
+        elif t in ("paragraph", "text"):
+            t = "p"
+        elif t in ("ul", "ol", "bullets"):
+            t = "list"
         if t not in ALLOWED_BLOCKS:
             if t == "stats" and isinstance(blk.get("items"), list):
                 cleaned_body.append(
                     {"t": "list", "items": [f"{x.get('l', '')}：{x.get('v', '')}" for x in blk["items"] if isinstance(x, dict)]}
                 )
             continue
-        cleaned_body.append(blk)
+        nb = {k: v for k, v in blk.items() if k != "type"}
+        nb["t"] = t
+        if t in ("h", "p", "note", "quote", "formula") and "text" not in nb and isinstance(nb.get("content"), str):
+            nb["text"] = nb.pop("content")
+        cleaned_body.append(nb)
     if not cleaned_body:
         cleaned_body = [{"t": "p", "text": art.get("deck") or art.get("title") or ""}]
     art["body"] = cleaned_body
@@ -805,7 +815,11 @@ def _write_one_batch(
 
 【《经济学人》体例与硬性质量要求】
 1. **精准严谨朴实，绝不说大词**：禁用 {', '.join(BANNED_BUZZWORDS)}；用具体主体、具体数字、具体时间与统计口径写透商业机制与利益博弈。
-2. **写足目标篇幅与结构块**：严格达到上表每篇的 `target_chars` 字数与 `blocks_range` 块数；正文多用 `h`（清晰小节）、`p`（可含 `==关键判断==` 标黄）、`table`（财务/参数/竞品对比表）、`formula`（单位经济或算账公式）、`list`、`quote`、`note`、`ask`、`steps`（禁止 `stats`）。
+2. **写足目标篇幅与结构块**：严格达到上表每篇的 `target_chars` 字数与 `blocks_range` 块数；`body` 数组每个元素**必须用 `"t"` 作为类型键名（不要用 `"type"`）**，合法格式示例：
+   - `{{"t":"h","text":"小标题"}}`、`{{"t":"p","text":"正文段落，可用 ==关键判断== 标黄"}}`
+   - `{{"t":"list","items":["要点1","要点2"]}}`、`{{"t":"table","head":["列1","列2"],"rows":[["a","b"]],"cap":"表注"}}`
+   - `{{"t":"formula","text":"算式","note":"口径说明"}}`、`{{"t":"ask","q":"关键问题","a":"简明回答"}}`
+   - `{{"t":"quote","text":"原话","by":"出处"}}`、`{{"t":"note","text":"编者注"}}`、`{{"t":"steps","items":["步骤1","步骤2"]}}`（禁止 `stats`）。
 3. **辩论栏目要求**：只呈现正反双方各自最有力的论据、数据与反驳，**不要出现任何投票、投票截止日期或登录提示**。
 4. **来源链接要求**：每篇至少达到 `min_sources` 条真实来源（label 格式 `机构：标题（YYYY-MM-DD）`，url 必须为 `https://` 开头且含有效域名的外部网页，严禁填写 `/_blob/...` 或纯 slug，level 五选一）。
 5. **站内关联 `related`**：若正文引用或呼应了本周特别报道，可加入 `{{"label": "报道标题", "view": "<slug>"}}`（最多 4 条）。
