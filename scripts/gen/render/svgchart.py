@@ -892,7 +892,7 @@ def _render_stacked_column(spec: dict[str, Any]) -> str:
 
 def _render_bignum(spec: dict[str, Any]) -> str:
     W = _resolve_width(spec)
-    items = spec.get("items", spec.get("data", []))
+    items = spec.get("items") or spec.get("cards") or spec.get("data") or []
     unit = spec.get("unit", "")
     note = spec.get("note", "")
     alt = spec.get("alt", unit or "大数字信息图")
