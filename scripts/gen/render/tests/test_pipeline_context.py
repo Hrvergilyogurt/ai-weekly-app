@@ -210,6 +210,30 @@ class TestCollectWeekContextSpecials(unittest.TestCase):
             blob_file = REPO_ROOT / "assets" / "blob" / f"{blob_id}.svg"
             self.assertTrue(blob_file.exists(), f"Missing SVG blob {blob_file}")
 
+    def test_generate_cover_svg_unpacks_sanitize_svg_tuple(self):
+        sample_svg = (
+            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">'
+            '<rect width="1200" height="800" fill="#f6f8f6"/>'
+            '<circle cx="600" cy="400" r="120" fill="#b0381f"/>'
+            "</svg>"
+        )
+        captured: dict[str, bytes] = {}
+
+        def fake_store_blob(data: bytes, ext: str):
+            captured["data"] = data
+            return "deadbeef000000000000000000000000", "/_blob/deadbeef000000000000000000000000"
+
+        with (
+            mock.patch.object(gen_issue, "generate_text", return_value=sample_svg),
+            mock.patch.object(gen_issue, "store_blob", side_effect=fake_store_blob),
+        ):
+            blob_id, blob_url, alt = gen_issue._generate_cover_svg("算力拐点", "名义开支与物理交付")
+        self.assertEqual(blob_id, "deadbeef000000000000000000000000")
+        self.assertEqual(blob_url, "/_blob/deadbeef000000000000000000000000")
+        self.assertIn("名义开支与物理交付", alt)
+        self.assertIsInstance(captured["data"], bytes)
+        self.assertIn(b"<svg", captured["data"])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -241,7 +241,7 @@ def _generate_cover_svg(theme: str, cover_title: str) -> tuple[str, str, str]:
     m = re.search(r"<svg[\s\S]*</svg>", svg_raw)
     candidate = m.group(0) if m else FALLBACK_COVER_SVG
     try:
-        clean_svg = sanitize_svg(candidate, strict=False, expected_viewbox=(1200, 800), allow_text=False)
+        clean_svg, _ = sanitize_svg(candidate, strict=False, expected_viewbox=(1200, 800), allow_text=False)
     except Exception as e:
         print(f"[issue] 封面 SVG 校验未通过（{e}），使用兜底版画封面", file=sys.stderr)
         clean_svg = FALLBACK_COVER_SVG
