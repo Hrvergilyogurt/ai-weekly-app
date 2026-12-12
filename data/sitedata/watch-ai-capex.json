@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 11 日 08:17",
+  "asOf": "北京时间 2026 年 12 月 12 日 09:09",
   "groups": [
     {
       "id": "events",
@@ -260,16 +260,31 @@
     {
       "con": "两个比例都回落",
       "group": "events",
-      "history": [],
+      "history": [
+        {
+          "date": "2026-11-17",
+          "text": "据《财富》和 Stocktwits 报道，美银 11 月调查（169 位受访者、管理资产 4610 亿美元）中，52% 预期半年内至少一家大型云厂商宣布削减资本开支；净 38% 认为企业在 AI 上投资过度，创纪录；只有 16% 希望企业增加资本开支；科技股净超配由 10 月的 37% 降到 12%；38% 认为最可能的信用事件来自 AI 云厂商债券，私募信贷为 30%。"
+        }
+      ],
       "id": "bofa-fms",
       "latest": {
-        "date": "2026-11-17",
-        "text": "据《财富》和 Stocktwits 报道，美银 11 月调查（169 位受访者、管理资产 4610 亿美元）中，52% 预期半年内至少一家大型云厂商宣布削减资本开支；净 38% 认为企业在 AI 上投资过度，创纪录；只有 16% 希望企业增加资本开支；科技股净超配由 10 月的 37% 降到 12%；38% 认为最可能的信用事件来自 AI 云厂商债券，私募信贷为 30%。"
+        "date": "2026-12-11",
+        "text": "美银12月全球基金经理调查（FMS）定于美东12月15日正式公布。美银策略主管苏布拉马尼安在12月11日报告中提前引用其宏观读数：机构预期呈滞胀防御特征，47%受访买方预期未来12个月出现「滞胀」（低增长+高通胀），41%预期「经济繁荣」，仅4%看好「金发姑娘」；美银据此指出AI资本开支温和放缓有助延长周期（据华尔街见闻转述与Tickmill）。"
       },
       "name": "美银 12 月基金经理调查",
       "pro": "预期半年内有云厂商削减资本开支的比例继续上升，或认为企业投资过度的净比例再创新高",
       "question": "买方是不是越来越相信大厂会削减资本开支？",
       "sources": [
+        {
+          "label": "华尔街见闻：美银称AI资本开支温和放缓或延长经济周期（2026-12-11）",
+          "level": "媒体转述",
+          "url": "https://longbridge.com/en/news/308435217"
+        },
+        {
+          "label": "Tickmill：Institutional Insights: BofA Flow Show 11/12/26（2026-12-11）",
+          "level": "第三方可核实",
+          "url": "https://www.tickmill.com/blog/institutional-insights-bofa-flow-show-111226"
+        },
         {
           "label": "《财富》：美银 11 月基金经理调查科技减仓为 2006 年以来最大（2026-11-17）",
           "level": "媒体转述",
@@ -282,7 +297,7 @@
         }
       ],
       "status": "pending",
-      "statusLabel": "待发生",
+      "statusLabel": "待发生：宏观读数提前披露",
       "when": "",
       "whenLabel": "12 月中旬（按惯例）"
     },
@@ -384,6 +399,10 @@
       "group": "readings",
       "history": [
         {
+          "date": "2026-12-10",
+          "text": "据 Vista Partners 援引彭博数据，为甲骨文债务违约投保的成本已超过高收益债平均利差。另据 Motley Fool 和 Vista Partners，英伟达参股的 Nscale 开始放缓西弗吉尼亚 Monarch 园区建设、先解决项目融资（Anthropic 约446亿美元算力合同所在园区），卡特彼勒当天跌7.77%；这符合正方标准里的「新增融资受阻」。CoreWeave 二级市场债券本次未读到新的收益率。"
+        },
+        {
           "date": "2026-11-25",
           "text": "据路透 11 月 25 日报道，甲骨文五年期 CDS 356 个基点，创纪录；CoreWeave 1314 个基点，对应五年内约 68% 的违约概率；软银 501 个基点，为 2022 年 10 月以来最宽（软银读数据 Markit）。同日 CoreWeave 2031 年 10 月到期债券价格 74.23 美分、收益率约 17.91%（据 Chip Dispatch 援引路透所引 Tradeweb 数据）。"
         },
@@ -394,13 +413,28 @@
       ],
       "id": "edge-credit",
       "latest": {
-        "date": "2026-12-10",
-        "text": "据 Vista Partners 援引彭博数据，为甲骨文债务违约投保的成本已超过高收益债平均利差。另据 Motley Fool 和 Vista Partners，英伟达参股的 Nscale 开始放缓西弗吉尼亚 Monarch 园区建设、先解决项目融资（Anthropic 约446亿美元算力合同所在园区），卡特彼勒当天跌7.77%；这符合正方标准里的「新增融资受阻」。CoreWeave 二级市场债券本次未读到新的收益率。"
+        "date": "2026-12-11",
+        "text": "据英国《金融时报》与TNW（12月11日）报道，Nscale董事会正讨论将西弗吉尼亚Monarch算力园区出售作为「最后手段」；若错失2027年2月项目融资截止期，客户Anthropic有权直接解约。Nscale美东12月10日晚紧急发布声明反驳，坚称出售传闻不实且园区绝不出售，当前仅为配合融资阶段性放缓施工（WV MetroNews转述）。该事件印证投机级借款人项目融资阻力加剧。"
       },
       "name": "边缘借款人信用：新云、甲骨文、软银",
       "pro": "CDS 或债券收益率继续创纪录，或新增融资受阻、只能以更高成本完成",
       "question": "最依赖借债的借款人，融资成本还在上升吗？",
       "sources": [
+        {
+          "label": "Energy News Beat：Nscale Pauses Its West Virginia Data Center for Anthropic（2026-12-11）",
+          "level": "媒体转述",
+          "url": "https://energynewsbeat.co/ai/nscale-pauses-its-west-virginia-data-center-for-anthropic-because-the-money-is-not-there-yet/"
+        },
+        {
+          "label": "TNW：Nscale's board weighs selling its Anthropic data centre site, FT reports（2026-12-11）",
+          "level": "媒体转述",
+          "url": "https://thenextweb.com/news/nscale-monarch-site-sale-board-financing-ft"
+        },
+        {
+          "label": "WV MetroNews：Building Monarch is More Important Than What Happens to Nscale（2026-12-10）",
+          "level": "媒体转述",
+          "url": "https://wvmetronews.com/2026/12/10/building-monarch-is-more-important-than-what-happens-to-nscale/"
+        },
         {
           "label": "TheStreet：CoreWeave 43 亿美元贷款给 AI 股投资者的警示（2026-11-30）",
           "level": "媒体转述",
@@ -423,7 +457,7 @@
         }
       ],
       "status": "pro",
-      "statusLabel": "偏向正方：甲骨文CDS创纪录",
+      "statusLabel": "偏向正方：Nscale现出售传闻",
       "when": "",
       "whenLabel": "持续"
     },
@@ -882,6 +916,10 @@
   ],
   "log": [
     {
+      "at": "12 月 12 日 09:09",
+      "text": "截至12月12日，监测面板中5个条目出现实质进展：英媒披露边缘借款人Nscale董事会研议出售Anthropic算力园区作为最后手段，公司紧急辟谣并坚称不售；美联储官方核定10年期美债收益率回落至4.92%，中断连续两周破5%风险；Silicon Data指数显示H100租价报3.18美元保持紧平衡；美银12月调查宏观预期提前曝光，47%受访买方看滞胀；得州电网提交第二份审计，挤出71吉瓦柴油离网虚标产能。"
+    },
+    {
       "at": "12 月 1 日 13:43",
       "text": "建立：主编 12 月 1 日要求为研究报告《AI基建的五种担忧，哪些多余》建立数据监控面板，并入每日节点监测任务。共 17 项（6 个事件节点：英伟达三季度 10-Q、CoreWeave 有担保贷款定价、美联储 12 月议息、甲骨文二财季、美银 12 月基金经理调查、四家云厂商 2027 年资本开支指引；11 项持续读数：信用利差、边缘借款人信用、表外承诺与供应商融资、大厂资本开支与自由现金流、GPU 租价、企业 AI 支出与词元单价、云业务与积压订单、存储与新产能周期、10 年期美债、许可与电价约束、中国大厂资本开支）。初始读数取自报告正文，均经三路独立回原文核对，数据截至北京时间 12 月 1 日上午。"
     },
@@ -961,5 +999,5 @@
   "note": "每个交易日北京时间约 08:13（美股收盘后）和 16:13（亚洲收盘后）更新，12 月 11 日以后随任务改为每周一更新。本面板只呈现可检验的读数，不预测股价，不提供投资建议。利益披露：本刊借助 Anthropic 开发的 AI 助手 Claude 检索资料、起草本文并维护本面板；面板涉及 Anthropic 的投资方、供应商和客户（英伟达、微软、谷歌、亚马逊等）以及竞争对手 OpenAI，只依据公开文件和媒体报道。",
   "special": "ai-capex-worries",
   "title": "关键节点监测：AI 基建的五种担忧",
-  "updatedAt": "2026-12-11T08:17:16+08:00"
+  "updatedAt": "2026-12-12T09:09:47+08:00"
 }

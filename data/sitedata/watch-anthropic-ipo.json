@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 11 日 08:17",
+  "asOf": "北京时间 2026 年 12 月 12 日 09:10",
   "groups": [
     {
       "id": "events",
@@ -402,6 +402,10 @@
       "group": "events",
       "history": [
         {
+          "date": "2026-12-03",
+          "text": "据 24/7 Wall St. 报道，纳斯达克美东12月3日20:00宣布，A 类股将按快速纳入规则于12月21日（周一）开盘前成为纳斯达克100指数成分股，与年度调整同步；纳斯达克没有说明替换哪家公司，包括其他调入调出在内的完整结果将于12月11日收盘后公布。本次没有读到纳斯达克公告原文。摩根大通此前估计指数基金约需买入127亿美元，因可流通股份较少，权重会受限（第三方估算）。"
+        },
+        {
           "date": "2026-11-09",
           "text": "尚未挂牌。按规则，新股挂牌约 15 个交易日后，市值进入纳指 100 前 40 名即可快速纳入。"
         },
@@ -424,13 +428,18 @@
       ],
       "id": "ndx",
       "latest": {
-        "date": "2026-12-03",
-        "text": "据 24/7 Wall St. 报道，纳斯达克美东12月3日20:00宣布，A 类股将按快速纳入规则于12月21日（周一）开盘前成为纳斯达克100指数成分股，与年度调整同步；纳斯达克没有说明替换哪家公司，包括其他调入调出在内的完整结果将于12月11日收盘后公布。本次没有读到纳斯达克公告原文。摩根大通此前估计指数基金约需买入127亿美元，因可流通股份较少，权重会受限（第三方估算）。"
+        "date": "2026-12-11",
+        "text": "纳斯达克美东12月11日收盘后正式发布纳斯达克100指数年度调整名单：Anthropic（ANT）依快速纳入规则正式调入，调入股还包括通用汽车、希尔顿、金佰利与Medline；同时剔除CoreWeave、德康医疗、微芯科技等5家成分股。所有调整将于12月21日美股开盘前生效。官方公告补全了此前未公布的调出公司名单（企业披露）。"
       },
       "name": "纳斯达克 100 快速纳入",
       "pro": "纳斯达克宣布快速纳入",
       "question": "市值是否进入纳斯达克 100 前 40 名、按快速纳入规则进入指数？",
       "sources": [
+        {
+          "label": "Nasdaq：Nasdaq Announces Annual Reconstitution of the Nasdaq-100 Index®（2026-12-11）",
+          "level": "企业披露",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEOkcox_SbH4B_lmh-uLNyXQAE2JQotZe13aZbzCzk1vGTjYFCeWVqhKXVfzScA_fgVMCJNnevV_1AOxCOj_CS_CvPlgEHE10fd_sZTlsJ27ajUix48vAwHY_0XUJF8LI1J6Uo6YJpzewR9GbVFZ22LGcYMgr6BmMT-c6BeYeHyKBpxfL4ODOF9-Y8kgVEaENoBktFblCAxPRG8icPJPJ3XcDGW9v0"
+        },
         {
           "label": "Stocktwits：MSCI 与富时罗素宣布纳入 Anthropic（2026-11-19）",
           "level": "媒体转述",
@@ -458,7 +467,7 @@
         }
       ],
       "status": "pro",
-      "statusLabel": "正方：宣布快速纳入，21日生效",
+      "statusLabel": "正方：纳斯达克官宣纳入，公布替换名单",
       "when": "2026-12-21",
       "whenLabel": "12月3日宣布，12月21日开盘前生效"
     },
@@ -648,6 +657,10 @@
       "group": "readings",
       "history": [
         {
+          "date": "2026-12-10",
+          "text": "美东12月10日，A 类股报116.20美元，跌1.92%，比83美元发行价高约40.0%（据 Vista Partners，未注明是否为收盘价；比例为本刊推算）。当天纳指收跌3.03%至23334.34点，据本刊测算比10月6日的纪录收盘27599.79点低约15.5%，离10%的门槛更远。FRED 高收益债利差12月9日为3.65%，仍在4%以下。融资一侧，据 Motley Fool 和 Vista Partners（后者援引彭博），Nscale 开始放缓西弗吉尼亚 Monarch 园区建设、先解决项目融资，Anthropic 在该园区约446亿美元的算力合同受到关注；这是单个供应商的项目融资，不是 Anthropic 自身发行受阻。单日涨跌只作读数。"
+        },
+        {
           "date": "2026-12-01",
           "text": "截至北京时间12月1日17时，美股12月1日尚未开盘，A 类股最新收盘仍为美东11月30日的106.45美元，比83美元发行价高约28.3%（据 Chip Dispatch；比例为本刊推算）。纳指11月30日收于24479.21点，据本刊测算比10月6日的纪录收盘27599.79点低约11.3%，仍超出10%的门槛。FRED 高收益债利差11月27日为3.68%，比11月25—26日的3.77%收窄9个基点，在4%以下。本次检索未见大型 AI 发行或融资受阻：CoreWeave 一笔43亿美元有担保贷款11月30日起推介，预计获投资级评级，尚未定价（据彭博）。单日涨跌只作读数。"
         },
@@ -682,13 +695,23 @@
       ],
       "id": "market",
       "latest": {
-        "date": "2026-12-10",
-        "text": "美东12月10日，A 类股报116.20美元，跌1.92%，比83美元发行价高约40.0%（据 Vista Partners，未注明是否为收盘价；比例为本刊推算）。当天纳指收跌3.03%至23334.34点，据本刊测算比10月6日的纪录收盘27599.79点低约15.5%，离10%的门槛更远。FRED 高收益债利差12月9日为3.65%，仍在4%以下。融资一侧，据 Motley Fool 和 Vista Partners（后者援引彭博），Nscale 开始放缓西弗吉尼亚 Monarch 园区建设、先解决项目融资，Anthropic 在该园区约446亿美元的算力合同受到关注；这是单个供应商的项目融资，不是 Anthropic 自身发行受阻。单日涨跌只作读数。"
+        "date": "2026-12-11",
+        "text": "美东12月11日科技股企稳反弹。Anthropic（ANT）全天收涨4.68%至121.64美元，比83美元发行价高约46.6%（本刊推算）。纳斯达克综指当天涨1.09%至23587.96点，较10月6日高点仍低约14.5%（本刊推算），依然处于调整区间。同日美股收盘后，富时罗素按计划正式将Anthropic纳入Russell 1000与Russell Top 200指数。"
       },
       "name": "市场环境：AI 股与信用",
       "pro": "美国高收益债利差保持在 4% 以下，纳指回到 10 月 6 日纪录高点 10% 以内",
       "question": "发行窗口是在变宽还是变窄？",
       "sources": [
+        {
+          "label": "AP News：How major US stock indexes fared Friday 12/11/2026（2026-12-11）",
+          "level": "第三方可核实",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQER1TmDTq32tQi12OvbnW8Nu3OQicLBAncQDkvkHyosx_3wCDoD7-gCpijNMku4wCZKTnPR-oLeAQSU9Ol-IMsPLiHh5bIRza6Z0VI4H3VZajphsvEV0gMxMiF6XK3Edt7WBvMv0QKyt7Dsm2Dtq-ReGaDgXEC0YrHZ5QBuppsFHT3uGfE-bLhY7YPPDPvi"
+        },
+        {
+          "label": "The Motley Fool：Prediction: Anthropic Will Become a $3 Trillion Company in 2027（2026-12-11）",
+          "level": "第三方可核实",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOVu3YdC78k3UoJpmIhOaw3b1WSavvLOKVWdYNPegvLTMQJPL3BC5yBdkCFgJqkamSpy1ISl-hPnkuDXQLRZRG9aUBGSJK83WQtIUAgTu5nM3qOavw6kjwbifoHrgJxtE40BblRxu5JQu22ReCQjAeibSVl82riNxSNPoE2Qpww02UsOrfMfwCaPEuidQO4v4uUJsnPIL5eJfoIqy7PAnH"
+        },
         {
           "label": "FRED（美国财政部数据）：10年期美债固定期限收益率（2026-12-03 读取，最新为12月1日5.06%）",
           "level": "第三方可核实",
@@ -721,7 +744,7 @@
         }
       ],
       "status": "mixed",
-      "statusLabel": "各有支撑：纳指距纪录约15.5%",
+      "statusLabel": "各有支撑：纳指回调14.5%，ANT收高",
       "when": "",
       "whenLabel": "持续"
     },
@@ -729,6 +752,10 @@
       "con": "首次交割低于约 110 亿美元，或估值再下调",
       "group": "readings",
       "history": [
+        {
+          "date": "2026-12-01",
+          "text": "据 FT 美东12月1日报道（经 CoinDesk、Tech Funding News 转述），OpenAI 本轮融资仍未完成，已给投资者更多时间认购；目标为按1.25万亿美元估值筹集最多200亿美元（9月最初为至少1.4万亿美元估值、最多300亿美元），上市计划推迟到2027年上半年。报道没有给出已筹金额，CNBC 11月12日报道为约150亿美元。估值没有再下调，首次交割也未见达到200亿美元，仍为跟踪中。未见公司公开置评。"
+        },
         {
           "date": "2026-10-31",
           "text": "据 FT、《华尔街日报》，OpenAI 新一轮融资目标从 300 亿美元降到约 200 亿美元，已到位承诺约 110 亿美元，估值目标从约 1.4 万亿美元降到约 1.25 万亿美元（媒体转述）。"
@@ -744,13 +771,18 @@
       ],
       "id": "openai",
       "latest": {
-        "date": "2026-12-01",
-        "text": "据 FT 美东12月1日报道（经 CoinDesk、Tech Funding News 转述），OpenAI 本轮融资仍未完成，已给投资者更多时间认购；目标为按1.25万亿美元估值筹集最多200亿美元（9月最初为至少1.4万亿美元估值、最多300亿美元），上市计划推迟到2027年上半年。报道没有给出已筹金额，CNBC 11月12日报道为约150亿美元。估值没有再下调，首次交割也未见达到200亿美元，仍为跟踪中。未见公司公开置评。"
+        "date": "2026-12-11",
+        "text": "据 Business Insider 报道，受 Anthropic 挂牌表现提振，OpenAI 近日向业界人士透露对 2027 上半年推进 IPO 持乐观态度，争取尽早完成准备；OpenAI 拟将 Anthropic 超 1.5 万亿美元二级市场估值作为公众推介的核心对标。OpenAI 官方拒绝置评。其上一轮融资交割总额未见确凿公开披露，维持跟踪（媒体转述）。"
       },
       "name": "对照：OpenAI 融资",
       "pro": "年底前首次交割达到 200 亿美元，估值不低于约 1.25 万亿美元",
       "question": "最直接的同类公司在一级市场拿钱是否顺利？",
       "sources": [
+        {
+          "label": "Business Insider：OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut（2026-12-11）",
+          "level": "媒体转述",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV2SDJwf3f-XTmbMKQcxAMc0q0h-6CGqIvPyrb_b5Rth-iCwW2AntdTPOPW2TleODkfdIgfhwa-xI2VM93eqLvwzY8hcdWuHj6J1L7wJtgCLUyBs8AEpfZDzKBEQPpiu0PE9bmxbDUPdmAL0cmqWJTHdNj5vwFjfIdPz36qJZG--oifM0="
+        },
         {
           "label": "TechCrunch：OpenAI 据报下调新一轮融资目标（2026-10-31）",
           "level": "媒体转述",
@@ -783,7 +815,7 @@
         }
       ],
       "status": "watching",
-      "statusLabel": "跟踪中",
+      "statusLabel": "跟踪中：传拟2027年上半年推进IPO",
       "when": "",
       "whenLabel": "持续"
     },
@@ -837,6 +869,10 @@
     }
   ],
   "log": [
+    {
+      "at": "12 月 12 日 09:10",
+      "text": "美东时间 12 月 11 日收盘后，纳斯达克官方正式公布纳斯达克 100 指数年度调整结果，Anthropic（ANT）依快速纳入规则正式调入，调出 CoreWeave 等 5 家成分股，变动将于 12 月 21 日生效。二级市场方面，ANT 当日收涨 4.68% 至 121.64 美元，较发行价高约 46.6%；富时罗素同日收盘后正式将其纳入 Russell 1000。此外，媒体报道 OpenAI 拟最早于 2027 年初推进 IPO 并以 Anthropic 市值为对标。"
+    },
     {
       "at": "11 月 23 日 08:23",
       "text": "读数更新：市场环境更新为美东11月20日收盘：纳指跌5.28%，比纪录收盘低约18.1%（本刊测算），A 类股挂牌第二个交易日收跌8.50%至88.91美元、仍高于发行价；FRED 高收益债利差11月19日为3.52%，仍在4%以下，未见大型 AI 发行受阻，仍为各有支撑，statusLabel 按新读数改写。纳斯达克100快速纳入补入 MSCI、富时罗素11月19日公布的纳入安排，以及彭博关于随12月年度调整于12月21日纳入的报道；纳斯达克尚未宣布，仍待发生，时间说明改为以纳斯达克公告为准（本刊此前按15个交易日推算为12月10日）。发行与私募交割截至本次更新未见公告。路演启动、价格区间、最终定价、挂牌首日、评级、基石投资者、上市后首份季报、估值讨论区间、招股书新披露、对照 OpenAI 融资、监管与诉讼无新的确定信息。"
@@ -961,5 +997,5 @@
   "note": "利益披露：本刊借助 Anthropic 开发的 AI 助手 Claude 检索资料、起草本文并维护本面板；涉及 Anthropic 的节点只依据其公开文件和媒体报道，不作褒贬。不构成投资建议。",
   "special": "anthropic-ipo",
   "title": "Anthropic 上市：关键节点监测",
-  "updatedAt": "2026-12-11T08:17:16+08:00"
+  "updatedAt": "2026-12-12T09:10:59+08:00"
 }
