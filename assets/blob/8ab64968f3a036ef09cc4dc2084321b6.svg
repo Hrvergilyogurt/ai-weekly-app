@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="版画风格插图：高压电塔拉扯着巨大的工业交付漏斗，一枚膨胀的朱红色巨型芯片卡在漏斗喉部，上方大量资本机柜倾倒而下，狭窄出口仅滴落细流，一位剪影人物在地面仰望。">
+  <defs>
+    
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)">
+      <line x1="4" y1="0" x2="4" y2="8" stroke="#121b22" stroke-width="1.1" />
+    </pattern>
+    
+    <pattern id="hatch-dense" patternUnits="userSpaceOnUse" width="4.6" height="4.6" patternTransform="rotate(45)">
+      <line x1="2.3" y1="0" x2="2.3" y2="4.6" stroke="#121b22" stroke-width="1.2" />
+    </pattern>
+    
+    <pattern id="hatch-back" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(-45)">
+      <line x1="3" y1="0" x2="3" y2="6" stroke="#121b22" stroke-width="1.0" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="1200" height="800" fill="#f6f8f6" />
+
+  
+  <line x1="80" y1="680" x2="1120" y2="680" stroke="#121b22" stroke-width="2.2" stroke-linecap="round" />
+  <path d="     M90,680 l-8,14 M115,680 l-8,14 M140,680 l-8,14 M165,680 l-8,14 M190,680 l-8,14      M215,680 l-8,14 M240,680 l-8,14 M265,680 l-8,14 M290,680 l-8,14 M315,680 l-8,14      M340,680 l-8,14 M365,680 l-8,14 M390,680 l-8,14 M415,680 l-8,14 M440,680 l-8,14      M465,680 l-8,14 M490,680 l-8,14 M515,680 l-8,14 M540,680 l-8,14 M565,680 l-8,14      M590,680 l-8,14 M615,680 l-8,14 M640,680 l-8,14 M665,680 l-8,14 M690,680 l-8,14      M715,680 l-8,14 M740,680 l-8,14 M765,680 l-8,14 M790,680 l-8,14 M815,680 l-8,14      M840,680 l-8,14 M865,680 l-8,14 M890,680 l-8,14 M915,680 l-8,14 M940,680 l-8,14      M965,680 l-8,14 M990,680 l-8,14 M1015,680 l-8,14 M1040,680 l-8,14 M1065,680 l-8,14      M1090,680 l-8,14 M1115,680 l-8,14" stroke="#121b22" stroke-width="1.4" stroke-linecap="round" />
+
+  
+  <g id="power-tower-left">
+    
+    <line x1="140" y1="680" x2="210" y2="240" stroke="#121b22" stroke-width="2.2" />
+    <line x1="280" y1="680" x2="210" y2="240" stroke="#121b22" stroke-width="2.2" />
+    <line x1="140" y1="680" x2="280" y2="680" stroke="#121b22" stroke-width="2.2" />
+    
+    
+    <line x1="154" y1="590" x2="266" y2="590" stroke="#121b22" stroke-width="1.6" />
+    <line x1="168" y1="500" x2="252" y2="500" stroke="#121b22" stroke-width="1.6" />
+    <line x1="182" y1="410" x2="238" y2="410" stroke="#121b22" stroke-width="1.6" />
+    <line x1="196" y1="320" x2="224" y2="320" stroke="#121b22" stroke-width="1.6" />
+
+    
+    <line x1="140" y1="680" x2="266" y2="590" stroke="#121b22" stroke-width="1.1" />
+    <line x1="280" y1="680" x2="154" y2="590" stroke="#121b22" stroke-width="1.1" />
+    <line x1="154" y1="590" x2="252" y2="500" stroke="#121b22" stroke-width="1.1" />
+    <line x1="266" y1="590" x2="168" y2="500" stroke="#121b22" stroke-width="1.1" />
+    <line x1="168" y1="500" x2="238" y2="410" stroke="#121b22" stroke-width="1.1" />
+    <line x1="252" y1="500" x2="182" y2="410" stroke="#121b22" stroke-width="1.1" />
+    <line x1="182" y1="410" x2="224" y2="320" stroke="#121b22" stroke-width="1.1" />
+    <line x1="238" y1="410" x2="196" y2="320" stroke="#121b22" stroke-width="1.1" />
+    <line x1="196" y1="320" x2="210" y2="240" stroke="#121b22" stroke-width="1.1" />
+    <line x1="224" y1="320" x2="210" y2="240" stroke="#121b22" stroke-width="1.1" />
+
+    
+    <line x1="150" y1="270" x2="270" y2="270" stroke="#121b22" stroke-width="2.2" />
+    <line x1="130" y1="330" x2="290" y2="330" stroke="#121b22" stroke-width="2.2" />
+    <line x1="150" y1="270" x2="130" y2="330" stroke="#121b22" stroke-width="1.4" />
+    <line x1="270" y1="270" x2="290" y2="330" stroke="#121b22" stroke-width="1.4" />
+    <line x1="210" y1="240" x2="210" y2="200" stroke="#121b22" stroke-width="2.0" />
+
+    
+    <line x1="130" y1="330" x2="130" y2="350" stroke="#121b22" stroke-width="2.0" />
+    <circle cx="130" cy="353" r="3" fill="#121b22" />
+    <line x1="290" y1="330" x2="290" y2="350" stroke="#121b22" stroke-width="2.0" />
+    <circle cx="290" cy="353" r="3" fill="#121b22" />
+  </g>
+
+  
+  <g id="power-tower-right">
+    
+    <line x1="920" y1="680" x2="990" y2="240" stroke="#121b22" stroke-width="2.2" />
+    <line x1="1060" y1="680" x2="990" y2="240" stroke="#121b22" stroke-width="2.2" />
+    <line x1="920" y1="680" x2="1060" y2="680" stroke="#121b22" stroke-width="2.2" />
+
+    
+    <line x1="934" y1="590" x2="1046" y2="590" stroke="#121b22" stroke-width="1.6" />
+    <line x1="948" y1="500" x2="1032" y2="500" stroke="#121b22" stroke-width="1.6" />
+    <line x1="962" y1="410" x2="1018" y2="410" stroke="#121b22" stroke-width="1.6" />
+    <line x1="976" y1="320" x2="1004" y2="320" stroke="#121b22" stroke-width="1.6" />
+
+    
+    <line x1="920" y1="680" x2="1046" y2="590" stroke="#121b22" stroke-width="1.1" />
+    <line x1="1060" y1="680" x2="934" y2="590" stroke="#121b22" stroke-width="1.1" />
+    <line x1="934" y1="590" x2="1032" y2="500" stroke="#121b22" stroke-width="1.1" />
+    <line x1="1046" y1="590" x2="948" y2="500" stroke="#121b22" stroke-width="1.1" />
+    <line x1="948" y1="500" x2="1018" y2="410" stroke="#121b22" stroke-width="1.1" />
+    <line x1="1032" y1="500" x2="962" y2="410" stroke="#121b22" stroke-width="1.1" />
+    <line x1="962" y1="410" x2="1004" y2="320" stroke="#121b22" stroke-width="1.1" />
+    <line x1="1018" y1="410" x2="976" y2="320" stroke="#121b22" stroke-width="1.1" />
+    <line x1="976" y1="320" x2="990" y2="240" stroke="#121b22" stroke-width="1.1" />
+    <line x1="1004" y1="320" x2="990" y2="240" stroke="#121b22" stroke-width="1.1" />
+
+    
+    <line x1="930" y1="270" x2="1050" y2="270" stroke="#121b22" stroke-width="2.2" />
+    <line x1="910" y1="330" x2="1070" y2="330" stroke="#121b22" stroke-width="2.2" />
+    <line x1="930" y1="270" x2="910" y2="330" stroke="#121b22" stroke-width="1.4" />
+    <line x1="1050" y1="270" x2="1070" y2="330" stroke="#121b22" stroke-width="1.4" />
+    <line x1="990" y1="240" x2="990" y2="200" stroke="#121b22" stroke-width="2.0" />
+
+    
+    <line x1="910" y1="330" x2="910" y2="350" stroke="#121b22" stroke-width="2.0" />
+    <circle cx="910" cy="353" r="3" fill="#121b22" />
+    <line x1="1070" y1="330" x2="1070" y2="350" stroke="#121b22" stroke-width="2.0" />
+    <circle cx="1070" cy="353" r="3" fill="#121b22" />
+  </g>
+
+  
+  <path d="M130,353 Q240,480 540,510" fill="none" stroke="#121b22" stroke-width="2.0" />
+  <path d="M290,353 Q380,500 540,522" fill="none" stroke="#121b22" stroke-width="1.8" />
+  <path d="M910,353 Q820,500 660,522" fill="none" stroke="#121b22" stroke-width="1.8" />
+  <path d="M1070,353 Q960,480 660,510" fill="none" stroke="#121b22" stroke-width="2.0" />
+
+  
+  <g id="capex-inflow">
+    
+    <polygon points="410,95 490,65 550,115 470,145" fill="#f6f8f6" stroke="#121b22" stroke-width="1.8" />
+    <polygon points="470,145 550,115 550,185 470,215" fill="url(#hatch)" stroke="#121b22" stroke-width="1.8" />
+    <polygon points="410,95 470,145 470,215 410,165" fill="#f6f8f6" stroke="#121b22" stroke-width="1.8" />
+
+    
+    <polygon points="680,85 750,60 805,100 735,125" fill="#f6f8f6" stroke="#121b22" stroke-width="1.8" />
+    <polygon points="735,125 805,100 805,170 735,195" fill="url(#hatch-dense)" stroke="#121b22" stroke-width="1.8" />
+    <polygon points="680,85 735,125 735,195 680,155" fill="#f6f8f6" stroke="#121b22" stroke-width="1.8" />
+
+    
+    <polygon points="530,130 630,95 700,145 600,180" fill="#f6f8f6" stroke="#121b22" stroke-width="2.0" />
+    <polygon points="600,180 700,145 700,240 600,275" fill="url(#hatch)" stroke="#121b22" stroke-width="2.0" />
+    <polygon points="530,130 600,180 600,275 530,225" fill="#f6f8f6" stroke="#121b22" stroke-width="2.0" />
+    
+    <line x1="545" y1="150" x2="585" y2="178" stroke="#121b22" stroke-width="1.2" />
+    <line x1="545" y1="170" x2="585" y2="198" stroke="#121b22" stroke-width="1.2" />
+    <line x1="545" y1="190" x2="585" y2="218" stroke="#121b22" stroke-width="1.2" />
+    <line x1="615" y1="200" x2="685" y2="165" stroke="#121b22" stroke-width="1.0" />
+    <line x1="615" y1="220" x2="685" y2="185" stroke="#121b22" stroke-width="1.0" />
+    <line x1="615" y1="240" x2="685" y2="205" stroke="#121b22" stroke-width="1.0" />
+  </g>
+
+  
+  <g id="funnel-structure">
+    
+    <ellipse cx="600" cy="205" rx="270" ry="34" fill="#f6f8f6" stroke="#121b22" stroke-width="2.2" />
+    
+    
+    <path d="M330,205 L540,490 L660,490 L870,205 A270,34 0 0,1 330,205 Z" fill="url(#hatch)" stroke="none" />
+
+    
+    <path d="M330,205 L540,490 L540,590 L660,590 L660,490 L870,205" fill="none" stroke="#121b22" stroke-width="2.4" stroke-linejoin="round" />
+    
+    
+    <path d="M330,205 A270,34 0 0,0 870,205" fill="none" stroke="#121b22" stroke-width="2.4" />
+    <path d="M330,215 A270,34 0 0,0 870,215" fill="none" stroke="#121b22" stroke-width="1.2" />
+
+    
+    <path d="M600,239 L660,490 L660,590 L630,590 L600,490 L600,239 Z" fill="url(#hatch-dense)" stroke="none" />
+
+    
+    <rect x="532" y="498" width="136" height="14" fill="#f6f8f6" stroke="#121b22" stroke-width="2.0" />
+    <line x1="532" y1="505" x2="668" y2="505" stroke="#121b22" stroke-width="1.0" />
+    
+    <circle cx="544" cy="505" r="2" fill="#121b22" />
+    <circle cx="568" cy="505" r="2" fill="#121b22" />
+    <circle cx="592" cy="505" r="2" fill="#121b22" />
+    <circle cx="616" cy="505" r="2" fill="#121b22" />
+    <circle cx="640" cy="505" r="2" fill="#121b22" />
+    <circle cx="658" cy="505" r="2" fill="#121b22" />
+
+    
+    <rect x="536" y="550" width="128" height="10" fill="#121b22" />
+  </g>
+
+  
+  
+  <g id="focal-red-chip">
+    
+    <polygon points="460,380 490,410 740,360 710,330" fill="#121b22" stroke="#121b22" stroke-width="2.0" />
+    <polygon points="460,380 490,410 490,445 460,415" fill="#121b22" stroke="#121b22" stroke-width="2.0" />
+    <polygon points="490,410 740,360 740,395 490,445" fill="url(#hatch-dense)" stroke="#121b22" stroke-width="2.0" />
+
+    
+    <polygon points="475,340 705,295 725,350 495,395" fill="#b0381f" stroke="#121b22" stroke-width="2.2" stroke-linejoin="round" />
+
+    
+    <polygon points="520,342 660,314 675,348 535,376" fill="#f6f8f6" stroke="#121b22" stroke-width="1.4" />
+    <polygon points="545,344 635,326 645,348 555,366" fill="#b0381f" stroke="#121b22" stroke-width="1.2" />
+    
+    
+    <line x1="565" y1="340" x2="625" y2="328" stroke="#121b22" stroke-width="1.2" />
+    <line x1="575" y1="352" x2="635" y2="340" stroke="#121b22" stroke-width="1.2" />
+    <line x1="595" y1="332" x2="605" y2="352" stroke="#121b22" stroke-width="1.2" />
+
+    
+    
+    <path d="       M480,365 L445,372 M485,375 L450,382 M490,385 L455,392        M495,395 L460,402 M500,405 L465,412" stroke="#121b22" stroke-width="2.2" stroke-linecap="round" />
+    
+    <path d="       M705,305 L740,312 M710,315 L745,322 M715,325 L750,332        M720,335 L755,342 M725,345 L760,352" stroke="#121b22" stroke-width="2.2" stroke-linecap="round" />
+    
+    <line x1="445" y1="372" x2="435" y2="368" stroke="#121b22" stroke-width="1.8" />
+    <line x1="450" y1="382" x2="438" y2="385" stroke="#121b22" stroke-width="1.8" />
+    <line x1="750" y1="332" x2="762" y2="328" stroke="#121b22" stroke-width="1.8" />
+    <line x1="755" y1="342" x2="768" y2="345" stroke="#121b22" stroke-width="1.8" />
+  </g>
+
+  
+  <g id="funnel-output">
+    
+    <ellipse cx="600" cy="590" rx="60" ry="10" fill="#f6f8f6" stroke="#121b22" stroke-width="2.2" />
+    <ellipse cx="600" cy="590" rx="35" ry="6" fill="#121b22" />
+
+    
+    <line x1="600" y1="600" x2="600" y2="616" stroke="#121b22" stroke-width="2.2" stroke-linecap="round" />
+    <circle cx="600" cy="625" r="3.2" fill="#121b22" />
+    <line x1="600" y1="633" x2="600" y2="643" stroke="#121b22" stroke-width="1.6" stroke-linecap="round" />
+    <circle cx="600" cy="650" r="2.4" fill="#121b22" />
+
+    
+    <path d="M570,668 L630,668 L620,680 L580,680 Z" fill="#f6f8f6" stroke="#121b22" stroke-width="1.8" />
+    <line x1="575" y1="673" x2="625" y2="673" stroke="#121b22" stroke-width="1.0" />
+  </g>
+
+  
+  <g id="foundation-cracks">
+    
+    <rect x="520" y="680" width="160" height="25" fill="#f6f8f6" stroke="#121b22" stroke-width="2.0" />
+    <path d="M520,680 L540,705 L660,705 L680,680" fill="url(#hatch)" stroke="#121b22" stroke-width="1.4" />
+    
+    <path d="M560,680 L572,692 L568,705" fill="none" stroke="#121b22" stroke-width="1.8" />
+    <path d="M635,680 L630,690 L638,700 L634,705" fill="none" stroke="#121b22" stroke-width="1.8" />
+    <path d="M600,680 L595,688 L602,705" fill="none" stroke="#121b22" stroke-width="1.6" />
+  </g>
+
+  
+  <g id="figure-observer">
+    
+    <circle cx="810" cy="576" r="11" fill="#121b22" />
+    
+    
+    <path d="M805,586 L815,586 L822,598 L798,598 Z" fill="#121b22" />
+
+    
+    <path d="       M798,598        L824,598        L834,635        L828,680        L820,680        L816,638        L812,680        L804,680        L792,630        L790,605 Z" fill="#121b22" />
+
+    
+    <line x1="795" y1="608" x2="786" y2="628" stroke="#f6f8f6" stroke-width="1.2" />
+    <line x1="786" y1="628" x2="800" y2="640" stroke="#f6f8f6" stroke-width="1.2" />
+
+    
+    <ellipse cx="815" cy="682" rx="22" ry="4" fill="#121b22" />
+  </g>
+</svg>
