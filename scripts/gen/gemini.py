@@ -16,6 +16,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from typing import Any
 
@@ -55,7 +56,7 @@ def get_model(pro: bool = False) -> str:
     return base
 
 
-def _resolve_redirect(url: str, timeout: int = 8) -> str:
+def _resolve_redirect(url: str, timeout: int = 4) -> str:
     """将 Gemini grounding 的 vertexaisearch 跳转链接解析为真实目标 URL；失败时保留原链接。"""
     if "vertexaisearch.cloud.google.com/grounding-api-redirect" not in url:
         return url
@@ -77,16 +78,23 @@ def _resolve_redirect(url: str, timeout: int = 8) -> str:
 def _extract_grounding(candidate: dict[str, Any], resolve_redirects: bool = True) -> tuple[list[SourceLink], list[str]]:
     gm = candidate.get("groundingMetadata") or {}
     queries = list(gm.get("webSearchQueries") or [])
-    seen: set[str] = set()
-    sources: list[SourceLink] = []
+    raw_items: list[tuple[str, str]] = []
     for chunk in gm.get("groundingChunks") or []:
         web = chunk.get("web") or {}
         uri = (web.get("uri") or "").strip()
         title = (web.get("title") or "").strip()
-        if not uri or not uri.startswith("http"):
-            continue
-        if resolve_redirects:
-            uri = _resolve_redirect(uri)
+        if uri and uri.startswith("http"):
+            raw_items.append((title, uri))
+
+    if resolve_redirects and raw_items:
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            resolved_urls = list(pool.map(_resolve_redirect, [u for _, u in raw_items]))
+    else:
+        resolved_urls = [u for _, u in raw_items]
+
+    seen: set[str] = set()
+    sources: list[SourceLink] = []
+    for (title, _), uri in zip(raw_items, resolved_urls):
         if uri in seen:
             continue
         seen.add(uri)
@@ -215,6 +223,25 @@ def research_with_search(
     return ResearchResult(text=text, sources=sources, queries=queries)
 
 
+def _parse_json_lenient(raw: str) -> Any:
+    """容错解析模型返回的 JSON（处理字符串内未转义换行/制表符与多余围栏）。"""
+    candidates = [raw, _strip_json_fences(raw)]
+    for text in candidates:
+        for strict in (True, False):
+            try:
+                return json.loads(text, strict=strict)
+            except json.JSONDecodeError:
+                pass
+        # 清理罕见的不可见 ASCII 控制字符（保留 \t \n \r）
+        sanitized = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", text)
+        try:
+            return json.loads(sanitized, strict=False)
+        except json.JSONDecodeError:
+            pass
+    # 抛出最原始解析错误便于定位
+    return json.loads(candidates[-1])
+
+
 def generate_json(
     prompt: str,
     *,
@@ -225,8 +252,9 @@ def generate_json(
     use_search: bool = False,
     temperature: float = 0.25,
     max_output_tokens: int = 32768,
+    parse_retries: int = 2,
 ) -> Any:
-    """第二步：生成严格 JSON（可选附带 responseJsonSchema 或 Google Search）。"""
+    """第二步：生成严格 JSON（可选附带 responseJsonSchema 或 Google Search，含 JSON 容错与自动重试）。"""
     gen_cfg: dict[str, Any] = {
         "temperature": temperature,
         "maxOutputTokens": max_output_tokens,
@@ -244,13 +272,20 @@ def generate_json(
     if use_search:
         payload["tools"] = [{"google_search": {}}]
 
-    resp = call_gemini(payload, model=model, pro=pro)
-    raw = _extract_text(resp)
-    try:
-        return json.loads(raw)
-    except json.JSONDecodeError:
-        cleaned = _strip_json_fences(raw)
-        return json.loads(cleaned)
+    last_err: Exception | None = None
+    for attempt in range(parse_retries + 1):
+        resp = call_gemini(payload, model=model, pro=pro)
+        raw = _extract_text(resp)
+        try:
+            return _parse_json_lenient(raw)
+        except json.JSONDecodeError as e:
+            last_err = e
+            if attempt < parse_retries:
+                print(f"[gemini] JSON 解析失败（{e}），重新生成 ({attempt + 1}/{parse_retries})...", file=sys.stderr)
+                continue
+            raise
+    assert last_err is not None
+    raise last_err
 
 
 def generate_text(
