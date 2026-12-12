@@ -476,9 +476,22 @@ def _sanitize_article(
     no: int,
     fallback_sources: list[dict[str, str]] | None = None,
     *,
+    default_section: str = "",
+    default_column: str = "",
     dry_run: bool = False,
 ) -> dict[str, Any]:
     art["id"] = f"n{no:02d}-{idx:02d}"
+    sec = str(art.get("section") or "").strip()
+    if sec not in SECTION_TARGETS:
+        sec = default_section if default_section in SECTION_TARGETS else "深度"
+    art["section"] = sec
+    col = str(art.get("column") or "").strip()
+    if not col:
+        art["column"] = default_column or sec
+    if not str(art.get("title") or "").strip():
+        art["title"] = art["column"]
+    if not str(art.get("deck") or "").strip():
+        art["deck"] = art["title"]
     art.setdefault("byline", "本刊编辑部")
     art.setdefault("module", "课程模块一 · 1.1")
 
@@ -966,9 +979,19 @@ def generate_issue(
 
     articles: list[dict[str, Any]] = []
     art_idx = 1
-    for bidx in range(len(ARTICLE_BATCHES)):
-        for art in batch_results.get(bidx) or []:
-            sanitized = _sanitize_article(art, art_idx, no, fallback_sources=fallback_sources, dry_run=dry_run)
+    for bidx, (_, spairs) in enumerate(ARTICLE_BATCHES):
+        batch_arts = batch_results.get(bidx) or []
+        for pos, art in enumerate(batch_arts):
+            exp_sec, exp_col = spairs[min(pos, len(spairs) - 1)]
+            sanitized = _sanitize_article(
+                art,
+                art_idx,
+                no,
+                fallback_sources=fallback_sources,
+                default_section=exp_sec,
+                default_column=exp_col,
+                dry_run=dry_run,
+            )
             _attach_week_dcharts(sanitized, week_dcharts, no, art_idx)
             articles.append(sanitized)
             art_idx += 1
