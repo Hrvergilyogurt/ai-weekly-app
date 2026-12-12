@@ -1198,20 +1198,26 @@ def build_html(
     .b-table {{
       width: 100%;
       border-collapse: collapse;
-      font-size: 7.6pt;
-      line-height: 1.45;
+      table-layout: auto;
+      font-size: 7.5pt;
+      line-height: 1.48;
     }}
     .b-table th {{
       text-align: left;
       font-weight: 700;
-      color: #36434c;
-      padding: 1.6mm 2mm;
+      font-size: 7.2pt;
+      color: #121b22;
+      background: #f4f6f4;
+      padding: 1.6mm 1.8mm;
       border-bottom: 1.2pt solid #121b22;
+      white-space: nowrap;
+      line-height: 1.35;
     }}
     .b-table td {{
-      padding: 1.6mm 2mm;
+      padding: 1.6mm 1.8mm;
       border-bottom: 0.5pt solid #dce2dd;
       vertical-align: top;
+      text-wrap: pretty;
     }}
     .b-table-note {{
       font-size: 7pt;

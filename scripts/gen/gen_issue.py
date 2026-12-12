@@ -180,11 +180,11 @@ CHART_SPEC_GUIDE = """【内嵌数据图表 chart_specs 规范（由 svgchart.py
   "spec": { ... }
 }
 `spec` 支持 7 种类型（请优先按数据形态混排，不要全用单一图型）：
-1. `hbar`（横向条形图，适合排名/对比）：`{"type":"hbar","width":"wide","unit":"单位","note":"口径与来源","alt":"图意概括","decimals":1,"rows":[{"label":"项目","value":12.3,"note":"可选备注"}]}`
+1. `hbar`（横向条形图，适合排名/对比）：`{"type":"hbar","width":"wide","unit":"单位","note":"口径与来源","alt":"图意概括","decimals":1,"data":[{"label":"项目","value":12.3,"note":"可选备注"}]}`
 2. `column`（纵向柱状图，适合季度/年度趋势或分组对比）：`{"type":"column","width":"wide","unit":"单位","note":"口径与来源","alt":"图意概括","decimals":1,"x":["2024","2025","2026E"],"series":[{"name":"系列1","values":[10,20,30]}],"highlight":["2026E"]}`
 3. `line`（折线图，适合时间序列走势）：`{"type":"line","width":"wide","unit":"单位","note":"口径与来源","alt":"图意概括","decimals":1,"x":["Q1","Q2","Q3","Q4"],"ymin":0,"ymax":100,"series":[{"name":"系列1","values":[20,35,50,68]}]}`
-4. `dumbbell`（哑铃图，适合前后/预期与实际对比）：`{"type":"dumbbell","width":"wide","unit":"单位","note":"口径与来源","alt":"图意概括","decimals":1,"legend":["期初","期末"],"rows":[{"label":"项目","a":10,"b":25}]}`
-5. `stacked_hbar`（堆叠横条图，适合结构占比对比）：`{"type":"stacked_hbar","width":"wide","unit":"%","note":"口径与来源","alt":"图意概括","segments":["部分A","部分B","部分C"],"rows":[{"label":"公司","values":[40,35,25]}]}`
+4. `dumbbell`（哑铃图，适合前后/预期与实际对比）：`{"type":"dumbbell","width":"wide","unit":"单位","note":"口径与来源","alt":"图意概括","decimals":1,"startName":"期初","endName":"期末","data":[{"label":"项目","start":10,"end":25}]}`
+5. `stacked_hbar`（堆叠横条图，适合结构占比对比）：`{"type":"stacked_hbar","width":"wide","unit":"%","note":"口径与来源","alt":"图意概括","series":[{"name":"部分A"},{"name":"部分B"},{"name":"部分C"}],"data":[{"label":"公司","values":[40,35,25]}]}`
 6. `stacked_column`（堆叠柱状图，适合结构随时间演变）：`{"type":"stacked_column","width":"wide","unit":"亿美元","note":"口径与来源","alt":"图意概括","x":["2024","2025","2026E"],"series":[{"name":"算力","values":[100,180,260]},{"name":"电力","values":[20,40,70]}]}`
 7. `bignum`（大数字指标卡，适合 3–4 组关键读数并列）：`{"type":"bignum","width":"wide","unit":"","note":"口径与来源","alt":"图意概括","items":[{"value":"8650亿","label":"2026年名义AI资本开支","sub":"口径说明"}]}`
 所有图表的数值必须来自真实检索数据或本周档案，严禁编造数字。"""
