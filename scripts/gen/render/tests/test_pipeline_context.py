@@ -5,15 +5,18 @@ import datetime as dt
 import json
 import re
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
+from unittest import mock
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 from scripts.gen import gen_issue, gen_special
-from scripts.gen.common import check_sources, load_spec, validate_against_schema
+from scripts.gen.common import DATA_DIR, check_sources, load_spec, validate_against_schema
 
 
 class TestCourseOutlineNotTruncated(unittest.TestCase):
@@ -38,6 +41,48 @@ class TestCourseOutlineNotTruncated(unittest.TestCase):
                 )
 
 
+class TestParseSpecialDates(unittest.TestCase):
+    def test_non_dict_inputs_return_empty_list(self):
+        for bad in ([], ["a"], None, "2026-12-12", 12345):
+            with self.subTest(bad=bad):
+                self.assertEqual(gen_issue._parse_special_dates(bad), [])
+
+    def test_malformed_dates_ignored(self):
+        doc = {
+            "day": "2026-13-45",
+            "date": "not-a-date",
+            "asOf": "2026年2月30日",
+            "updatedAt": "2026-12",
+        }
+        self.assertEqual(gen_issue._parse_special_dates(doc), [])
+
+    def test_iso_and_cn_asof_parsing(self):
+        self.assertEqual(
+            gen_issue._parse_special_dates({"asOf": "2026-12-05"}),
+            [dt.date(2026, 12, 5)],
+        )
+        self.assertEqual(
+            gen_issue._parse_special_dates({"asOf": "2026年12月5日"}),
+            [dt.date(2026, 12, 5)],
+        )
+
+    def test_updated_at_fallback_only_when_primary_dates_missing(self):
+        # Fallback when day/date/asOf are absent
+        self.assertEqual(
+            gen_issue._parse_special_dates({"updatedAt": "2026-12-11T09:00:00+08:00"}),
+            [dt.date(2026, 12, 11)],
+        )
+        # Ignored when day/asOf already provide publication dates from an older month
+        old_doc = {
+            "day": "2026-10-15",
+            "asOf": "2026年10月15日",
+            "updatedAt": "2026-12-11T09:00:00+08:00",
+        }
+        parsed = gen_issue._parse_special_dates(old_doc)
+        self.assertEqual(parsed, [dt.date(2026, 10, 15), dt.date(2026, 10, 15)])
+        self.assertNotIn(dt.date(2026, 12, 11), parsed)
+
+
 class TestCollectWeekContextSpecials(unittest.TestCase):
     def test_collect_week_context_includes_recent_specials_for_issue_08(self):
         ctx, dcharts = gen_issue._collect_week_context(dt.date(2026, 12, 12))
@@ -52,6 +97,97 @@ class TestCollectWeekContextSpecials(unittest.TestCase):
         self.assertNotIn("a-share-china-ai", ctx)
         self.assertGreaterEqual(len(dcharts), 6)
 
+    def test_saturday_special_not_double_counted_next_week(self):
+        ctx_next, _ = gen_issue._collect_week_context(dt.date(2026, 12, 19))
+        self.assertNotIn('view: "ai-compute-inflection"', ctx_next)
+
+    def test_collect_week_context_survives_malformed_special_json_types(self):
+        with tempfile.TemporaryDirectory() as td:
+            td_path = Path(td)
+            for sub in ("briefs", "dcharts", "weekly"):
+                (td_path / sub).mkdir()
+            sp_dir = td_path / "specials"
+            sp_dir.mkdir()
+            (sp_dir / "bad-list.json").write_text('["not", "a", "dict"]', encoding="utf-8")
+            (sp_dir / "weird-types.json").write_text(
+                json.dumps(
+                    {
+                        "day": "2026-12-11",
+                        "title": 999,
+                        "module": None,
+                        "deck": 12345,
+                        "body": "not-a-list",
+                    }
+                ),
+                encoding="utf-8",
+            )
+            with mock.patch.object(gen_issue, "DATA_DIR", td_path):
+                ctx, _ = gen_issue._collect_week_context(dt.date(2026, 12, 12))
+            self.assertIn('slug="weird-types"', ctx)
+            self.assertIn("摘要：12345", ctx)
+
+    def test_realistic_weekly_context_not_truncated_in_prompts_and_dchart_note(self):
+        with tempfile.TemporaryDirectory() as td:
+            td_path = Path(td)
+            for sub in ("briefs", "dcharts", "specials"):
+                (td_path / sub).symlink_to(DATA_DIR / sub)
+            (td_path / "weekly").mkdir()
+            (td_path / "weekly" / "2026-12-12.json").write_text(
+                (DATA_DIR / "weekly" / "2026-12-05.json").read_text("utf-8"),
+                encoding="utf-8",
+            )
+            (td_path / "issues").mkdir()
+
+            captured_research: list[str] = []
+            captured_json_prompts: list[str] = []
+
+            def fake_research(prompt: str, **kwargs):
+                captured_research.append(prompt)
+                return SimpleNamespace(text="模拟补充调研摘要", sources=[])
+
+            def fake_generate_json(prompt: str, **kwargs):
+                captured_json_prompts.append(prompt)
+                if len(captured_json_prompts) == 1:
+                    return {
+                        "theme": "测试主题",
+                        "front": {"title": "卷首语", "byline": "编者", "paras": ["测试"], "figures": []},
+                    }
+                return {"articles": []}
+
+            with (
+                mock.patch.object(gen_issue, "DATA_DIR", td_path),
+                mock.patch.object(gen_issue, "research_with_search", side_effect=fake_research),
+                mock.patch.object(gen_issue, "generate_json", side_effect=fake_generate_json),
+            ):
+                gen_issue.generate_issue("2026-12-12", dry_run=True, skip_pdf=True)
+
+            self.assertEqual(len(captured_research), 1)
+            self.assertEqual(len(captured_json_prompts), 5)  # 1 front + 4 batches
+
+            all_prompts = captured_research + captured_json_prompts
+            for idx, prompt in enumerate(all_prompts):
+                with self.subTest(prompt_index=idx):
+                    for slug in (
+                        "ai-compute-inflection",
+                        "openrouter-guide",
+                        "remote-access-rule",
+                        "ai-consciousness-guide",
+                    ):
+                        self.assertIn(f'view: "{slug}"', prompt)
+                    briefs_pos = prompt.find("【本周每日简报】")
+                    self.assertNotEqual(briefs_pos, -1)
+                    self.assertIn("[2026-12-11]", prompt[briefs_pos:])
+                    self.assertIn("【本周每日图表", prompt)
+
+            # Batch 4 (图表精选) prompt must include 2026-12-10 and 2026-12-11 dcharts in dchart_note
+            batch4_prompt = captured_json_prompts[-1]
+            dchart_note_start = batch4_prompt.find("本周已生成的每日图表")
+            self.assertNotEqual(dchart_note_start, -1)
+            dchart_note_end = batch4_prompt.find("【周刊规范摘录】", dchart_note_start)
+            dchart_note_section = batch4_prompt[dchart_note_start:dchart_note_end]
+            self.assertIn("2026-12-10", dchart_note_section)
+            self.assertIn("2026-12-11", dchart_note_section)
+
     def test_ai_compute_inflection_special_integrity(self):
         p = REPO_ROOT / "data" / "specials" / "ai-compute-inflection.json"
         self.assertTrue(p.exists())
@@ -60,6 +196,10 @@ class TestCollectWeekContextSpecials(unittest.TestCase):
         self.assertEqual(check_sources(doc.get("sources") or []), [])
         self.assertEqual(doc.get("asOf"), "2026年12月12日")
         self.assertEqual(doc.get("tracker"), "watch-ai-capex")
+
+        for blk in doc["body"]:
+            if isinstance(blk, dict) and blk.get("t") == "p":
+                self.assertNotIn("`", blk.get("text", ""), "Body prose must not contain literal markdown backticks")
 
         headings = {b["text"] for b in doc["body"] if isinstance(b, dict) and b.get("t") == "h"}
         figures = doc.get("figures") or []

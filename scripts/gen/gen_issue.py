@@ -96,7 +96,9 @@ FALLBACK_COVER_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120
 </svg>"""
 
 
-def _parse_special_dates(doc: dict[str, Any]) -> list[dt.date]:
+def _parse_special_dates(doc: Any) -> list[dt.date]:
+    if not isinstance(doc, dict):
+        return []
     dates: list[dt.date] = []
     for key in ("day", "date"):
         val = doc.get(key)
@@ -113,12 +115,20 @@ def _parse_special_dates(doc: dict[str, Any]) -> list[dt.date]:
                 dates.append(dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3))))
             except ValueError:
                 pass
-    upd = doc.get("updatedAt")
-    if isinstance(upd, str) and len(upd) >= 10:
-        try:
-            dates.append(dt.date.fromisoformat(upd[:10]))
-        except ValueError:
-            pass
+        else:
+            m_iso = re.search(r"(\d{4}-\d{2}-\d{2})", as_of)
+            if m_iso:
+                try:
+                    dates.append(dt.date.fromisoformat(m_iso.group(1)))
+                except ValueError:
+                    pass
+    if not dates:
+        upd = doc.get("updatedAt")
+        if isinstance(upd, str) and len(upd) >= 10:
+            try:
+                dates.append(dt.date.fromisoformat(upd[:10]))
+            except ValueError:
+                pass
     return dates
 
 
@@ -145,33 +155,38 @@ def _collect_week_context(saturday: dt.date) -> tuple[str, list[dict[str, Any]]]
                 sp = json.loads(p.read_text("utf-8"))
             except Exception:
                 continue
+            if not isinstance(sp, dict):
+                continue
             sp_dates = _parse_special_dates(sp)
-            matching = [d for d in sp_dates if start <= d <= saturday]
+            matching = [d for d in sp_dates if start < d <= saturday]
             if matching:
                 week_specials.append((max(matching), p.stem, sp))
     if week_specials:
         week_specials.sort(key=lambda x: (x[0], x[1]), reverse=True)
         lines.append("【本周特别报道（深度/行业分析/封面故事可引用并以 view: \"<slug>\" 交叉链接）】")
         for sp_date, slug, sp in week_specials:
-            title = sp.get("title", "")
-            module = sp.get("module", "")
-            deck = (sp.get("deck") or "")[:220]
+            title = str(sp.get("title") or "")
+            module = str(sp.get("module") or "")
+            deck = str(sp.get("deck") or "")[:220]
             lines.append(f'- [{sp_date.isoformat()}] slug="{slug}" (view: "{slug}") | {title} | {module}')
             if deck:
                 lines.append(f"  摘要：{deck}")
-            body = sp.get("body") or []
+            raw_body = sp.get("body")
+            body = raw_body if isinstance(raw_body, list) else []
             stats_items: list[str] = []
             headings: list[str] = []
             for blk in body:
                 if not isinstance(blk, dict):
                     continue
                 if blk.get("t") == "stats" and not stats_items:
-                    for it in (blk.get("items") or [])[:8]:
-                        if isinstance(it, dict):
-                            v = str(it.get("v", "")).strip()
-                            l = str(it.get("l", "")).strip()[:45]
-                            if v or l:
-                                stats_items.append(f"{v}（{l}）" if l else v)
+                    raw_items = blk.get("items")
+                    if isinstance(raw_items, list):
+                        for it in raw_items[:8]:
+                            if isinstance(it, dict):
+                                v = str(it.get("v") or "").strip()
+                                l = str(it.get("l") or "").strip()[:45]
+                                if v or l:
+                                    stats_items.append(f"{v}（{l}）" if l else v)
                 elif blk.get("t") == "h" and blk.get("text"):
                     headings.append(str(blk["text"]).strip())
             if stats_items:
@@ -297,7 +312,7 @@ def generate_issue(
         f"""今天是 {date_label}（{day_iso}）。请结合本周（截至 {friday.isoformat()}）AI 商业与产业链最重要事件，为《AI商业周刊》第 {no:02d} 期做整期选题策划与核心事实核查。
 
 本周线索：
-{week_ctx[:10000]}
+{week_ctx[:16000]}
 
 请补充检索本周最重要的：1) 封面故事核心事实与数字；2) 行业辩论正反双方真实论据；3) 独角兽融资、人物动态、企业落地案例、本周辟误辟谣线索。请附带权威来源链接。""",
         system=EDITORIAL_SYSTEM_PROMPT,
@@ -328,7 +343,7 @@ def generate_issue(
 要求：`front.figures` 严格放 4 条，所有 URL 来自下方来源清单。
 
 【本周线索】
-{week_ctx[:8000]}
+{week_ctx[:16000]}
 
 【补充调研】
 {plan_research.text[:5000]}
@@ -353,7 +368,7 @@ def generate_issue(
         dchart_note = ""
         if any(s == "图表精选" for s, _ in sec_pairs) and week_dcharts:
             dchart_note = "\n本周已生成的每日图表（请在「图表精选」文章的 `figures` 中直接引用其中 1–2 张的 `url`）：\n" + json.dumps(
-                [{"title": c.get("title"), "url": c.get("url"), "caption": c.get("caption")} for c in week_dcharts[:4]],
+                [{"day": c.get("day"), "title": c.get("title"), "url": c.get("url"), "caption": c.get("caption")} for c in week_dcharts],
                 ensure_ascii=False,
             )
 
@@ -382,7 +397,7 @@ def generate_issue(
 {course_outline}
 
 【本周线索与调研】
-{week_ctx[:8000]}
+{week_ctx[:16000]}
 {plan_research.text[:4500]}
 
 【检索来源清单】
