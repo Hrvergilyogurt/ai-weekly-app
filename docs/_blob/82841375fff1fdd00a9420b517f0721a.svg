@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="版画风格封面插图：一座高耸如纪念碑的算力账本服务器巨塔从正中撕裂开一道深邃裂口，数根断流的粗大电缆在裂隙中悬空截断；裂口核心处死死卡着一枚开裂的朱红色芯片，两侧剪影人物在失衡的基建废墟前吃力拉扯与观望。">
+  <defs>
+    
+    <pattern id="hatch-sparse" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)">
+      <line x1="4" y1="0" x2="4" y2="8" stroke="#121b22" stroke-width="0.9" />
+    </pattern>
+    
+    <pattern id="hatch-dense" patternUnits="userSpaceOnUse" width="4.6" height="4.6" patternTransform="rotate(45)">
+      <line x1="2.3" y1="0" x2="2.3" y2="4.6" stroke="#121b22" stroke-width="1.0" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="1200" height="800" fill="#f6f8f6" />
+
+  
+  <line x1="100" y1="680" x2="1100" y2="680" stroke="#121b22" stroke-width="2.2" stroke-linecap="square" />
+  <g stroke="#121b22" stroke-width="1.2">
+    
+    <line x1="120" y1="680" x2="105" y2="695" />
+    <line x1="150" y1="680" x2="135" y2="695" />
+    <line x1="180" y1="680" x2="165" y2="695" />
+    <line x1="210" y1="680" x2="195" y2="695" />
+    <line x1="240" y1="680" x2="225" y2="695" />
+    <line x1="270" y1="680" x2="255" y2="695" />
+    <line x1="300" y1="680" x2="285" y2="695" />
+    <line x1="330" y1="680" x2="315" y2="695" />
+    <line x1="360" y1="680" x2="345" y2="695" />
+    <line x1="390" y1="680" x2="375" y2="695" />
+    <line x1="420" y1="680" x2="405" y2="695" />
+    <line x1="450" y1="680" x2="435" y2="695" />
+    <line x1="480" y1="680" x2="465" y2="695" />
+    <line x1="510" y1="680" x2="495" y2="695" />
+    <line x1="540" y1="680" x2="525" y2="695" />
+    <line x1="570" y1="680" x2="555" y2="695" />
+    <line x1="600" y1="680" x2="585" y2="695" />
+    <line x1="630" y1="680" x2="615" y2="695" />
+    <line x1="660" y1="680" x2="645" y2="695" />
+    <line x1="690" y1="680" x2="675" y2="695" />
+    <line x1="720" y1="680" x2="705" y2="695" />
+    <line x1="750" y1="680" x2="735" y2="695" />
+    <line x1="780" y1="680" x2="765" y2="695" />
+    <line x1="810" y1="680" x2="795" y2="695" />
+    <line x1="840" y1="680" x2="825" y2="695" />
+    <line x1="870" y1="680" x2="855" y2="695" />
+    <line x1="900" y1="680" x2="885" y2="695" />
+    <line x1="930" y1="680" x2="915" y2="695" />
+    <line x1="960" y1="680" x2="945" y2="695" />
+    <line x1="990" y1="680" x2="975" y2="695" />
+    <line x1="1020" y1="680" x2="1005" y2="695" />
+    <line x1="1050" y1="680" x2="1035" y2="695" />
+    <line x1="1080" y1="680" x2="1065" y2="695" />
+  </g>
+
+  
+  <g stroke="#121b22" stroke-width="1.2" fill="none">
+    
+    <path d="M 230,120 L 230,680 M 230,140 L 410,140 M 230,190 L 370,140 M 230,250 L 410,170" stroke-width="0.8" opacity="1" stroke-dasharray="4,4" />
+    <path d="M 370,140 L 370,220" stroke-width="1.2" />
+    <path d="M 364,220 C 364,232 376,232 376,220 C 376,212 364,212 364,220 Z" stroke-width="1.4" />
+  </g>
+
+  
+  <g>
+    
+    <polygon points="260,680 230,220 480,180 520,380 470,410 530,520 490,680" fill="#f6f8f6" stroke="#121b22" stroke-width="2.4" stroke-linejoin="round" />
+    
+    
+    <polygon points="260,680 230,220 280,210 300,680" fill="url(#hatch-dense)" stroke="#121b22" stroke-width="1.2" />
+    
+    
+    <g stroke="#121b22" stroke-width="1.0">
+      <line x1="285" y1="230" x2="305" y2="675" />
+      <line x1="290" y1="225" x2="310" y2="675" />
+      <line x1="295" y1="220" x2="315" y2="675" />
+      <line x1="300" y1="215" x2="320" y2="675" />
+    </g>
+
+    
+    <g stroke="#121b22" stroke-width="1.2" fill="none">
+      
+      <rect x="330" y="240" width="130" height="60" fill="url(#hatch-sparse)" />
+      <line x1="330" y1="260" x2="460" y2="260" />
+      <circle cx="345" cy="250" r="3" fill="#121b22" />
+      <circle cx="360" cy="250" r="3" fill="#121b22" />
+      <circle cx="375" cy="250" r="3" fill="#121b22" />
+      
+      <rect x="335" y="320" width="140" height="70" fill="#f6f8f6" />
+      <line x1="335" y1="345" x2="475" y2="345" />
+      <line x1="335" y1="365" x2="475" y2="365" />
+      <line x1="390" y1="320" x2="390" y2="390" />
+      <line x1="430" y1="320" x2="430" y2="390" />
+      
+      <polygon points="340,410 490,395 480,480 340,490" fill="url(#hatch-dense)" />
+      
+      <g stroke="#121b22" stroke-width="1.4">
+        <line x1="345" y1="520" x2="480" y2="505" />
+        <line x1="345" y1="535" x2="485" y2="520" />
+        <line x1="345" y1="550" x2="490" y2="535" />
+        <line x1="345" y1="565" x2="495" y2="550" />
+        <line x1="345" y1="580" x2="500" y2="565" />
+        <line x1="345" y1="595" x2="500" y2="580" />
+        <line x1="345" y1="610" x2="495" y2="595" />
+      </g>
+    </g>
+
+    
+    <path d="M 270,680 C 270,640 210,640 210,610 C 210,580 270,570 280,540" fill="none" stroke="#121b22" stroke-width="1.8" />
+    <path d="M 285,680 C 285,650 225,650 225,620 C 225,590 285,580 295,550" fill="none" stroke="#121b22" stroke-width="1.2" stroke-dasharray="3,3" />
+  </g>
+
+  
+  <g>
+    
+    <polygon points="680,680 720,490 670,410 740,340 690,190 940,230 920,680" fill="#f6f8f6" stroke="#121b22" stroke-width="2.4" stroke-linejoin="round" />
+    
+    
+    <polygon points="940,230 920,680 950,680 970,235" fill="url(#hatch-dense)" stroke="#121b22" stroke-width="1.2" />
+
+    
+    <g stroke="#121b22" stroke-width="1.2" fill="none">
+      <rect x="730" y="240" width="180" height="80" fill="#f6f8f6" />
+      <line x1="730" y1="265" x2="910" y2="265" stroke-dasharray="5,3" />
+      <line x1="730" y1="290" x2="910" y2="290" stroke-dasharray="5,3" />
+      
+      
+      <rect x="710" y="350" width="190" height="90" fill="url(#hatch-sparse)" />
+      <rect x="730" y="370" width="40" height="50" fill="#121b22" />
+      <rect x="790" y="370" width="40" height="50" fill="#f6f8f6" stroke="#121b22" stroke-width="1.4" />
+      <rect x="850" y="370" width="40" height="50" fill="#121b22" />
+
+      
+      <path d="M 720,490 L 820,530 L 790,580 L 910,630" stroke="#121b22" stroke-width="1.8" />
+      <polygon points="730,510 770,525 750,560 720,530" fill="url(#hatch-dense)" />
+    </g>
+
+    
+    <rect x="700" y="620" width="220" height="60" fill="url(#hatch-sparse)" stroke="#121b22" stroke-width="1.8" />
+    <line x1="770" y1="620" x2="770" y2="680" stroke="#121b22" stroke-width="1.5" />
+    <line x1="840" y1="620" x2="840" y2="680" stroke="#121b22" stroke-width="1.5" />
+  </g>
+
+  
+  <g stroke="#121b22" fill="none">
+    
+    <polygon points="480,180 520,380 470,410 530,520 490,680 680,680 720,490 670,410 740,340 690,190" fill="url(#hatch-dense)" stroke="none" />
+
+    
+    <path d="M 450,280 C 490,280 515,310 525,335" stroke-width="3.2" stroke-linecap="round" />
+    
+    <line x1="525" y1="335" x2="532" y2="330" stroke-width="1.5" />
+    <line x1="525" y1="335" x2="534" y2="338" stroke-width="1.5" />
+    <line x1="525" y1="335" x2="528" y2="344" stroke-width="1.5" />
+
+    <path d="M 685,320 C 665,340 645,345 635,345" stroke-width="3.2" stroke-linecap="round" />
+    <line x1="635" y1="345" x2="628" y2="340" stroke-width="1.5" />
+    <line x1="635" y1="345" x2="626" y2="348" stroke-width="1.5" />
+
+    
+    <path d="M 470,450 C 510,465 520,530 515,580" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 720,470 C 670,480 660,560 650,610" stroke-width="2.6" stroke-linecap="round" />
+    
+    <circle cx="515" cy="582" r="3" fill="#121b22" />
+    <circle cx="650" cy="612" r="3" fill="#121b22" />
+  </g>
+
+  
+  
+  <g id="focal-red-chip">
+    
+    
+    <polygon points="535,360 605,340 595,465 520,445" fill="#b0381f" stroke="#121b22" stroke-width="2.2" stroke-linejoin="round" />
+    
+    <polygon points="615,355 675,375 660,490 605,480" fill="#b0381f" stroke="#121b22" stroke-width="2.2" stroke-linejoin="round" />
+
+    
+    <g stroke="#f6f8f6" stroke-width="1.4" fill="none">
+      
+      <rect x="545" y="375" width="38" height="42" stroke="#f6f8f6" stroke-width="1.2" />
+      <line x1="545" y1="395" x2="583" y2="395" />
+      <line x1="565" y1="375" x2="565" y2="417" />
+      <circle cx="565" cy="395" r="4" fill="#f6f8f6" />
+      
+      <line x1="524" y1="380" x2="535" y2="383" />
+      <line x1="522" y1="395" x2="533" y2="398" />
+      <line x1="520" y1="410" x2="531" y2="413" />
+      <line x1="518" y1="425" x2="529" y2="428" />
+
+      
+      <rect x="620" y="390" width="35" height="42" stroke="#f6f8f6" stroke-width="1.2" />
+      <line x1="620" y1="410" x2="655" y2="410" />
+      <line x1="638" y1="390" x2="638" y2="432" />
+      
+      <line x1="668" y1="400" x2="678" y2="403" />
+      <line x1="666" y1="415" x2="676" y2="418" />
+      <line x1="664" y1="430" x2="674" y2="433" />
+      <line x1="662" y1="445" x2="672" y2="448" />
+    </g>
+
+    
+    <path d="M 605,340 L 615,355 L 602,395 L 616,425 L 595,465 L 605,480" stroke="#121b22" stroke-width="2.4" fill="none" />
+
+    
+    <g stroke="#121b22" stroke-width="2.0" fill="#121b22">
+      
+      <rect x="596" y="270" width="14" height="75" fill="#121b22" />
+      <line x1="585" y1="270" x2="621" y2="270" stroke-width="3" />
+      <line x1="580" y1="250" x2="626" y2="250" stroke-width="4" stroke-linecap="round" />
+      
+      <g stroke="#f6f8f6" stroke-width="1.0">
+        <line x1="596" y1="285" x2="610" y2="285" />
+        <line x1="596" y1="295" x2="610" y2="295" />
+        <line x1="596" y1="305" x2="610" y2="305" />
+        <line x1="596" y1="315" x2="610" y2="315" />
+        <line x1="596" y1="325" x2="610" y2="325" />
+      </g>
+      
+      <polygon points="588,342 618,342 612,352 594,352" fill="#121b22" />
+    </g>
+  </g>
+
+  
+  <g fill="#121b22">
+    
+    
+    <ellipse cx="205" cy="590" rx="9" ry="11" />
+    
+    <path d="M 200,601 L 180,635 L 155,655 L 150,652 L 175,630 L 190,604 Z" />
+    
+    <path d="M 180,635 L 195,655 L 215,680 L 198,680 L 185,660 L 170,645 Z" />
+    <path d="M 185,635 L 160,655 L 140,680 L 122,680 L 150,650 Z" />
+    
+    <path d="M 195,608 L 225,600 L 255,595 L 253,590 L 222,596 L 193,604 Z" />
+    
+    <line x1="255" y1="593" x2="345" y2="565" stroke="#121b22" stroke-width="1.6" />
+
+    
+    
+    <ellipse cx="695" cy="580" rx="9" ry="11" />
+    
+    <polygon points="686,591 704,591 712,642 680,642" />
+    
+    <rect x="686" y="642" width="7" height="38" />
+    <rect x="700" y="642" width="7" height="38" />
+    
+    <path d="M 704,595 L 718,620 L 718,635 L 713,635 L 713,622 L 701,600 Z" />
+    <rect x="712" y="632" width="16" height="13" rx="1" />
+    <line x1="718" y1="632" x2="718" y2="628" stroke="#121b22" stroke-width="1.4" />
+  </g>
+
+  
+  <rect x="40" y="40" width="1120" height="720" fill="none" stroke="#121b22" stroke-width="1.8" stroke-dasharray="1120,0" />
+  <rect x="46" y="46" width="1108" height="708" fill="none" stroke="#121b22" stroke-width="0.8" />
+</svg>
