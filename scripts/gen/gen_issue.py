@@ -96,6 +96,32 @@ FALLBACK_COVER_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120
 </svg>"""
 
 
+def _parse_special_dates(doc: dict[str, Any]) -> list[dt.date]:
+    dates: list[dt.date] = []
+    for key in ("day", "date"):
+        val = doc.get(key)
+        if isinstance(val, str):
+            try:
+                dates.append(dt.date.fromisoformat(val[:10]))
+            except ValueError:
+                pass
+    as_of = doc.get("asOf")
+    if isinstance(as_of, str):
+        m = re.search(r"(\d{4})年(\d{1,2})月(\d{1,2})日", as_of)
+        if m:
+            try:
+                dates.append(dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3))))
+            except ValueError:
+                pass
+    upd = doc.get("updatedAt")
+    if isinstance(upd, str) and len(upd) >= 10:
+        try:
+            dates.append(dt.date.fromisoformat(upd[:10]))
+        except ValueError:
+            pass
+    return dates
+
+
 def _collect_week_context(saturday: dt.date) -> tuple[str, list[dict[str, Any]]]:
     start = saturday - dt.timedelta(days=7)
     end = saturday - dt.timedelta(days=1)
@@ -110,6 +136,48 @@ def _collect_week_context(saturday: dt.date) -> tuple[str, list[dict[str, Any]]]
         lines.append("【本周十环节温度】")
         for o in w.get("overview") or []:
             lines.append(f"- {o.get('seg')}（{o.get('temp')}）：{o.get('headline')}")
+
+    specials_dir = DATA_DIR / "specials"
+    week_specials: list[tuple[dt.date, str, dict[str, Any]]] = []
+    if specials_dir.exists():
+        for p in sorted(specials_dir.glob("*.json")):
+            try:
+                sp = json.loads(p.read_text("utf-8"))
+            except Exception:
+                continue
+            sp_dates = _parse_special_dates(sp)
+            matching = [d for d in sp_dates if start <= d <= saturday]
+            if matching:
+                week_specials.append((max(matching), p.stem, sp))
+    if week_specials:
+        week_specials.sort(key=lambda x: (x[0], x[1]), reverse=True)
+        lines.append("【本周特别报道（深度/行业分析/封面故事可引用并以 view: \"<slug>\" 交叉链接）】")
+        for sp_date, slug, sp in week_specials:
+            title = sp.get("title", "")
+            module = sp.get("module", "")
+            deck = (sp.get("deck") or "")[:220]
+            lines.append(f'- [{sp_date.isoformat()}] slug="{slug}" (view: "{slug}") | {title} | {module}')
+            if deck:
+                lines.append(f"  摘要：{deck}")
+            body = sp.get("body") or []
+            stats_items: list[str] = []
+            headings: list[str] = []
+            for blk in body:
+                if not isinstance(blk, dict):
+                    continue
+                if blk.get("t") == "stats" and not stats_items:
+                    for it in (blk.get("items") or [])[:8]:
+                        if isinstance(it, dict):
+                            v = str(it.get("v", "")).strip()
+                            l = str(it.get("l", "")).strip()[:45]
+                            if v or l:
+                                stats_items.append(f"{v}（{l}）" if l else v)
+                elif blk.get("t") == "h" and blk.get("text"):
+                    headings.append(str(blk["text"]).strip())
+            if stats_items:
+                lines.append("  核心指标：" + "；".join(stats_items))
+            if headings:
+                lines.append("  章节小标题：" + " / ".join(headings[:10]))
 
     lines.append("【本周每日简报】")
     for p in sorted((DATA_DIR / "briefs").glob("*.json")):
@@ -221,7 +289,7 @@ def generate_issue(
     asof = f"{fmt_date_cn(friday)}（美股为美东{friday.month}月{friday.day}日收盘）"
 
     week_ctx, week_dcharts = _collect_week_context(d)
-    course_outline = load_spec("course_outline")[:2500]
+    course_outline = load_spec("course_outline")
     issue_spec = load_spec("issue")[:3000]
 
     print(f"[issue] 开始策划《AI商业周刊》第 {no:02d} 期（{date_label}）...")
@@ -229,7 +297,7 @@ def generate_issue(
         f"""今天是 {date_label}（{day_iso}）。请结合本周（截至 {friday.isoformat()}）AI 商业与产业链最重要事件，为《AI商业周刊》第 {no:02d} 期做整期选题策划与核心事实核查。
 
 本周线索：
-{week_ctx[:6000]}
+{week_ctx[:10000]}
 
 请补充检索本周最重要的：1) 封面故事核心事实与数字；2) 行业辩论正反双方真实论据；3) 独角兽融资、人物动态、企业落地案例、本周辟误辟谣线索。请附带权威来源链接。""",
         system=EDITORIAL_SYSTEM_PROMPT,
@@ -260,7 +328,7 @@ def generate_issue(
 要求：`front.figures` 严格放 4 条，所有 URL 来自下方来源清单。
 
 【本周线索】
-{week_ctx[:4000]}
+{week_ctx[:8000]}
 
 【补充调研】
 {plan_research.text[:5000]}
@@ -304,17 +372,17 @@ def generate_issue(
 - `module`: 对照课程提纲填写（如 `"课程模块三 · 3.1"`）
 - `body`: 8–16 个正文块，仅允许 `t` 为 `h`/`p`/`list`/`table`/`note`/`ask`/`quote`/`formula`/`steps`（禁止 `stats`）；`p` 和 `list` 中可用 `==关键判断==` 标黄；若为「辩论」栏目，请清晰呈现正方与反方各自的核心论据与证据，**不要出现任何投票、投票截止日期或登录提示**。
 - `sources`: 2–8 条真实来源（label 格式 `机构：标题（YYYY-MM-DD）`，url 必须来自下方来源清单，level 五选一）。
-- `related`: 可为空数组 `[]`。
+- `related`: 可为空数组 `[]`；若正文引用或呼应了本周特别报道，可加入 `{{"title": "报道标题", "view": "<slug>"}}`。
 {dchart_note}
 
 【周刊规范摘录】
 {issue_spec[:1800]}
 
 【课程提纲】
-{course_outline[:1800]}
+{course_outline}
 
 【本周线索与调研】
-{week_ctx[:3500]}
+{week_ctx[:8000]}
 {plan_research.text[:4500]}
 
 【检索来源清单】

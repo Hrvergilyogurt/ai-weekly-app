@@ -74,7 +74,7 @@ def generate_special(
     print(f"[special] 调研完成：获取 {len(research.sources)} 条来源链接")
 
     spec_text = load_spec("specials")
-    course_outline = load_spec("course_outline")[:2500]
+    course_outline = load_spec("course_outline")
     sample_special = load_recent_docs("specials", 1)
     sample_str = json.dumps(sample_special[0], ensure_ascii=False, indent=2)[:3500] if sample_special else ""
 
