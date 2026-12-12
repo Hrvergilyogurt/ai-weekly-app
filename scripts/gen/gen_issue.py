@@ -186,7 +186,7 @@ CHART_SPEC_GUIDE = """【内嵌数据图表 chart_specs 规范（由 svgchart.py
 4. `dumbbell`（哑铃图，适合前后/预期与实际对比）：`{"type":"dumbbell","width":"wide","unit":"单位","note":"口径与来源","alt":"图意概括","decimals":1,"legend":["期初","期末"],"rows":[{"label":"项目","a":10,"b":25}]}`
 5. `stacked_hbar`（堆叠横条图，适合结构占比对比）：`{"type":"stacked_hbar","width":"wide","unit":"%","note":"口径与来源","alt":"图意概括","segments":["部分A","部分B","部分C"],"rows":[{"label":"公司","values":[40,35,25]}]}`
 6. `stacked_column`（堆叠柱状图，适合结构随时间演变）：`{"type":"stacked_column","width":"wide","unit":"亿美元","note":"口径与来源","alt":"图意概括","x":["2024","2025","2026E"],"series":[{"name":"算力","values":[100,180,260]},{"name":"电力","values":[20,40,70]}]}`
-7. `bignum`（大数字指标卡，适合 3–4 组关键读数并列）：`{"type":"bignum","width":"wide","unit":"","note":"口径与来源","alt":"图意概括","cards":[{"value":"8650","unit":"亿美元","label":"2026年名义AI资本开支","sub":"口径说明"}]}`
+7. `bignum`（大数字指标卡，适合 3–4 组关键读数并列）：`{"type":"bignum","width":"wide","unit":"","note":"口径与来源","alt":"图意概括","items":[{"value":"8650亿","label":"2026年名义AI资本开支","sub":"口径说明"}]}`
 所有图表的数值必须来自真实检索数据或本周档案，严禁编造数字。"""
 
 FALLBACK_COVER_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
