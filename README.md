@@ -1,8 +1,8 @@
-# AI商业周刊 App
+# AI商业周刊（网站 + App）
 
-把网站「AI商业周刊」做成可以装到手机桌面的 App（PWA），内容每天自动和网站同步。
+把「AI商业周刊」做成既可在浏览器直接阅读、也可安装到手机桌面的全功能 PWA App。内容生产、图表绘制、周刊 PDF 排版和发布全部运行在 GitHub 上，不依赖外部闭源托管平台。
 
-**App 地址：https://hrvergilyogurt.github.io/ai-weekly-app/**
+**在线地址：https://hrvergilyogurt.github.io/ai-weekly-app/**
 
 ## 怎么装到手机上
 
@@ -12,68 +12,71 @@
 | 安卓 | 用 Chrome 或手机自带浏览器打开 → 点页面底部的「安装」，或在浏览器菜单里选「安装应用 / 添加到主屏幕」 |
 | 微信里打开的 | 微信不能直接安装：点右上角「…」→「在浏览器打开」，再按上面的步骤 |
 
-装好后桌面上会出现「AI商业周刊」图标，点开是全屏阅读；看过的内容没网时也能打开。
+装好后桌面上会出现「AI商业周刊」图标，点开是全屏阅读；看过的内容离线也能打开。
 
-## 内容怎么同步
+## 自动采编与发布流程
 
 ```
-网站（claude.ai 上的 AI商业周刊）
-   │  每天北京时间 7:47、9:47，定时任务读取网站页面、数据库和图片文件
+GitHub Actions 定时任务（每天 / 每周）
+   │  scripts/gen/ 调用 Gemini API（自带 Google Search Grounding）联网检索并生成 JSON
+   │  scripts/gen/render/ 渲染 SVG 图表、封面版画与 A4 周刊 PDF
+   │  scripts/gen/check_schemas.py 执行 Schema 与来源链接校验
    ▼
-本仓库：source/ 网站页面 · data/ 数据库导出 · assets/blob/ 图片和文件
-   │  scripts/sync.sh → scripts/build.py 生成 docs/
+本仓库：data/ 各栏目 JSON · assets/blob/ 图表 SVG / 封面 / PDF
+   │  scripts/build.py 生成 docs/（静态网站 + PWA 外壳）
    ▼
-GitHub Pages 发布 docs/ → 读者手机上的 App 打开时自动拿到最新内容
+GitHub Pages 自动发布 docs/ → 读者打开网站 / App 自动获取最新内容
 ```
 
-- 网站改版：App 用的就是网站的同一份页面，下次同步后 App 自动换成新样子。
-- 网站有新简报：App 开着时会在底部提示「×月×日的每日简报已更新」。
-- 省流量：数据按栏目分成多个文件，文件名随内容变化；读者每次打开只下载有变化的部分（平时一天约 100KB），没变化时几乎不耗流量。
+## 更新节奏（北京时间）
 
-## 和网站的区别
+| 栏目 | 集合 | 频率 | 时间 | 对应 Workflow |
+| --- | --- | --- | --- | --- |
+| 每日简报 | `briefs` | 每天 | 07:25 | `.github/workflows/daily.yml` |
+| 关键节点监测 | `sitedata/watch-*` | 每天 | 08:15 | `.github/workflows/daily.yml` |
+| 今日图表（含 SVG） | `dcharts` | 每天 | 08:45 | `.github/workflows/daily.yml` |
+| 一周行业纵览 | `weekly` | 每周六 | 08:25 | `.github/workflows/weekly.yml` |
+| 完整周刊 + 封面 + PDF | `issues` | 每周六 | 09:45 | `.github/workflows/weekly.yml` |
+| 数据周报图表 | `charts` | 每周一 | 08:00 | `.github/workflows/weekly.yml` |
+| 特别报道（网站先发） | `specials` | 每周三 + 手动指定 | 10:00 / 按需 | `.github/workflows/special.yml` |
 
-- **投票**：App 只显示目前的投票结果，不能投票（投票要用 claude.ai 账号）。
-- **字体**：标题和数据用的字体都放在 App 里，不连 Google（大陆经常连不上）；正文用手机自带的中文字体（苹方、思源黑体）。
-- **更新时间**：网站更新后，App 最晚在下一次同步（每天 7:47、9:47）后更新。
+所有任务也均支持在 GitHub 仓库的 **Actions** 页面手动点 **Run workflow** 立即触发（可指定日期、强制重跑，或为特别报道指定自定义题目）。
 
-## 目录
+## 密钥与模型配置
+
+在仓库 **Settings → Secrets and variables → Actions** 中配置：
+- **Secret `GEMINI_API_KEY`（必填）**：Google AI Studio API Key（支持 `AQ.` 与 `AIza` 格式，需开通付费以启用 Google Search Grounding）。
+- **Variable `GEMINI_MODEL`（可选）**：默认 `gemini-3.8-flash`。
+- **Variable `GEMINI_PRO_MODEL`（可选）**：长文/周刊模型，默认与 `GEMINI_MODEL` 相同。
+- **Variable `GEMINI_BASE_URL`（可选）**：默认 `https://generativelanguage.googleapis.com/v1beta`。
+
+## 目录结构
 
 | 路径 | 内容 |
 | --- | --- |
-| `docs/` | 生成的 App（GitHub Pages 发布的就是这里），不要手改。`feed.json` 是数据目录，`feed/` 是各栏目的数据文件 |
-| `source/site.html` | 网站页面的原样备份 |
-| `data/<集合>/` | 网站数据库导出：briefs 每日简报、weekly 周纵览、issues 周刊、specials 专题、sitedata 数据页、charts / dcharts 图表 |
-| `assets/blob/` | 网站里的图片、PDF 等文件（网站里写作 `/_blob/<编号>`） |
-| `assets/fonts/` | 标题字体 Noto Serif SC、数据字体 IBM Plex Mono（`scripts/fetch_fonts.py` 下载，按字切片，手机只下载用到的部分） |
-| `assets/icons/`、`assets/mast-subset.*` | App 图标和报头字体 |
-| `scripts/build.py` | 生成 `docs/` |
-| `scripts/sync.sh` | 放入新导出 → 生成 → 有变化才提交推送 |
-| `scripts/blobs.py` | 找出还没下载的网站文件、把下载好的文件放进 `assets/blob/` |
-| `scripts/app/` | App 外壳：只读数据层、离线缓存、安装提示 |
-| `scripts/make_icons.py` | 重新生成图标（只在换图标样式时用） |
-| `scripts/fetch_fonts.py` | 重新下载字体（只在网站换字体时用） |
+| `docs/` | 构建产物（GitHub Pages 发布目录），不要手改 |
+| `source/site.html` | 网站前端源码（由 `scripts/build.py` 打包为 `docs/index.html`） |
+| `data/<集合>/` | 全部栏目的结构化数据：`briefs`、`dcharts`、`weekly`、`issues`、`specials`、`sitedata`、`charts` |
+| `assets/blob/` | 图表 SVG、封面插图、周刊完整内容 JSON 与 PDF（按内容 MD5 命名） |
+| `assets/fonts/` | 离线字体（Noto Serif SC 切片、IBM Plex Mono、报头字体），不依赖 Google Fonts |
+| `scripts/gen/` | Gemini 自动采编引擎、各栏目生成器、规范文档 (`specs/`)、Schema (`schemas/`) 与图表/PDF 渲染器 (`render/`) |
+| `scripts/build.py` | 将 `source/` + `data/` + `assets/` 打包为 `docs/` |
+| `.github/workflows/` | 每日、每周与特别报道自动化发布任务 |
 
-投票的原始导出按 claude.ai 用户编号命名，不进仓库（见 `.gitignore`）；App 里只放去掉编号和时间的票数。
-
-## 每天怎么同步（给定时任务看的）
-
-1. 用 Artifact 工具读网站 `https://claude.ai/artifact/74bWiKs3M1TzDCgbAVU2P4`，拿到网站页面 HTML 的本地路径。
-2. 用 ArtifactData 的 `list`（`out_dir` 设为同一个导出目录，`query.limit` 1000）导出这些集合：
-   `briefs weekly issues specials sitedata charts dcharts votes dvotes`。不要导出 `drafts`。
-3. `python3 scripts/blobs.py missing <网站页面> <导出目录>` 列出要下载的文件编号；
-   每个编号用 Artifact read（`path` 设为编号）下载，再 `python3 scripts/blobs.py add <下载的文件>...`。
-   重复这一步直到没有输出。
-4. `bash scripts/sync.sh <网站页面> <导出目录>`。
-
-## 手动生成
+## 本地运行与预览
 
 ```bash
-python3 scripts/build.py                          # 用仓库里现有的数据生成 docs/
-python3 -m http.server 8765 --directory docs      # 本机预览：打开 http://localhost:8765/
+pip install jsonschema
+
+# 本地测试生成（不落盘）
+GEMINI_API_KEY="你的Key" python3 -m scripts.gen.run brief --dry-run
+
+# 生成并自动校验 + 重新打包 docs/
+GEMINI_API_KEY="你的Key" python3 -m scripts.gen.run brief
+
+# 仅校验数据并重新打包 docs/
+python3 -m scripts.gen.run build-check
+
+# 本地预览网站
+python3 -m http.server 8765 --directory docs
 ```
-
-## 已知限制
-
-- `github.io` 在中国大陆有时打不开或很慢；装到桌面后，看过的内容离线也能看。
-- 微信内置浏览器不能安装 App，需要先「在浏览器打开」。
-- 网站里指向 claude.ai 的链接（例如需要登录的页面），读者没有权限时打不开。

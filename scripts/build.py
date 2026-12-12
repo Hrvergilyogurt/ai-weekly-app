@@ -34,21 +34,7 @@ COLLECTIONS = {
     "charts": (None, 20),
     "specials": (None, 30),
     "sitedata": (None, 10),
-    "votes": (None, None),   # 投票：只留票数，去掉用户编号和时间
-    "dvotes": (None, None),
 }
-PRIVATE = {"votes", "dvotes"}
-
-VOTE_TIP = "App 版暂不支持投票，这里显示目前的投票结果。"
-TEXT_FIXES = [
-    ("在 claude.ai 登录后打开本页即可投票；当前环境只能阅读。", VOTE_TIP),
-    ('你当前的访问身份只能查看结果，不能投票（需要"参与者"及以上权限）。', VOTE_TIP),
-    ("你当前的访问身份只能查看结果，不能投票（需要「参与者」及以上权限）。", VOTE_TIP),
-]
-# 网站的组件挂载后才开始监听数据；挂载时立刻按当前数据重画一次，免得错过挂载前就到的数据
-PATCHES = [
-    ("s.subs.add(f);return()=>{s.subs.delete(f)}", "s.subs.add(f);f();return()=>{s.subs.delete(f)}", "数据订阅代码"),
-]
 
 
 def warn(msg): print("警告：" + msg, file=sys.stderr)
@@ -62,23 +48,11 @@ def load(name):
     return docs
 
 
-def anonymize_votes(docs):
-    """投票文档按人存（doc_id 是 claude.ai 用户编号）。App 只需要票数：去掉编号和时间，只留 pre/post 选项。"""
-    out = []
-    for i, d in enumerate(sorted(docs, key=lambda d: hashlib.sha256(d["id"].encode()).hexdigest())):
-        data = {k: {p: v[p] for p in ("pre", "post") if isinstance(v.get(p), str)}
-                for k, v in d["data"].items() if isinstance(v, dict)}
-        data = {k: v for k, v in data.items() if v}
-        if data: out.append({"id": f"v{i + 1:04d}", "data": data})
-    return out
-
-
 def build_feed():
     feed = {}
     for name, (order, limit) in COLLECTIONS.items():
         docs = load(name)
-        if name in PRIVATE: docs = anonymize_votes(docs)
-        elif order: docs.sort(key=lambda d: str(d["data"].get(order, "")), reverse=True)
+        if order: docs.sort(key=lambda d: str(d["data"].get(order, "")), reverse=True)
         feed[name] = docs[:limit] if limit else docs
     return feed
 
@@ -113,12 +87,6 @@ def referenced_blobs(html, feed):
     return ids
 
 
-def replace_all(html, old, new, what):
-    if old not in html:
-        warn(f"没找到{what}，这一步跳过"); return html
-    return html.replace(old, new)
-
-
 def build_html(config, blobs):
     html = SRC.read_text("utf-8")
     fonts_css = (ASSETS / "fonts" / "fonts.css").read_text("utf-8")
@@ -144,14 +112,9 @@ def build_html(config, blobs):
     i = html.find("</head>")
     if i < 0 or html.find("<script") < i: warn("网站页面结构变了，外壳脚本可能晚于网站代码运行")
     html = html[:i] + head + html[i:] if i >= 0 else head + html
-    # 去掉 Google Fonts：大陆经常连不上，请求挂着会拖住页面。字体改用 App 自带的（见 fonts.css）
-    html, n = re.subn(r'<link rel="(?:stylesheet|preconnect)" href="https://fonts\.(?:googleapis|gstatic)\.com[^"]*"(?: crossorigin)?>\n?', "", html)
-    if n < 3: warn(f"Google Fonts 的引用只去掉了 {n} 处，网站可能换了写法")
+    # 去掉 Google Fonts（如果存在）：大陆经常连不上，请求挂着会拖住页面。字体改用 App 自带的（见 fonts.css）
+    html = re.sub(r'<link rel="(?:stylesheet|preconnect)" href="https://fonts\.(?:googleapis|gstatic)\.com[^"]*"(?: crossorigin)?>\n?', "", html)
     if "fonts.googleapis.com" in html or "fonts.gstatic.com" in html: warn("页面里还有 Google Fonts 地址")
-    for old, new in TEXT_FIXES:
-        if old in html: html = html.replace(old, new)
-    if VOTE_TIP not in html: warn("没找到投票提示文案，App 里可能显示「去 claude.ai 登录」")
-    for old, new, what in PATCHES: html = replace_all(html, old, new, what)
     i = html.rfind("</body>")
     if i < 0: warn("没找到 </body>，外壳加在文件末尾"); i = len(html)
     return html[:i] + f"<style>{extras_css}</style><script>{extras_js}</script>" + html[i:]

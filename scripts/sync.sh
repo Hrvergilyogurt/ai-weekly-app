@@ -6,7 +6,7 @@ set -euo pipefail
 SITE_HTML=${1:?缺少网站页面 HTML 路径}
 EXPORT_DIR=${2:?缺少数据库导出目录}
 cd "$(dirname "$0")/.."
-COLLECTIONS="briefs weekly issues specials sitedata charts dcharts votes dvotes"
+COLLECTIONS="briefs weekly issues specials sitedata charts dcharts"
 grep -q 'window.__aiwStore' "$SITE_HTML" || { echo "错误：$SITE_HTML 不像是 AI商业周刊网站页面" >&2; exit 1; }
 [ -n "$(find "$EXPORT_DIR/briefs" -maxdepth 1 -name '*.json' 2>/dev/null | head -1)" ] || { echo "错误：$EXPORT_DIR/briefs 里没有简报" >&2; exit 1; }
 [ "$(realpath "$SITE_HTML")" = "$(realpath source/site.html)" ] || cp "$SITE_HTML" source/site.html

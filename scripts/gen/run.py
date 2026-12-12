@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""AI商业周刊 自动生成与构建统一入口（供 GitHub Actions 与本地调用）。
+
+用法：
+  python3 -m scripts.gen.run brief [--day YYYY-MM-DD] [--force]
+  python3 -m scripts.gen.run dchart [--day YYYY-MM-DD] [--force]
+  python3 -m scripts.gen.run watch [--only watch-ai-capex]
+  python3 -m scripts.gen.run daily [--day YYYY-MM-DD] [--force]
+  python3 -m scripts.gen.run weekly [--day YYYY-MM-DD] [--force]
+  python3 -m scripts.gen.run issue [--day YYYY-MM-DD] [--force] [--skip-pdf]
+  python3 -m scripts.gen.run charts [--day YYYY-MM-DD]
+  python3 -m scripts.gen.run special [--topic "题目"] [--slug slug] [--day YYYY-MM-DD]
+  python3 -m scripts.gen.run build-check
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+from .common import ROOT
+
+
+def run_build_and_check() -> None:
+    print("[run] 1/2 校验全部数据文件 Schema...")
+    subprocess.run([sys.executable, str(ROOT / "scripts/gen/check_schemas.py")], cwd=ROOT, check=True)
+
+    print("[run] 2/2 重新构建 docs/ 并执行发布前自检...")
+    subprocess.run([sys.executable, str(ROOT / "scripts/build.py")], cwd=ROOT, check=True)
+
+    docs = ROOT / "docs"
+    index = json.loads((docs / "feed.json").read_text("utf-8"))
+    briefs = json.loads((docs / index["files"]["briefs"]).read_text("utf-8"))
+    assert briefs and index.get("latest"), "没有简报数据"
+    html = (docs / "index.html").read_text("utf-8")
+    assert "manifest.webmanifest" in html and "window.__aiwBlobs=" in html and "@font-face" in html, "index.html 缺少 App 外壳"
+    assert "fonts.googleapis.com" not in html, "index.html 里还有 Google Fonts"
+    print(f"[run] 自检通过：最新简报 {index['latest']}，rev={index['rev']}")
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description="AI商业周刊 内容生成与构建入口")
+    ap.add_argument("task", choices=["brief", "dchart", "watch", "daily", "weekly", "issue", "charts", "special", "build-check"])
+    ap.add_argument("--day", help="目标日期 YYYY-MM-DD（默认北京时间今日）")
+    ap.add_argument("--force", action="store_true", help="覆盖当日已有文件")
+    ap.add_argument("--dry-run", action="store_true", help="试运行，不写盘、不构建")
+    ap.add_argument("--skip-build", action="store_true", help="生成后不自动执行 build-check")
+    ap.add_argument("--skip-pdf", action="store_true", help="周刊任务跳过 PDF 打印")
+    ap.add_argument("--only", help="watch/charts 任务仅运行单个文件")
+    ap.add_argument("--topic", help="special 任务指定题目")
+    ap.add_argument("--slug", help="special 任务指定 slug")
+    args = ap.parse_args()
+
+    if args.task == "build-check":
+        run_build_and_check()
+        return
+
+    if args.task == "brief":
+        from .gen_brief import generate_brief
+        generate_brief(args.day, force=args.force, dry_run=args.dry_run)
+    elif args.task == "dchart":
+        from .gen_dchart import generate_dchart
+        generate_dchart(args.day, force=args.force, dry_run=args.dry_run)
+    elif args.task == "watch":
+        from .gen_watch import main as watch_main
+        sys.argv = ["gen_watch"] + (["--only", args.only] if args.only else []) + (["--dry-run"] if args.dry_run else [])
+        watch_main()
+    elif args.task == "daily":
+        from .gen_brief import generate_brief
+        from .gen_dchart import generate_dchart
+        from .gen_watch import main as watch_main
+        generate_brief(args.day, force=args.force, dry_run=args.dry_run)
+        generate_dchart(args.day, force=args.force, dry_run=args.dry_run)
+        sys.argv = ["gen_watch"] + (["--dry-run"] if args.dry_run else [])
+        watch_main()
+    elif args.task == "weekly":
+        from .gen_weekly import generate_weekly
+        generate_weekly(args.day, force=args.force, dry_run=args.dry_run)
+    elif args.task == "issue":
+        from .gen_issue import generate_issue
+        generate_issue(args.day, force=args.force, dry_run=args.dry_run, skip_pdf=args.skip_pdf)
+    elif args.task == "charts":
+        from .gen_charts import main as charts_main
+        sys.argv = (
+            ["gen_charts"]
+            + (["--only", args.only] if args.only else [])
+            + (["--day", args.day] if args.day else [])
+            + (["--dry-run"] if args.dry_run else [])
+        )
+        charts_main()
+    elif args.task == "special":
+        from .gen_special import generate_special
+        generate_special(args.topic, slug=args.slug, day_str=args.day, dry_run=args.dry_run)
+
+    if not args.dry_run and not args.skip_build:
+        run_build_and_check()
+
+
+if __name__ == "__main__":
+    main()

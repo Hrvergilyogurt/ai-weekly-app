@@ -1,0 +1,77 @@
+name: Special Report (特别报道 · 网站先发)
+
+on:
+  schedule:
+    # 北京时间每周三 10:00（UTC 02:00）：自动选题生成 1 篇特别报道
+    - cron: "0 2 * * 3"
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "指定特别报道题目或方向（留空则自动结合近 5 天热点选题）"
+        type: string
+        default: ""
+      slug:
+        description: "自定义英文文件名 slug（可选，如 nvidia-rubin-compliance）"
+        type: string
+        default: ""
+      day:
+        description: "发布日期 YYYY-MM-DD（留空为北京时间今日）"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-weekly-publish
+  cancel-in-progress: false
+
+jobs:
+  special:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+      GEMINI_PRO_MODEL: ${{ vars.GEMINI_PRO_MODEL || vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+      GEMINI_BASE_URL: ${{ vars.GEMINI_BASE_URL || '' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install --quiet jsonschema
+
+      - name: Generate special report and rebuild docs
+        run: |
+          ARGS=(special)
+          if [ -n "${{ inputs.topic }}" ]; then
+            ARGS+=(--topic "${{ inputs.topic }}")
+          fi
+          if [ -n "${{ inputs.slug }}" ]; then
+            ARGS+=(--slug "${{ inputs.slug }}")
+          fi
+          if [ -n "${{ inputs.day }}" ]; then
+            ARGS+=(--day "${{ inputs.day }}")
+          fi
+          python3 -m scripts.gen.run "${ARGS[@]}"
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "AI商业周刊 自动采编"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data assets/blob docs
+          if git diff --cached --quiet; then
+            echo "没有新变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "自动更新（special）：新增特别报道"
+          git pull --rebase origin main
+          git push origin main

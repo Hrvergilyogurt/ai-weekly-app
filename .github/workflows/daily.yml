@@ -1,0 +1,98 @@
+name: Daily Content (简报 / 监测 / 今日图表)
+
+on:
+  schedule:
+    # 北京时间 07:25（UTC 23:25）：每日简报
+    - cron: "25 23 * * *"
+    # 北京时间 08:15（UTC 00:15）：监测面板巡检
+    - cron: "15 0 * * *"
+    # 北京时间 08:45（UTC 00:45）：今日图表
+    - cron: "45 0 * * *"
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "要运行的任务"
+        type: choice
+        default: daily
+        options:
+          - daily
+          - brief
+          - dchart
+          - watch
+      day:
+        description: "目标日期 YYYY-MM-DD（留空为北京时间今日）"
+        type: string
+        default: ""
+      force:
+        description: "若当日已存在则覆盖重新生成"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-weekly-publish
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+      GEMINI_BASE_URL: ${{ vars.GEMINI_BASE_URL || '' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install --quiet jsonschema
+
+      - name: Decide task
+        id: pick
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "task=${{ inputs.task }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "25 23 * * *" ]; then
+            echo "task=brief" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "15 0 * * *" ]; then
+            echo "task=watch" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "45 0 * * *" ]; then
+            echo "task=dchart" >> "$GITHUB_OUTPUT"
+          else
+            echo "task=daily" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Generate content and rebuild docs
+        run: |
+          ARGS=("${{ steps.pick.outputs.task }}")
+          if [ -n "${{ inputs.day }}" ]; then
+            ARGS+=(--day "${{ inputs.day }}")
+          fi
+          if [ "${{ inputs.force }}" = "true" ]; then
+            ARGS+=(--force)
+          fi
+          python3 -m scripts.gen.run "${ARGS[@]}"
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "AI商业周刊 自动采编"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data assets/blob docs
+          if git diff --cached --quiet; then
+            echo "没有新变化，跳过提交"
+            exit 0
+          fi
+          LATEST=$(python3 -c 'import json; print(json.load(open("docs/feed.json", encoding="utf-8"))["latest"])')
+          git commit -m "自动更新（${{ steps.pick.outputs.task }}）：简报至 ${LATEST}"
+          git pull --rebase origin main
+          git push origin main
