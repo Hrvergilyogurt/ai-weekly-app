@@ -259,6 +259,22 @@ class TestCollectWeekContextSpecials(unittest.TestCase):
             ],
         )
 
+    def test_sanitize_article_filters_blob_source_urls_and_falls_back(self):
+        art = {
+            "section": "封面故事",
+            "column": "封面",
+            "title": "算力拐点",
+            "deck": "导语",
+            "body": [{"t": "p", "text": "正文"}],
+            "sources": [
+                {"label": "图表 blob", "url": "/_blob/6728a1d7d9fd8b12a0c6418d403698a6", "level": "第三方可核实"},
+                {"label": "坏协议", "url": "javascript:alert(1)", "level": "媒体转述"},
+            ],
+        }
+        fallback = [{"label": "SEC 10-Q", "url": "https://www.sec.gov/example", "level": "企业披露"}]
+        cleaned = gen_issue._sanitize_article(art, 1, 8, fallback_sources=fallback)
+        self.assertEqual(cleaned["sources"], fallback)
+
 
 if __name__ == "__main__":
     unittest.main()

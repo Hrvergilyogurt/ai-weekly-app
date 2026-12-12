@@ -250,7 +250,30 @@ def _generate_cover_svg(theme: str, cover_title: str) -> tuple[str, str, str]:
     return blob_id, blob_url, f"本期封面主题插图：{cover_title}（极简三色木刻版画风格，呈现主题核心隐喻）"
 
 
-def _sanitize_article(art: dict[str, Any], idx: int, no: int) -> dict[str, Any]:
+VALID_SOURCE_LEVELS = {"企业披露", "第三方可核实", "第三方估算", "本刊推算", "媒体转述"}
+
+
+def _sanitize_source(s: Any) -> dict[str, str] | None:
+    if not isinstance(s, dict):
+        return None
+    url = normalize_url_https(str(s.get("url") or "").strip())
+    if not re.match(r"^https?://", url):
+        return None
+    label = str(s.get("label") or "").strip()[:300]
+    if len(label) < 2:
+        label = url[:300]
+    level = str(s.get("level") or "").strip()
+    if level not in VALID_SOURCE_LEVELS:
+        level = "第三方可核实"
+    return {"label": label, "url": url, "level": level}
+
+
+def _sanitize_article(
+    art: dict[str, Any],
+    idx: int,
+    no: int,
+    fallback_sources: list[dict[str, str]] | None = None,
+) -> dict[str, Any]:
     art["id"] = f"n{no:02d}-{idx:02d}"
     art.setdefault("byline", "本刊编辑部")
     if not isinstance(art.get("minutes"), int) or art["minutes"] < 1:
@@ -288,11 +311,50 @@ def _sanitize_article(art: dict[str, Any], idx: int, no: int) -> dict[str, Any]:
         cleaned_body = [{"t": "p", "text": art.get("deck") or art.get("title") or ""}]
     art["body"] = cleaned_body
 
+    if "figures" in art:
+        cleaned_figs = []
+        first_h = next((b.get("text", "") for b in cleaned_body if b.get("t") == "h" and b.get("text")), "正文")
+        for fidx, fg in enumerate((art.get("figures") or [])[:12], 1):
+            if not isinstance(fg, dict):
+                continue
+            furl = str(fg.get("url") or "").strip()
+            if not re.fullmatch(r"/_blob/[A-Za-z0-9_-]{4,120}", furl):
+                continue
+            ftitle = str(fg.get("title") or f"图 {fidx}").strip()[:120]
+            if len(ftitle) < 2:
+                ftitle = f"图 {fidx}"
+            fcaption = str(fg.get("caption") or f"{ftitle}（本刊数据图表）").strip()[:600]
+            if len(fcaption) < 10:
+                fcaption = f"{ftitle}：本刊每日数据图表精选"[:600]
+            falt = str(fg.get("alt") or fcaption).strip()[:600]
+            if len(falt) < 10:
+                falt = fcaption
+            fafter = str(fg.get("after") or first_h).strip()[:200] or first_h
+            fkind = fg.get("kind") if fg.get("kind") in ("chart", "infographic") else "chart"
+            fspan = fg.get("span") if fg.get("span") in ("wide", "col") else "wide"
+            ffile = str(fg.get("file") or f"fig-n{no:02d}-{idx:02d}-{fidx}.svg").strip()
+            cleaned_figs.append({
+                "file": ffile,
+                "url": furl,
+                "title": ftitle,
+                "alt": falt,
+                "caption": fcaption,
+                "after": fafter,
+                "kind": fkind,
+                "span": fspan,
+            })
+        if cleaned_figs:
+            art["figures"] = cleaned_figs
+        else:
+            art.pop("figures", None)
+
     srcs = []
     for s in (art.get("sources") or [])[:40]:
-        if isinstance(s, dict) and s.get("url"):
-            s["url"] = normalize_url_https(s["url"])
-            srcs.append(s)
+        cs = _sanitize_source(s)
+        if cs:
+            srcs.append(cs)
+    if not srcs and fallback_sources:
+        srcs = fallback_sources[:2]
     art["sources"] = srcs
     return art
 
@@ -366,13 +428,26 @@ def generate_issue(
 {sources_text}"""
 
     plan_obj = generate_json(front_prompt, system=EDITORIAL_SYSTEM_PROMPT, pro=True, temperature=0.3)
+    fallback_sources: list[dict[str, str]] = []
+    for s in plan_research.sources:
+        cs = _sanitize_source({"label": s.get("title") or s.get("url"), "url": s.get("url"), "level": "第三方可核实"})
+        if cs:
+            fallback_sources.append(cs)
+
     theme = str(plan_obj.get("theme") or f"AI商业周刊第{no:02d}期").strip()
     front = plan_obj.get("front") or {}
     if isinstance(front.get("figures"), list):
-        front["figures"] = front["figures"][:4]
-        for fg in front["figures"]:
-            if isinstance(fg.get("src"), dict) and fg["src"].get("url"):
-                fg["src"]["url"] = normalize_url_https(fg["src"]["url"])
+        cleaned_front_figs = []
+        for fg in front["figures"][:4]:
+            if not isinstance(fg, dict):
+                continue
+            cs = _sanitize_source(fg.get("src"))
+            if not cs and fallback_sources:
+                cs = fallback_sources[0]
+            if cs:
+                fg["src"] = cs
+                cleaned_front_figs.append(fg)
+        front["figures"] = cleaned_front_figs
 
     # 第二步：分 4 批生成全期 18 个核心栏目的文章
     articles: list[dict[str, Any]] = []
@@ -400,7 +475,7 @@ def generate_issue(
 - `minutes`: 预计阅读分钟数（整数 4–15）
 - `module`: 对照课程提纲填写（如 `"课程模块三 · 3.1"`）
 - `body`: 8–16 个正文块，仅允许 `t` 为 `h`/`p`/`list`/`table`/`note`/`ask`/`quote`/`formula`/`steps`（禁止 `stats`）；`p` 和 `list` 中可用 `==关键判断==` 标黄；若为「辩论」栏目，请清晰呈现正方与反方各自的核心论据与证据，**不要出现任何投票、投票截止日期或登录提示**。
-- `sources`: 2–8 条真实来源（label 格式 `机构：标题（YYYY-MM-DD）`，url 必须来自下方来源清单，level 五选一）。
+- `sources`: 2–8 条真实来源（label 格式 `机构：标题（YYYY-MM-DD）`，url 必须为 `https://` 开头的外部网页链接并来自下方来源清单，严禁填写 `/_blob/...`，level 五选一）。
 - `related`: 可为空数组 `[]`；若正文引用或呼应了本周特别报道，可加入 `{{"label": "报道标题", "view": "<slug>"}}`（最多 4 条，每条须含 `label` 与 `view`）。
 {dchart_note}
 
@@ -422,7 +497,7 @@ def generate_issue(
         batch_res = generate_json(batch_prompt, system=EDITORIAL_SYSTEM_PROMPT, pro=True, temperature=0.3)
         for art in batch_res.get("articles") or []:
             if isinstance(art, dict):
-                articles.append(_sanitize_article(art, art_idx, no))
+                articles.append(_sanitize_article(art, art_idx, no, fallback_sources=fallback_sources))
                 art_idx += 1
 
     cover_title = next((a.get("title", theme) for a in articles if a.get("section") == "封面故事"), theme)
