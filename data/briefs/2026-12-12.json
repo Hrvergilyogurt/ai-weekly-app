@@ -1,0 +1,169 @@
+{
+  "asOf": "北京时间 12 月 12 日 08:42",
+  "date": "2026年12月12日",
+  "day": "2026-12-12",
+  "figure": {
+    "src": {
+      "label": "财新网：Token需求爆发叠加算力约束，AI数据中心面临哪些挑战与机会？（2026-12-11）",
+      "level": "第三方可核实",
+      "url": "https://companies.caixin.com/2026-12-11/102514548.html"
+    },
+    "text": "中国信通院监测显示，截至2026年6月中国全网日均Token消耗量已突破500万亿，高频推理需求确立为算力采购主导力量。",
+    "unit": "Token/天",
+    "value": "500 万亿"
+  },
+  "generated": {
+    "at": "2026-12-12T00:43:27Z",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "items": [
+    {
+      "link": {
+        "label": "查看算力信用追踪",
+        "view": "dccredit"
+      },
+      "srcs": [
+        {
+          "label": "金融时报：Nscale考虑出售旗舰数据中心，IPO计划受阻后急需融资（2026-12-11）",
+          "level": "媒体转述",
+          "url": "https://fr.tradingview.com/news/panews:ba3aceaf0acdf:0/"
+        },
+        {
+          "label": "Converge Digest：Nscale在西弗吉尼亚暂停Monarch智算园区建设（2026-12-10）",
+          "level": "企业披露",
+          "url": "https://convergedigest.com/nscale-pauses-monarch-ai-campus-construction-in-west-virginia-until-q1-2027-financing-closes/"
+        }
+      ],
+      "tag": "信用与算力",
+      "text": "受英伟达信贷担保谈判停滞及IPO计划推迟冲击，英国新兴AI算力云服务商Nscale宣布对其位于西弗吉尼亚州的Monarch园区实施受控停工，并终止以16.5亿美元收购Anyscale的交易。该园区专为Anthropic定制，规划总电力负荷达8GW，此前已签署总额446亿美元的长协订单，占Nscale未交付订单的四成；仅完成一期建设即需外部注资至少300亿美元。Nscale 2026年前9个月收入3.075亿美元，净亏损16.9亿美元。受停工消息冲击，英伟达美股跌5.46%，CoreWeave与Nebius等新兴算力厂商跌超6%至9%。",
+      "title": "Nscale暂停西弗吉尼亚8GW智算园区，董事会研判资产出售",
+      "why": "高盛研报警示，二线云厂商以远期采购协议向资本市场进行超高杠杆举债的融资模式已现结构性裂纹。若英伟达收紧对生态伙伴的兜底担保，硬件供应链回款与算力扩张节奏将直接承压。"
+    },
+    {
+      "link": {
+        "label": "查看智算基建地图",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "洛杉矶时报：SpaceX获批在亚利桑那州建设500亿美元数据中心（2026-12-11）",
+          "level": "第三方可核实",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRouPaaE8xRD0BTuVSXqvdCSuC70nGRHUuXYs1YyTdMPBVaAkX2zfJnMuK2xxQbR-2BBhAfaAhrQycXdey7J4a2eFyB4CQux4b-nIbahy9tcyryNfRRBikvJyMmPpyzDOdr7dEIPr0QTuYKneU9NAA9-fONT63CnU4WCAXZ9utMdZJi-AELsBVX2jlrGiW6f3qSh_1uMLTtpoBwng3KPSAHbNj40TsFLLka-QhogrFcw=="
+        },
+        {
+          "label": "Gila Herald：科奇斯县委员会7-2推进SpaceX 500亿美元数据中心（2026-12-10）",
+          "level": "第三方可核实",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQp8wLMmEfAEMxjNmy_r9EsFZJAZ5skMB08cUYvY12ExAFPPs3QZGSLc79HMhXjjPgRCh2nYqvAkFWU78jdR5BXuAe2UoMDdqzgG_Xmq1oItKl7j39PBq3MGLWKJjgNWhfE21C0YU9MhnflCxv6CD2iS0bEnILlSFlMy7klfsTmktihBnIYjHYhZDMlraR5XXFxU80fvCsKiN74w=="
+        }
+      ],
+      "tag": "数据中心",
+      "text": "美国亚利桑那州科奇斯县规划委员会以7比2投票批准了SpaceX旗下Tombstone Resources递交的「Colossus 3」智算超级园区特别土地许可。项目占地逾1300英亩，规划建设最多9座单层机房及24GWh电池储能系统，总电力负荷达6GW，投资总额500亿美元。为化解当地居民对水资源枯竭的关切，SpaceX承诺全场采用无地下水消耗的干式闭环冷却系统，并出资3.6亿美元升级本地电网与变电设施。叠加得州项目，SpaceX两大超算基地规划资本开支已突破740亿美元。",
+      "title": "SpaceX亚利桑那500亿美元算力园区获批，规划电力6GW",
+      "why": "SpaceX在剥离与特斯拉合并方案后，正向重资产算力底座加速转型。该园区不仅支撑xAI模型训练与Terafab自研芯片，还承接谷歌与Anthropic的外包算力，大模型算力争夺正全面升级为土地与电网资源的排他性锁定。"
+    },
+    {
+      "link": {
+        "label": "查看国内算力跟踪",
+        "view": "domestic"
+      },
+      "srcs": [
+        {
+          "label": "财新网：Token需求爆发叠加算力约束，AI数据中心面临哪些挑战与机会？（2026-12-11）",
+          "level": "第三方可核实",
+          "url": "https://companies.caixin.com/2026-12-11/102514548.html"
+        },
+        {
+          "label": "IT之家：2026昇腾开源软件大会将于12月12日在北京召开（2026-12-08）",
+          "level": "企业披露",
+          "url": "https://www.ithome.com/1/038/889.htm"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "在第二十一届中国IDC产业年度大典上，宝信数据援引IDC最新监测数据披露，2026年上半年中国数据中心行业AI算力加速器出货总量为200.8万颗；其中以华为昇腾为代表的非GPU算力芯片出货达101.6万颗，占比首次突破50%关口并反超通用GPU。其中华为昇腾单品牌出货57.2万颗，出货量同比接近翻倍。华为定于12月12日在北京召开2026昇腾开源软件大会，联合产业界正式发布《开放智算生态发展报告》，力推开源算子库与软件生态适配。",
+      "title": "国内上半年非GPU算力加速器出货首超GPU，华为昇腾领跑",
+      "why": "受先进制程芯片外部禁运与国内大模型推理成本考量影响，国内云厂商与三大运营商采购策略出现拐点。专用ASIC与自研架构出货过半，意味着国产芯片已跨过试用验证期，全面迈入规模化现网交付与工程替换阶段。"
+    },
+    {
+      "link": {
+        "label": "查看全球独角兽榜单",
+        "view": "unicorns"
+      },
+      "srcs": [
+        {
+          "label": "GlobeNewswire：Karman Industries融资3.2亿美元建设新型热力基建（2026-12-11）",
+          "level": "企业披露",
+          "url": "https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand.html"
+        },
+        {
+          "label": "American Bazaar：热泵初创Karman融资3.2亿美元转型数据中心制冷（2026-12-11）",
+          "level": "媒体转述",
+          "url": "https://americanbazaaronline.com/2026/12/11/heat-pump-startup-karman-industries-raises-320-million-as-it-pivots-to-data-center-cooling-494427/"
+        }
+      ],
+      "tag": "一级市场",
+      "text": "研发超临界二氧化碳（sCO₂）无水散热技术的数据中心温控服务商Karman Industries宣布完成3.2亿美元B轮融资，估值达16亿美元。本轮由Interlagos与Riot Ventures领投，微软、谷歌、量化基金Jane Street及机房温控龙头维谛技术跟投。Karman在加州托伦斯投建的15万平方英尺首座量产工厂同日揭幕。官方披露在手客户散热意向订单已超3GW；其单套热处理单元可转移10MW发热负荷，声称实现零水耗，并较传统冷水机组节省80%外部占地及10%以上电力。",
+      "title": "无水制冷初创Karman获3.2亿美元融资，谷歌微软联合下注",
+      "why": "单机柜功率密度攀升至数十千瓦后，算力瓶颈已从单纯芯片采购转向电力与散热审批限制。由前SpaceX与特斯拉工程师创立的Karman将航空热工技术切入智算中心，精准迎合了欧美环评趋严背景下超大规模云厂商的去水耗诉求。"
+    },
+    {
+      "link": {
+        "label": "查看全球AI治理专题",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "OpenAI：自定义GPT停用与迁移常见问题指南（2026-12-10）",
+          "level": "企业披露",
+          "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+        },
+        {
+          "label": "财联社：OpenAI和Anthropic已回复欧盟人工智能办公室信息请求（2026-12-11）",
+          "level": "媒体转述",
+          "url": "https://www.cls.cn/detail/2560104"
+        }
+      ],
+      "tag": "监管",
+      "text": "美东时间12月11日上午10时，OpenAI正式停用上线运营超三年的自定义GPT（Custom GPTs），除FedRAMP及特定合规工作区保留至2027年2月外，公开发布链接及配套语音功能全线停止，底层API同步永久停用gpt-5与o3等6个早期模型族。与此同时，欧盟委员会发言人雷尼耶证实，OpenAI与Anthropic已正式就欧盟《人工智能法案》（AI Act）办公室下发的首批模型透明度与系统性安全风险问卷递交答卷，监管方现已进入实质性审查阶段。",
+      "title": "OpenAI下线Custom GPTs，欧盟启动AI法案首批模型审查",
+      "why": "基于提示词套壳的初级Bot产品形态生命周期终结，前沿厂商正将算力集中于自主调用工具的生产级Agent；而在欧美合规压力下，针对头部闭源模型治理与透明度审查的跨国法律落地进入实操验证期。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "财新网",
+      "src": {
+        "label": "财新网：Token需求爆发叠加算力约束，AI数据中心面临哪些挑战与机会？（2026-12-11）",
+        "level": "第三方可核实",
+        "url": "https://companies.caixin.com/2026-12-11/102514548.html"
+      },
+      "text": "深度拆解每日500万亿Token调用下的电力与折旧压力，首度披露国内数据中心非GPU加速芯片出货超半数达101.6万颗的市场新结构。",
+      "title": "Token需求爆发叠加算力约束，AI数据中心面临哪些挑战？"
+    },
+    {
+      "from": "Financial Times",
+      "src": {
+        "label": "金融时报：Nscale考虑出售旗舰数据中心，IPO计划受阻后急需融资（2026-12-11）",
+        "level": "媒体转述",
+        "url": "https://fr.tradingview.com/news/panews:ba3aceaf0acdf:0/"
+      },
+      "text": "剖析新兴云厂商依靠远期算力长协举债扩张的脆弱性，在核心芯片供应商收紧信用背书背景下，重资产算力链条正面临再融资考验。",
+      "title": "Nscale考虑出售旗舰数据中心，IPO受阻暴露高杠杆裂痕"
+    }
+  ],
+  "watch": [
+    {
+      "text": "2026 昇腾开源软件大会在北京举行，观察开放智算生态报告发布及 CANN 算子底座对主流框架的原生适配进展。",
+      "when": "北京时间 12 月 12 日全天"
+    },
+    {
+      "text": "Nscale 董事会就西弗吉尼亚园区过桥贷款与资产出售做最终抉择，紧盯英伟达是否提供兜底信贷担保。",
+      "when": "未来 7 天内"
+    },
+    {
+      "text": "美国能源信息署（EIA）关于强制数据中心公开负荷的征询期，关注科技巨头商业机密豁免诉求与公用事业答辩。",
+      "when": "截至 2027 年 1 月 26 日"
+    }
+  ],
+  "weekday": "周六"
+}
