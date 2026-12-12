@@ -256,7 +256,21 @@ def _sanitize_article(art: dict[str, Any], idx: int, no: int) -> dict[str, Any]:
     if not isinstance(art.get("minutes"), int) or art["minutes"] < 1:
         art["minutes"] = 6
     art.setdefault("module", "课程模块一 · 1.1")
-    art.setdefault("related", [])
+
+    cleaned_related = []
+    for rel in (art.get("related") or [])[:4]:
+        if not isinstance(rel, dict):
+            continue
+        view = str(rel.get("view") or "").strip()[:40]
+        label = str(rel.get("label") or rel.get("title") or view).strip()[:60]
+        if not view or not label:
+            continue
+        item: dict[str, str] = {"view": view, "label": label}
+        anchor = str(rel.get("anchor") or "").strip()
+        if re.fullmatch(r"[a-z0-9-]{1,40}", anchor):
+            item["anchor"] = anchor
+        cleaned_related.append(item)
+    art["related"] = cleaned_related
 
     cleaned_body = []
     for blk in art.get("body") or []:
@@ -387,7 +401,7 @@ def generate_issue(
 - `module`: 对照课程提纲填写（如 `"课程模块三 · 3.1"`）
 - `body`: 8–16 个正文块，仅允许 `t` 为 `h`/`p`/`list`/`table`/`note`/`ask`/`quote`/`formula`/`steps`（禁止 `stats`）；`p` 和 `list` 中可用 `==关键判断==` 标黄；若为「辩论」栏目，请清晰呈现正方与反方各自的核心论据与证据，**不要出现任何投票、投票截止日期或登录提示**。
 - `sources`: 2–8 条真实来源（label 格式 `机构：标题（YYYY-MM-DD）`，url 必须来自下方来源清单，level 五选一）。
-- `related`: 可为空数组 `[]`；若正文引用或呼应了本周特别报道，可加入 `{{"title": "报道标题", "view": "<slug>"}}`。
+- `related`: 可为空数组 `[]`；若正文引用或呼应了本周特别报道，可加入 `{{"label": "报道标题", "view": "<slug>"}}`（最多 4 条，每条须含 `label` 与 `view`）。
 {dchart_note}
 
 【周刊规范摘录】

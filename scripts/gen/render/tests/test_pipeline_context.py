@@ -234,6 +234,31 @@ class TestCollectWeekContextSpecials(unittest.TestCase):
         self.assertIsInstance(captured["data"], bytes)
         self.assertIn(b"<svg", captured["data"])
 
+    def test_sanitize_article_normalizes_related_items(self):
+        art = {
+            "section": "封面故事",
+            "column": "封面",
+            "title": "算力拐点",
+            "deck": "导语",
+            "body": [{"t": "p", "text": "正文"}],
+            "related": [
+                {"title": "AI算力产能与景气拐点模型", "view": "ai-compute-inflection"},
+                {"label": "OpenRouter 解析", "view": "openrouter-guide", "anchor": "sec-1"},
+                {"label": "非法锚点", "view": "remote-access-rule", "anchor": "BAD ANCHOR!"},
+                {"title": "缺少view应丢弃"},
+                {"label": "第五条应截断", "view": "extra-5"},
+            ],
+        }
+        cleaned = gen_issue._sanitize_article(art, 1, 8)
+        self.assertEqual(
+            cleaned["related"],
+            [
+                {"view": "ai-compute-inflection", "label": "AI算力产能与景气拐点模型"},
+                {"view": "openrouter-guide", "label": "OpenRouter 解析", "anchor": "sec-1"},
+                {"view": "remote-access-rule", "label": "非法锚点"},
+            ],
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
