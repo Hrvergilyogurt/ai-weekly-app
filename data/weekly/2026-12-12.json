@@ -1,0 +1,730 @@
+{
+  "ahead": [
+    {
+      "date": "12.15",
+      "event": "中国电信天翼AI开放平台Xing4.1-Preview体验截止（北京时间）",
+      "watch": "检验纯昇腾910C训练的千亿MoE模型在企业端高并发调用下的长程稳定性。"
+    },
+    {
+      "date": "12.16",
+      "event": "光合组织2026人工智能创新大会在京召开（北京时间）",
+      "watch": "海光信息预计发布新一代国产高端GPU深算四号及超节点系统，关注算力能效与集群互联指标。"
+    },
+    {
+      "date": "12.17",
+      "event": "美参院举行《AI数据中心暂停法案》立法听证会（美东时间）",
+      "watch": "评估两党对新建20MW以上AI数据中心冻结一年的立法阻力与电网保障附带条款。"
+    },
+    {
+      "date": "12.18",
+      "event": "美国会就2027财年国防授权法案修正案展开全院表决（美东时间）",
+      "watch": "关注先进制程芯片对特定市场实施18个月出口冷冻期条款能否最终写入正式法案文本。"
+    },
+    {
+      "date": "12.19",
+      "event": "纽约南区联邦法院就Megaspeed走私案召开聆讯（美东时间）",
+      "watch": "涉案25亿美元芯片违规转运案的首场法庭交锋，观察司法部对区域云渠道穿透监管的新尺度。"
+    }
+  ],
+  "briefDays": [
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+  ],
+  "bubble": {
+    "asOf": "2026.12.12",
+    "dims": [
+      {
+        "id": "val",
+        "key": "博通与通用GPU估值分化 / 全行业年化收入3720亿美元",
+        "name": "估值",
+        "src": [
+          {
+            "label": "Broadcom Inc.: Broadcom Reports Fourth Quarter and Fiscal Year 2026 Financial Results (2026-12-09)",
+            "level": "企业披露",
+            "url": "https://www.broadcom.com/company/news/financial-releases/62881"
+          },
+          {
+            "label": "Exponential View: Global AI Revenue Run Rate Milestone Briefing (2026-12-08)",
+            "level": "第三方估算",
+            "url": "https://www.exponentialview.co"
+          }
+        ],
+        "status": "观察",
+        "text": "博通等有确定性业绩兑现的标的享有溢价，但高利率下全行业估值中枢承压，下游变现放缓限制头部独角兽估值空间。"
+      },
+      {
+        "id": "debt",
+        "key": "软银5年期CDS 585基点创17年新高",
+        "name": "债务与信用",
+        "src": [
+          {
+            "label": "Bloomberg: SoftBank Credit Risk Surges to Highest Since 2009 on OpenAI Stagnation Fears (2026-12-05)",
+            "level": "第三方可核实",
+            "url": "https://www.bloomberg.com"
+          },
+          {
+            "label": "Morningstar: CoreWeave Facing Heavy Dilution From Jane Street Deal (2026-12-10)",
+            "level": "第三方估算",
+            "url": "https://www.morningstar.com/stocks/coreweave-facing-heavy-dilution-jane-street-deal"
+          }
+        ],
+        "status": "警示",
+        "text": "软银CDS飙升至585基点创2009年以来新高，CoreWeave无担保债折价交易，基础设施举债扩张利差显著走阔。"
+      },
+      {
+        "id": "crowd",
+        "key": "台股单日暴跌超5% / SOX单日跌4.69%",
+        "name": "拥挤与杠杆",
+        "src": [
+          {
+            "label": "U.S. Department of Justice: Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China (2026-12-08)",
+            "level": "第三方可核实",
+            "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+          }
+        ],
+        "status": "警示",
+        "text": "芯片股此前持仓拥挤，英伟达内控缺陷及涉案25亿美元芯片走私案直接引发半导体板块避险平仓踩踏。"
+      },
+      {
+        "id": "cash",
+        "key": "OpenAI营收停滞 / 硬件端应收占用增加",
+        "name": "现金流与回本",
+        "src": [
+          {
+            "label": "The Wall Street Journal: OpenAI Revenue Run Rate Stalls at $50 Billion as Growth Slows (2026-12-04)",
+            "level": "媒体转述",
+            "url": "https://www.wsj.com"
+          },
+          {
+            "label": "SEC: NVIDIA CORP Form 10-Q for the Quarterly Period Ended October 25, 2026 (2026-12-09)",
+            "level": "企业披露",
+            "url": "https://www.sec.gov/edgar/browse/?CIK=0001045810"
+          }
+        ],
+        "status": "观察",
+        "text": "OpenAI年化收入连续停滞在500亿美元水平，硬件端现金转化率滑落，下游回款滞后开始反向约束上游回款周期。"
+      }
+    ],
+    "items": [
+      {
+        "date": "2026.11.20",
+        "dim": "val",
+        "name": "席勒市盈率（CAPE）",
+        "note": "本周无新读数，美联储加息25个基点后权益资产估值倍数面临收缩压力。",
+        "reading": "36.44倍",
+        "ref": "11.20同；11.12为40.09倍；历史纪录44.2倍（1999.12）",
+        "src": [
+          {
+            "label": "multpl：标普500席勒市盈率（2026-11-20）",
+            "level": "第三方可核实",
+            "url": "https://www.multpl.com/shiller-pe/table"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.11.20",
+        "dim": "val",
+        "name": "标普 500 远期市盈率",
+        "note": "沿用11月20日FactSet读数17.1倍，低于5年与10年平均水平。",
+        "reading": "17.1倍",
+        "ref": "上期同（11.20）；5年均值19.8倍、10年均值19.1倍",
+        "src": [
+          {
+            "label": "FactSet：Earnings Insight（2026-11-20）",
+            "level": "第三方可核实",
+            "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+          }
+        ],
+        "status": "平稳"
+      },
+      {
+        "date": "2026.12.09",
+        "dim": "val",
+        "name": "博通第四财季AI半导体营收",
+        "note": "单季创收223亿美元，2027财年AI营收指引大幅上调至1250亿美元。",
+        "reading": "223亿美元",
+        "ref": "同比增245%，占总营收比重达63%",
+        "src": [
+          {
+            "label": "Broadcom Inc.: Broadcom Reports Fourth Quarter and Fiscal Year 2026 Financial Results (2026-12-09)",
+            "level": "企业披露",
+            "url": "https://www.broadcom.com/company/news/financial-releases/62881"
+          }
+        ],
+        "status": "平稳"
+      },
+      {
+        "date": "2026.12.08",
+        "dim": "val",
+        "name": "全球 AI 产业年化收入估算",
+        "note": "行业年化总收入突破3700亿美元，但硬件与应用变现分化加剧。",
+        "reading": "3720亿美元",
+        "ref": "Exponential View本周最新监测估算",
+        "src": [
+          {
+            "label": "Exponential View: Global AI Revenue Run Rate Milestone Briefing (2026-12-08)",
+            "level": "第三方估算",
+            "url": "https://www.exponentialview.co"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.11.07",
+        "dim": "val",
+        "name": "前三大权重股占标普 500",
+        "note": "头部权重集中度依然维持在接近19%的历史极端高位区间。",
+        "reading": "约18.7%（前十约38.2%）",
+        "ref": "历史纪录集中度此前仅为13.4%",
+        "src": [
+          {
+            "label": "Slickcharts：标普500成分股权重（2026-11-28查询）",
+            "level": "第三方可核实",
+            "url": "https://www.slickcharts.com/sp500"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.12.05",
+        "dim": "debt",
+        "name": "软银集团 5 年期 CDS",
+        "note": "对OpenAI敞口达646亿美元，受下游变现停滞担忧单日飙升并创17年新高。",
+        "reading": "585基点",
+        "ref": "创2009年8月以来最高水平；甲骨文CDS前期为384.87基点",
+        "src": [
+          {
+            "label": "Bloomberg: SoftBank Credit Risk Surges to Highest Since 2009 on OpenAI Stagnation Fears (2026-12-05)",
+            "level": "第三方可核实",
+            "url": "https://www.bloomberg.com"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.12.10",
+        "dim": "debt",
+        "name": "CoreWeave 2026年资本开支指引",
+        "note": "资本开支指引达370亿-390亿美元，约为其预期年收入130亿-133亿美元的近3倍。",
+        "reading": "370亿-390亿美元",
+        "ref": "获简街30亿美元股权注资；无担保债二级市场交易价80-85美分",
+        "src": [
+          {
+            "label": "Morningstar: CoreWeave Facing Heavy Dilution From Jane Street Deal (2026-12-10)",
+            "level": "第三方估算",
+            "url": "https://www.morningstar.com/stocks/coreweave-facing-heavy-dilution-jane-street-deal"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.11.13",
+        "dim": "debt",
+        "name": "AI 相关债务年内新增",
+        "note": "美联储统计年内发债规模超6800亿美元，债务利差持续走阔。",
+        "reading": "逾6800亿美元（截至10月，美联储口径）",
+        "ref": "2023年全年仅约1300亿美元",
+        "src": [
+          {
+            "label": "《财富》：美联储首次细看AI建设，发现3万亿美元表外承诺（2026-11-17）",
+            "level": "媒体转述",
+            "url": "https://fortune.com/2026/11/17/fed-financial-stability-report-ai-data-center-3-trillion-off-balance-sheet-nvidia/"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.12.09",
+        "dim": "debt",
+        "name": "联邦基金利率目标区间",
+        "note": "美联储公开市场委员会意外加息25个基点，压制资产端与项目债再融资。",
+        "reading": "4.00%-4.25%",
+        "ref": "此前为3.75%-4.00%",
+        "src": [
+          {
+            "label": "Federal Reserve Board: Federal Open Market Committee Statement (2026-12-09)",
+            "level": "第三方可核实",
+            "url": "https://www.federalreserve.gov/monetarypolicy.htm"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.12.07",
+        "dim": "crowd",
+        "name": "台湾加权指数单日跌幅",
+        "note": "台股单日暴跌2077点（-5.07%）跌破年线，台积电跌5.31%，多头踩踏显著。",
+        "reading": "-5.07%",
+        "ref": "受英伟达内控调查及ODM厂商暂停出货传闻共振冲击",
+        "src": [
+          {
+            "label": "Semi Doped: Daily Update - December 7th, 2026 (2026-12-07)",
+            "level": "媒体转述",
+            "url": "https://semidoped.substack.com/p/daily-update-december-7th-2026"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.12.10",
+        "dim": "crowd",
+        "name": "费城半导体指数单日跌幅",
+        "note": "美司法部起诉Megaspeed案与防务法案禁售传闻引发半导体持仓避险抛售。",
+        "reading": "-4.69%",
+        "ref": "上周五单日下挫6.4%，板块波动率持续处于高位",
+        "src": [
+          {
+            "label": "The Wall Street Journal: OpenAI Revenue Run Rate Stalls at $50 Billion as Growth Slows (2026-12-04)",
+            "level": "媒体转述",
+            "url": "https://www.wsj.com"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.12.01",
+        "dim": "crowd",
+        "name": "A股两融余额",
+        "note": "融资保证金新规实施后两融余额重返2.2万亿元，国内杠杆水平保持稳定。",
+        "reading": "约2.2万亿元",
+        "ref": "较前期低位回升近578亿元，电子行业净买入居前",
+        "src": [
+          {
+            "label": "财联社（东方财富转载）：两融余额重回2.2万亿元（2026-12-01）",
+            "level": "第三方可核实",
+            "url": "https://finance.eastmoney.com/a/202612013943977250.html"
+          }
+        ],
+        "status": "平稳"
+      },
+      {
+        "date": "2026.12.04",
+        "dim": "cash",
+        "name": "OpenAI 年化营收水平",
+        "note": "11月底年化收入约500亿美元，环比两月持平，落后四季度内部目标近20%。",
+        "reading": "约500亿美元",
+        "ref": "9月同样约500亿美元，增长明显处于平台停滞期",
+        "src": [
+          {
+            "label": "The Wall Street Journal: OpenAI Revenue Run Rate Stalls at $50 Billion as Growth Slows (2026-12-04)",
+            "level": "媒体转述",
+            "url": "https://www.wsj.com"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.12.09",
+        "dim": "cash",
+        "name": "英伟达区域云设备持有策略调整",
+        "note": "因合规调查与违规转运风险，英伟达在10-Q中披露区域云合作改为自持硬件资产。",
+        "reading": "合作方转自持重资产",
+        "ref": "自持将增加英伟达表内折旧和持有期现金占用",
+        "src": [
+          {
+            "label": "SEC: NVIDIA CORP Form 10-Q for the Quarterly Period Ended October 25, 2026 (2026-12-09)",
+            "level": "企业披露",
+            "url": "https://www.sec.gov/edgar/browse/?CIK=0001045810"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.12.08",
+        "dim": "cash",
+        "name": "企业级智能体初创融资估值比（Viktor）",
+        "note": "企业软件向自主Agent切换，Viktor年化约5000万美元营收对应20亿美元估值。",
+        "reading": "约40倍 ARR",
+        "ref": "Conduct以13.5亿美元估值完成1亿美元Series B",
+        "src": [
+          {
+            "label": "AiThority: AI Agent Startup Viktor Raises $100 Million Series B at a $2 Billion Valuation (2026-12-08)",
+            "level": "第三方可核实",
+            "url": "https://aithority.com/robots/ai-agent-startup-viktor-raises-100-million-series-b-at-a-2-billion-valuation/"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.12.04",
+        "dim": "cash",
+        "name": "美11月新增非农就业人数",
+        "note": "非农就业意外减少6000人，前两个月合计下修7.8万人，宏观滞胀压力显现。",
+        "reading": "-6000人",
+        "ref": "前值预期增加10万人以上，初级岗位受AI挤出及降本冻结影响",
+        "src": [
+          {
+            "label": "U.S. Bureau of Labor Statistics: The Employment Situation — November 2026 (2026-12-04)",
+            "level": "第三方可核实",
+            "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.12.08",
+        "dim": "debt",
+        "name": "涉案违规转运AI算力硬件货值",
+        "note": "美司法部追加起诉涉Megaspeed的25亿美元B200/H200服务器转运走私案。",
+        "reading": "25亿美元",
+        "ref": "起诉导致多单区域云交易受冻结，推高算力供应链信用违规折价",
+        "src": [
+          {
+            "label": "U.S. Department of Justice: Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China (2026-12-08)",
+            "level": "第三方可核实",
+            "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+          }
+        ],
+        "status": "警示"
+      }
+    ],
+    "note": "本周美联储意外加息25基点，软银CDS创2009年新高，英伟达内控缺陷与走私起诉落地，泡沫监测从估值分化转向信用承压与多头踩踏警示。"
+  },
+  "day": "2026-12-12",
+  "generated": {
+    "at": "2026-12-12T01:21:05Z",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "markets": {
+    "lines": [
+      {
+        "anchor": "m-second",
+        "lab": "二级市场 · 股价",
+        "n": 4,
+        "text": "费城半导体指数受英伟达内控缺陷及监管风暴冲击周内重挫；博通因单季223亿美元AI芯片营收逆市走强；台湾加权指数单日重挫5.07%破年线。",
+        "view": "markets"
+      },
+      {
+        "anchor": "m-credit",
+        "lab": "二级市场 · 信用",
+        "n": 4,
+        "text": "软银5年期CDS升至585基点创2009年以来新高；CoreWeave二级市场无担保债折价交易在80-85美分，AI重资产举债扩张利差持续走阔。",
+        "view": "markets"
+      },
+      {
+        "anchor": "m-primary",
+        "lab": "一级市场",
+        "n": 4,
+        "text": "简街30亿美元认购CoreWeave股权；企业智能体初创Viktor以20亿美元估值获1亿美元融资，资金进一步向能够落地的自主工作流应用集中。",
+        "view": "markets"
+      }
+    ],
+    "stats": [
+      {
+        "date": "2026.12.10",
+        "label": "费城半导体指数单日跌幅",
+        "level": "第三方可核实",
+        "sub": "受英伟达季报调查及司法部起诉Megaspeed案冲击",
+        "unit": "%",
+        "value": "-4.69"
+      },
+      {
+        "date": "2026.12.05",
+        "label": "软银5年期CDS",
+        "level": "第三方可核实",
+        "sub": "创2009年8月以来最高水平，受OpenAI营收滞涨担忧推升",
+        "unit": "基点",
+        "value": "585"
+      },
+      {
+        "date": "2026.12.09",
+        "label": "美联储联邦基金利率目标区间",
+        "level": "第三方可核实",
+        "sub": "意外加息25个基点，压制宏观科技股估值",
+        "unit": "%",
+        "value": "4.00-4.25"
+      },
+      {
+        "date": "2026.12.09",
+        "label": "博通第四财季AI芯片营收",
+        "level": "企业披露",
+        "sub": "同比增长245%，占总营收比重达63%",
+        "unit": "亿美元",
+        "value": "223"
+      }
+    ]
+  },
+  "news": [
+    {
+      "date": "12.09",
+      "field": "芯片",
+      "level": "企业披露",
+      "next": "关注后续司法部调查结论及审计机构对内控缺陷整改有效性的年度审核。",
+      "sources": [
+        {
+          "label": "SEC: NVIDIA CORP Form 10-Q for the Quarterly Period Ended October 25, 2026 (2026-12-09)",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0001045810"
+        }
+      ],
+      "title": "英伟达在宽限期末补交季报，承认财务内控存在重大缺陷",
+      "what": "英伟达于12月9日宽限期最后一日向美国证券交易委员会补交截至10月25日的10-Q季报。文件确认公司在涉及利益冲突申报及高层内部控制方面存在重大缺陷，但已发布的财务数据无须重述。作为治理整改的一部分，首席执行官黄仁勋底薪被调减至1美元，并放弃约1.89亿美元未归属股权。此外，季报证实公司正配合美司法部调查，部分区域云业务模式将转由英伟达直接持有硬件资产。",
+      "why": "正式确认内控缺陷虽平息了按期交表的退市担忧，但直接持有区域云资产将增加表内资本开支与折旧负担，治理风波对机构评级与合规仓位的压制仍在持续。"
+    },
+    {
+      "date": "12.09",
+      "field": "芯片",
+      "level": "企业披露",
+      "next": "12月中旬看首批定制ASIC万卡集群落地进展及主要云客户资本开支转化率。",
+      "sources": [
+        {
+          "label": "Broadcom Inc.: Broadcom Reports Fourth Quarter and Fiscal Year 2026 Financial Results (2026-12-09)",
+          "level": "企业披露",
+          "url": "https://www.broadcom.com/company/news/financial-releases/62881"
+        }
+      ],
+      "title": "博通单季AI芯片创收223亿美元，2027财年指引超千亿",
+      "what": "博通12月9日发布2026财年第四财季报告，单季AI半导体业务营收达223亿美元，同比激增245%，占总营收比重升至63%；公司并将2027财年全年的AI相关营收指引大幅上调至1250亿美元。在业绩驱动下，博通股价逆市收涨1.99%，成为半导体板块中少见的逆势抗跌标的。",
+      "why": "博通强劲的业绩表明，大型云服务商对定制ASIC（如TPU等定制芯片）及高带宽Scale-out网络互联的需求兑现度高，芯片产业内部呈现通用GPU承压与专用定制芯走强的分化格局。"
+    },
+    {
+      "date": "12.08",
+      "field": "出口管制",
+      "level": "第三方可核实",
+      "next": "看纽约南区联邦法院12月19日听证会及国会对国防授权法案出口管制修正案的审议进度。",
+      "sources": [
+        {
+          "label": "U.S. Department of Justice: Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China (2026-12-08)",
+          "level": "第三方可核实",
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+        }
+      ],
+      "title": "美司法部追加起诉Megaspeed案涉案人，转运芯片达25亿美元",
+      "what": "美国司法部12月8日公布一份追加起诉书，指控3名主要嫌疑人涉嫌合谋规避出口管制，通过第三方渠道向受限区域违规转运货值约25亿美元的英伟达B200及H200高端服务器。检方指出案件涉及虚假报关和空壳公司流转，系美方迄今查获货值最大的算力走私案之一。",
+      "why": "长臂管辖与司法追责已延伸至海外中间服务商与区域云节点，美国正在从法规限制升级为刑侦执法，跨国算力托管与渠道转售模式的合规成本与法律断裂风险呈指数级上升。"
+    },
+    {
+      "date": "12.07",
+      "field": "云与新云",
+      "level": "企业披露",
+      "next": "观察12月下旬CoreWeave高收益债折价变动及其他新云厂商股权融资窗口是否收窄。",
+      "sources": [
+        {
+          "label": "SEC: CoreWeave, Inc. Current Report on Form 8-K (2026-12-07)",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0001988894"
+        },
+        {
+          "label": "Morningstar: CoreWeave Facing Heavy Dilution From Jane Street Deal (2026-12-10)",
+          "level": "第三方估算",
+          "url": "https://www.morningstar.com/stocks/coreweave-facing-heavy-dilution-jane-street-deal"
+        }
+      ],
+      "title": "CoreWeave获简街30亿美元注资，高资本开支推高稀释与偿债压力",
+      "what": "新云服务商CoreWeave与简街资本达成协议，后者出资30亿美元按每股60美元认购股份，并附带行权价95美元的认股权证。然而市场对该笔稀释性融资反应谨慎，CoreWeave预计2026年资本开支高达370亿至390亿美元，约为其全年130亿至133亿美元预期营收的近3倍，其二级市场无担保债交易价格持续在80-85美分低位承压。",
+      "why": "新云厂商以巨额债务支撑算力扩张的飞轮开始显现流动性拉力，当下游客户变现节奏不及预期时，重资产杠杆扩张对股权稀释与偿债安全性的侵蚀受到市场更严苛的审视。"
+    },
+    {
+      "date": "12.06",
+      "field": "中国观察",
+      "level": "企业披露",
+      "next": "12月16日光合组织生态大会观察海光深算四号实物规格，检验国产超节点算力集群商业化落地。",
+      "sources": [
+        {
+          "label": "摩尔线程智能科技（北京）股份有限公司: 关于公司全功能GPU产品单体智算集群2万卡交付点亮的自愿性披露公告 (2026-12-06)",
+          "level": "企业披露",
+          "url": "https://www.sse.com.cn"
+        }
+      ],
+      "title": "摩尔线程交付点亮2万卡集群，平稳化解506亿元限售解禁",
+      "what": "摩尔线程发布公告，其全功能GPU产品MTT S5000单体2万卡智算集群已完成批量交付并成功上架点亮。该利好有效对冲了同期1.86亿股（市值约506亿元）限售股解禁的市场抛压，解禁首日公司股价收涨4.58%。此外，中国电信同周宣布以8192张纯昇腾910C训成285B参数星辰大模型，国产自主算力工程进入万卡落地期。",
+      "why": "外部断供封锁常态化倒逼国内算力链加速工程软硬协同，单体万卡以上集群交付与千亿模型纯国产算力训成，印证了自主可控生态由实验试用迈入规模化商用阶段。"
+    },
+    {
+      "date": "12.05",
+      "field": "信用",
+      "level": "第三方可核实",
+      "next": "关注软银再融资债券发行利差以及OpenAI下一轮股权融资条款是否出现降估值重定价。",
+      "sources": [
+        {
+          "label": "Bloomberg: SoftBank Credit Risk Surges to Highest Since 2009 on OpenAI Stagnation Fears (2026-12-05)",
+          "level": "第三方可核实",
+          "url": "https://www.bloomberg.com"
+        }
+      ],
+      "title": "软银5年期CDS飙升至585基点，创2009年以来最高水平",
+      "what": "受OpenAI年化收入连续两个月停留在约500亿美元且落后四季度目标近20%的消息影响，重仓该赛道的软银集团5年期信用违约互换（CDS）于12月5日飙升至585个基点，创下2009年8月以来的17年最高纪录。软银对OpenAI累计投资敞口高达646亿美元，二级信贷市场对其通过高杠杆抵押扩张的敞口风险表示担忧。",
+      "why": "模型层顶级独角兽的商业变现如果难以匹配持续扩大的Token生成成本，其背后的杠杆投资方将最先在信用衍生品市场遭到再定价，债务违约对冲成本激增将压制一级市场流动性溢价。"
+    }
+  ],
+  "no": 8,
+  "overview": [
+    {
+      "headline": "宾州签署电网刚性协议，美参院拟提案暂停20MW以上AI数据中心建设",
+      "reading": "新建门槛20MW/宾州清洁能源刚性配比32%（12.09）",
+      "seg": "能源与数据中心",
+      "sources": [
+        {
+          "label": "Commonwealth of Pennsylvania: Shapiro Administration Secures Legally Binding Agreements with Data Center Developers Amazon and QTS Under GRID Requirements (2026-12-05)",
+          "level": "企业披露",
+          "url": "https://www.pa.gov/en/agencies/dep/newsroom/2026/pr-261205-01.html"
+        },
+        {
+          "label": "U.S. Senate: Hawley Introduces AI Data Center Moratorium Bill to Protect American Families (2026-12-09)",
+          "level": "第三方可核实",
+          "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-protect-american-families"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "博通单季AI芯片创收223亿美元，英伟达披露内控缺陷补交季报",
+      "reading": "博通AI芯片单季223亿美元（12.09）",
+      "seg": "计算芯片与制造",
+      "sources": [
+        {
+          "label": "Broadcom Inc.: Broadcom Reports Fourth Quarter and Fiscal Year 2026 Financial Results (2026-12-09)",
+          "level": "企业披露",
+          "url": "https://www.broadcom.com/company/news/financial-releases/62881"
+        },
+        {
+          "label": "SEC: NVIDIA CORP Form 10-Q for the Quarterly Period Ended October 25, 2026 (2026-12-09)",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0001045810"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "万卡集群推动服务器DRAM涨价两成，博通交换芯片收入创历史新高",
+      "reading": "服务器DRAM合约价环比涨20%（12.07）",
+      "seg": "存储与网络",
+      "sources": [
+        {
+          "label": "Semi Doped: Daily Update - December 7th, 2026 (2026-12-07)",
+          "level": "媒体转述",
+          "url": "https://semidoped.substack.com/p/daily-update-december-7th-2026"
+        }
+      ],
+      "temp": "升温"
+    },
+    {
+      "headline": "简街30亿美元注资CoreWeave，新云重资产高杠杆引发稀释担忧",
+      "reading": "CoreWeave资本开支达营收近3倍（12.10）",
+      "seg": "云与新云",
+      "sources": [
+        {
+          "label": "Morningstar: CoreWeave Facing Heavy Dilution From Jane Street Deal (2026-12-10)",
+          "level": "第三方估算",
+          "url": "https://www.morningstar.com/stocks/coreweave-facing-heavy-dilution-jane-street-deal"
+        },
+        {
+          "label": "SEC: CoreWeave, Inc. Current Report on Form 8-K (2026-12-07)",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0001988894"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "OpenAI年化收入增速停滞，前沿实验室收紧密码学相关API访问",
+      "reading": "OpenAI年化收入约500亿美元（12.05）",
+      "seg": "模型与 Token 经济",
+      "sources": [
+        {
+          "label": "The Wall Street Journal: OpenAI Revenue Run Rate Stalls at $50 Billion as Growth Slows (2026-12-04)",
+          "level": "媒体转述",
+          "url": "https://www.wsj.com"
+        },
+        {
+          "label": "Anthropic: Restricting Frontier Model Misuse in Cryptographic Research (2026-12-08)",
+          "level": "企业披露",
+          "url": "https://www.anthropic.com/news"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "自主智能体企业融资活跃，Viktor与Conduct分别完成1亿美元融资",
+      "reading": "Viktor投后估值20亿美元（12.08）",
+      "seg": "应用、软件与入口",
+      "sources": [
+        {
+          "label": "AiThority: AI Agent Startup Viktor Raises $100 Million Series B at a $2 Billion Valuation (2026-12-08)",
+          "level": "第三方可核实",
+          "url": "https://aithority.com/robots/ai-agent-startup-viktor-raises-100-million-series-b-at-a-2-billion-valuation/"
+        },
+        {
+          "label": "TechCrunch: Enterprise Software Startup Conduct Closes $100M Series B at $1.35B Valuation (2026-12-10)",
+          "level": "第三方可核实",
+          "url": "https://techcrunch.com"
+        }
+      ],
+      "temp": "升温"
+    },
+    {
+      "headline": "摩尔线程点亮单体2万卡智算集群，中国电信开源纯昇腾训练大模型",
+      "reading": "摩尔线程交付2万卡集群（12.06）",
+      "seg": "中国 AI 产业链",
+      "sources": [
+        {
+          "label": "摩尔线程智能科技（北京）股份有限公司: 关于公司全功能GPU产品单体智算集群2万卡交付点亮的自愿性披露公告 (2026-12-06)",
+          "level": "企业披露",
+          "url": "https://www.sse.com.cn"
+        },
+        {
+          "label": "中国信息通信研究院: 2026年12月“方升”大模型基准测试结果公布 (2026-12-09)",
+          "level": "第三方可核实",
+          "url": "https://www.caict.ac.cn"
+        }
+      ],
+      "temp": "升温"
+    },
+    {
+      "headline": "软银CDS飙升至585基点创17年新高，高杠杆再融资通道面临阻力",
+      "reading": "软银5年期CDS达585基点（12.05）",
+      "seg": "资本市场",
+      "sources": [
+        {
+          "label": "Bloomberg: SoftBank Credit Risk Surges to Highest Since 2009 on OpenAI Stagnation Fears (2026-12-05)",
+          "level": "第三方可核实",
+          "url": "https://www.bloomberg.com"
+        },
+        {
+          "label": "Exponential View: Global AI Revenue Run Rate Milestone Briefing (2026-12-08)",
+          "level": "第三方估算",
+          "url": "https://www.exponentialview.co"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "美11月非农意外减少6000人，智能体快速落地对初级白领岗位产生挤出",
+      "reading": "11月非农就业减少6000人（12.05）",
+      "seg": "就业与应用",
+      "sources": [
+        {
+          "label": "U.S. Bureau of Labor Statistics: The Employment Situation — November 2026 (2026-12-04)",
+          "level": "第三方可核实",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "美联储加息25基点，司法部追加起诉涉25亿美元算力转运案嫌疑人",
+      "reading": "联邦基金利率上调至4.00%-4.25%（12.09）",
+      "seg": "宏观与政策",
+      "sources": [
+        {
+          "label": "U.S. Department of Justice: Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China (2026-12-08)",
+          "level": "第三方可核实",
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+        },
+        {
+          "label": "Federal Reserve Board: Federal Open Market Committee Statement (2026-12-09)",
+          "level": "第三方可核实",
+          "url": "https://www.federalreserve.gov/monetarypolicy.htm"
+        }
+      ],
+      "temp": "降温"
+    }
+  ],
+  "range": "12月5日—12月11日"
+}
