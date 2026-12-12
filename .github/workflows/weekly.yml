@@ -1,0 +1,111 @@
+name: Weekly Content (周纵览 / 周刊PDF / 数据周报)
+
+on:
+  schedule:
+    # 北京时间每周六 08:25（UTC 00:25）：一周行业纵览
+    - cron: "25 0 * * 6"
+    # 北京时间每周六 09:45（UTC 01:45）：完整周刊 + 封面 + PDF
+    - cron: "45 1 * * 6"
+    # 北京时间每周一 08:00（UTC 00:00）：数据周报图表
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "要运行的周度任务"
+        type: choice
+        default: weekly
+        options:
+          - weekly
+          - issue
+          - charts
+      day:
+        description: "目标日期 YYYY-MM-DD（留空为北京时间今日）"
+        type: string
+        default: ""
+      force:
+        description: "若当期已存在则覆盖重新生成"
+        type: boolean
+        default: false
+      skip_pdf:
+        description: "仅 issue 任务：是否跳过 PDF 打印"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-weekly-publish
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+      GEMINI_PRO_MODEL: ${{ vars.GEMINI_PRO_MODEL || vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+      GEMINI_BASE_URL: ${{ vars.GEMINI_BASE_URL || '' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Decide task
+        id: pick
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "task=${{ inputs.task }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "25 0 * * 6" ]; then
+            echo "task=weekly" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "45 1 * * 6" ]; then
+            echo "task=issue" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "0 0 * * 1" ]; then
+            echo "task=charts" >> "$GITHUB_OUTPUT"
+          else
+            echo "task=weekly" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install Python dependencies
+        run: pip install --quiet jsonschema
+
+      - name: Install CJK fonts for PDF rendering
+        if: steps.pick.outputs.task == 'issue'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk poppler-utils
+
+      - name: Generate weekly content and rebuild docs
+        run: |
+          ARGS=("${{ steps.pick.outputs.task }}")
+          if [ -n "${{ inputs.day }}" ]; then
+            ARGS+=(--day "${{ inputs.day }}")
+          fi
+          if [ "${{ inputs.force }}" = "true" ]; then
+            ARGS+=(--force)
+          fi
+          if [ "${{ inputs.skip_pdf }}" = "true" ] && [ "${{ steps.pick.outputs.task }}" = "issue" ]; then
+            ARGS+=(--skip-pdf)
+          fi
+          python3 -m scripts.gen.run "${ARGS[@]}"
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "AI商业周刊 自动采编"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data assets/blob docs
+          if git diff --cached --quiet; then
+            echo "没有新变化，跳过提交"
+            exit 0
+          fi
+          LATEST=$(python3 -c 'import json; print(json.load(open("docs/feed.json", encoding="utf-8"))["latest"])')
+          git commit -m "自动更新（${{ steps.pick.outputs.task }}）：简报至 ${LATEST}"
+          git pull --rebase origin main
+          git push origin main
