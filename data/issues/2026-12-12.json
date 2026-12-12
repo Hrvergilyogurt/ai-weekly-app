@@ -1,7 +1,7 @@
 {
   "articles": [],
   "asOf": "2026年12月11日（美股为美东12月11日收盘）",
-  "contentAsset": "2423d9c9d44089b8edc1328519fd0951",
+  "contentAsset": "f9ae04fa04d7cb13b91c9eedaef4739c",
   "coverArt": {
     "alt": "本期封面主题插图：虚胖的算力账本：通胀、卡点与信用断流（极简三色木刻版画风格，呈现主题核心隐喻）",
     "credit": "插图：AI商业周刊",
@@ -16,11 +16,11 @@
   },
   "no": 8,
   "pdf": {
-    "id": "757f0a8e078b1ab8380926dbfbdd345d",
+    "id": "cb94e281b450bd7ffe83125dd339b174",
     "name": "AI商业周刊-第08期-20261212.pdf",
-    "pages": 91,
-    "sizeBytes": 4690414,
-    "url": "/_blob/757f0a8e078b1ab8380926dbfbdd345d"
+    "pages": 87,
+    "sizeBytes": 4685652,
+    "url": "/_blob/cb94e281b450bd7ffe83125dd339b174"
   },
   "theme": "算力基建名义开支受上游涨价与交付卡点双重推高，终端变现放缓与信用重定价正在撕开真实的账本缺口。"
 }

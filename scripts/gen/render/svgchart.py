@@ -302,20 +302,19 @@ def _is_highlighted(label: str, highlight: Any) -> bool:
 
 def _render_hbar(spec: dict[str, Any]) -> str:
     W = _resolve_width(spec)
-    rows = spec.get("data", [])
+    rows = spec.get("data") or spec.get("rows") or []
     unit = spec.get("unit", "")
     decimals = spec.get("decimals")
     highlight = spec.get("highlight")
     note = spec.get("note", "")
     alt = spec.get("alt", unit or "横条图")
 
+    if not rows:
+        raise ValueError("hbar spec has no data rows")
+
     els: list[str] = []
     if unit:
         els.append(_text(PAD_X, 44.0, unit, size=19, fill=PALETTE["muted_text"]))
-
-    if not rows:
-        foot_els, H = _render_footer(note, 96.0, W)
-        return _wrap_svg(W, H, alt, els + foot_els)
 
     label_fs = 21
     val_fs = 21
@@ -682,28 +681,30 @@ def _render_line(spec: dict[str, Any]) -> str:
 
 def _render_dumbbell(spec: dict[str, Any]) -> str:
     W = _resolve_width(spec)
-    rows = spec.get("data", [])
+    rows = spec.get("data") or spec.get("rows") or []
     unit = spec.get("unit", "")
     decimals = spec.get("decimals")
     note = spec.get("note", "")
     alt = spec.get("alt", unit or "哑铃图")
-    start_name = spec.get("startName", "前期")
-    end_name = spec.get("endName", "最新")
+    legend = spec.get("legend") if isinstance(spec.get("legend"), list) and len(spec.get("legend")) >= 2 else None
+    start_name = spec.get("startName") or (str(legend[0]) if legend else "前期")
+    end_name = spec.get("endName") or (str(legend[1]) if legend else "最新")
     start_color = resolve_color(spec.get("startColor"), "muted")
     end_color = resolve_color(spec.get("endColor"), "accent")
+
+    if not rows:
+        raise ValueError("dumbbell spec has no data rows")
 
     els: list[str] = []
     if unit:
         els.append(_text(PAD_X, 44.0, unit, size=19, fill=PALETTE["muted_text"]))
     els.extend(_render_legend([(start_name, start_color), (end_name, end_color)], W - PAD_X))
 
-    if not rows:
-        foot_els, H = _render_footer(note, 96.0, W)
-        return _wrap_svg(W, H, alt, els + foot_els)
-
     all_v = []
     for r in rows:
-        all_v.extend([float(r["start"]), float(r["end"])])
+        s_val = float(r.get("start") if r.get("start") is not None else r["a"])
+        e_val = float(r.get("end") if r.get("end") is not None else r["b"])
+        all_v.extend([s_val, e_val])
     vmin = spec.get("min", min(0.0, min(all_v)))
     vmax = spec.get("max", max(all_v) * 1.1)
     if vmax <= vmin:
@@ -724,14 +725,16 @@ def _render_dumbbell(spec: dict[str, Any]) -> str:
         cy = top_y + i * row_step
         els.append(_line(plot_left, cy, plot_right, cy, PALETTE["grid"], 1.2))
         els.append(_text(label_x, cy + 7.0, r["label"], size=label_fs, fill=PALETTE["text"], anchor="end"))
-        x1 = x_of(float(r["start"]))
-        x2 = x_of(float(r["end"]))
+        s_val = float(r.get("start") if r.get("start") is not None else r["a"])
+        e_val = float(r.get("end") if r.get("end") is not None else r["b"])
+        x1 = x_of(s_val)
+        x2 = x_of(e_val)
         ec = PALETTE["alert"] if r.get("highlight") else end_color
         els.append(_line(x1, cy, x2, cy, ec, 4.0))
         els.append(f'<circle cx="{x1:.1f}" cy="{cy:.1f}" r="8" fill="{start_color}"></circle>')
         els.append(f'<circle cx="{x2:.1f}" cy="{cy:.1f}" r="8" fill="{ec}"></circle>')
-        t1 = r.get("startText") or fmt_num(float(r["start"]), decimals=decimals)
-        t2 = r.get("endText") or fmt_num(float(r["end"]), decimals=decimals)
+        t1 = r.get("startText") or fmt_num(s_val, decimals=decimals)
+        t2 = r.get("endText") or fmt_num(e_val, decimals=decimals)
         els.append(_text(x1, cy - 16.0, str(t1), size=17, fill=PALETTE["muted_text"], anchor="middle", weight=700))
         els.append(_text(x2, cy - 16.0, str(t2), size=17, fill=PALETTE["text"], anchor="middle", weight=700))
 
@@ -746,12 +749,15 @@ def _render_dumbbell(spec: dict[str, Any]) -> str:
 
 def _render_stacked_hbar(spec: dict[str, Any]) -> str:
     W = _resolve_width(spec)
-    rows = spec.get("data", [])
-    series = spec.get("series", [])
+    rows = spec.get("data") or spec.get("rows") or []
+    series = spec.get("series") or [{"name": str(s)} for s in (spec.get("segments") or [])]
     unit = spec.get("unit", "")
     note = spec.get("note", "")
     alt = spec.get("alt", unit or "堆叠横条图")
     percent = bool(spec.get("percent", True))
+
+    if not rows:
+        raise ValueError("stacked_hbar spec has no data rows")
 
     els: list[str] = []
     if unit:
@@ -763,10 +769,6 @@ def _render_stacked_hbar(spec: dict[str, Any]) -> str:
             for i, s in enumerate(series)
         ]
         els.extend(_render_legend(leg_items, W - PAD_X))
-
-    if not rows:
-        foot_els, H = _render_footer(note, 96.0, W)
-        return _wrap_svg(W, H, alt, els + foot_els)
 
     label_fs = 21
     max_lw = max(text_width(r["label"], label_fs) for r in rows)
@@ -902,8 +904,7 @@ def _render_bignum(spec: dict[str, Any]) -> str:
         els.append(_text(PAD_X, 40.0, unit, size=19, fill=PALETTE["muted_text"]))
 
     if not items:
-        foot_els, H = _render_footer(note, 96.0, W)
-        return _wrap_svg(W, H, alt, els + foot_els)
+        raise ValueError("bignum spec has no items")
 
     n = len(items)
     gap = 36.0
