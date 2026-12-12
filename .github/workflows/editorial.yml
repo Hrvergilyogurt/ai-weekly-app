@@ -1,0 +1,136 @@
+name: Editorial Meeting (周一选题会 · 本期框架)
+
+on:
+  schedule:
+    # 北京时间每周一 09:15（UTC 01:15，在 08:00 charts / 08:15 watch / 08:45 dchart 之后）
+    - cron: "15 1 * * 1"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "执行模式：plan(生成) / revise(按意见修订) / approve(确认) / lock(锁定) / sync(重渲染MD)"
+        type: choice
+        default: plan
+        options:
+          - plan
+          - revise
+          - approve
+          - lock
+          - sync
+      day:
+        description: "会议或目标日期 YYYY-MM-DD（留空为北京时间今日，自动映射到当周周六）"
+        type: string
+        default: ""
+      feedback:
+        description: "主编初始侧重或 revise/approve/lock 附加修改意见"
+        type: string
+        default: ""
+      force:
+        description: "仅 plan 模式：若当周计划已存在则覆盖重新生成"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: ai-weekly-publish
+  cancel-in-progress: false
+
+jobs:
+  editorial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+      GEMINI_PRO_MODEL: ${{ vars.GEMINI_PRO_MODEL || vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+      GEMINI_BASE_URL: ${{ vars.GEMINI_BASE_URL || '' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install --quiet jsonschema
+
+      - name: Run editorial planning meeting
+        id: plan
+        env:
+          INPUT_MODE: ${{ inputs.mode || 'plan' }}
+          INPUT_DAY: ${{ inputs.day || '' }}
+          INPUT_FEEDBACK: ${{ inputs.feedback || '' }}
+          INPUT_FORCE: ${{ inputs.force || 'false' }}
+          ACTOR_NAME: ${{ github.actor }}
+        run: |
+          RUN_DAY=$(python3 -c 'import os; from scripts.gen.common import parse_day; print(parse_day(os.environ.get("INPUT_DAY") or None).isoformat())')
+          SAT_DAY=$(python3 -c 'import sys; from scripts.gen.common import issue_saturday, parse_day; print(issue_saturday(parse_day(sys.argv[1])).isoformat())' "${RUN_DAY}")
+          ISSUE_BODY_FILE="${RUNNER_TEMP}/editorial_issue_body.md"
+          ARGS=(plan --mode "${INPUT_MODE}" --day "${RUN_DAY}" --skip-build --issue-body-out "${ISSUE_BODY_FILE}")
+          if [ -n "${INPUT_FEEDBACK}" ]; then
+            ARGS+=(--feedback="${INPUT_FEEDBACK}")
+          fi
+          if [ "${INPUT_FORCE}" = "true" ]; then
+            ARGS+=(--force)
+          fi
+          if [ "${INPUT_MODE}" = "revise" ] || [ "${INPUT_MODE}" = "approve" ] || [ "${INPUT_MODE}" = "lock" ]; then
+            ARGS+=(--reviewer "${ACTOR_NAME}")
+          fi
+          python3 -m scripts.gen.run "${ARGS[@]}"
+          python3 scripts/gen/check_schemas.py
+
+          ISSUE_NO=$(python3 -c 'import json, sys; d=json.load(open(f"data/plans/{sys.argv[1]}.json", encoding="utf-8")); print(format(int(d["issueNo"]), "02d"))' "${SAT_DAY}")
+          PLAN_STATUS=$(python3 -c 'import json, sys; d=json.load(open(f"data/plans/{sys.argv[1]}.json", encoding="utf-8")); print(d.get("status", "draft"))' "${SAT_DAY}")
+          echo "sat_day=${SAT_DAY}" >> "$GITHUB_OUTPUT"
+          echo "issue_no=${ISSUE_NO}" >> "$GITHUB_OUTPUT"
+          echo "plan_status=${PLAN_STATUS}" >> "$GITHUB_OUTPUT"
+          echo "issue_body_file=${ISSUE_BODY_FILE}" >> "$GITHUB_OUTPUT"
+
+      - name: Commit and push data/plans if changed
+        env:
+          INPUT_MODE: ${{ inputs.mode || 'plan' }}
+          SAT_DAY: ${{ steps.plan.outputs.sat_day }}
+          ISSUE_NO: ${{ steps.plan.outputs.issue_no }}
+          PLAN_STATUS: ${{ steps.plan.outputs.plan_status }}
+        run: |
+          git config user.name "AI商业周刊 自动采编"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/plans
+          if git diff --cached --quiet; then
+            echo "data/plans 没有新变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "选题会（${INPUT_MODE}）：第 ${ISSUE_NO} 期（${SAT_DAY}，${PLAN_STATUS}）"
+          git pull --rebase origin main
+          git push origin main
+
+      - name: Sync editorial meeting GitHub Issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_MODE: ${{ inputs.mode || 'plan' }}
+          INPUT_FEEDBACK: ${{ inputs.feedback || '' }}
+          ACTOR_NAME: ${{ github.actor }}
+          SAT_DAY: ${{ steps.plan.outputs.sat_day }}
+          ISSUE_NO: ${{ steps.plan.outputs.issue_no }}
+          PLAN_STATUS: ${{ steps.plan.outputs.plan_status }}
+          ISSUE_BODY_FILE: ${{ steps.plan.outputs.issue_body_file }}
+        run: |
+          gh label create editorial-meeting --color 0E8A16 --description "每周一选题会与本期框架" --force || true
+          ISSUE_TITLE="第 ${ISSUE_NO} 期周一选题会（${SAT_DAY} 发刊）"
+          EXISTING_NUM=$(gh issue list --state open --label editorial-meeting --limit 100 --json number,title | python3 -c 'import json, os, sys; sat=os.environ["SAT_DAY"]; items=json.load(sys.stdin); print(next((str(i["number"]) for i in items if sat in (i.get("title") or "")), ""))')
+          if [ -z "${EXISTING_NUM}" ]; then
+            gh issue create --title "${ISSUE_TITLE}" --label editorial-meeting --body-file "${ISSUE_BODY_FILE}"
+          else
+            gh issue edit "${EXISTING_NUM}" --title "${ISSUE_TITLE}" --body-file "${ISSUE_BODY_FILE}"
+            COMMENT="已通过 \`editorial.yml\`（mode=\`${INPUT_MODE}\`，触发者：@${ACTOR_NAME}）更新选题会计划，当前状态：\`${PLAN_STATUS}\`。"
+            if [ -n "${INPUT_FEEDBACK}" ]; then
+              COMMENT="${COMMENT}"$'\n\n'"**本次反馈**：${INPUT_FEEDBACK}"
+            fi
+            gh issue comment "${EXISTING_NUM}" --body "${COMMENT}"
+          fi

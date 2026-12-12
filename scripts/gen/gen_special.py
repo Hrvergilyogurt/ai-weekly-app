@@ -19,6 +19,7 @@ from .common import (
     check_sources,
     fmt_date_cn,
     iso_bj,
+    load_editorial_plan,
     load_recent_docs,
     load_spec,
     normalize_url_https,
@@ -35,11 +36,37 @@ def _safe_slug(slug: str) -> str:
     return s[:48] or f"special-{now_bj().strftime('%Y%m%d')}"
 
 
+def _select_planned_special(plan: dict[str, Any] | None) -> tuple[str, dict[str, Any] | None]:
+    """从周一选题会计划中解析特别报道选择，返回 (selected_key, candidate_or_none)。"""
+    if not isinstance(plan, dict):
+        return "", None
+    sp = plan.get("special")
+    if not isinstance(sp, dict):
+        return "", None
+    selected = str(sp.get("selected") or "primary")
+    if selected == "skip":
+        return "skip", None
+    if selected == "primary":
+        cand = sp.get("primary")
+        return ("primary", cand) if isinstance(cand, dict) else ("", None)
+    if selected.startswith("backup_"):
+        backups = sp.get("backups")
+        if isinstance(backups, list):
+            try:
+                idx = int(selected.split("_", 1)[1]) - 1
+                if 0 <= idx < len(backups) and isinstance(backups[idx], dict):
+                    return selected, backups[idx]
+            except ValueError:
+                pass
+    return "", None
+
+
 def generate_special(
     topic: str | None = None,
     *,
     slug: str | None = None,
     day_str: str | None = None,
+    force: bool = False,
     dry_run: bool = False,
 ) -> tuple[str, dict[str, Any]]:
     d = parse_day(day_str)
@@ -53,12 +80,61 @@ def generate_special(
         for b in recent_briefs
     )
 
+    plan = load_editorial_plan(d)
+    plan_selected_key, planned_cand = _select_planned_special(plan)
+    plan_notes = (plan.get("editorialNotes") or "").strip() if isinstance(plan, dict) else ""
+    plan_status = str(plan.get("status") or "draft") if isinstance(plan, dict) else ""
+    plan_theme = (plan.get("theme") or "").strip() if isinstance(plan, dict) else ""
+
+    # 优先级：CLI --topic > 选题会计划 special[selected]（若 skip 则跳过）> 自动选题
+    active_planned: dict[str, Any] | None = None
+    if not topic and plan is not None:
+        if plan_selected_key == "skip":
+            print(f"[special] 本周选题会计划 special.selected=skip（status={plan_status}），跳过特别报道生成")
+            return "", {}
+        if planned_cand is not None:
+            cand_slug = _safe_slug(str(planned_cand.get("suggestedSlug") or ""))
+            if cand_slug in existing_slugs and not force and not dry_run:
+                existing_path = DATA_DIR / "specials" / f"{cand_slug}.json"
+                print(f"[special] 选题会计划的特别报道 {cand_slug} 已存在，跳过（传 --force 覆盖）")
+                return cand_slug, json.loads(existing_path.read_text("utf-8"))
+            active_planned = planned_cand
+
+    plan_context_lines: list[str] = []
+    if plan_theme:
+        plan_context_lines.append(f"- 本期周刊总主题（status={plan_status}）：{plan_theme}")
+    if plan_notes:
+        plan_context_lines.append(f"- 主编备注（高优先级）：{plan_notes}")
+    plan_context_block = ("\n\n【本周选题会参考】\n" + "\n".join(plan_context_lines)) if plan_context_lines else ""
+
     if topic:
         research_prompt = f"""当前日期 {date_cn}（{day_iso}）。请围绕专题《{topic}》做一次深度产业与财经调研，供《AI商业周刊》撰写「特别报道 · 网站先发」长文（约 3000–5000 字）。
 
 请检索并整理：
 1. 事件脉络与最新进展（精确到日期与当事方）。
 2. 核心财务/产能/市场/政策数字（至少 6–10 组可核实指标，标注统计口径）。
+3. 产业链上下游影响、多空分歧与关键验证节点。
+4. 至少 8–15 条权威一手或主流财经媒体来源链接。{plan_context_block}"""
+    elif active_planned is not None:
+        p_title = str(active_planned.get("workingTitle") or "").strip()
+        p_angle = str(active_planned.get("angle") or "").strip()
+        p_module = str(active_planned.get("module") or "").strip()
+        p_tracker = str(active_planned.get("tracker") or "").strip()
+        p_kqs = [str(x).strip() for x in (active_planned.get("keyQuestions") or []) if str(x).strip()]
+        p_mcd = [str(x).strip() for x in (active_planned.get("mustCheckData") or []) if str(x).strip()]
+        research_prompt = f"""当前日期 {date_cn}（{day_iso}）。请按本周一选题会确定的特别报道方案（采纳项：`{plan_selected_key}`，计划状态：`{plan_status}`）做一次深度产业与财经调研，供《AI商业周刊》撰写「特别报道 · 网站先发」长文（约 3000–5000 字）。
+
+【选题会指定方案】
+- 暂定标题：{p_title}
+- 切入角度：{p_angle}
+- 课程模块锚点：{p_module}
+- 关联监测面板：{p_tracker or '（无）'}
+- 核心待回答问题：{'；'.join(p_kqs)}
+- 必查核心数据：{'；'.join(p_mcd)}{plan_context_block}
+
+请检索并整理：
+1. 事件脉络与最新进展（精确到日期与当事方）。
+2. 逐项核实上方「必查核心数据」与至少 6–10 组可核实指标（标注统计口径）。
 3. 产业链上下游影响、多空分歧与关键验证节点。
 4. 至少 8–15 条权威一手或主流财经媒体来源链接。"""
     else:
@@ -67,9 +143,10 @@ def generate_special(
 近期每日简报线索：
 {brief_hint}
 
-请完成深度调研，列出事件脉络、6–10 组核心可核实数据、产业链影响、多空分歧与 8–15 条权威来源链接。"""
+请完成深度调研，列出事件脉络、6–10 组核心可核实数据、产业链影响、多空分歧与 8–15 条权威来源链接。{plan_context_block}"""
 
-    print(f"[special] 正在深度调研特别报道（topic={topic or '自动选题'}）...")
+    effective_topic_label = topic or (active_planned.get("workingTitle") if active_planned else None) or "自动选题"
+    print(f"[special] 正在深度调研特别报道（topic={effective_topic_label}）...")
     research = research_with_search(research_prompt, system=EDITORIAL_SYSTEM_PROMPT, pro=True)
     print(f"[special] 调研完成：获取 {len(research.sources)} 条来源链接")
 
@@ -77,6 +154,23 @@ def generate_special(
     course_outline = load_spec("course_outline")
     sample_special = load_recent_docs("specials", 1)
     sample_str = json.dumps(sample_special[0], ensure_ascii=False, indent=2)[:3500] if sample_special else ""
+
+    planned_synth_block = ""
+    if active_planned is not None:
+        p_lines = [
+            f"- 选题会暂定标题：{active_planned.get('workingTitle', '')}",
+            f"- 切入角度：{active_planned.get('angle', '')}",
+            f"- 建议课程模块：{active_planned.get('module', '')}",
+        ]
+        if active_planned.get("tracker"):
+            p_lines.append(f"- 关联既有监测面板 tracker：`{active_planned['tracker']}`（请写入顶层 `tracker` 字段）")
+        if active_planned.get("keyQuestions"):
+            p_lines.append("- 核心必答问题：" + "；".join(str(x) for x in active_planned["keyQuestions"]))
+        if active_planned.get("mustCheckData"):
+            p_lines.append("- 必查数据：" + "；".join(str(x) for x in active_planned["mustCheckData"]))
+        planned_synth_block = "\n\n【本周选题会特别报道要求】\n" + "\n".join(p_lines)
+    if plan_context_block:
+        planned_synth_block += plan_context_block
 
     synth_prompt = f"""请将下方深度调研资料写成《AI商业周刊》「特别报道 · 网站先发」的完整 JSON，并在顶层附带一个 `suggested_slug`（纯英文小写短词+连字符，如 `nvidia-rubin-compliance`；保存前程序会移除该临时字段）。
 
@@ -100,7 +194,7 @@ def generate_special(
   - `formula`: `{{"t": "formula", "text": "公式或算式", "note": "口径说明"}}`
   - `steps`: `{{"t": "steps", "items": ["步骤/推演1", "..."]}}`
 - `module` 请对照下方课程提纲，填写最贴合的课程模块（格式如 `"课程模块二 · 2.2"`）。
-- `sources` 放 6–20 条，URL 必须来自下方检索来源清单。
+- `sources` 放 6–20 条，URL 必须来自下方检索来源清单。{planned_synth_block}
 
 【课程提纲参考】
 {course_outline}
@@ -120,7 +214,7 @@ def generate_special(
 请直接输出 JSON 对象。"""
 
     doc: dict[str, Any] = {}
-    chosen_slug = slug or ""
+    chosen_slug = slug or (str(active_planned.get("suggestedSlug") or "") if active_planned else "")
     last_errs: list[str] = []
 
     for attempt in range(3):
@@ -140,6 +234,8 @@ def generate_special(
         doc.setdefault("section", "特别报道 · 网站先发")
         doc.setdefault("column", "特别报道")
         doc.setdefault("issueLabel", "网站先发")
+        if active_planned and active_planned.get("tracker") and not doc.get("tracker"):
+            doc["tracker"] = str(active_planned["tracker"])
 
         # 清理不支持的 block 类型
         cleaned_body = []
@@ -175,12 +271,13 @@ def generate_special(
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="生成 AI商业周刊 特别报道")
-    ap.add_argument("--topic", help="指定专题题目或方向（不传则结合本周热点自动选题）")
+    ap.add_argument("--topic", help="指定专题题目或方向（不传则结合本周选题会或热点自动选题）")
     ap.add_argument("--slug", help="指定文件名 slug（英文小写+连字符）")
     ap.add_argument("--day", help="发布日期 YYYY-MM-DD（默认北京时间今日）")
+    ap.add_argument("--force", action="store_true", help="若计划 slug 已存在则覆盖重新生成")
     ap.add_argument("--dry-run", action="store_true", help="仅测试不落盘")
     args = ap.parse_args()
-    generate_special(args.topic, slug=args.slug, day_str=args.day, dry_run=args.dry_run)
+    generate_special(args.topic, slug=args.slug, day_str=args.day, force=args.force, dry_run=args.dry_run)
 
 
 if __name__ == "__main__":

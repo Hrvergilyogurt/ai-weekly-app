@@ -20,6 +20,7 @@ from .common import (
     fmt_asof_bj,
     fmt_date_cn,
     iso_utc,
+    load_editorial_plan,
     load_recent_docs,
     load_spec,
     normalize_url_https,
@@ -32,7 +33,23 @@ from .common import (
 from .gemini import format_sources_for_prompt, generate_json, research_with_search
 
 
-def _build_research_prompt(day_str: str, recent_titles: list[str]) -> str:
+def _format_brief_plan_hint(plan: dict[str, Any] | None) -> str:
+    if not isinstance(plan, dict):
+        return ""
+    dg = plan.get("dailyGuidance")
+    priorities = [str(x).strip() for x in (dg.get("briefPriorities") or []) if str(x).strip()] if isinstance(dg, dict) else []
+    if not priorities:
+        return ""
+    theme = (plan.get("theme") or "").strip()
+    lines = ["\n本周选题会软性关注线索（次于当日重大突发要闻，仅在相关动态发生时优先跟进）："]
+    if theme:
+        lines.append(f"- 本周总主题：{theme}")
+    for p in priorities[:5]:
+        lines.append(f"- {p}")
+    return "\n".join(lines) + "\n"
+
+
+def _build_research_prompt(day_str: str, recent_titles: list[str], *, plan_hint: str = "") -> str:
     avoid = "\n".join(f"- {t}" for t in recent_titles[-15:]) or "（无）"
     return f"""请检索截至北京时间 {day_str} 上午、过去 24–48 小时内全球与中国 AI 商业与产业界最重要的新闻、财报、监管政策、算力基础设施（芯片、数据中心、电力、存储）、大模型发布、资本市场与独角兽融资动态。
 
@@ -42,7 +59,7 @@ def _build_research_prompt(day_str: str, recent_titles: list[str]) -> str:
 {avoid}
 3. 选出 1 个「今日数字」（有明确口径、单位与一手/权威来源）。
 4. 整理 2–3 条未来 3–14 天内值得跟踪的「今日看点」（财报日、政策表决、重要发布或限售解禁等）。
-5. 选出 1–2 条值得延伸阅读的「订阅精选」（WSJ/FT/The Information/晚点/财新等深度报道）。
+5. 选出 1–2 条值得延伸阅读的「订阅精选」（WSJ/FT/The Information/晚点/财新等深度报道）。{plan_hint}
 
 请用中文详细列出每条新闻的：事件时间、核心事实、关键数字、产业影响、以及对应原始报道标题与链接。"""
 
@@ -150,9 +167,12 @@ def generate_brief(day_str: str | None = None, *, force: bool = False, dry_run: 
     sample = recent[-1] if recent else None
     spec_text = load_spec("briefs")
 
+    plan = load_editorial_plan(d)
+    plan_hint = _format_brief_plan_hint(plan)
+
     print(f"[brief] 正在检索 {day_iso} 的 AI 商业要闻...")
     research = research_with_search(
-        _build_research_prompt(day_iso, recent_titles),
+        _build_research_prompt(day_iso, recent_titles, plan_hint=plan_hint),
         system=EDITORIAL_SYSTEM_PROMPT,
     )
     print(f"[brief] 检索完成：获取 {len(research.sources)} 条来源链接")

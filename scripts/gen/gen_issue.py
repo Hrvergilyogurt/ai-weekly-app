@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""生成每周六完整周刊：contentAsset JSON + 封面插图 SVG + A4 PDF + data/issues/YYYY-MM-DD.json。
+"""生成每周六完整周刊（27 篇《经济学人》体例 + 18–24 张多类型 SVG 图表 + 双层校对关 + A4 PDF）。
 
 用法：
-  python3 -m scripts.gen.gen_issue [--day YYYY-MM-DD] [--force] [--dry-run] [--skip-pdf]
+  python3 -m scripts.gen.gen_issue [--day YYYY-MM-DD] [--force] [--dry-run] [--skip-pdf] [--skip-proofread]
 """
 
 from __future__ import annotations
@@ -13,18 +13,24 @@ import json
 import re
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlparse
 
 from .common import (
+    BANNED_BUZZWORDS,
     BLOB_DIR,
     DATA_DIR,
     EDITORIAL_SYSTEM_PROMPT,
     GENERATOR_BY,
     ROOT,
+    find_buzzwords,
     fmt_date_cn,
+    format_plan_summary,
     iso_utc,
     latest_issue_meta,
+    load_editorial_plan,
     load_spec,
     normalize_url_https,
     parse_day,
@@ -35,51 +41,153 @@ from .common import (
 from .gemini import format_sources_for_prompt, generate_json, generate_text, research_with_search
 from .render.issue_pdf import render_issue_pdf
 from .render.svg_sanitize import sanitize_svg
+from .render.svgchart import render as render_svg_chart
 
 
-# 周刊分批写作计划：覆盖全部 18 个固定 section，避免单次输出超长
+# 27 篇标准周刊版式（对齐第 02–07 期：70–89 页、7.5–9 万字、18–24 张内嵌 SVG 图表）
+# 拆分为 16 个高聚焦写作批次，支持 4 线程并发 + 逐批独立联网深搜，避免打包压缩。
 ARTICLE_BATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     (
-        "核心重磅（封面故事、社论、辩论、热点话题）",
+        "社论（4 篇短锐评论，每篇 1200–1600 字）",
         [
-            ("封面故事", "封面故事"),
-            ("社论", "社论"),
-            ("辩论", "辩论"),
-            ("热点话题", "热点话题"),
+            ("社论", "社论 · 产业与商业"),
+            ("社论", "社论 · 政策与监管"),
+            ("社论", "社论 · 资本与算力"),
+            ("社论", "社论 · 社会与全球"),
         ],
     ),
     (
-        "产业与市场深度（深度、行业分析、资本市场、公司观察）",
+        "辩论（1 篇 3500 字正反交锋）",
+        [("辩论", "辩论")],
+    ),
+    (
+        "热点话题（2 篇各 3000–4500 字 + 1 张图）",
         [
-            ("深度", "深度报道"),
-            ("行业分析", "行业分析"),
-            ("资本市场", "资本市场"),
-            ("公司观察", "公司观察"),
+            ("热点话题", "热点话题 · 监管与地缘"),
+            ("热点话题", "热点话题 · 资本与产业"),
         ],
     ),
     (
-        "生态与人物（本周独角兽、人物、AI 进程、创业观察、企业案例）",
+        "封面故事（1 篇 6500–8000 字 + 3–4 张图）",
+        [("封面故事", "封面故事")],
+    ),
+    (
+        "深度一（1 篇 4500–5800 字 + 2 张图）",
+        [("深度", "深度 · 产业链与账本")],
+    ),
+    (
+        "深度二（1 篇 4500–5800 字 + 2 张图）",
+        [("深度", "深度 · 组织、监管或竞争")],
+    ),
+    (
+        "公司观察一、二（2 篇各 2000–2600 字，各配 1 张图）",
+        [
+            ("公司观察", "公司观察 · 海外巨头一"),
+            ("公司观察", "公司观察 · 海外巨头二"),
+        ],
+    ),
+    (
+        "公司观察三、四（2 篇各 2000–2600 字，各配 1 张图）",
+        [
+            ("公司观察", "公司观察 · 软件/云或芯片"),
+            ("公司观察", "公司观察 · 中国 AI 公司"),
+        ],
+    ),
+    (
+        "本周独角兽 + 创业观察（各 2500–3500 字 + 1 张图）",
         [
             ("本周独角兽", "本周独角兽"),
-            ("人物", "人物"),
-            ("AI 进程", "AI 进程"),
             ("创业观察", "创业观察"),
-            ("企业案例", "企业案例"),
         ],
     ),
     (
-        "落地、文化与纠偏（用 AI 的人、AI 实操、文艺与传媒、图表精选、本周辟误）",
+        "人物（1 篇 3800–4800 字特写）",
+        [("人物", "本周人物")],
+    ),
+    (
+        "行业分析（1 篇 4500–5500 字 + 2 张图）",
+        [("行业分析", "产业链全链体检")],
+    ),
+    (
+        "资本市场（1 篇 3800–4800 字 + 2 张图）",
+        [("资本市场", "一周读数")],
+    ),
+    (
+        "图表精选 + AI 进程（汇总本周 4–5 张每日图表 + 1 张五环进程图）",
         [
-            ("用 AI 的人", "用 AI 的人"),
-            ("AI 实操", "AI 实操"),
+            ("图表精选", "本周图表"),
+            ("AI 进程", "五环读数"),
+        ],
+    ),
+    (
+        "企业案例（海外 + 中国，各 2300–3000 字 + 1 张账本图）",
+        [
+            ("企业案例", "企业案例 · 海外"),
+            ("企业案例", "企业案例 · 中国"),
+        ],
+    ),
+    (
+        "用 AI 的人 + AI 实操（实操 3500+ 字含 steps/formula/table）",
+        [
+            ("用 AI 的人", "工作提效"),
+            ("AI 实操", "实操方法论"),
+        ],
+    ),
+    (
+        "文艺与传媒 + 本周辟误",
+        [
             ("文艺与传媒", "文艺与传媒"),
-            ("图表精选", "图表精选"),
-            ("本周辟误", "本周辟误"),
+            ("本周辟误", "更正与核对"),
         ],
     ),
 ]
 
+# 每个栏目的篇幅、块数与配图硬目标（供 Prompt 注入与校对门禁使用）
+SECTION_TARGETS: dict[str, dict[str, int]] = {
+    "社论": {"min_chars": 1100, "target_chars": 1400, "min_blocks": 7, "max_blocks": 12, "charts": 0, "sources": 6},
+    "辩论": {"min_chars": 2800, "target_chars": 3600, "min_blocks": 16, "max_blocks": 26, "charts": 0, "sources": 10},
+    "热点话题": {"min_chars": 2600, "target_chars": 3800, "min_blocks": 15, "max_blocks": 28, "charts": 1, "sources": 12},
+    "封面故事": {"min_chars": 5800, "target_chars": 7200, "min_blocks": 30, "max_blocks": 45, "charts": 4, "sources": 22},
+    "深度": {"min_chars": 3800, "target_chars": 5000, "min_blocks": 22, "max_blocks": 34, "charts": 2, "sources": 16},
+    "公司观察": {"min_chars": 1700, "target_chars": 2300, "min_blocks": 13, "max_blocks": 22, "charts": 1, "sources": 7},
+    "本周独角兽": {"min_chars": 2600, "target_chars": 3400, "min_blocks": 18, "max_blocks": 28, "charts": 1, "sources": 6},
+    "人物": {"min_chars": 3400, "target_chars": 4400, "min_blocks": 20, "max_blocks": 30, "charts": 0, "sources": 12},
+    "行业分析": {"min_chars": 3800, "target_chars": 4800, "min_blocks": 22, "max_blocks": 34, "charts": 2, "sources": 16},
+    "资本市场": {"min_chars": 3200, "target_chars": 4200, "min_blocks": 18, "max_blocks": 28, "charts": 2, "sources": 18},
+    "图表精选": {"min_chars": 2400, "target_chars": 3200, "min_blocks": 16, "max_blocks": 24, "charts": 5, "sources": 12},
+    "AI 进程": {"min_chars": 2000, "target_chars": 2600, "min_blocks": 14, "max_blocks": 22, "charts": 1, "sources": 10},
+    "企业案例": {"min_chars": 2000, "target_chars": 2600, "min_blocks": 14, "max_blocks": 22, "charts": 1, "sources": 5},
+    "创业观察": {"min_chars": 2000, "target_chars": 2600, "min_blocks": 13, "max_blocks": 20, "charts": 0, "sources": 7},
+    "用 AI 的人": {"min_chars": 1700, "target_chars": 2200, "min_blocks": 12, "max_blocks": 18, "charts": 0, "sources": 6},
+    "AI 实操": {"min_chars": 3000, "target_chars": 3800, "min_blocks": 16, "max_blocks": 24, "charts": 0, "sources": 6},
+    "文艺与传媒": {"min_chars": 2600, "target_chars": 3400, "min_blocks": 16, "max_blocks": 24, "charts": 0, "sources": 8},
+    "本周辟误": {"min_chars": 450, "target_chars": 700, "min_blocks": 4, "max_blocks": 7, "charts": 0, "sources": 3},
+}
+
+FLAGSHIP_SECTIONS = {"封面故事", "深度", "辩论", "行业分析", "资本市场"}
+
 ALLOWED_BLOCKS = {"h", "p", "list", "table", "note", "ask", "quote", "formula", "steps"}
+
+CHART_SPEC_GUIDE = """【内嵌数据图表 chart_specs 规范（由 svgchart.py 自动渲染成原刊三色 SVG）】
+当本篇要求配图时，请在文章对象里返回 `chart_specs` 数组（程序会自动渲染为 SVG 写入 `assets/blob/` 并挂载到 `figures`）：
+每项结构：
+{
+  "title": "10–30字图表标题（带核心数字或结论）",
+  "caption": "25–120字图注（说明统计口径、时间点与来源）",
+  "after": "正文某个 `h` 小标题文本，图表将插在该节之后",
+  "kind": "chart",
+  "span": "wide",
+  "spec": { ... }
+}
+`spec` 支持 7 种类型（请优先按数据形态混排，不要全用单一图型）：
+1. `hbar`（横向条形图，适合排名/对比）：`{"type":"hbar","width":"wide","unit":"单位","note":"口径与来源","alt":"图意概括","decimals":1,"rows":[{"label":"项目","value":12.3,"note":"可选备注"}]}`
+2. `column`（纵向柱状图，适合季度/年度趋势或分组对比）：`{"type":"column","width":"wide","unit":"单位","note":"口径与来源","alt":"图意概括","decimals":1,"x":["2024","2025","2026E"],"series":[{"name":"系列1","values":[10,20,30]}],"highlight":["2026E"]}`
+3. `line`（折线图，适合时间序列走势）：`{"type":"line","width":"wide","unit":"单位","note":"口径与来源","alt":"图意概括","decimals":1,"x":["Q1","Q2","Q3","Q4"],"ymin":0,"ymax":100,"series":[{"name":"系列1","values":[20,35,50,68]}]}`
+4. `dumbbell`（哑铃图，适合前后/预期与实际对比）：`{"type":"dumbbell","width":"wide","unit":"单位","note":"口径与来源","alt":"图意概括","decimals":1,"legend":["期初","期末"],"rows":[{"label":"项目","a":10,"b":25}]}`
+5. `stacked_hbar`（堆叠横条图，适合结构占比对比）：`{"type":"stacked_hbar","width":"wide","unit":"%","note":"口径与来源","alt":"图意概括","segments":["部分A","部分B","部分C"],"rows":[{"label":"公司","values":[40,35,25]}]}`
+6. `stacked_column`（堆叠柱状图，适合结构随时间演变）：`{"type":"stacked_column","width":"wide","unit":"亿美元","note":"口径与来源","alt":"图意概括","x":["2024","2025","2026E"],"series":[{"name":"算力","values":[100,180,260]},{"name":"电力","values":[20,40,70]}]}`
+7. `bignum`（大数字指标卡，适合 3–4 组关键读数并列）：`{"type":"bignum","width":"wide","unit":"","note":"口径与来源","alt":"图意概括","cards":[{"value":"8650","unit":"亿美元","label":"2026年名义AI资本开支","sub":"口径说明"}]}`
+所有图表的数值必须来自真实检索数据或本周档案，严禁编造数字。"""
 
 FALLBACK_COVER_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
   <defs>
@@ -142,10 +250,10 @@ def _collect_week_context(saturday: dt.date) -> tuple[str, list[dict[str, Any]]]
         w = json.loads(weekly_path.read_text("utf-8"))
         lines.append("【本周行业纵览要闻】")
         for n in w.get("news") or []:
-            lines.append(f"- [{n.get('field')}] {n.get('title')}：{n.get('what', '')[:120]}")
+            lines.append(f"- [{n.get('field')}] {n.get('title')}：{n.get('what', '')[:160]}")
         lines.append("【本周十环节温度】")
         for o in w.get("overview") or []:
-            lines.append(f"- {o.get('seg')}（{o.get('temp')}）：{o.get('headline')}")
+            lines.append(f"- {o.get('seg')}（{o.get('temp')}）：{o.get('headline')} | 读数：{o.get('reading', '')}")
 
     specials_dir = DATA_DIR / "specials"
     week_specials: list[tuple[dt.date, str, dict[str, Any]]] = []
@@ -167,7 +275,7 @@ def _collect_week_context(saturday: dt.date) -> tuple[str, list[dict[str, Any]]]
         for sp_date, slug, sp in week_specials:
             title = str(sp.get("title") or "")
             module = str(sp.get("module") or "")
-            deck = str(sp.get("deck") or "")[:220]
+            deck = str(sp.get("deck") or "")[:240]
             lines.append(f'- [{sp_date.isoformat()}] slug="{slug}" (view: "{slug}") | {title} | {module}')
             if deck:
                 lines.append(f"  摘要：{deck}")
@@ -200,10 +308,10 @@ def _collect_week_context(saturday: dt.date) -> tuple[str, list[dict[str, Any]]]
             d = dt.date.fromisoformat(p.stem)
         except ValueError:
             continue
-        if start <= d <= end:
+        if start <= d <= saturday:
             b = json.loads(p.read_text("utf-8"))
             for it in b.get("items") or []:
-                lines.append(f"- [{b['day']}] {it.get('title')}：{it.get('text', '')[:100]}")
+                lines.append(f"- [{b['day']}] {it.get('title')}：{it.get('text', '')[:120]}")
 
     week_dcharts: list[dict[str, Any]] = []
     for p in sorted((DATA_DIR / "dcharts").glob("*.json")):
@@ -211,12 +319,12 @@ def _collect_week_context(saturday: dt.date) -> tuple[str, list[dict[str, Any]]]
             d = dt.date.fromisoformat(p.stem)
         except ValueError:
             continue
-        if start <= d <= end:
+        if start <= d <= saturday:
             week_dcharts.append(json.loads(p.read_text("utf-8")))
     if week_dcharts:
-        lines.append("【本周每日图表（可供图表精选引用）】")
+        lines.append("【本周每日图表（可供图表精选直接引用）】")
         for dc in week_dcharts:
-            lines.append(f"- [{dc['day']}] {dc.get('title')} | url={dc.get('url')} | caption={dc.get('caption', '')[:90]}")
+            lines.append(f"- [{dc['day']}] {dc.get('title')} | url={dc.get('url')} | caption={dc.get('caption', '')[:110]}")
 
     return "\n".join(lines), week_dcharts
 
@@ -253,11 +361,19 @@ def _generate_cover_svg(theme: str, cover_title: str) -> tuple[str, str, str]:
 VALID_SOURCE_LEVELS = {"企业披露", "第三方可核实", "第三方估算", "本刊推算", "媒体转述"}
 
 
+def _is_valid_external_url(url: str) -> bool:
+    if not re.match(r"^https?://", url):
+        return False
+    parsed = urlparse(url)
+    host = (parsed.hostname or "").strip()
+    return bool(host and "." in host)
+
+
 def _sanitize_source(s: Any) -> dict[str, str] | None:
     if not isinstance(s, dict):
         return None
     url = normalize_url_https(str(s.get("url") or "").strip())
-    if not re.match(r"^https?://", url):
+    if not _is_valid_external_url(url):
         return None
     label = str(s.get("label") or "").strip()[:300]
     if len(label) < 2:
@@ -268,16 +384,102 @@ def _sanitize_source(s: Any) -> dict[str, str] | None:
     return {"label": label, "url": url, "level": level}
 
 
+def _render_article_charts(
+    art: dict[str, Any],
+    idx: int,
+    no: int,
+    *,
+    dry_run: bool = False,
+) -> list[dict[str, Any]]:
+    """将模型产出的 chart_specs 渲染为原刊三色 SVG 写入 assets/blob/，返回标准 figures 列表。"""
+    specs = art.pop("chart_specs", None)
+    if not isinstance(specs, list) or not specs:
+        return []
+    rendered: list[dict[str, Any]] = []
+    body_headings = [b.get("text", "") for b in (art.get("body") or []) if isinstance(b, dict) and b.get("t") == "h" and b.get("text")]
+    default_after = body_headings[0] if body_headings else "正文"
+
+    for fidx, item in enumerate(specs[:6], 1):
+        if not isinstance(item, dict):
+            continue
+        spec = item.get("spec")
+        if not isinstance(spec, dict) or not spec.get("type"):
+            continue
+        spec.setdefault("width", "wide")
+        spec.setdefault("file", f"fig-n{no:02d}-{idx:02d}-{fidx}.svg")
+        spec.setdefault("alt", str(item.get("caption") or item.get("title") or f"图 {fidx}"))
+        try:
+            svg_text = render_svg_chart(spec)
+            if "<svg" not in svg_text:
+                continue
+            if dry_run:
+                blob_url = f"/_blob/dryrun{no:02d}{idx:02d}{fidx:02d}00000000000000000000"
+            else:
+                _, blob_url = store_blob(svg_text.encode("utf-8"), "svg")
+            after_val = str(item.get("after") or "").strip()
+            if after_val not in body_headings and body_headings:
+                # 均匀插在正文各小标题之间
+                after_val = body_headings[min(fidx - 1, len(body_headings) - 1)]
+            rendered.append(
+                {
+                    "file": spec["file"],
+                    "url": blob_url,
+                    "title": str(item.get("title") or f"图 {fidx}").strip()[:120],
+                    "alt": str(spec.get("alt") or item.get("caption") or item.get("title") or f"图 {fidx}").strip()[:600],
+                    "caption": str(item.get("caption") or spec.get("note") or item.get("title") or f"图 {fidx}").strip()[:600],
+                    "after": after_val or default_after,
+                    "kind": item.get("kind") if item.get("kind") in ("chart", "infographic") else "chart",
+                    "span": item.get("span") if item.get("span") in ("wide", "col") else "wide",
+                }
+            )
+        except Exception as e:
+            print(f"[issue] 第 {idx} 篇图表 #{fidx} 渲染跳过（{e}）", file=sys.stderr)
+    return rendered
+
+
+def _attach_week_dcharts(art: dict[str, Any], week_dcharts: list[dict[str, Any]], no: int, idx: int) -> None:
+    """确保「图表精选」自动挂载本周已生成的每日图表（最多 5 张）。"""
+    if art.get("section") != "图表精选" or not week_dcharts:
+        return
+    existing = art.get("figures") or []
+    existing_urls = {f.get("url") for f in existing if isinstance(f, dict)}
+    body_headings = [b.get("text", "") for b in (art.get("body") or []) if isinstance(b, dict) and b.get("t") == "h" and b.get("text")]
+    for fidx, dc in enumerate(week_dcharts[-5:], 1):
+        url = str(dc.get("url") or "").strip()
+        if not re.fullmatch(r"/_blob/[A-Za-z0-9_-]{4,120}", url) or url in existing_urls:
+            continue
+        after_val = body_headings[min(fidx - 1, len(body_headings) - 1)] if body_headings else "正文"
+        existing.append(
+            {
+                "file": str(dc.get("file") or f"fig-n{no:02d}-{idx:02d}-dc{fidx}.svg"),
+                "url": url,
+                "title": str(dc.get("title") or f"本周图表 {fidx}")[:120],
+                "alt": str(dc.get("alt") or dc.get("caption") or dc.get("title") or "")[:600],
+                "caption": str(dc.get("caption") or dc.get("title") or "")[:600],
+                "after": after_val,
+                "kind": "chart",
+                "span": "wide",
+            }
+        )
+        existing_urls.add(url)
+    if existing:
+        art["figures"] = existing[:8]
+
+
+def _article_body_chars(art: dict[str, Any]) -> int:
+    return sum(len(json.dumps(b, ensure_ascii=False)) for b in (art.get("body") or []))
+
+
 def _sanitize_article(
     art: dict[str, Any],
     idx: int,
     no: int,
     fallback_sources: list[dict[str, str]] | None = None,
+    *,
+    dry_run: bool = False,
 ) -> dict[str, Any]:
     art["id"] = f"n{no:02d}-{idx:02d}"
     art.setdefault("byline", "本刊编辑部")
-    if not isinstance(art.get("minutes"), int) or art["minutes"] < 1:
-        art["minutes"] = 6
     art.setdefault("module", "课程模块一 · 1.1")
 
     cleaned_related = []
@@ -311,21 +513,32 @@ def _sanitize_article(
         cleaned_body = [{"t": "p", "text": art.get("deck") or art.get("title") or ""}]
     art["body"] = cleaned_body
 
-    if "figures" in art:
+    # 根据实际字数校正预计阅读分钟数
+    body_chars = _article_body_chars(art)
+    if not isinstance(art.get("minutes"), int) or art["minutes"] < 1:
+        art["minutes"] = max(2, min(25, round(body_chars / 350)))
+
+    # 渲染 inline chart_specs 并与已有 figures 合并
+    rendered_figs = _render_article_charts(art, idx, no, dry_run=dry_run)
+    raw_figs = list(art.get("figures") or []) + rendered_figs
+
+    if raw_figs:
         cleaned_figs = []
+        seen_urls: set[str] = set()
         first_h = next((b.get("text", "") for b in cleaned_body if b.get("t") == "h" and b.get("text")), "正文")
-        for fidx, fg in enumerate((art.get("figures") or [])[:12], 1):
+        for fidx, fg in enumerate(raw_figs[:12], 1):
             if not isinstance(fg, dict):
                 continue
             furl = str(fg.get("url") or "").strip()
-            if not re.fullmatch(r"/_blob/[A-Za-z0-9_-]{4,120}", furl):
+            if not re.fullmatch(r"/_blob/[A-Za-z0-9_-]{4,120}", furl) or furl in seen_urls:
                 continue
+            seen_urls.add(furl)
             ftitle = str(fg.get("title") or f"图 {fidx}").strip()[:120]
             if len(ftitle) < 2:
                 ftitle = f"图 {fidx}"
             fcaption = str(fg.get("caption") or f"{ftitle}（本刊数据图表）").strip()[:600]
             if len(fcaption) < 10:
-                fcaption = f"{ftitle}：本刊每日数据图表精选"[:600]
+                fcaption = f"{ftitle}：本刊数据图表精选"[:600]
             falt = str(fg.get("alt") or fcaption).strip()[:600]
             if len(falt) < 10:
                 falt = fcaption
@@ -333,30 +546,277 @@ def _sanitize_article(
             fkind = fg.get("kind") if fg.get("kind") in ("chart", "infographic") else "chart"
             fspan = fg.get("span") if fg.get("span") in ("wide", "col") else "wide"
             ffile = str(fg.get("file") or f"fig-n{no:02d}-{idx:02d}-{fidx}.svg").strip()
-            cleaned_figs.append({
-                "file": ffile,
-                "url": furl,
-                "title": ftitle,
-                "alt": falt,
-                "caption": fcaption,
-                "after": fafter,
-                "kind": fkind,
-                "span": fspan,
-            })
+            cleaned_figs.append(
+                {
+                    "file": ffile,
+                    "url": furl,
+                    "title": ftitle,
+                    "alt": falt,
+                    "caption": fcaption,
+                    "after": fafter,
+                    "kind": fkind,
+                    "span": fspan,
+                }
+            )
         if cleaned_figs:
             art["figures"] = cleaned_figs
         else:
             art.pop("figures", None)
+    else:
+        art.pop("figures", None)
 
     srcs = []
+    seen_src_urls: set[str] = set()
     for s in (art.get("sources") or [])[:40]:
         cs = _sanitize_source(s)
-        if cs:
+        if cs and cs["url"] not in seen_src_urls:
+            seen_src_urls.add(cs["url"])
             srcs.append(cs)
     if not srcs and fallback_sources:
-        srcs = fallback_sources[:2]
+        srcs = fallback_sources[:3]
     art["sources"] = srcs
     return art
+
+
+def _proofread_one_article(art: dict[str, Any], buzz_hits: list[str], is_short: bool, target_chars: int) -> tuple[dict[str, Any], str]:
+    """独立终校：清理大词、核对数字与口径前后一致、必要时补足细节，保持 JSON 结构完整。"""
+    issues_list = []
+    if buzz_hits:
+        issues_list.append(f"命中禁用空洞大词：{', '.join(buzz_hits)}（请全部改为朴实、具体的事实或数字表述）")
+    if is_short:
+        issues_list.append(f"正文偏短（当前约 {_article_body_chars(art)} 字符，目标约 {target_chars} 字），请在不注水的前提下补充具体财报/产业链数据、机制拆解与表格/算账块")
+    if not issues_list:
+        issues_list.append("核心旗舰稿件例行终校：核对标题、导语、图表与正文中的数字及口径是否一致，消除公关腔、病句与逻辑跳跃，明确区分事实与推论。")
+
+    prompt = f"""你是《AI商业周刊》的终审校对总编。请对下面这篇已写好的文章 JSON 执行严格发刊前校对，并返回修订后的完整文章 JSON（保持原有 `id`、`section`、`column`、`figures`、`sources`、`related` 结构不变，仅修订 `title`、`deck`、`body`）。
+
+【本次校对重点】
+{chr(10).join('- ' + x for x in issues_list)}
+
+【校对红线】
+1. 严禁出现以下空洞大词：{', '.join(BANNED_BUZZWORDS)}。
+2. 文风必须精准、严谨、朴实，接近《经济学人》中文版；绝不编造新数字或新链接。
+3. 保留 `body` 中合法块类型（`h`/`p`/`list`/`table`/`note`/`ask`/`quote`/`formula`/`steps`）以及 `figures` 引用的 `h` 小标题文本不要随意改名。
+
+【待校对文章 JSON】
+{json.dumps({k: art.get(k) for k in ("id", "section", "column", "title", "deck", "byline", "module", "body", "figures")}, ensure_ascii=False)}
+
+请直接输出修订后的 JSON 对象（含 `title`、`deck`、`body` 与 `proofread_note` 一句话说明改了什么）。"""
+
+    try:
+        res = generate_json(prompt, system=EDITORIAL_SYSTEM_PROMPT, pro=True, temperature=0.15)
+        if isinstance(res, dict) and isinstance(res.get("body"), list) and res["body"]:
+            if isinstance(res.get("title"), str) and res["title"].strip():
+                art["title"] = res["title"].strip()
+            if isinstance(res.get("deck"), str) and res["deck"].strip():
+                art["deck"] = res["deck"].strip()
+            cleaned_body = [b for b in res["body"] if isinstance(b, dict) and b.get("t") in ALLOWED_BLOCKS]
+            if cleaned_body:
+                art["body"] = cleaned_body
+            return art, str(res.get("proofread_note") or "已完成文字与口径终校")
+    except Exception as e:
+        return art, f"终校调用跳过（保留初稿）：{e}"
+    return art, "终校无改动"
+
+
+def proofread_issue(
+    content_doc: dict[str, Any],
+    *,
+    run_llm_pass: bool = True,
+    dry_run: bool = False,
+) -> tuple[dict[str, Any], str]:
+    """双层校对关：程序硬校对（大词/篇幅/图表/来源）+ 独立终校员复核，输出 Markdown 校对报告。"""
+    articles = content_doc.get("articles") or []
+    report_lines = [
+        f"# 《AI商业周刊》第 {content_doc.get('no', 0):02d} 期（{content_doc.get('day')}）发刊前校对报告",
+        "",
+    ]
+
+    # 第一层：扫描大词与篇幅
+    to_proofread: list[tuple[int, list[str], bool, int]] = []
+    initial_buzz_total = 0
+    for i, art in enumerate(articles):
+        text_blob = json.dumps(
+            {"title": art.get("title"), "deck": art.get("deck"), "body": art.get("body")},
+            ensure_ascii=False,
+        )
+        buzz = find_buzzwords(text_blob)
+        initial_buzz_total += len(buzz)
+        tgt = SECTION_TARGETS.get(art.get("section", ""), {"min_chars": 1200, "target_chars": 2000})
+        is_short = _article_body_chars(art) < int(tgt["min_chars"] * 0.75)
+        if buzz or is_short or art.get("section") in FLAGSHIP_SECTIONS:
+            to_proofread.append((i, buzz, is_short, tgt["target_chars"]))
+
+    # 第二层：并发执行独立终校
+    notes: list[str] = []
+    if run_llm_pass and not dry_run and to_proofread:
+        print(f"[proofread] 启动独立终校：共复核 {len(to_proofread)}/{len(articles)} 篇（含旗舰稿件与初检命中稿）...")
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            futs = [
+                (i, pool.submit(_proofread_one_article, articles[i], buzz, is_short, tgt_c))
+                for i, buzz, is_short, tgt_c in to_proofread
+            ]
+            for i, fut in futs:
+                revised, note = fut.result()
+                articles[i] = revised
+                notes.append(f"- `{revised.get('id')}` [{revised.get('section')}] {revised.get('title')}：{note}")
+
+    # 终校后再扫一遍残余大词与全刊量化指标
+    final_buzz_hits: list[str] = []
+    total_chars = 0
+    total_figs = 0
+    total_srcs = 0
+    for art in articles:
+        chars = _article_body_chars(art)
+        total_chars += chars
+        total_figs += len(art.get("figures") or [])
+        total_srcs += len(art.get("sources") or [])
+        rem = find_buzzwords(json.dumps({"title": art.get("title"), "deck": art.get("deck"), "body": art.get("body")}, ensure_ascii=False))
+        if rem:
+            final_buzz_hits.append(f"`{art.get('id')}`（{', '.join(rem)}）")
+
+    pdf = content_doc.get("pdf") or {}
+    report_lines.extend(
+        [
+            "## 量化指标总览",
+            f"- **总篇数**：{len(articles)} 篇（目标 25–29 篇）",
+            f"- **正文总字数**：约 {total_chars:,} 字符（目标 ≥ 65,000）",
+            f"- **内嵌 SVG 图表**：{total_figs} 张（目标 ≥ 14 张）",
+            f"- **引用来源**：{total_srcs} 条（全部经 `https://` 有效域名过滤）",
+            f"- **A4 PDF**：{pdf.get('pages', '待渲染')} 页 / {round((pdf.get('sizeBytes') or 0) / 1024 / 1024, 2)} MB",
+            f"- **空洞大词扫描**：初检命中 {initial_buzz_total} 处 → 终校后残余 {len(final_buzz_hits)} 处"
+            + (f"（{'、'.join(final_buzz_hits)}）" if final_buzz_hits else "（清零）"),
+            "",
+            "## 栏目篇目清单",
+        ]
+    )
+    for art in articles:
+        report_lines.append(
+            f"- `{art.get('id')}` **[{art.get('section')}]** {art.get('title')} "
+            f"（~{_article_body_chars(art)} 字 / {len(art.get('body') or [])} 块 / 图 {len(art.get('figures') or [])} / 源 {len(art.get('sources') or [])}）"
+        )
+    if notes:
+        report_lines.extend(["", "## 独立终校修订记录", *notes])
+
+    return content_doc, "\n".join(report_lines) + "\n"
+
+
+def _write_one_batch(
+    batch_idx: int,
+    batch_name: str,
+    sec_pairs: list[tuple[str, str]],
+    *,
+    no: int,
+    theme: str,
+    asof: str,
+    date_label: str,
+    friday_iso: str,
+    week_ctx: str,
+    plan_research_text: str,
+    base_sources: list[Any],
+    week_dcharts: list[dict[str, Any]],
+    editorial_plan: dict[str, Any] | None,
+    course_outline: str,
+    issue_spec: str,
+    do_batch_search: bool,
+) -> tuple[int, list[dict[str, Any]]]:
+    print(f"[issue] [{batch_idx + 1}/{len(ARTICLE_BATCHES)}] 正在深搜并撰写：{batch_name}...")
+
+    batch_research_text = ""
+    batch_sources = list(base_sources)
+    sections_in_batch = [s for s, _ in sec_pairs]
+
+    # 对需要深度一手素材的批次单独联网深搜
+    if do_batch_search and not all(s in ("社论", "本周辟误") for s in sections_in_batch):
+        try:
+            focus_desc = "、".join(f"{s}（{c}）" for s, c in sec_pairs)
+            br = research_with_search(
+                f"""今天是 {date_label}（截至 {friday_iso}）。请为《AI商业周刊》第 {no:02d} 期（总主题：{theme}）的以下栏目做专项深度事实与数据检索：{focus_desc}。
+
+请检索并返回：
+1. 最新的财报、监管文件、产能/价格/融资/用户数据（带确切时间、数字和口径，便于制作数据图表和表格）。
+2. 具体人物原话、企业落地 ROI 账本或产业链上下游制约细节。
+3. 至少 8–15 条权威 https:// 来源链接。
+
+参考本周已收集线索：
+{week_ctx[:4000]}""",
+                system=EDITORIAL_SYSTEM_PROMPT,
+                pro=True,
+            )
+            batch_research_text = br.text[:6000]
+            batch_sources = list(br.sources) + batch_sources
+        except Exception as e:
+            print(f"[issue] 批次 {batch_idx + 1} 专项检索降级为共享线索：{e}", file=sys.stderr)
+
+    sources_text = format_sources_for_prompt(batch_sources, limit=60)
+
+    dchart_note = ""
+    if any(s == "图表精选" for s, _ in sec_pairs) and week_dcharts:
+        dchart_note = "\n本周已生成的每日图表（请在「图表精选」文章的 `figures` 中直接引用其中 4–5 张的 `url`，并围绕它们写深度解读）：\n" + json.dumps(
+            [{"day": c.get("day"), "title": c.get("title"), "url": c.get("url"), "caption": c.get("caption")} for c in week_dcharts],
+            ensure_ascii=False,
+        )
+
+    batch_plan_note = ""
+    if editorial_plan is not None:
+        batch_summary = format_plan_summary(editorial_plan, sections=sections_in_batch)
+        cover_wt = ((editorial_plan.get("coverStory") or {}).get("workingTitle") or "").strip()
+        anti_dup_line = (
+            f"\n【防重硬约束】本批中除「封面故事」外的所有栏目，标题与切入角度严禁与封面故事（{cover_wt or theme}）重复，必须严格按各自栏目的独立切入点撰写。"
+        )
+        batch_plan_note = f"\n\n{batch_summary}{anti_dup_line}"
+
+    slot_specs = []
+    need_charts = False
+    for s, c in sec_pairs:
+        t = SECTION_TARGETS.get(s, {"target_chars": 2200, "min_blocks": 12, "max_blocks": 20, "charts": 0, "sources": 6})
+        if t["charts"] > 0 and s != "图表精选":
+            need_charts = True
+        slot_specs.append(
+            {
+                "section": s,
+                "column": c,
+                "target_chars": t["target_chars"],
+                "blocks_range": f"{t['min_blocks']}–{t['max_blocks']}",
+                "chart_specs_count": 0 if s == "图表精选" else t["charts"],
+                "min_sources": t["sources"],
+            }
+        )
+
+    chart_section = f"\n{CHART_SPEC_GUIDE}\n" if need_charts else ""
+
+    batch_prompt = f"""请为《AI商业周刊》第 {no:02d} 期（主题：{theme}，数据截至：{asof}）撰写以下栏目的完整长文，返回 JSON 对象 `{{"articles": [...]}}`。
+
+本批必须逐篇写足以下 {len(slot_specs)} 篇文章（数量、顺序、`section` 字符串必须精确一致，**不要缩写成提纲**）：
+{json.dumps(slot_specs, ensure_ascii=False, indent=2)}
+
+【《经济学人》体例与硬性质量要求】
+1. **精准严谨朴实，绝不说大词**：禁用 {', '.join(BANNED_BUZZWORDS)}；用具体主体、具体数字、具体时间与统计口径写透商业机制与利益博弈。
+2. **写足目标篇幅与结构块**：严格达到上表每篇的 `target_chars` 字数与 `blocks_range` 块数；正文多用 `h`（清晰小节）、`p`（可含 `==关键判断==` 标黄）、`table`（财务/参数/竞品对比表）、`formula`（单位经济或算账公式）、`list`、`quote`、`note`、`ask`、`steps`（禁止 `stats`）。
+3. **辩论栏目要求**：只呈现正反双方各自最有力的论据、数据与反驳，**不要出现任何投票、投票截止日期或登录提示**。
+4. **来源链接要求**：每篇至少达到 `min_sources` 条真实来源（label 格式 `机构：标题（YYYY-MM-DD）`，url 必须为 `https://` 开头且含有效域名的外部网页，严禁填写 `/_blob/...` 或纯 slug，level 五选一）。
+5. **站内关联 `related`**：若正文引用或呼应了本周特别报道，可加入 `{{"label": "报道标题", "view": "<slug>"}}`（最多 4 条）。
+{chart_section}{dchart_note}{batch_plan_note}
+
+【周刊规范摘录】
+{issue_spec[:1600]}
+
+【完整课程提纲（请为每篇标注最贴合的 `module`）】
+{course_outline}
+
+【本周线索与全期调研】
+{week_ctx[:14000]}
+{plan_research_text[:4000]}
+{('【本批专项深度检索】\n' + batch_research_text) if batch_research_text else ''}
+
+【检索来源清单】
+{sources_text}
+
+请直接输出 `{{"articles": [...]}}` JSON。"""
+
+    batch_res = generate_json(batch_prompt, system=EDITORIAL_SYSTEM_PROMPT, pro=True, temperature=0.3, max_output_tokens=65536)
+    arts = [a for a in (batch_res.get("articles") or []) if isinstance(a, dict)]
+    return batch_idx, arts
 
 
 def generate_issue(
@@ -365,16 +825,26 @@ def generate_issue(
     force: bool = False,
     dry_run: bool = False,
     skip_pdf: bool = False,
+    skip_proofread: bool = False,
 ) -> dict[str, Any]:
     d = parse_day(day_str)
     day_iso = d.isoformat()
     meta_path = DATA_DIR / "issues" / f"{day_iso}.json"
-    if meta_path.exists() and not force and not dry_run:
-        print(f"[issue] {meta_path.name} 已存在，跳过（传 --force 覆盖）")
-        return json.loads(meta_path.read_text("utf-8"))
+    existing_no: int | None = None
+    if meta_path.exists():
+        existing_meta = json.loads(meta_path.read_text("utf-8"))
+        if isinstance(existing_meta.get("no"), int):
+            existing_no = existing_meta["no"]
+        if not force and not dry_run:
+            print(f"[issue] {meta_path.name} 已存在，跳过（传 --force 覆盖）")
+            return existing_meta
 
     prev_meta = latest_issue_meta()
-    no = (prev_meta["no"] + 1) if (prev_meta and isinstance(prev_meta.get("no"), int)) else 8
+    if existing_no is not None:
+        no = existing_no
+    else:
+        no = (prev_meta["no"] + 1) if (prev_meta and isinstance(prev_meta.get("no"), int)) else 8
+
     friday = d - dt.timedelta(days=1)
     date_label = fmt_date_cn(d)
     asof = f"{fmt_date_cn(friday)}（美股为美东{friday.month}月{friday.day}日收盘）"
@@ -383,14 +853,26 @@ def generate_issue(
     course_outline = load_spec("course_outline")
     issue_spec = load_spec("issue")[:3000]
 
-    print(f"[issue] 开始策划《AI商业周刊》第 {no:02d} 期（{date_label}）...")
+    editorial_plan = load_editorial_plan(d)
+    plan_full_block = ""
+    plan_front_block = ""
+    if editorial_plan is not None:
+        plan_full_summary = format_plan_summary(editorial_plan)
+        plan_front_summary = format_plan_summary(editorial_plan, sections=[])
+        next_ideas = [str(x).strip() for x in (editorial_plan.get("nextPreviewIdeas") or []) if str(x).strip()]
+        next_ideas_line = ("\n- 下期预告储备线索：" + "；".join(next_ideas)) if next_ideas else ""
+        plan_full_block = f"\n\n{plan_full_summary}{next_ideas_line}"
+        plan_front_block = f"\n\n{plan_front_summary}{next_ideas_line}"
+        print(f"[issue] 已加载周一选题会框架：data/plans/{editorial_plan.get('issueDay', day_iso)}.json（status={editorial_plan.get('status', 'draft')}）")
+
+    print(f"[issue] 开始策划《AI商业周刊》第 {no:02d} 期（{date_label}，27 篇标准版式）...")
     plan_research = research_with_search(
         f"""今天是 {date_label}（{day_iso}）。请结合本周（截至 {friday.isoformat()}）AI 商业与产业链最重要事件，为《AI商业周刊》第 {no:02d} 期做整期选题策划与核心事实核查。
 
 本周线索：
-{week_ctx[:16000]}
+{week_ctx[:16000]}{plan_full_block}
 
-请补充检索本周最重要的：1) 封面故事核心事实与数字；2) 行业辩论正反双方真实论据；3) 独角兽融资、人物动态、企业落地案例、本周辟误辟谣线索。请附带权威来源链接。""",
+请补充检索本周最重要的：1) 封面故事核心事实与数字；2) 行业辩论正反双方真实论据；3) 4 家重点公司观察、独角兽融资、人物动态、海外+中国企业落地案例、本周辟误线索。请附带权威来源链接。""",
         system=EDITORIAL_SYSTEM_PROMPT,
         pro=True,
     )
@@ -401,11 +883,11 @@ def generate_issue(
 
 输出 JSON 结构：
 {{
-  "theme": "30–55字本期核心主题句（与封面故事呼应）",
+  "theme": "30–55字本期核心主题句（与封面故事呼应，朴实有力、不说大词）",
   "front": {{
     "title": "卷首语标题（12–28字）",
-    "byline": "发刊辞 / 卷首语作者（如：编者）",
-    "paras": ["5–7段卷首语正文，每段120–240字，克制有洞察"],
+    "byline": "编者",
+    "paras": ["6–8段卷首语正文，每段150–260字，精准严谨朴实，含具体数字与本期导读"],
     "figures": [
       {{
         "value": "数字字符串",
@@ -416,7 +898,7 @@ def generate_issue(
     ]
   }}
 }}
-要求：`front.figures` 严格放 4 条，所有 URL 来自下方来源清单。
+要求：`front.figures` 严格放 4 条，所有 URL 必须来自下方检索来源清单（必须是真实 https:// 外部链接，严禁填站内 slug）。{plan_front_block}
 
 【本周线索】
 {week_ctx[:16000]}
@@ -430,7 +912,9 @@ def generate_issue(
     plan_obj = generate_json(front_prompt, system=EDITORIAL_SYSTEM_PROMPT, pro=True, temperature=0.3)
     fallback_sources: list[dict[str, str]] = []
     for s in plan_research.sources:
-        cs = _sanitize_source({"label": s.get("title") or s.get("url"), "url": s.get("url"), "level": "第三方可核实"})
+        s_title = s.get("title") if isinstance(s, dict) else getattr(s, "title", "")
+        s_url = s.get("url") if isinstance(s, dict) else getattr(s, "url", "")
+        cs = _sanitize_source({"label": s_title or s_url, "url": s_url, "level": "第三方可核实"})
         if cs:
             fallback_sources.append(cs)
 
@@ -449,56 +933,45 @@ def generate_issue(
                 cleaned_front_figs.append(fg)
         front["figures"] = cleaned_front_figs
 
-    # 第二步：分 4 批生成全期 18 个核心栏目的文章
+    # 第二步：4 线程并发撰写 16 个高聚焦批次（共 27 篇）
+    batch_results: dict[int, list[dict[str, Any]]] = {}
+    max_workers = 1 if dry_run else 4
+    do_batch_search = not dry_run
+    with ThreadPoolExecutor(max_workers=max_workers) as pool:
+        futs = [
+            pool.submit(
+                _write_one_batch,
+                bidx,
+                bname,
+                spairs,
+                no=no,
+                theme=theme,
+                asof=asof,
+                date_label=date_label,
+                friday_iso=friday.isoformat(),
+                week_ctx=week_ctx,
+                plan_research_text=plan_research.text,
+                base_sources=plan_research.sources,
+                week_dcharts=week_dcharts,
+                editorial_plan=editorial_plan,
+                course_outline=course_outline,
+                issue_spec=issue_spec,
+                do_batch_search=do_batch_search,
+            )
+            for bidx, (bname, spairs) in enumerate(ARTICLE_BATCHES)
+        ]
+        for fut in futs:
+            bidx, arts = fut.result()
+            batch_results[bidx] = arts
+
     articles: list[dict[str, Any]] = []
     art_idx = 1
-    for batch_name, sec_pairs in ARTICLE_BATCHES:
-        print(f"[issue] 正在撰写批次：{batch_name}...")
-        dchart_note = ""
-        if any(s == "图表精选" for s, _ in sec_pairs) and week_dcharts:
-            dchart_note = "\n本周已生成的每日图表（请在「图表精选」文章的 `figures` 中直接引用其中 1–2 张的 `url`）：\n" + json.dumps(
-                [{"day": c.get("day"), "title": c.get("title"), "url": c.get("url"), "caption": c.get("caption")} for c in week_dcharts],
-                ensure_ascii=False,
-            )
-
-        batch_prompt = f"""请为《AI商业周刊》第 {no:02d} 期（主题：{theme}，数据截至：{asof}）撰写以下栏目的文章，返回 JSON 对象 `{{"articles": [...]}}`。
-
-本批需撰写的栏目列表（顺序与 `section` 字符串必须精确一致）：
-{json.dumps([{"section": s, "column": c} for s, c in sec_pairs], ensure_ascii=False)}
-
-【每篇文章字段要求】
-- `section`: 精确匹配上表
-- `column`: 栏目名
-- `title`: 标题（10–36字）
-- `deck`: 导语/摘要（60–160字）
-- `byline`: 署名（如 `"本刊产业组"`、`"本刊资本市场组"`）
-- `minutes`: 预计阅读分钟数（整数 4–15）
-- `module`: 对照课程提纲填写（如 `"课程模块三 · 3.1"`）
-- `body`: 8–16 个正文块，仅允许 `t` 为 `h`/`p`/`list`/`table`/`note`/`ask`/`quote`/`formula`/`steps`（禁止 `stats`）；`p` 和 `list` 中可用 `==关键判断==` 标黄；若为「辩论」栏目，请清晰呈现正方与反方各自的核心论据与证据，**不要出现任何投票、投票截止日期或登录提示**。
-- `sources`: 2–8 条真实来源（label 格式 `机构：标题（YYYY-MM-DD）`，url 必须为 `https://` 开头的外部网页链接并来自下方来源清单，严禁填写 `/_blob/...`，level 五选一）。
-- `related`: 可为空数组 `[]`；若正文引用或呼应了本周特别报道，可加入 `{{"label": "报道标题", "view": "<slug>"}}`（最多 4 条，每条须含 `label` 与 `view`）。
-{dchart_note}
-
-【周刊规范摘录】
-{issue_spec[:1800]}
-
-【课程提纲】
-{course_outline}
-
-【本周线索与调研】
-{week_ctx[:16000]}
-{plan_research.text[:4500]}
-
-【检索来源清单】
-{sources_text}
-
-请直接输出 `{{"articles": [...]}}` JSON。"""
-
-        batch_res = generate_json(batch_prompt, system=EDITORIAL_SYSTEM_PROMPT, pro=True, temperature=0.3)
-        for art in batch_res.get("articles") or []:
-            if isinstance(art, dict):
-                articles.append(_sanitize_article(art, art_idx, no, fallback_sources=fallback_sources))
-                art_idx += 1
+    for bidx in range(len(ARTICLE_BATCHES)):
+        for art in batch_results.get(bidx) or []:
+            sanitized = _sanitize_article(art, art_idx, no, fallback_sources=fallback_sources, dry_run=dry_run)
+            _attach_week_dcharts(sanitized, week_dcharts, no, art_idx)
+            articles.append(sanitized)
+            art_idx += 1
 
     cover_title = next((a.get("title", theme) for a in articles if a.get("section") == "封面故事"), theme)
     print(f"[issue] 正在创作封面版画插图（{cover_title}）...")
@@ -530,7 +1003,14 @@ def generate_issue(
         "coverArt": cover_art,
     }
 
-    # 第三步：生成 A4 PDF 并存入 assets/blob/
+    # 第三步：发刊前双层校对（程序硬校对 + 独立终校复核）
+    content_doc, proofread_md = proofread_issue(
+        content_doc,
+        run_llm_pass=not skip_proofread,
+        dry_run=dry_run,
+    )
+
+    # 第四步：生成 A4 PDF 并存入 assets/blob/
     pdf_name = f"AI商业周刊-第{no:02d}期-{day_iso.replace('-', '')}.pdf"
     if not dry_run and not skip_pdf:
         print(f"[issue] 正在排版并打印 A4 PDF：{pdf_name} ...")
@@ -549,6 +1029,11 @@ def generate_issue(
                 "pages": pdf_info["pages"],
             }
             print(f"[issue] PDF 生成完成：{pdf_info['pages']} 页，{pdf_info['sizeBytes'] / 1024 / 1024:.2f} MB")
+            # 更新校对报告中的 PDF 统计
+            proofread_md = proofread_md.replace(
+                "- **A4 PDF**：待渲染 页 / 0.0 MB",
+                f"- **A4 PDF**：{pdf_info['pages']} 页 / {pdf_info['sizeBytes'] / 1024 / 1024:.2f} MB（`{pdf_url}`）",
+            )
 
     errs = validate_against_schema("issue", content_doc)
     if errs:
@@ -557,6 +1042,11 @@ def generate_issue(
     if dry_run:
         print(f"[issue] dry-run 第 {no:02d} 期：{theme}，共 {len(articles)} 篇文章")
         return content_doc
+
+    # 写入校对报告（供 GitHub PR 审读展示，不进入 docs/）
+    proofread_path = DATA_DIR / "issues" / f"{day_iso}.proofread.md"
+    proofread_path.write_text(proofread_md, encoding="utf-8")
+    print(f"[issue] 已写入校对报告：{proofread_path}")
 
     content_bytes = (json.dumps(content_doc, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
     content_id, _ = store_blob(content_bytes, "json")
@@ -580,18 +1070,19 @@ def generate_issue(
         raise RuntimeError("周刊元信息校验失败: " + "; ".join(meta_errs[:5]))
 
     save_json(meta_path, meta_doc)
-    print(f"[issue] 已写入 {meta_path}（contentAsset={content_id}，共 {len(articles)} 篇文章）")
+    print(f"[issue] 已写入 {meta_path}（第 {no:02d} 期，contentAsset={content_id}，共 {len(articles)} 篇文章）")
     return meta_doc
 
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="生成 AI商业周刊 完整周刊与 PDF")
     ap.add_argument("--day", help="周六日期 YYYY-MM-DD（默认北京时间今日）")
-    ap.add_argument("--force", action="store_true", help="覆盖已存在期次")
+    ap.add_argument("--force", action="store_true", help="覆盖已存在期次（保留原期号）")
     ap.add_argument("--dry-run", action="store_true", help="仅测试不落盘")
     ap.add_argument("--skip-pdf", action="store_true", help="跳过 PDF 打印")
+    ap.add_argument("--skip-proofread", action="store_true", help="跳过独立 LLM 终校（仅跑程序硬校对）")
     args = ap.parse_args()
-    generate_issue(args.day, force=args.force, dry_run=args.dry_run, skip_pdf=args.skip_pdf)
+    generate_issue(args.day, force=args.force, dry_run=args.dry_run, skip_pdf=args.skip_pdf, skip_proofread=args.skip_proofread)
 
 
 if __name__ == "__main__":

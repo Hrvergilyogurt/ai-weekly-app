@@ -4,7 +4,7 @@ on:
   schedule:
     # 北京时间每周六 08:25（UTC 00:25）：一周行业纵览
     - cron: "25 0 * * 6"
-    # 北京时间每周六 09:45（UTC 01:45）：完整周刊 + 封面 + PDF
+    # 北京时间每周六 09:45（UTC 01:45）：完整周刊 + 封面 + PDF（先发审读 PR）
     - cron: "45 1 * * 6"
     # 北京时间每周一 08:00（UTC 00:00）：数据周报图表
     - cron: "0 0 * * 1"
@@ -23,7 +23,7 @@ on:
         type: string
         default: ""
       force:
-        description: "若当期已存在则覆盖重新生成"
+        description: "若当期已存在则覆盖重新生成（保留原期号）"
         type: boolean
         default: false
       skip_pdf:
@@ -33,6 +33,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 concurrency:
   group: ai-weekly-publish
@@ -41,12 +42,13 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
       GEMINI_PRO_MODEL: ${{ vars.GEMINI_PRO_MODEL || vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
       GEMINI_BASE_URL: ${{ vars.GEMINI_BASE_URL || '' }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -58,20 +60,26 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Decide task
+      - name: Decide task and target day
         id: pick
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "task=${{ inputs.task }}" >> "$GITHUB_OUTPUT"
+            TASK="${{ inputs.task }}"
           elif [ "${{ github.event.schedule }}" = "25 0 * * 6" ]; then
-            echo "task=weekly" >> "$GITHUB_OUTPUT"
+            TASK="weekly"
           elif [ "${{ github.event.schedule }}" = "45 1 * * 6" ]; then
-            echo "task=issue" >> "$GITHUB_OUTPUT"
+            TASK="issue"
           elif [ "${{ github.event.schedule }}" = "0 0 * * 1" ]; then
-            echo "task=charts" >> "$GITHUB_OUTPUT"
+            TASK="charts"
           else
-            echo "task=weekly" >> "$GITHUB_OUTPUT"
+            TASK="weekly"
           fi
+          TARGET_DAY="${{ inputs.day }}"
+          if [ -z "$TARGET_DAY" ]; then
+            TARGET_DAY=$(TZ=Asia/Shanghai date +%Y-%m-%d)
+          fi
+          echo "task=$TASK" >> "$GITHUB_OUTPUT"
+          echo "day=$TARGET_DAY" >> "$GITHUB_OUTPUT"
 
       - name: Install Python dependencies
         run: pip install --quiet jsonschema
@@ -96,7 +104,72 @@ jobs:
           fi
           python3 -m scripts.gen.run "${ARGS[@]}"
 
-      - name: Commit and push if changed
+      - name: Locate generated PDF for review artifact
+        if: steps.pick.outputs.task == 'issue'
+        id: pdfinfo
+        run: |
+          DAY="${{ steps.pick.outputs.day }}"
+          python3 - "$DAY" <<'PY' >> "$GITHUB_OUTPUT"
+          import json, sys
+          from pathlib import Path
+          day = sys.argv[1]
+          meta = json.loads(Path(f"data/issues/{day}.json").read_text("utf-8"))
+          print(f"no={meta.get('no', 0):02d}")
+          pdf = meta.get("pdf") or {}
+          if pdf.get("id"):
+              print(f"pdf_path=assets/blob/{pdf['id']}.pdf")
+              print(f"pdf_name={pdf.get('name', f'issue-{day}.pdf')}")
+              print(f"pdf_pages={pdf.get('pages', 0)}")
+          PY
+
+      - name: Upload A4 PDF for review
+        if: steps.pick.outputs.task == 'issue' && steps.pdfinfo.outputs.pdf_path != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: AI商业周刊-第${{ steps.pdfinfo.outputs.no }}期-${{ steps.pick.outputs.day }}-审读PDF
+          path: ${{ steps.pdfinfo.outputs.pdf_path }}
+          retention-days: 30
+
+      - name: Commit and open Review PR (issue - Option A 先审后发)
+        if: steps.pick.outputs.task == 'issue'
+        run: |
+          DAY="${{ steps.pick.outputs.day }}"
+          NO="${{ steps.pdfinfo.outputs.no }}"
+          BRANCH="issue-review/${DAY}"
+          git config user.name "AI商业周刊 自动采编"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add data assets/blob docs
+          if git diff --cached --quiet; then
+            echo "没有新变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "周刊审读：第 ${NO} 期（${DAY}，含校对报告与 A4 PDF）"
+          git push --force-with-lease -u origin "$BRANCH"
+
+          BODY_FILE="/tmp/pr_body.md"
+          {
+            echo "## 审读确认后点击 Merge 即可发布到网站与 App"
+            echo ""
+            echo "- **期号与日期**：第 ${NO} 期（${DAY}）"
+            echo "- **A4 PDF 审读下载**：请在本 Run 页面顶部 Artifacts 下载，或合并后访问线上 PDF"
+            echo "- **Run 日志与下载**：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo ""
+            if [ -f "data/issues/${DAY}.proofread.md" ]; then
+              cat "data/issues/${DAY}.proofread.md"
+            fi
+          } > "$BODY_FILE"
+
+          EXISTING=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh pr edit "$EXISTING" --title "审读发刊：AI商业周刊 第 ${NO} 期（${DAY}）" --body-file "$BODY_FILE"
+            echo "已更新审读 PR #${EXISTING}"
+          else
+            gh pr create --base main --head "$BRANCH" --title "审读发刊：AI商业周刊 第 ${NO} 期（${DAY}）" --body-file "$BODY_FILE"
+          fi
+
+      - name: Commit and push directly (weekly / charts)
+        if: steps.pick.outputs.task != 'issue'
         run: |
           git config user.name "AI商业周刊 自动采编"
           git config user.email "github-actions[bot]@users.noreply.github.com"

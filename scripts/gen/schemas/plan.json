@@ -1,0 +1,365 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "plan",
+  "description": "AI商业周刊 周一选题会框架 (data/plans/YYYY-MM-DD.json，以目标周六发刊日命名)",
+  "type": "object",
+  "required": [
+    "issueDay",
+    "issueNo",
+    "meetingDay",
+    "weekRange",
+    "status",
+    "generated",
+    "theme",
+    "coverStory",
+    "special",
+    "weeklyGuidance",
+    "columns"
+  ],
+  "properties": {
+    "issueDay": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "目标周六正刊发刊日期，与 data/issues/YYYY-MM-DD.json 及 data/weekly/YYYY-MM-DD.json 一致"
+    },
+    "issueNo": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 999
+    },
+    "meetingDay": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "选题会召开日期（通常为目标周六前 5 天的周一）"
+    },
+    "weekRange": {
+      "type": "string",
+      "minLength": 7,
+      "maxLength": 24,
+      "description": "本期覆盖统计周期，如 12月12日—12月18日"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "confirmed", "locked"],
+      "description": "draft=周一自动初稿（软引导）；confirmed=编辑确认（主方向）；locked=锁定核心选题（强约束）"
+    },
+    "reviewedBy": {
+      "type": "string",
+      "maxLength": 60
+    },
+    "reviewedAt": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 40
+    },
+    "updatedAt": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 40,
+      "description": "最近一次修订或状态更新的 ISO 时间戳"
+    },
+    "editorialNotes": {
+      "type": "string",
+      "maxLength": 2000,
+      "description": "主编/编辑部人工补充指令与覆盖说明（所有下游生成器置顶读取）"
+    },
+    "generated": {
+      "type": "object",
+      "required": ["at", "by"],
+      "properties": {
+        "at": { "type": "string", "minLength": 10 },
+        "by": { "type": "string", "minLength": 1 }
+      }
+    },
+    "inputsSummary": {
+      "type": "object",
+      "description": "周一选题会实际消费的上游信号快照，便于溯源",
+      "properties": {
+        "prevIssueDay": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "prevIssueNo": { "type": "integer", "minimum": 1 },
+        "prevTheme": { "type": "string", "maxLength": 120 },
+        "briefDays": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "maxItems": 10
+        },
+        "chartsAsOf": { "type": "string", "maxLength": 30 },
+        "activeWatchers": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^watch-[a-z0-9-]+$" },
+          "maxItems": 8
+        },
+        "recentSpecials": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^[a-z0-9-]{1,48}$" },
+          "maxItems": 10
+        }
+      }
+    },
+    "theme": {
+      "type": "string",
+      "minLength": 12,
+      "maxLength": 80,
+      "description": "本期总主题一句话假设（供封面故事、卷首语及全刊定调）"
+    },
+    "coverStory": {
+      "type": "object",
+      "required": ["workingTitle", "hypothesis", "module", "keyDataToVerify", "falsificationCriteria"],
+      "properties": {
+        "workingTitle": { "type": "string", "minLength": 6, "maxLength": 60 },
+        "hypothesis": { "type": "string", "minLength": 20, "maxLength": 400 },
+        "module": { "type": "string", "minLength": 3, "maxLength": 80 },
+        "keyDataToVerify": {
+          "type": "array",
+          "items": { "type": "string", "maxLength": 160 },
+          "minItems": 2,
+          "maxItems": 6
+        },
+        "falsificationCriteria": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 240,
+          "description": "周二至周五若出现何种信号，应调整封面角度或切换备选封面"
+        },
+        "backupAngle": { "type": "string", "maxLength": 200 },
+        "coverArtConcept": { "type": "string", "maxLength": 200, "description": "三色木刻版画封面核心隐喻提示" },
+        "relatedTrackers": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^watch-[a-z0-9-]+$" },
+          "maxItems": 4
+        }
+      }
+    },
+    "special": {
+      "type": "object",
+      "required": ["targetDay", "selected", "primary", "backups"],
+      "description": "周三特别报道（gen_special.py）选题计划",
+      "properties": {
+        "targetDay": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "预计发布日（通常为本周三）"
+        },
+        "selected": {
+          "type": "string",
+          "enum": ["primary", "backup_1", "backup_2", "skip"],
+          "description": "人工可一键切换采纳主选题、备选或本周跳过"
+        },
+        "primary": {
+          "type": "object",
+          "required": ["workingTitle", "suggestedSlug", "angle", "module", "keyQuestions", "mustCheckData"],
+          "properties": {
+            "workingTitle": { "type": "string", "minLength": 8, "maxLength": 60 },
+            "suggestedSlug": { "type": "string", "pattern": "^[a-z0-9-]{3,40}$" },
+            "angle": { "type": "string", "minLength": 15, "maxLength": 300 },
+            "module": { "type": "string", "minLength": 3, "maxLength": 80 },
+            "tracker": {
+              "type": "string",
+              "pattern": "^(|watch-[a-z0-9-]+)$",
+              "description": "关联既有 watch-* 面板，留空则不挂接"
+            },
+            "keyQuestions": {
+              "type": "array",
+              "items": { "type": "string", "maxLength": 140 },
+              "minItems": 2,
+              "maxItems": 5
+            },
+            "mustCheckData": {
+              "type": "array",
+              "items": { "type": "string", "maxLength": 140 },
+              "minItems": 2,
+              "maxItems": 6
+            },
+            "promoteToIssueSection": {
+              "type": "string",
+              "enum": ["", "封面故事", "深度", "热点话题", "行业分析"],
+              "description": "周六正刊拟改编/呼应的栏目"
+            }
+          }
+        },
+        "backups": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["workingTitle", "suggestedSlug", "angle", "module", "keyQuestions", "mustCheckData"],
+            "properties": {
+              "workingTitle": { "type": "string", "minLength": 8, "maxLength": 60 },
+              "suggestedSlug": { "type": "string", "pattern": "^[a-z0-9-]{3,40}$" },
+              "angle": { "type": "string", "minLength": 15, "maxLength": 300 },
+              "module": { "type": "string", "minLength": 3, "maxLength": 80 },
+              "tracker": {
+                "type": "string",
+                "pattern": "^(|watch-[a-z0-9-]+)$",
+                "description": "关联既有 watch-* 面板，留空则不挂接"
+              },
+              "keyQuestions": {
+                "type": "array",
+                "items": { "type": "string", "maxLength": 140 },
+                "minItems": 2,
+                "maxItems": 5
+              },
+              "mustCheckData": {
+                "type": "array",
+                "items": { "type": "string", "maxLength": 140 },
+                "minItems": 2,
+                "maxItems": 6
+              },
+              "promoteToIssueSection": {
+                "type": "string",
+                "enum": ["", "封面故事", "深度", "热点话题", "行业分析"],
+                "description": "周六正刊拟改编/呼应的栏目"
+              }
+            }
+          }
+        }
+      }
+    },
+    "weeklyGuidance": {
+      "type": "object",
+      "required": ["focusThemes", "watchSegments", "bubbleWatch", "calendarEvents"],
+      "description": "周六「一周行业纵览」（gen_weekly.py）重点引导",
+      "properties": {
+        "focusThemes": {
+          "type": "array",
+          "items": { "type": "string", "maxLength": 120 },
+          "minItems": 2,
+          "maxItems": 5
+        },
+        "watchSegments": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": ["seg", "reason"],
+            "properties": {
+              "seg": {
+                "type": "string",
+                "enum": [
+                  "能源与数据中心",
+                  "计算芯片与制造",
+                  "存储与网络",
+                  "云与新云",
+                  "模型与 Token 经济",
+                  "应用、软件与入口",
+                  "中国 AI 产业链",
+                  "资本市场",
+                  "就业与应用",
+                  "宏观与政策"
+                ]
+              },
+              "reason": { "type": "string", "minLength": 8, "maxLength": 160 }
+            }
+          }
+        },
+        "bubbleWatch": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["dim", "checkpoint"],
+            "properties": {
+              "dim": { "type": "string", "enum": ["val", "debt", "crowd", "cash"] },
+              "checkpoint": { "type": "string", "minLength": 8, "maxLength": 160 }
+            }
+          }
+        },
+        "calendarEvents": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "required": ["date", "event", "watch"],
+            "properties": {
+              "date": { "type": "string", "maxLength": 16 },
+              "event": { "type": "string", "maxLength": 120 },
+              "watch": { "type": "string", "maxLength": 240 }
+            }
+          }
+        }
+      }
+    },
+    "columns": {
+      "type": "array",
+      "minItems": 18,
+      "maxItems": 32,
+      "description": "周六正刊 18 个固定栏目的分栏选题框架（对齐 27 篇标准版式，允许 25–29 篇及同一 section 多篇规划，供 gen_issue.py 按批次或逐篇注入）",
+      "items": {
+        "type": "object",
+        "required": ["section", "workingTitle", "angle", "module", "flexibility"],
+        "properties": {
+          "section": {
+            "type": "string",
+            "enum": [
+              "封面故事", "社论", "辩论", "热点话题",
+              "深度", "行业分析", "资本市场", "公司观察",
+              "本周独角兽", "人物", "AI 进程", "创业观察", "企业案例",
+              "用 AI 的人", "AI 实操", "文艺与传媒", "图表精选", "本周辟误"
+            ]
+          },
+          "column": { "type": "string", "maxLength": 30 },
+          "workingTitle": { "type": "string", "minLength": 4, "maxLength": 60 },
+          "angle": { "type": "string", "minLength": 12, "maxLength": 260, "description": "核心切入点、要回答的问题与禁止与封面及其他文章重复的边界" },
+          "module": { "type": "string", "minLength": 3, "maxLength": 80 },
+          "flexibility": {
+            "type": "string",
+            "enum": ["fixed", "adaptable", "open"],
+            "description": "fixed=强约束；adaptable=按周中进展微调；open=视周二至周五突发定稿"
+          },
+          "target_chars": {
+            "type": "integer",
+            "minimum": 500,
+            "maximum": 20000,
+            "description": "本篇目标字数（如封面故事 6500–8000、深度 4000–6000、人物 4000+）"
+          },
+          "chart_ideas": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1, "maxLength": 160 },
+            "maxItems": 6,
+            "description": "计划为本篇配置的 SVG 图表/信息图选题（如封面 3–4 张、深度各 2 张、公司观察各 1 张、图表精选引用本周 dcharts 4–5 张）"
+          },
+          "followUpFrom": { "type": "string", "maxLength": 120, "description": "若承接上期文章、特别报道或 watch 节点，注明出处" },
+          "watchDuringWeek": { "type": "string", "maxLength": 160, "description": "周二至周五需要持续跟踪的验证信号" },
+          "relatedViews": { "type": "array", "items": { "type": "string", "maxLength": 48 }, "maxItems": 4 },
+          "notes": { "type": "string", "maxLength": 200 }
+        }
+      }
+    },
+    "dailyGuidance": {
+      "type": "object",
+      "description": "可选：给周二至周五 brief / dchart / watch 的软性采编侧重",
+      "properties": {
+        "briefPriorities": { "type": "array", "items": { "type": "string", "maxLength": 120 }, "maxItems": 5 },
+        "dchartIdeas": { "type": "array", "items": { "type": "string", "maxLength": 120 }, "maxItems": 5 },
+        "watchPriorities": { "type": "array", "items": { "type": "string", "maxLength": 120 }, "maxItems": 5 }
+      }
+    },
+    "nextPreviewIdeas": {
+      "type": "array",
+      "items": { "type": "string", "maxLength": 200 },
+      "maxItems": 6,
+      "description": "可选：提前储备供周六正刊 next（下期预告）参考的线索"
+    },
+    "sources": {
+      "type": "array",
+      "maxItems": 40,
+      "description": "可选：选题会调研检索到的参考来源",
+      "items": {
+        "type": "object",
+        "required": ["label", "url", "level"],
+        "properties": {
+          "label": { "type": "string", "minLength": 2, "maxLength": 200 },
+          "url": { "type": "string", "pattern": "^https?://" },
+          "level": {
+            "type": "string",
+            "enum": ["企业披露", "第三方可核实", "第三方估算", "本刊推算", "媒体转述"]
+          }
+        }
+      }
+    }
+  }
+}

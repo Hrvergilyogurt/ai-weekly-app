@@ -10,6 +10,7 @@
   python3 -m scripts.gen.run issue [--day YYYY-MM-DD] [--force] [--skip-pdf]
   python3 -m scripts.gen.run charts [--day YYYY-MM-DD]
   python3 -m scripts.gen.run special [--topic "题目"] [--slug slug] [--day YYYY-MM-DD]
+  python3 -m scripts.gen.run plan [--mode plan|revise|approve|lock|sync] [--day YYYY-MM-DD] [--feedback "..."]
   python3 -m scripts.gen.run build-check
 """
 
@@ -43,7 +44,10 @@ def run_build_and_check() -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="AI商业周刊 内容生成与构建入口")
-    ap.add_argument("task", choices=["brief", "dchart", "watch", "daily", "weekly", "issue", "charts", "special", "build-check"])
+    ap.add_argument(
+        "task",
+        choices=["brief", "dchart", "watch", "daily", "weekly", "issue", "charts", "special", "plan", "build-check"],
+    )
     ap.add_argument("--day", help="目标日期 YYYY-MM-DD（默认北京时间今日）")
     ap.add_argument("--force", action="store_true", help="覆盖当日已有文件")
     ap.add_argument("--dry-run", action="store_true", help="试运行，不写盘、不构建")
@@ -52,6 +56,10 @@ def main() -> None:
     ap.add_argument("--only", help="watch/charts 任务仅运行单个文件")
     ap.add_argument("--topic", help="special 任务指定题目")
     ap.add_argument("--slug", help="special 任务指定 slug")
+    ap.add_argument("--mode", choices=["plan", "revise", "approve", "lock", "sync"], default="plan", help="plan 任务执行模式")
+    ap.add_argument("--feedback", default="", help="plan 任务人工修改意见或初始侧重")
+    ap.add_argument("--reviewer", default="", help="plan 任务审阅人标识")
+    ap.add_argument("--issue-body-out", help="plan 任务将渲染的 Markdown 纪要写入指定文件路径")
     args = ap.parse_args()
 
     if args.task == "build-check":
@@ -93,7 +101,18 @@ def main() -> None:
         charts_main()
     elif args.task == "special":
         from .gen_special import generate_special
-        generate_special(args.topic, slug=args.slug, day_str=args.day, dry_run=args.dry_run)
+        generate_special(args.topic, slug=args.slug, day_str=args.day, force=args.force, dry_run=args.dry_run)
+    elif args.task == "plan":
+        from .gen_plan import generate_plan
+        generate_plan(
+            args.day,
+            mode=args.mode,
+            feedback=args.feedback,
+            reviewer=args.reviewer,
+            force=args.force,
+            dry_run=args.dry_run,
+            issue_body_out=args.issue_body_out,
+        )
 
     if not args.dry_run and not args.skip_build:
         run_build_and_check()

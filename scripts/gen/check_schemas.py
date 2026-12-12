@@ -68,6 +68,9 @@ def main() -> int:
             issue_blobs.append(cand)
     targets.insert(4, ("issues (contentAsset)", "issue", issue_blobs))
 
+    if (DATA / "plans").exists():
+        targets.append(("plans", "plan", sorted((DATA / "plans").glob("*.json"))))
+
     for label, schema_name, paths in targets:
         ok, fail = validate_files(label, schema_name, paths)
         total_ok += ok

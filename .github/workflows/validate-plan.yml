@@ -1,0 +1,33 @@
+name: Validate Editorial Plans (选题会 JSON 校验)
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "data/plans/**"
+  pull_request:
+    paths:
+      - "data/plans/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install --quiet jsonschema
+
+      - name: Validate schemas
+        run: python3 scripts/gen/check_schemas.py

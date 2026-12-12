@@ -21,6 +21,7 @@ from .common import (
     fmt_asof_bj,
     fmt_date_cn,
     iso_bj,
+    load_editorial_plan,
     load_recent_docs,
     load_spec,
     normalize_url_https,
@@ -40,7 +41,27 @@ def _render_chart_svg(spec: dict[str, Any]) -> str:
     return render(spec)
 
 
-def _build_research_prompt(day_str: str, today_brief: dict[str, Any] | None, recent_titles: list[str]) -> str:
+def _format_dchart_plan_hint(plan: dict[str, Any] | None) -> str:
+    if not isinstance(plan, dict):
+        return ""
+    dg = plan.get("dailyGuidance")
+    ideas = [str(x).strip() for x in (dg.get("dchartIdeas") or []) if str(x).strip()] if isinstance(dg, dict) else []
+    if not ideas:
+        return ""
+    return (
+        "\n本周选题会「每日一图」候选方向（次于今日简报重大突发数据，如尚未成图可优先考虑）：\n"
+        + "\n".join(f"- {x}" for x in ideas[:5])
+        + "\n"
+    )
+
+
+def _build_research_prompt(
+    day_str: str,
+    today_brief: dict[str, Any] | None,
+    recent_titles: list[str],
+    *,
+    plan_hint: str = "",
+) -> str:
     brief_hint = ""
     if today_brief:
         titles = [it.get("title", "") for it in (today_brief.get("items") or [])]
@@ -51,7 +72,7 @@ def _build_research_prompt(day_str: str, today_brief: dict[str, Any] | None, rec
 {brief_hint}
 
 近 10 期图表题目（请勿重复）：
-{avoid}
+{avoid}{plan_hint}
 
 要求：
 1. 数据必须来自一手财报、政府/央行/监管机构公告、行业研究机构或主流财经媒体，且包含完整的具体数值序列（至少 4–10 个数据点，适合画成横条图 hbar、柱状图 column 或折线图 line）。
@@ -159,9 +180,12 @@ def generate_dchart(day_str: str | None = None, *, force: bool = False, dry_run:
     sample = recent[-1] if recent else None
     spec_text = load_spec("dcharts")
 
+    plan = load_editorial_plan(d)
+    plan_hint = _format_dchart_plan_hint(plan)
+
     print(f"[dchart] 正在检索 {day_iso} 的今日图表数据...")
     research = research_with_search(
-        _build_research_prompt(day_iso, today_brief, recent_titles),
+        _build_research_prompt(day_iso, today_brief, recent_titles, plan_hint=plan_hint),
         system=EDITORIAL_SYSTEM_PROMPT,
     )
     print(f"[dchart] 检索完成：获取 {len(research.sources)} 条来源链接")

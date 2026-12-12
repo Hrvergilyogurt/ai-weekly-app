@@ -18,6 +18,7 @@ from .common import (
     EDITORIAL_SYSTEM_PROMPT,
     GENERATOR_BY,
     iso_utc,
+    load_editorial_plan,
     load_recent_docs,
     load_spec,
     normalize_url_https,
@@ -40,6 +41,41 @@ SEGMENTS_10 = [
     "就业与应用",
     "宏观与政策",
 ]
+
+
+def _format_weekly_plan_guidance(plan: dict[str, Any] | None) -> str:
+    """将周一选题会计划中的 weeklyGuidance / theme / editorialNotes 格式化为周纵览提示块。"""
+    if not isinstance(plan, dict):
+        return ""
+    status = str(plan.get("status") or "draft")
+    lines = [f"【本周周一选题会引导（status={status}）】"]
+    notes = (plan.get("editorialNotes") or "").strip()
+    if notes:
+        lines.append(f"- 主编备注（高优先级）：{notes}")
+    theme = (plan.get("theme") or "").strip()
+    if theme:
+        lines.append(f"- 本期总主题：{theme}")
+    wg = plan.get("weeklyGuidance")
+    if isinstance(wg, dict):
+        ft = [str(x).strip() for x in (wg.get("focusThemes") or []) if str(x).strip()]
+        if ft:
+            lines.append("- 本周焦点主题：" + "；".join(ft))
+        ws = wg.get("watchSegments") or []
+        if ws:
+            seg_bits = [f"{x.get('seg', '')}（{x.get('reason', '')}）" for x in ws if isinstance(x, dict)]
+            if seg_bits:
+                lines.append("- 重点盯防产业链环节：" + "；".join(seg_bits))
+        bw = wg.get("bubbleWatch") or []
+        if bw:
+            bw_bits = [f"{x.get('dim', '')}：{x.get('checkpoint', '')}" for x in bw if isinstance(x, dict)]
+            if bw_bits:
+                lines.append("- 泡沫四维重点验证点：" + "；".join(bw_bits))
+        ce = wg.get("calendarEvents") or []
+        if ce:
+            ce_bits = [f"{x.get('date', '')} {x.get('event', '')}（{x.get('watch', '')}）" for x in ce if isinstance(x, dict)]
+            if ce_bits:
+                lines.append("- 本周已预设硬日程（请回看结果并更新）：" + "；".join(ce_bits))
+    return "\n".join(lines)
 
 
 def _collect_week_briefs(saturday: dt.date) -> list[dict[str, Any]]:
@@ -84,10 +120,14 @@ def generate_weekly(day_str: str | None = None, *, force: bool = False, dry_run:
         for b in week_briefs
     ) or "（本周暂无本地简报，请直接联网汇总过去 7 天要闻）"
 
+    plan = load_editorial_plan(d)
+    plan_guidance = _format_weekly_plan_guidance(plan)
+    plan_block = f"\n\n{plan_guidance}" if plan_guidance else ""
+
     research_prompt = f"""请检索 {range_str}（{start.isoformat()} 至 {end.isoformat()}，美股截至 {end.isoformat()} 收盘）全球与中国 AI 产业一周全貌，用于《AI商业周刊》第 {no:02d} 期「一周行业纵览」。
 
 本周每日简报线索：
-{briefs_digest}
+{briefs_digest}{plan_block}
 
 请补充并核实：
 1. 资本市场一周表现：英伟达、微软、谷歌、亚马逊、Meta、博通、台积电、甲骨文、CoreWeave、寒武纪/海光/中芯等关键标的及纳指/费城半导体指数的一周涨跌与核心催化。
@@ -125,7 +165,7 @@ def generate_weekly(day_str: str | None = None, *, force: bool = False, dry_run:
 3. `markets` 含 `stats`（4 项核心指标）和 `lines`（3 条市场叙事，每条结构与样例一致）。
 4. `bubble` 沿用上期 `dims` 4 个维度 ID（`val`, `debt`, `crowd`, `cash`）和 `items`（8–24 条指标），更新 `asOf: "{d.year}.{d.month:02d}.{d.day:02d}"`、最新读数与状态（平稳/观察/警示）。
 5. `ahead` 放 5–8 条下周日程，每条含 `date`, `event`, `watch`。
-6. 所有 URL 必须使用真实 https:// 链接（来自下方检索来源清单或上期未变动的历史链接）。
+6. 所有 URL 必须使用真实 https:// 链接（来自下方检索来源清单或上期未变动的历史链接）。{plan_block}
 
 【规范摘录】
 {spec_text[:2800]}
