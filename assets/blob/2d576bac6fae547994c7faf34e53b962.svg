@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="庞大漏斗承载巨量开支凭证却急剧收束于狭窄的物理工业喉管，卡着一枚发烫的朱红芯片，底部支撑杠杆正过载断裂出清">
+  <defs>
+    <pattern id="loose-hatch" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)">
+      <line x1="4" y1="0" x2="4" y2="8" stroke="#121b22" stroke-width="0.9" />
+    </pattern>
+    <pattern id="dense-hatch" patternUnits="userSpaceOnUse" width="4.6" height="4.6" patternTransform="rotate(45)">
+      <line x1="2.3" y1="0" x2="2.3" y2="4.6" stroke="#121b22" stroke-width="1.0" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="1200" height="800" fill="#f6f8f6" />
+
+  
+  <line x1="120" y1="690" x2="1080" y2="690" stroke="#121b22" stroke-width="2.2" />
+  <path d="M 140 690 L 126 706 M 170 690 L 156 706 M 200 690 L 186 706 M 230 690 L 216 706 M 260 690 L 246 706 M 290 690 L 276 706 M 320 690 L 306 706 M 350 690 L 336 706 M 380 690 L 366 706 M 410 690 L 396 706 M 440 690 L 426 706 M 470 690 L 456 706 M 500 690 L 486 706 M 530 690 L 516 706 M 560 690 L 546 706 M 590 690 L 576 706 M 620 690 L 606 706 M 650 690 L 636 706 M 680 690 L 666 706 M 710 690 L 696 706 M 740 690 L 726 706 M 770 690 L 756 706 M 800 690 L 786 706 M 830 690 L 816 706 M 860 690 L 846 706 M 890 690 L 876 706 M 920 690 L 906 706 M 950 690 L 936 706 M 980 690 L 966 706 M 1010 690 L 996 706 M 1040 690 L 1026 706 M 1060 690 L 1046 706" stroke="#121b22" stroke-width="1.2" />
+
+  
+  
+  <path d="M 285 160 C 295 160 302 152 302 142 C 302 132 294 125 284 125 C 274 125 266 133 266 143 C 266 153 274 160 285 160 Z" fill="#121b22" />
+  <path d="M 280 162 L 315 195 L 345 220 L 332 228 L 305 208 L 295 245 L 265 240 L 278 185 L 255 205 L 245 192 Z" fill="#121b22" />
+  <path d="M 295 245 L 320 305 L 298 310 L 275 250 Z" fill="#121b22" />
+  <path d="M 265 240 L 250 295 L 230 290 L 252 235 Z" fill="#121b22" />
+
+  
+  <path d="M 915 155 C 925 155 933 147 933 137 C 933 127 925 119 915 119 C 905 119 897 127 897 137 C 897 147 905 155 915 155 Z" fill="#121b22" />
+  <path d="M 920 158 L 890 190 L 850 205 L 845 192 L 880 180 L 895 230 L 925 230 L 920 180 L 945 195 L 955 182 Z" fill="#121b22" />
+  <path d="M 895 230 L 880 295 L 902 298 L 918 235 Z" fill="#121b22" />
+  <path d="M 925 230 L 945 295 L 965 290 L 942 232 Z" fill="#121b22" />
+  
+  <line x1="830" y1="180" x2="720" y2="280" stroke="#121b22" stroke-width="3" />
+
+  
+  <g stroke="#121b22" stroke-width="1.4">
+    
+    <polygon points="360,180 440,165 470,195 390,210" fill="#f6f8f6" />
+    <polygon points="440,165 470,195 470,225 440,195" fill="url(#dense-hatch)" />
+    <line x1="380" y1="185" x2="445" y2="173" />
+    <line x1="385" y1="195" x2="450" y2="183" />
+
+    <polygon points="450,210 550,190 580,220 480,240" fill="#f6f8f6" />
+    <polygon points="550,190 580,220 580,250 550,220" fill="url(#loose-hatch)" />
+    <line x1="475" y1="215" x2="555" y2="200" />
+    <line x1="480" y1="225" x2="560" y2="210" />
+
+    <polygon points="560,160 670,150 700,185 590,195" fill="#f6f8f6" />
+    <polygon points="670,150 700,185 700,210 670,175" fill="url(#dense-hatch)" />
+
+    <polygon points="660,205 770,185 800,225 690,245" fill="#f6f8f6" />
+    <polygon points="770,185 800,225 800,250 770,210" fill="url(#loose-hatch)" />
+
+    <polygon points="500,140 600,125 625,150 525,165" fill="#f6f8f6" />
+    <polygon points="600,125 625,150 625,170 600,145" fill="url(#dense-hatch)" />
+
+    
+    <path d="M 330 220 Q 360 250 410 240 L 400 260 Q 350 265 320 235 Z" fill="#f6f8f6" />
+    <path d="M 780 230 Q 820 245 860 225 L 850 245 Q 810 260 770 245 Z" fill="#f6f8f6" />
+    <path d="M 520 235 L 610 245 L 600 270 L 510 258 Z" fill="url(#dense-hatch)" />
+    <path d="M 620 230 L 710 225 L 720 255 L 630 258 Z" fill="#f6f8f6" />
+  </g>
+
+  
+  
+  <polygon points="260,240 940,240 940,255 260,255" fill="#121b22" />
+  <line x1="260" y1="240" x2="940" y2="240" stroke="#121b22" stroke-width="2.2" />
+  
+  
+  <polygon points="260,255 330,255 545,430 525,430" fill="url(#dense-hatch)" stroke="#121b22" stroke-width="2" />
+  <polygon points="330,255 525,430 550,430 270,255" fill="#f6f8f6" stroke="#121b22" stroke-width="1.8" />
+  <line x1="260" y1="255" x2="525" y2="430" stroke="#121b22" stroke-width="2.4" />
+
+  
+  <polygon points="940,255 870,255 655,430 675,430" fill="url(#loose-hatch)" stroke="#121b22" stroke-width="2" />
+  <polygon points="870,255 675,430 650,430 930,255" fill="#f6f8f6" stroke="#121b22" stroke-width="1.8" />
+  <line x1="940" y1="255" x2="675" y2="430" stroke="#121b22" stroke-width="2.4" />
+
+  
+  <line x1="335" y1="305" x2="865" y2="305" stroke="#121b22" stroke-width="1.2" />
+  <line x1="400" y1="355" x2="800" y2="355" stroke="#121b22" stroke-width="1.2" />
+  <line x1="465" y1="400" x2="735" y2="400" stroke="#121b22" stroke-width="1.2" />
+  
+  <circle cx="370" cy="305" r="2.2" fill="#121b22" />
+  <circle cx="430" cy="305" r="2.2" fill="#121b22" />
+  <circle cx="770" cy="305" r="2.2" fill="#121b22" />
+  <circle cx="830" cy="305" r="2.2" fill="#121b22" />
+  <circle cx="430" cy="355" r="2.2" fill="#121b22" />
+  <circle cx="770" cy="355" r="2.2" fill="#121b22" />
+  <circle cx="490" cy="400" r="2.2" fill="#121b22" />
+  <circle cx="710" cy="400" r="2.2" fill="#121b22" />
+
+  
+  
+  <g stroke="#121b22" stroke-width="1.5">
+    
+    <rect x="495" y="425" width="35" height="14" fill="#121b22" />
+    
+    <path d="M 525 448 L 475 456 L 475 464 L 525 460 Z" fill="url(#dense-hatch)" />
+    <path d="M 525 470 L 465 479 L 465 487 L 525 482 Z" fill="#f6f8f6" />
+    <path d="M 525 493 L 470 502 L 470 510 L 525 505 Z" fill="url(#dense-hatch)" />
+    <path d="M 525 516 L 475 525 L 475 533 L 525 528 Z" fill="#f6f8f6" />
+    
+    <rect x="525" y="430" width="16" height="110" fill="#121b22" />
+    <circle cx="533" cy="450" r="2.5" fill="#f6f8f6" />
+    <circle cx="533" cy="475" r="2.5" fill="#f6f8f6" />
+    <circle cx="533" cy="500" r="2.5" fill="#f6f8f6" />
+    <circle cx="533" cy="525" r="2.5" fill="#f6f8f6" />
+
+    
+    <rect x="670" y="425" width="35" height="14" fill="#121b22" />
+    <path d="M 675 448 L 725 456 L 725 464 L 675 460 Z" fill="#f6f8f6" />
+    <path d="M 675 470 L 735 479 L 735 487 L 675 482 Z" fill="url(#loose-hatch)" />
+    <path d="M 675 493 L 730 502 L 730 510 L 675 505 Z" fill="#f6f8f6" />
+    <path d="M 675 516 L 725 525 L 725 533 L 675 528 Z" fill="url(#loose-hatch)" />
+    <rect x="659" y="430" width="16" height="110" fill="#121b22" />
+    <circle cx="667" cy="450" r="2.5" fill="#f6f8f6" />
+    <circle cx="667" cy="475" r="2.5" fill="#f6f8f6" />
+    <circle cx="667" cy="500" r="2.5" fill="#f6f8f6" />
+    <circle cx="667" cy="525" r="2.5" fill="#f6f8f6" />
+  </g>
+
+  
+  <rect x="541" y="430" width="118" height="110" fill="#f6f8f6" stroke="#121b22" stroke-width="2.2" />
+  
+  <line x1="550" y1="430" x2="550" y2="540" stroke="#121b22" stroke-width="0.8" />
+  <line x1="650" y1="430" x2="650" y2="540" stroke="#121b22" stroke-width="0.8" />
+
+  
+  <polygon points="545,430 655,430 635,395 565,395" fill="url(#dense-hatch)" stroke="#121b22" stroke-width="1.5" />
+
+  
+  <g>
+    
+    <rect x="562" y="448" width="76" height="76" fill="#b0381f" stroke="#121b22" stroke-width="2.4" />
+    
+    <path d="M 552 458 L 562 458 M 552 468 L 562 468 M 552 478 L 562 478 M 552 488 L 562 488 M 552 498 L 562 498 M 552 508 L 562 508 M 552 518 L 562 518" stroke="#121b22" stroke-width="2.2" />
+    <path d="M 638 458 L 648 458 M 638 468 L 648 468 M 638 478 L 648 478 M 638 488 L 648 488 M 638 498 L 648 498 M 638 508 L 648 508 M 638 518 L 648 518" stroke="#121b22" stroke-width="2.2" />
+    <path d="M 572 438 L 572 448 M 586 438 L 586 448 M 600 438 L 600 448 M 614 438 L 614 448 M 628 438 L 628 448" stroke="#121b22" stroke-width="2.2" />
+    <path d="M 572 524 L 572 534 M 586 524 L 586 534 M 600 524 L 600 534 M 614 524 L 614 534 M 628 524 L 628 534" stroke="#121b22" stroke-width="2.2" />
+    
+    <rect x="574" y="460" width="52" height="52" fill="none" stroke="#121b22" stroke-width="1.6" />
+    <rect x="584" y="470" width="32" height="32" fill="#121b22" stroke="#121b22" stroke-width="1" />
+    
+    <rect x="592" y="478" width="16" height="16" fill="#b0381f" />
+    
+    <line x1="544" y1="462" x2="549" y2="466" stroke="#121b22" stroke-width="1.8" />
+    <line x1="544" y1="504" x2="549" y2="500" stroke="#121b22" stroke-width="1.8" />
+    <line x1="656" y1="462" x2="651" y2="466" stroke="#121b22" stroke-width="1.8" />
+    <line x1="656" y1="504" x2="651" y2="500" stroke="#121b22" stroke-width="1.8" />
+  </g>
+
+  
+  <line x1="600" y1="540" x2="600" y2="575" stroke="#121b22" stroke-width="1.5" stroke-dasharray="4 4" />
+  <circle cx="600" cy="585" r="3" fill="#121b22" />
+  <circle cx="600" cy="625" r="2" fill="#121b22" />
+
+  
+  
+  <g stroke="#121b22" stroke-width="2">
+    
+    <path d="M 525 435 L 360 550 L 372 562 L 535 445 Z" fill="#121b22" />
+    
+    <polygon points="360,550 372,562 335,595 348,605 320,620 310,595" fill="url(#dense-hatch)" />
+    <path d="M 310,595 L 320,620 L 250,690 L 225,690 L 295,580 Z" fill="#f6f8f6" />
+    
+    <circle cx="345" cy="570" r="3.5" fill="#121b22" />
+    <rect x="365" y="580" width="7" height="7" fill="#121b22" transform="rotate(25 368 583)" />
+    <rect x="310" y="560" width="6" height="6" fill="#121b22" transform="rotate(60 313 563)" />
+
+    
+    <polygon points="210,690 260,690 245,630 225,630" fill="url(#dense-hatch)" />
+    <line x1="200" y1="630" x2="270" y2="630" stroke="#121b22" stroke-width="2.5" />
+    
+    <path d="M 235 630 Q 210 580 180 560 L 190 548 Q 225 570 245 630 Z" fill="#121b22" />
+  </g>
+
+  
+  <g stroke="#121b22" stroke-width="1.8">
+    
+    <rect x="675" y="435" width="90" height="255" fill="#f6f8f6" />
+    
+    <rect x="687" y="455" width="66" height="22" fill="url(#loose-hatch)" />
+    <rect x="687" y="485" width="66" height="22" fill="#121b22" />
+    <rect x="687" y="515" width="66" height="22" fill="url(#loose-hatch)" />
+    <rect x="687" y="545" width="66" height="22" fill="#f6f8f6" />
+    
+    <path d="M 720 690 L 715 630 L 730 600 L 710 560 L 725 530 L 715 490" fill="none" stroke="#121b22" stroke-width="2.8" />
+    
+    <line x1="730" y1="600" x2="750" y2="585" stroke="#121b22" stroke-width="1.8" />
+    <line x1="710" y1="560" x2="690" y2="545" stroke="#121b22" stroke-width="1.8" />
+    <line x1="715" y1="630" x2="700" y2="640" stroke="#121b22" stroke-width="1.8" />
+
+    
+    <polygon points="665,690 775,690 765,675 675,675" fill="#121b22" />
+    <rect x="687" y="575" width="66" height="22" fill="url(#dense-hatch)" />
+    <rect x="687" y="605" width="66" height="22" fill="#f6f8f6" />
+    <rect x="687" y="635" width="66" height="22" fill="url(#loose-hatch)" />
+
+    
+    <path d="M 765 440 Q 820 480 810 530 Q 800 580 840 610" fill="none" stroke="#121b22" stroke-width="2.4" />
+    <path d="M 765 460 Q 840 500 830 560 L 825 585" fill="none" stroke="#121b22" stroke-width="1.6" />
+    
+    <path d="M 840 610 L 852 612 M 840 610 L 848 619 M 840 610 L 842 624 M 840 610 L 833 620" stroke="#121b22" stroke-width="1.4" />
+    <path d="M 825 585 L 833 588 M 825 585 L 829 594 M 825 585 L 820 594" stroke="#121b22" stroke-width="1.2" />
+  </g>
+
+  
+  <polygon points="400,640 640,580 644,595 404,655" fill="#121b22" />
+  <circle cx="522" cy="610" r="7" fill="#f6f8f6" stroke="#121b22" stroke-width="2" />
+  <circle cx="522" cy="610" r="2.5" fill="#121b22" />
+
+  
+  <polygon points="450,685 475,675 485,690 460,690" fill="url(#dense-hatch)" stroke="#121b22" stroke-width="1.2" />
+  <polygon points="560,680 580,680 575,690 555,690" fill="#121b22" />
+  <polygon points="620,684 645,678 650,690 625,690" fill="url(#loose-hatch)" stroke="#121b22" stroke-width="1.2" />
+  <polygon points="790,683 815,678 820,690 795,690" fill="#121b22" />
+
+  
+  <rect x="40" y="40" width="1120" height="720" fill="none" stroke="#121b22" stroke-width="1" />
+  <rect x="46" y="46" width="1108" height="708" fill="none" stroke="#121b22" stroke-width="0.6" />
+</svg>
