@@ -1,0 +1,226 @@
+#!/usr/bin/env python3
+"""每周五提前绘制并校验周六正刊所需的全套 SVG 数据可视化图表包。
+
+输出：
+- assets/blob/<md5>.svg（全部经高度与图元几何校验，零空图）
+- data/plans/<周六日期>.charts.json（供周六 gen_issue.py 自动加载复用）
+- data/plans/<周六日期>.charts.md（供周五晚人工预览核对）
+
+用法：
+  python3 -m scripts.gen.gen_precharts [--day YYYY-MM-DD] [--force] [--dry-run]
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import re
+import sys
+from pathlib import Path
+from typing import Any
+
+from .common import (
+    DATA_DIR,
+    EDITORIAL_SYSTEM_PROMPT,
+    fmt_date_cn,
+    format_plan_summary,
+    iso_bj,
+    load_editorial_plan,
+    parse_day,
+    save_json,
+    store_blob,
+)
+from .gemini import format_sources_for_prompt, generate_json, research_with_search
+from .gen_issue import CHART_SPEC_GUIDE, _collect_week_context
+from .render.svgchart import render as render_svg_chart
+
+
+PLANS_DIR = DATA_DIR / "plans"
+
+PRECHART_SLOTS: list[tuple[str, int, str]] = [
+    ("封面故事", 4, "封面主题核心价量、产能/财务或渗透率对比（建议混用 column / line / dumbbell / bignum）"),
+    ("深度", 4, "两篇深度各配 2 张（拆解产业链账本、估值或竞争格局）"),
+    ("热点话题", 2, "两篇热点话题各配 1 张关键事件量化图"),
+    ("辩论", 2, "正反双方核心财务或宏观指标对照（建议 dumbbell + hbar）"),
+    ("行业分析", 2, "全链体检结构图与景气度对比（建议 stacked_hbar / hbar）"),
+    ("资本市场", 2, "二级市场估值、信用利差或资本开支现金流图"),
+    ("公司观察", 4, "4 家重点公司各配 1 张核心财务/业务对比图"),
+    ("本周独角兽", 1, "独角兽估值/收入或赛道对比图"),
+    ("人物", 2, "人物关键指标大数字卡（bignum）+ 关键财务/薪酬对照（hbar）"),
+    ("企业案例", 2, "海外与中国企业落地 ROI 账本对比图"),
+    ("AI 进程", 1, "五环读数综合指标卡或趋势图"),
+    ("用 AI 的人", 1, "效率与工作流变动对比图"),
+    ("AI 实操", 2, "成本/延迟对比柱状图 + 路由流量配比堆叠横条图"),
+    ("文艺与传媒", 2, "内容制作成本对比与机构调研分布图"),
+]
+
+
+def is_valid_chart_svg(svg_text: str) -> tuple[bool, str]:
+    """严格几何非空校验：杜绝仅含页脚/图例的空框图。"""
+    if not svg_text or "<svg" not in svg_text:
+        return False, "not_svg"
+    m = re.search(r'viewBox="0 0 (\d+(?:\.\d+)?) (\d+(?:\.\d+)?)"', svg_text)
+    h = float(m.group(2)) if m else 0.0
+    if h < 200:
+        return False, f"height_too_small({h})"
+    has_paths_or_circles = bool(re.search(r"<(?:path|polyline|polygon|circle)\b", svg_text))
+    has_bignum = 'font-size="54"' in svg_text
+    data_rects = [
+        r
+        for r in re.findall(r"<rect\b[^>]*>", svg_text)
+        if 'width="1200"' not in r
+        and 'height="8.0"' not in r
+        and 'height="16.0"' not in r
+        and 'height="16"' not in r
+    ]
+    if not (has_paths_or_circles or has_bignum or len(data_rects) >= 1):
+        return False, f"no_data_primitives(h={h})"
+    return True, f"ok(h={int(h)},rects={len(data_rects)})"
+
+
+def _resolve_target_saturday(day_str: str | None) -> dt.date:
+    d = parse_day(day_str)
+    # 周五运行则指向次日周六；周六运行则指向当日；其他工作日指向本周六
+    days_until_sat = (5 - d.weekday()) % 7
+    return d + dt.timedelta(days=days_until_sat)
+
+
+def generate_precharts(day_str: str | None = None, *, force: bool = False, dry_run: bool = False) -> dict[str, Any]:
+    sat = _resolve_target_saturday(day_str)
+    sat_iso = sat.isoformat()
+    out_json = PLANS_DIR / f"{sat_iso}.charts.json"
+    out_md = PLANS_DIR / f"{sat_iso}.charts.md"
+
+    if out_json.exists() and not force and not dry_run:
+        print(f"[precharts] {out_json.name} 已存在，跳过（传 --force 覆盖）")
+        return json.loads(out_json.read_text("utf-8"))
+
+    week_ctx, week_dcharts = _collect_week_context(sat)
+    editorial_plan = load_editorial_plan(sat)
+    plan_block = format_plan_summary(editorial_plan) if editorial_plan else ""
+
+    print(f"[precharts] 正在为周六正刊（{sat_iso}）提前检索并策划全刊数据可视化图表包...")
+    research = research_with_search(
+        f"""今天是周六正刊（{fmt_date_cn(sat)}）发刊前夕的「周五提前制图日」。请结合本周已收集线索与周一选题框架，检索并核实本周 AI 商业与产业链最适合可视化呈现的 20–30 组核心量化数据（财报营收、资本开支、芯片/存储/电力报价、估值/CDS/债券利差、企业落地 ROI、Token 价格、就业与行业调研占比等）。
+
+【本周已收集线索】
+{week_ctx[:10000]}
+{plan_block[:4000]}
+
+请逐组列出：适用栏目、确切数字序列、单位、时间口径与权威来源。""",
+        system=EDITORIAL_SYSTEM_PROMPT,
+        pro=True,
+    )
+    sources_text = format_sources_for_prompt(research.sources, limit=50)
+
+    # 分 2 批生成全刊图表 spec，确保数量充足且字段精确
+    half = len(PRECHART_SLOTS) // 2
+    slot_groups = [PRECHART_SLOTS[:half], PRECHART_SLOTS[half:]]
+    verified_charts: list[dict[str, Any]] = []
+    chart_seq = 1
+
+    for gidx, group in enumerate(slot_groups, 1):
+        slot_desc = json.dumps(
+            [{"section": s, "count": cnt, "hint": hint} for s, cnt, hint in group],
+            ensure_ascii=False,
+            indent=2,
+        )
+        prompt = f"""请为《AI商业周刊》{fmt_date_cn(sat)} 正刊提前设计以下栏目的数据可视化图表 JSON，返回 `{{"charts": [...]}}`。
+
+【本批制图清单】
+{slot_desc}
+
+每项必须包含：`section`（精确匹配上表）、`title`（10–30字）、`caption`（25–120字，含口径与来源）、`kind`（`"chart"`）、`span`（`"wide"`）、`spec`（严格遵循下方 7 种规范）。
+
+{CHART_SPEC_GUIDE}
+
+【本周线索与检索资料】
+{week_ctx[:8000]}
+{research.text[:5000]}
+
+【检索来源清单】
+{sources_text}
+
+请直接输出 `{{"charts": [...]}}` JSON。"""
+
+        res = generate_json(prompt, system=EDITORIAL_SYSTEM_PROMPT, pro=True, temperature=0.25, max_output_tokens=32768)
+        for item in res.get("charts") or []:
+            if not isinstance(item, dict) or not isinstance(item.get("spec"), dict):
+                continue
+            sec = str(item.get("section") or "").strip()
+            spec = item["spec"]
+            spec.setdefault("width", "wide")
+            fname = f"pre-{sat_iso.replace('-', '')}-{chart_seq:02d}.svg"
+            spec["file"] = fname
+            spec.setdefault("alt", str(item.get("caption") or item.get("title") or fname))
+            try:
+                svg_text = render_svg_chart(spec)
+                ok, reason = is_valid_chart_svg(svg_text)
+                if not ok:
+                    print(f"[precharts] 丢弃空图/残缺图（{sec} - {item.get('title')}）：{reason}", file=sys.stderr)
+                    continue
+                if dry_run:
+                    blob_url = f"/_blob/prechart{chart_seq:02d}00000000000000000000"
+                else:
+                    _, blob_url = store_blob(svg_text.encode("utf-8"), "svg")
+                verified_charts.append(
+                    {
+                        "section": sec,
+                        "file": fname,
+                        "url": blob_url,
+                        "type": spec.get("type"),
+                        "title": str(item.get("title") or f"图 {chart_seq}").strip()[:120],
+                        "alt": str(spec.get("alt") or item.get("caption") or "")[:600],
+                        "caption": str(item.get("caption") or spec.get("note") or "")[:600],
+                        "kind": "chart",
+                        "span": "wide",
+                        "verify": reason,
+                    }
+                )
+                chart_seq += 1
+            except Exception as e:
+                print(f"[precharts] 图表渲染失败跳过（{sec} - {item.get('title')}）：{e}", file=sys.stderr)
+
+    pack = {
+        "issueDay": sat_iso,
+        "generatedAt": iso_bj(),
+        "total": len(verified_charts),
+        "charts": verified_charts,
+        "weekDchartsCount": len(week_dcharts),
+    }
+
+    md_lines = [
+        f"# 《AI商业周刊》{sat_iso} 周五提前制图验收清单",
+        "",
+        f"- **生成时间**：{pack['generatedAt']}",
+        f"- **通过几何非空校验的图表**：**{len(verified_charts)} 张**（另有本周每日图表 {len(week_dcharts)} 张将在「图表精选」自动挂载）",
+        "",
+        "| # | 栏目 | 类型 | 标题 | 文件 / 校验 |",
+        "|---|---|---|---|---|",
+    ]
+    for i, c in enumerate(verified_charts, 1):
+        md_lines.append(f"| {i} | {c['section']} | `{c['type']}` | {c['title']} | `{c['url']}` ({c['verify']}) |")
+
+    if dry_run:
+        print(f"[precharts] dry-run 生成 {len(verified_charts)} 张通过校验的图表")
+        return pack
+
+    PLANS_DIR.mkdir(parents=True, exist_ok=True)
+    save_json(out_json, pack)
+    out_md.write_text("\n".join(md_lines) + "\n", encoding="utf-8")
+    print(f"[precharts] 已写入 {out_json} 与 {out_md}（共 {len(verified_charts)} 张 100% 校验非空图表）")
+    return pack
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description="周五提前绘制并校验周六正刊全套 SVG 图表包")
+    ap.add_argument("--day", help="基准日期或目标周六 YYYY-MM-DD（默认北京时间今日）")
+    ap.add_argument("--force", action="store_true", help="若当期图表包已存在则覆盖")
+    ap.add_argument("--dry-run", action="store_true", help="仅测试不落盘")
+    args = ap.parse_args()
+    generate_precharts(args.day, force=args.force, dry_run=args.dry_run)
+
+
+if __name__ == "__main__":
+    main()

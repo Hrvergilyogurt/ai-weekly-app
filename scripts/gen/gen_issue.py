@@ -410,7 +410,10 @@ def _render_article_charts(
         spec.setdefault("alt", str(item.get("caption") or item.get("title") or f"图 {fidx}"))
         try:
             svg_text = render_svg_chart(spec)
-            if "<svg" not in svg_text:
+            m_vb = re.search(r'viewBox="0 0 (\d+(?:\.\d+)?) (\d+(?:\.\d+)?)"', svg_text)
+            vb_h = float(m_vb.group(2)) if m_vb else 0.0
+            if "<svg" not in svg_text or vb_h < 200:
+                print(f"[issue] 第 {idx} 篇图表 #{fidx} 为空框（h={vb_h}），已跳过", file=sys.stderr)
                 continue
             if dry_run:
                 blob_url = f"/_blob/dryrun{no:02d}{idx:02d}{fidx:02d}00000000000000000000"
@@ -991,6 +994,19 @@ def generate_issue(
             bidx, arts = fut.result()
             batch_results[bidx] = arts
 
+    # 加载周五提前画好并验收通过的图表包（data/plans/<day>.charts.json）
+    precharts_by_sec: dict[str, list[dict[str, Any]]] = {}
+    precharts_path = DATA_DIR / "plans" / f"{day_iso}.charts.json"
+    if precharts_path.exists():
+        try:
+            pdoc = json.loads(precharts_path.read_text("utf-8"))
+            for ch in pdoc.get("charts") or []:
+                if isinstance(ch, dict) and ch.get("section") and ch.get("url"):
+                    precharts_by_sec.setdefault(ch["section"], []).append(ch)
+            print(f"[issue] 已加载周五预绘图表包：{precharts_path.name}（共 {pdoc.get('total', 0)} 张）")
+        except Exception as e:
+            print(f"[issue] 读取周五预绘图表包失败（忽略）：{e}", file=sys.stderr)
+
     articles: list[dict[str, Any]] = []
     art_idx = 1
     for bidx, (_, spairs) in enumerate(ARTICLE_BATCHES):
@@ -1006,6 +1022,31 @@ def generate_issue(
                 default_column=exp_col,
                 dry_run=dry_run,
             )
+            # 优先补充周五提前画好的验收图表
+            pool_charts = precharts_by_sec.get(sanitized["section"]) or []
+            if pool_charts:
+                existing_figs = list(sanitized.get("figures") or [])
+                existing_urls = {f.get("url") for f in existing_figs}
+                body_hs = [b.get("text", "") for b in (sanitized.get("body") or []) if b.get("t") == "h" and b.get("text")]
+                tgt_cnt = SECTION_TARGETS.get(sanitized["section"], {}).get("charts", 1)
+                while pool_charts and len(existing_figs) < max(tgt_cnt, 1):
+                    pc = pool_charts.pop(0)
+                    if pc["url"] in existing_urls:
+                        continue
+                    after_val = body_hs[min(len(existing_figs), len(body_hs) - 1)] if body_hs else "正文"
+                    existing_figs.append({
+                        "file": pc.get("file", f"pre-{art_idx}.svg"),
+                        "url": pc["url"],
+                        "title": pc.get("title", "数据图表"),
+                        "alt": pc.get("alt", pc.get("caption", "")),
+                        "caption": pc.get("caption", pc.get("title", "")),
+                        "after": after_val,
+                        "kind": "chart",
+                        "span": "wide",
+                    })
+                    existing_urls.add(pc["url"])
+                if existing_figs:
+                    sanitized["figures"] = existing_figs
             _attach_week_dcharts(sanitized, week_dcharts, no, art_idx)
             articles.append(sanitized)
             art_idx += 1

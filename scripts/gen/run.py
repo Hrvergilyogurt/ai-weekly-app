@@ -46,7 +46,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="AI商业周刊 内容生成与构建入口")
     ap.add_argument(
         "task",
-        choices=["brief", "dchart", "watch", "daily", "weekly", "issue", "charts", "special", "plan", "build-check"],
+        choices=["brief", "dchart", "watch", "daily", "weekly", "issue", "charts", "precharts", "special", "plan", "build-check"],
     )
     ap.add_argument("--day", help="目标日期 YYYY-MM-DD（默认北京时间今日）")
     ap.add_argument("--force", action="store_true", help="覆盖当日已有文件")
@@ -99,6 +99,10 @@ def main() -> None:
             + (["--dry-run"] if args.dry_run else [])
         )
         charts_main()
+    elif args.task == "precharts":
+        from .gen_precharts import generate_precharts
+        generate_precharts(args.day, force=args.force, dry_run=args.dry_run)
+        return
     elif args.task == "special":
         from .gen_special import generate_special
         generate_special(args.topic, slug=args.slug, day_str=args.day, force=args.force, dry_run=args.dry_run)
