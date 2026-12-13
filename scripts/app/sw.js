@@ -42,7 +42,7 @@ function cacheFirst(req, name) {
 self.addEventListener("fetch", (e) => {
   const req = e.request; if (req.method !== "GET") return;
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin || req.headers.has("range")) return;
+  if (url.origin !== self.location.origin || req.headers.has("range") || url.pathname.endsWith(".pdf")) return;
   const p = url.pathname;
   if (p === ROOT || p === ROOT + "index.html") e.respondWith(networkFirst(req, scoped("./")));
   else if (p === ROOT + "feed.json") e.respondWith(networkFirst(req, scoped("feed.json"),

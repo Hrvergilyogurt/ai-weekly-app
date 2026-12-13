@@ -20,7 +20,9 @@
     if (typeof u !== "string" || u.indexOf("/_blob/") < 0) return u;
     var m = BLOB_RE.exec(u);
     if (!m || (m[1] && m[1] !== location.host)) return u;
-    return BASE + "_blob/" + (BLOBS[m[2]] || m[2]) + (m[3] || "");
+    var target = BLOBS[m[2]] || m[2];
+    if (target.indexOf("pdf/") === 0) return BASE + "pdf/" + encodeURIComponent(target.slice(4)) + (m[3] || "");
+    return BASE + "_blob/" + target + (m[3] || "");
   }
   window.__aiwFixUrl = fix;
   var origFetch = window.fetch;

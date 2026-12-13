@@ -133,11 +133,30 @@ def manifest():
 def write(path, text): path.parent.mkdir(parents=True, exist_ok=True); path.write_text(text, "utf-8")
 
 
+def issue_pdf_map(feed):
+    """返回 {blob_id: 友好PDF文件名}，例如 {'f008...': 'AI商业周刊-第08期-20261212.pdf'}。"""
+    out = {}
+    for d in feed.get("issues", []):
+        data = d.get("data") or {}
+        pdf = data.get("pdf") or {}
+        pid = pdf.get("id") or ""
+        pname = pdf.get("name") or ""
+        if not pid and isinstance(pdf.get("url"), str) and pdf["url"].startswith("/_blob/"):
+            pid = pdf["url"].split("/_blob/", 1)[1]
+        if pid and pname and pname.endswith(".pdf") and "/" not in pname and "\\" not in pname:
+            out[pid] = pname
+    return out
+
+
 def main():
     if not SRC.exists(): sys.exit(f"缺少 {SRC}")
     cfg_path = ROOT / "app.config.json"
     config = json.loads(cfg_path.read_text("utf-8")) if cfg_path.exists() else {}
     feed = build_feed(); blobs = blob_map()
+    pdf_names = issue_pdf_map(feed)
+    for pid, pname in pdf_names.items():
+        if pid in blobs:
+            blobs[pid] = f"pdf/{pname}"
     index, files = feed_files(feed)
     html = build_html(config, blobs); man = json.dumps(manifest(), ensure_ascii=False, indent=2)
     missing = sorted(referenced_blobs(SRC.read_text("utf-8"), feed) - set(blobs))
@@ -145,6 +164,12 @@ def main():
     if OUT.exists(): shutil.rmtree(OUT)
     shutil.copytree(ASSETS / "icons", OUT / "icons")
     shutil.copytree(ASSETS / "blob", OUT / "_blob")
+    if pdf_names:
+        (OUT / "pdf").mkdir(parents=True, exist_ok=True)
+        for pid, pname in pdf_names.items():
+            src_pdf = OUT / "_blob" / f"{pid}.pdf"
+            if src_pdf.exists():
+                src_pdf.rename(OUT / "pdf" / pname)
     shutil.copytree(ASSETS / "fonts", OUT / "fonts", ignore=shutil.ignore_patterns("*.css"))
     shutil.copy(ASSETS / "mast-subset.woff2", OUT / "fonts" / "mast.woff2")
     write(OUT / "index.html", html); write(OUT / "manifest.webmanifest", man)
