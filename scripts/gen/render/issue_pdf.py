@@ -396,10 +396,20 @@ def _render_block(b: dict[str, Any]) -> str:
             f'</blockquote>'
         )
     if t == "ask":
+        q_txt = str(b.get("q") or "").strip()
+        a_txt = str(b.get("a") or "").strip()
+        raw_txt = str(b.get("text") or "").strip()
+        if q_txt or a_txt:
+            return (
+                f'<div class="b-ask">'
+                f'<div class="b-ask-kicker">{_inline(q_txt) if q_txt else "核对"}</div>'
+                f'<div class="b-ask-text">{_inline(a_txt or raw_txt)}</div>'
+                f'</div>'
+            )
         return (
             f'<div class="b-ask">'
             f'<div class="b-ask-kicker">讨论</div>'
-            f'<div class="b-ask-text">{_inline(b.get("text", ""))}</div>'
+            f'<div class="b-ask-text">{_inline(raw_txt)}</div>'
             f'</div>'
         )
     if t == "formula":

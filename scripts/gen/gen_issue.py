@@ -604,6 +604,30 @@ def _sanitize_article(
     return art
 
 
+_INTERNAL_TAG_RE = re.compile(r"[（(]\s*view\s*:\s*['\"][^'\"]+['\"]\s*[）)]|\bview\s*:\s*['\"][^'\"]+['\"]")
+
+
+def _strip_internal_tags(s: str) -> str:
+    if not isinstance(s, str) or "view:" not in s:
+        return s
+    cleaned = _INTERNAL_TAG_RE.sub("", s)
+    return re.sub(r"\s{2,}", " ", cleaned).strip()
+
+
+def _sanitize_body_strings(blk: dict[str, Any]) -> dict[str, Any]:
+    for k in ("text", "q", "a", "note", "cap", "by"):
+        if isinstance(blk.get(k), str):
+            blk[k] = _strip_internal_tags(blk[k])
+    if isinstance(blk.get("items"), list):
+        blk["items"] = [_strip_internal_tags(x) if isinstance(x, str) else x for x in blk["items"]]
+    if isinstance(blk.get("rows"), list):
+        blk["rows"] = [
+            [_strip_internal_tags(c) if isinstance(c, str) else c for c in row] if isinstance(row, list) else row
+            for row in blk["rows"]
+        ]
+    return blk
+
+
 def _proofread_one_article(art: dict[str, Any], buzz_hits: list[str], is_short: bool, target_chars: int) -> tuple[dict[str, Any], str]:
     """独立终校：清理大词、核对数字与口径前后一致、必要时补足细节，保持 JSON 结构完整。"""
     issues_list = []
@@ -612,7 +636,7 @@ def _proofread_one_article(art: dict[str, Any], buzz_hits: list[str], is_short: 
     if is_short:
         issues_list.append(f"正文偏短（当前约 {_article_body_chars(art)} 字符，目标约 {target_chars} 字），请在不注水的前提下补充具体财报/产业链数据、机制拆解与表格/算账块")
     if not issues_list:
-        issues_list.append("核心旗舰稿件例行终校：核对标题、导语、图表与正文中的数字及口径是否一致，消除公关腔、病句与逻辑跳跃，明确区分事实与推论。")
+        issues_list.append("核心旗舰稿件例行终校：核对标题、导语、表格、图表与正文中的数字及口径是否一致，消除公关腔、病句与逻辑跳跃，明确区分事实与推论。")
 
     prompt = f"""你是《AI商业周刊》的终审校对总编。请对下面这篇已写好的文章 JSON 执行严格发刊前校对，并返回修订后的完整文章 JSON（保持原有 `id`、`section`、`column`、`figures`、`sources`、`related` 结构不变，仅修订 `title`、`deck`、`body`）。
 
@@ -621,8 +645,10 @@ def _proofread_one_article(art: dict[str, Any], buzz_hits: list[str], is_short: 
 
 【校对红线】
 1. 严禁出现以下空洞大词：{', '.join(BANNED_BUZZWORDS)}。
-2. 文风必须精准、严谨、朴实，接近《经济学人》中文版；绝不编造新数字或新链接。
-3. 保留 `body` 中合法块类型（`h`/`p`/`list`/`table`/`note`/`ask`/`quote`/`formula`/`steps`）以及 `figures` 引用的 `h` 小标题文本不要随意改名。
+2. 文风必须精准、严谨、朴实，接近《经济学人》中文版；绝不编造新数字、未经核实的精确项数（如「4项」）或新链接。
+3. **表格与算术自洽**：逐行复核 `table` 与 `formula` 中的数值、同比增速、平减折算及占比，确保行内/列间算术严丝合缝，时间口径（单季/单周/全年）绝不混用。
+4. **严禁内部代码泄漏**：正文中绝不可残留 `view: "..."` 等站内跳转字段或原始 JSON 片段。
+5. 保留 `body` 中合法块类型（`h`/`p`/`list`/`table`/`note`/`ask`/`quote`/`formula`/`steps`）以及 `figures` 引用的 `h` 小标题文本不要随意改名；`ask` 块必须同时包含非空 `q` 和 `a`（或改用 `h`+`p`）。
 
 【待校对文章 JSON】
 {json.dumps({k: art.get(k) for k in ("id", "section", "column", "title", "deck", "byline", "module", "body", "figures")}, ensure_ascii=False)}
@@ -633,10 +659,10 @@ def _proofread_one_article(art: dict[str, Any], buzz_hits: list[str], is_short: 
         res = generate_json(prompt, system=EDITORIAL_SYSTEM_PROMPT, pro=True, temperature=0.15)
         if isinstance(res, dict) and isinstance(res.get("body"), list) and res["body"]:
             if isinstance(res.get("title"), str) and res["title"].strip():
-                art["title"] = res["title"].strip()
+                art["title"] = _strip_internal_tags(res["title"].strip())
             if isinstance(res.get("deck"), str) and res["deck"].strip():
-                art["deck"] = res["deck"].strip()
-            cleaned_body = [b for b in res["body"] if isinstance(b, dict) and b.get("t") in ALLOWED_BLOCKS]
+                art["deck"] = _strip_internal_tags(res["deck"].strip())
+            cleaned_body = [_sanitize_body_strings(b) for b in res["body"] if isinstance(b, dict) and b.get("t") in ALLOWED_BLOCKS]
             if cleaned_body:
                 art["body"] = cleaned_body
             return art, str(res.get("proofread_note") or "已完成文字与口径终校")
@@ -651,12 +677,41 @@ def proofread_issue(
     run_llm_pass: bool = True,
     dry_run: bool = False,
 ) -> tuple[dict[str, Any], str]:
-    """双层校对关：程序硬校对（大词/篇幅/图表/来源）+ 独立终校员复核，输出 Markdown 校对报告。"""
+    """双层校对关：程序硬校对（大词/篇幅/图表/来源/内部标签/结构自洽）+ 独立终校员复核，输出 Markdown 校对报告。"""
     articles = content_doc.get("articles") or []
     report_lines = [
         f"# 《AI商业周刊》第 {content_doc.get('no', 0):02d} 期（{content_doc.get('day')}）发刊前校对报告",
         "",
     ]
+
+    # 确定性清理：清除卷首语和正文中任何残留的 view: "..." 内部标签
+    leak_fixes = 0
+    front = content_doc.get("front") or {}
+    if isinstance(front.get("paras"), list):
+        new_paras = []
+        for p in front["paras"]:
+            if isinstance(p, str):
+                cp = _strip_internal_tags(p)
+                if cp != p:
+                    leak_fixes += 1
+                new_paras.append(cp)
+            else:
+                new_paras.append(p)
+        front["paras"] = new_paras
+
+    for art in articles:
+        for k in ("title", "deck"):
+            if isinstance(art.get(k), str):
+                ck = _strip_internal_tags(art[k])
+                if ck != art[k]:
+                    leak_fixes += 1
+                    art[k] = ck
+        for blk in art.get("body") or []:
+            if isinstance(blk, dict):
+                before = json.dumps(blk, ensure_ascii=False)
+                _sanitize_body_strings(blk)
+                if json.dumps(blk, ensure_ascii=False) != before:
+                    leak_fixes += 1
 
     # 第一层：扫描大词与篇幅
     to_proofread: list[tuple[int, list[str], bool, int]] = []
@@ -687,11 +742,17 @@ def proofread_issue(
                 articles[i] = revised
                 notes.append(f"- `{revised.get('id')}` [{revised.get('section')}] {revised.get('title')}：{note}")
 
-    # 终校后再扫一遍残余大词与全刊量化指标
+    # 终校后再扫一遍残余大词、结构一致性与全刊量化指标
     final_buzz_hits: list[str] = []
+    struct_warnings: list[str] = []
     total_chars = 0
     total_figs = 0
     total_srcs = 0
+    cover_art_title = next((str(a.get("title") or "").strip() for a in articles if a.get("section") == "封面故事"), "")
+    front_text = "\n".join(str(p) for p in (front.get("paras") or []))
+    if cover_art_title and "封面故事" in front_text and cover_art_title not in front_text:
+        struct_warnings.append(f"卷首语提及封面故事但未精确匹配封面故事实题《{cover_art_title}》，请在发刊前核对")
+
     for art in articles:
         chars = _article_body_chars(art)
         total_chars += chars
@@ -700,6 +761,17 @@ def proofread_issue(
         rem = find_buzzwords(json.dumps({"title": art.get("title"), "deck": art.get("deck"), "body": art.get("body")}, ensure_ascii=False))
         if rem:
             final_buzz_hits.append(f"`{art.get('id')}`（{', '.join(rem)}）")
+        # 校验 ask 块非空，防止 PDF 渲染出空白块
+        for b in art.get("body") or []:
+            if isinstance(b, dict) and b.get("t") == "ask":
+                if not (str(b.get("q") or "").strip() or str(b.get("a") or "").strip() or str(b.get("text") or "").strip()):
+                    struct_warnings.append(f"`{art.get('id')}` 存在空白 `ask` 块")
+        # 校验 figures.after 锚点是否与正文小标题一致
+        h_texts = {str(b.get("text") or "").strip() for b in (art.get("body") or []) if isinstance(b, dict) and b.get("t") == "h"}
+        for fg in art.get("figures") or []:
+            aft = str(fg.get("after") or "").strip()
+            if aft and aft != "正文" and h_texts and not any(aft in h or h in aft for h in h_texts):
+                struct_warnings.append(f"`{art.get('id')}` 图表「{fg.get('title', '')}」锚点 `{aft}` 未命中正文小标题")
 
     pdf = content_doc.get("pdf") or {}
     report_lines.extend(
@@ -712,10 +784,14 @@ def proofread_issue(
             f"- **A4 PDF**：{pdf.get('pages', '待渲染')} 页 / {round((pdf.get('sizeBytes') or 0) / 1024 / 1024, 2)} MB",
             f"- **空洞大词扫描**：初检命中 {initial_buzz_total} 处 → 终校后残余 {len(final_buzz_hits)} 处"
             + (f"（{'、'.join(final_buzz_hits)}）" if final_buzz_hits else "（清零）"),
+            f"- **内部标签清理**：自动清理 `view:` 残留 {leak_fixes} 处",
+            f"- **结构与一致性预警**：{len(struct_warnings)} 项" + ("（无异常）" if not struct_warnings else ""),
             "",
-            "## 栏目篇目清单",
         ]
     )
+    if struct_warnings:
+        report_lines.extend(["## 结构与一致性预警", *[f"- ⚠️ {w}" for w in struct_warnings], ""])
+    report_lines.append("## 栏目篇目清单")
     for art in articles:
         report_lines.append(
             f"- `{art.get('id')}` **[{art.get('section')}]** {art.get('title')} "
