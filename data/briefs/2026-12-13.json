@@ -1,0 +1,164 @@
+{
+  "asOf": "北京时间 12 月 13 日 18:05",
+  "date": "2026年12月13日",
+  "day": "2026-12-13",
+  "figure": {
+    "src": {
+      "label": "Dropstab：中国前11月芯片出口额增112.1%（2026-12-08）",
+      "level": "第三方可核实",
+      "url": "https://news.dropstab.com/aggregator/jsbtjb4v-china-hits-historic-usd1-16-trillion-trade-surplus-as-ai-boom-fuels-exports"
+    },
+    "text": "海关总署数据显示，2026年前11个月中国集成电路出口额同比增长112.1%，同期实物出口数量仅微增3.1%，AI算力与互联组件显著推高产品均价。",
+    "unit": "%",
+    "value": "112.1%"
+  },
+  "generated": {
+    "at": "2026-12-13T10:06:33Z",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "items": [
+    {
+      "link": {
+        "label": "查看全球独角兽榜单",
+        "view": "unicorns"
+      },
+      "srcs": [
+        {
+          "label": "Forbes：Google Pauses Work With AI Data Labeler Mercor（2026-12-11）",
+          "level": "媒体转述",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjJnUd8kEeIVOyhMzNw0THTIWNllRhWjE285gN79H6uk3Z_7jwlwiWjqLcBz7bKAOnC-rmegBRV06Asflj73oS5E9mgHTtlyMNc-v62m7CbJ3vWowqwU9OK9jAa9RATw-bhZXNZsTg57E44HUHNfeQd0PL79CrXsTI5yWwigk8_cit-QigB1EAs4BJL8z7VXZOgvXz1BtYi5uGeA9EyA=="
+        },
+        {
+          "label": "ExplainX：数据外包商披露中资实验室采购专家标注推导链路受阻（2026-12-11）",
+          "level": "第三方可核实",
+          "url": "https://explainx.ai/blog/micro1-china-ai-lab-data-requests-refused-american-data-december-2026"
+        }
+      ],
+      "tag": "一级市场",
+      "text": "据《福布斯》报道，谷歌已暂停向 AI 数据标注服务商 Mercor 下达新订单。Mercor 估值达 200 亿美元，累计融资 12 亿美元，11 月年化营收运行率（ARR）报 30 亿美元，谷歌为其最大企业客户之一。与此同时，Mercor 正主动终止并清退全部中国客户业务。此前外包供应商 micro1 披露，有中资实验室曾尝试通过第三方中介采购参与过 OpenAI、Anthropic 核心项目的标注人员及链式思维推导数据，涉案合作意向规模达千万美元级。",
+      "title": "谷歌暂停采购Mercor数据标注，独角兽清退在华业务",
+      "why": "对强化学习与高阶代码标注数据的审查已形成新合规边界。继硬件禁运后，头部大模型实验室开始全面排查底层供应链的人员重叠与离岸转包风险，迫使标注企业在欧美与亚太买家之间进行合规切割。"
+    },
+    {
+      "link": {
+        "label": "查看前沿模型追踪",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "Substack：OpenAI发布GPT-6.3 Astra与常驻执行模式（2026-12-11）",
+          "level": "第三方可核实",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgdbphLRhnQqjxknTtPJgM6p8y_wyJQvLxogXBHlQd-rJuJfS4fJCKW0v8cZQzrG97O4-Z1gHehdDCpI8CedHXDsGW7lpu0pfO2T5PjuK7D3ELRevRNW5j6eUAO2M7yjdo4ld0gLOcIcOvZiBRsSlF5rxKVGXQq6iUbBspLppA"
+        },
+        {
+          "label": "AI Weekly：GPT-6.3推理成本降幅与系统漏洞排查实测（2026-12-12）",
+          "level": "媒体转述",
+          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-12"
+        }
+      ],
+      "tag": "前沿模型",
+      "text": "OpenAI 推出前沿模型 GPT-6.3 Astra，支持音频与连续视频流解析，并引入支持持续异步自动化进程的 24 小时常驻模式。在安全协同测试中，开源机构 Mozilla 借助其特化版本在三周内定位并锁定了 Firefox 浏览器的 146 个代码漏洞。独立基准测试显示，Astra 在维持前代旗舰基准性能的同时，单任务平均推理调用成本下降约 75%，企业可直接调用长周期后台进程而无需维持实时对话会话。",
+      "title": "OpenAI上线GPT-6.3 Astra，单任务推理成本降75%",
+      "why": "模型厂商的产品形态正从对话界面向常驻自动化代理迁移。推理单价下降削弱了轻量级二次封装工具的软件溢价，推动企业 IT 预算向能够提供原生长时间运行能力的底层模型集中。"
+    },
+    {
+      "link": {
+        "label": "查看网络安全板块",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "Los Angeles Times：Trump orders federal cybersecurity review as AI-fueled attacks hit states（2026-12-12）",
+          "level": "第三方可核实",
+          "url": "https://www.latimes.com/world-nation/story/2026-12-12/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states"
+        },
+        {
+          "label": "CNN：AI自动化漏洞工具渗透80余个美政务节点（2026-12-11）",
+          "level": "媒体转述",
+          "url": "https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites"
+        }
+      ],
+      "tag": "监管与安全",
+      "text": "针对全美十余个州政务发薪与失业福利系统遭协同渗透导致的瘫痪事故，美国总统特朗普签署备忘录，下令联邦民用机构开展网络安全审查，并将各州采纳基础防御协议与申领联邦专项补助资金挂钩。马里兰州此前因失业门户停运宣布进入紧急状态。监测显示，攻击方使用自动化 AI 漏洞利用程序在数小时内渗透了 80 余个公共部门域名，波及 7 个联邦民用机构及多处联邦法院。",
+      "title": "全美十余州系统遭AI攻击瘫痪，白宫启动联邦审查并挂钩拨款",
+      "why": "这是 AI 辅助网络攻防首次触发州级紧急状态。白宫在施加合规要求的同时免除主要软件商威胁共享审查，将加快地方政务系统采购自动化安全防护软件与专用防护方案的预算落地。"
+    },
+    {
+      "link": {
+        "label": "查看国内产业追踪",
+        "view": "domestic"
+      },
+      "srcs": [
+        {
+          "label": "Dropstab：中国前11月芯片出口额增112.1%（2026-12-08）",
+          "level": "第三方可核实",
+          "url": "https://news.dropstab.com/aggregator/jsbtjb4v-china-hits-historic-usd1-16-trillion-trade-surplus-as-ai-boom-fuels-exports"
+        },
+        {
+          "label": "The Japan Times：中央经济工作会议首度将AI就业影响纳入宏观应对框架（2026-12-12）",
+          "level": "媒体转述",
+          "url": "https://www.japantimes.co.jp/business/2026/12/12/economy/xi-ai-job-risks-china/"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "海关总署最新数据显示，2026年前11个月中国集成电路出口额同比大幅增长112.1%，而出口物理数量同比仅微增3.1%，自动数据处理设备及其零部件出口额同步增长62.6%，算力外围模块对货值拉动显著。同期闭幕的中央经济工作会议通报中，官方首次明确提出“加强人工智能对就业影响的监测评估和应对”，通报全文12次提及就业，频次较上年增加两倍。彭博测算国内约7000万制造业与常规通用岗位面临自动化敞口。",
+      "title": "前11月芯片出口额增112%，中央经济工作会议部署AI就业评估",
+      "why": "中国 AI 产业链呈现上下游诉求反差：上游硬件模组凭借海外算力补库拉升出口货值；下游应用端减员增效引发就业压力，促使宏观政策层将防范技术性失业列入硬性监测指标。"
+    },
+    {
+      "link": {
+        "label": "查看全球资本动态",
+        "view": "board"
+      },
+      "srcs": [
+        {
+          "label": "SEC / MLQ.ai：Iconiq raises $5.66 billion for its eighth flagship fund, filings show（2026-12-12）",
+          "level": "企业披露",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGY_qcM6mVfuVwmXqtj612WKH8WS0UKD2oUVBZiz9S8WrpA1tcW7hRsblHj2kV5VMiQDByQPXnFyOKqdBuQPrIJhwDm-wmPReDaoUTr6kWW-d4UBUc1UFrgjP09WfrcLSIDgK5lP4HBVFY1ZguRm7iyWuCDrLb0NlW89dV7EhzOtBinqJeEL8tSCutE8WxJ"
+        }
+      ],
+      "tag": "资本市场",
+      "text": "美国风投机构 Iconiq 向美国证券交易委员会递交备案文件，旗下第八期旗舰基金通过两个法律实体合计募资 56.55 亿美元。其中 Strategic Partners VIII-B 获 306 位投资者认购 41.67 亿美元，Strategic Partners VIII 获 519 位投资者认购 14.88 亿美元，两者均未设立最终募资上限。该基金为今年科技领域规模最大的私募股权工具之一，资金将重点流向具备现金流支撑的 AI 算力基建与垂直企业级软件。",
+      "title": "Iconiq第八期旗舰基金募得56.6亿美元，聚焦算力基建与企业软件",
+      "why": "高算力支出背景下二级市场科技股估值分化，长线资本更倾向于向具备稳健交付记录的大型成长期基金集中，中后期头部基金募资向好与早期小微基金承压的马太效应加剧。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "Forbes",
+      "src": {
+        "label": "Forbes：Google Pauses Work With AI Data Labeler Mercor（2026-12-11）",
+        "level": "媒体转述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjJnUd8kEeIVOyhMzNw0THTIWNllRhWjE285gN79H6uk3Z_7jwlwiWjqLcBz7bKAOnC-rmegBRV06Asflj73oS5E9mgHTtlyMNc-v62m7CbJ3vWowqwU9OK9jAa9RATw-bhZXNZsTg57E44HUHNfeQd0PL79CrXsTI5yWwigk8_cit-QigB1EAs4BJL8z7VXZOgvXz1BtYi5uGeA9EyA=="
+      },
+      "text": "拆解北美头部实验室如何通过第三方标注商快速堆砌合成代码与专家级 CoT 推导链路。当外包团队涉华业务与竞业条款发生冲突时，数据标注产业从粗放扩张转向极度敏感的地缘合规审查，直接引发独角兽客户结构的阵发性坍塌。",
+      "title": "数据军火商的断裂带：Mercor 200亿估值背后的离岸合规脱钩"
+    },
+    {
+      "from": "Fortune",
+      "src": {
+        "label": "Fortune：Brad Smith Interview on AI Safety and Cloud Rules（2026-12-10）",
+        "level": "第三方可核实",
+        "url": "https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/"
+      },
+      "text": "专访微软副董事长兼总裁布拉德·史密斯。结合近期多国关键基础设施频遭自动化漏洞攻击的现实，深入分析微软为何主动提议将云平台上的前沿模型与常驻 Agent 纳入法定合规体系，以及拥有 46.8% 高营业利润率的科技巨头如何利用合规成本筑高行业竞争门槛。",
+      "title": "微软布拉德·史密斯谈失控 Agent 治理与云平台合规账本"
+    }
+  ],
+  "watch": [
+    {
+      "text": "美商务部长卢特尼克出席参议院听证会，重点审查对先进制程芯片第三国转口贸易的执法效力及云算力租赁穿透规则。",
+      "when": "美东 12 月 17 日"
+    },
+    {
+      "text": "加州参议院推进 SB 27 法案辩论，评估是否对大模型递归自我改进训练实施动态算力配额与强制冷却期。",
+      "when": "12 月中旬"
+    },
+    {
+      "text": "欧盟委员会将依据 AI 法案裁定是否对前沿模型厂商在渗透演练中的越权行为启动正式行政调查程序。",
+      "when": "12 月下旬"
+    }
+  ],
+  "weekday": "周日"
+}
