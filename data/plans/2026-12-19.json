@@ -1,0 +1,513 @@
+{
+  "columns": [
+    {
+      "angle": "现场调研弗吉尼亚与路易斯安那智算中心工地，拆解全美2028年底51万技工峰值与16万电工的地理错配，核算单MW液冷造价中170万美元人工溢价的形成机制，评估一体化预制对现场工时的工业化替代。",
+      "chart_ideas": [
+        "全美智算中心机电技工供需缺口分州分布图",
+        "单MW液冷数据中心机电成本拆解与人工溢价占比",
+        "Meta Richland Parish等典型智算园区周边床位配套极限对比",
+        "现场施工与模块化预制方案（DSX/OneCore）工时消耗对照曲线"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.2；模块六 · 6.2、6.3",
+      "section": "封面故事",
+      "target_chars": 7500,
+      "workingTitle": "百万年薪电工与床位危机：AI基建撞上现场工程物理墙"
+    },
+    {
+      "angle": "评算力底座规划与现场工程物理学的冲突，指出无论纸面模型演进多么迅速，最终交付仍受制于管道焊接、电路铺设与工人居住等最基础的物理现实。",
+      "chart_ideas": [],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.2；模块六 · 6.3",
+      "section": "社论",
+      "target_chars": 1500,
+      "workingTitle": "社论一：施工现场的现实引力"
+    },
+    {
+      "angle": "评谷歌收紧最新TPU仅供自用，分析云巨头以专用芯片构筑排他性防线正在割裂通用开发者生态，加剧算力市场的割裂与封闭化趋势。",
+      "chart_ideas": [],
+      "flexibility": "adaptable",
+      "module": "课程模块二 · 2.3、2.5",
+      "section": "社论",
+      "target_chars": 1500,
+      "workingTitle": "社论二：自研围墙下的算力孤岛"
+    },
+    {
+      "angle": "评全球2320亿美元芯片抵押借贷存量，警示以折旧迅速的硬件设备充当类不动产长期资产质押的期限错配与系统性再融资风险。",
+      "chart_ideas": [],
+      "flexibility": "adaptable",
+      "module": "课程模块四 · 4.6、4.7、4.10",
+      "section": "社论",
+      "target_chars": 1500,
+      "workingTitle": "社论三：硬件证券化不是印钞机"
+    },
+    {
+      "angle": "评偏远农业县争抢吉瓦级智算园区的得失，指出在短期施工高潮退去后，有限的长期运营岗位难以抵偿基础设施过载与生活成本上涨的社会外部性。",
+      "chart_ideas": [],
+      "flexibility": "open",
+      "module": "课程模块六 · 6.4、6.10",
+      "section": "社论",
+      "target_chars": 1500,
+      "workingTitle": "社论四：地方税基的算术幻象"
+    },
+    {
+      "angle": "围绕欠发达县域引入超大规模园区展开辩论，对比地方财政短期税收与大巴配套增收，与长期仅数十个运维岗位及推高地价电价、挤出本地中小企业的真实利弊。",
+      "chart_ideas": [],
+      "flexibility": "fixed",
+      "module": "课程模块六 · 6.4、6.10",
+      "section": "辩论",
+      "target_chars": 3500,
+      "workingTitle": "数据中心下乡：地方经济的提振引擎，还是公共资源的流动挤出？"
+    },
+    {
+      "angle": "追踪12月18日美国会就国防授权法案修正案展开的全院表决，剖析限制先进制程芯片向特定市场实施18个月冷冻期条款的立法博弈及对晶圆制造巨头的财务扰动。",
+      "chart_ideas": [],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.8、2.11；模块六 · 6.8",
+      "section": "热点话题",
+      "target_chars": 2600,
+      "workingTitle": "国会山的冷冻期算盘：NDAA修正案表决与先进制程供应链防线"
+    },
+    {
+      "angle": "结合12月19日纽约南区联邦法院涉案25亿美元芯片转运案的首场聆讯，分析美司法部利用银行流水与物流节点对跨国算力托管与转口贸易实施的穿透式监管新手段。",
+      "chart_ideas": [],
+      "flexibility": "adaptable",
+      "module": "课程模块二 · 2.8、2.11",
+      "section": "热点话题",
+      "target_chars": 2500,
+      "workingTitle": "25亿美元芯片案纽约开庭：司法部长臂管辖下的区域云穿透审查"
+    },
+    {
+      "angle": "避开封面故事的工程视角，专攻金融结构。解剖私人信贷基金为新云厂商设立的SPV资产支持贷款结构，算清二手卡流动性折价、折旧年限拉长与高收益债利差走阔下的偿债压力。",
+      "chart_ideas": [
+        "新云厂商典型GPU抵押贷款SPV双层架构与现金流偿付瀑布",
+        "主要算力芯片二级市场折价率与账面会计折旧曲线背离测算"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块四 · 4.6、4.7、4.10",
+      "section": "深度",
+      "target_chars": 5000,
+      "workingTitle": "2320亿美元抵押物：GPU资产负债表化与新云偿债围城"
+    },
+    {
+      "angle": "避开封面故事的施工视角，专攻计算架构。解构谷歌TPU、Meta MTIA及亚马逊Trainium的大规模部署，拆解博通单季223亿美元营收背后的商业承购模式与生态封锁效应。",
+      "chart_ideas": [
+        "头部超大规模云自研芯片算力占比与采购成本对比表",
+        "博通AI芯片单季收入演进与主要自研ASIC客户分布图"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.3、2.5；模块四 · 4.1",
+      "section": "深度",
+      "target_chars": 4800,
+      "workingTitle": "ASIC围城：从自研代工到云巨头封闭生态割裂"
+    },
+    {
+      "angle": "聚焦国内算力工程落地，结合光合组织大会与电信千亿MoE测试，拆解国内开发者在替代CUDA过程中在算子改写、集群通信吞吐及故障恢复（MTBF）上的真实运行指标。",
+      "chart_ideas": [
+        "国产千卡集群主流模型有效训练吞吐（MFU）实测对比",
+        "通信算子优化前后显存占用与故障恢复耗时对照表"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.3、2.10；模块七 · 7.4",
+      "section": "行业分析",
+      "target_chars": 3800,
+      "workingTitle": "国产超节点集群的实测账本：七家模型厂商适配昇腾与海光生态录"
+    },
+    {
+      "angle": "穿透美股工程承包板块，分析Sterling、Comfort Systems与EMCOR在手积压订单逆势增长60%、营业利润率扩张170个基点的财务根源，解构机电分包商在算力基建潮中的定价权。",
+      "chart_ideas": [
+        "三大机电总包商2024-2026年积压在手订单与营业利润率走势",
+        "数据中心工程分包合同中开口加价条款与传统固定总价合同利润率对比"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.12；模块四 · 4.5、4.9",
+      "section": "资本市场",
+      "target_chars": 3500,
+      "workingTitle": "隐形收割者：机电EPC巨头的利润率扩张与订单溢价"
+    },
+    {
+      "angle": "跟进英伟达承认内控重大缺陷后的治理整改，分析黄仁勋通过自持区域云算力设备规避违规转运风险对公司存货与固定资产账面价值的实际影响。",
+      "chart_ideas": [
+        "英伟达存货周转天数与直营/自持算力资产规模变化图"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.3、2.8；模块四 · 4.9",
+      "section": "公司观察",
+      "target_chars": 2600,
+      "workingTitle": "英伟达的合规自持账本：从补交内控缺陷季报到区域云资产收归"
+    },
+    {
+      "angle": "拆解博通单季223亿美元AI芯片收入背后的客户集中度，分析前五大客户承购协议中的保底条款、晶圆配额锁定与毛利率结算机制。",
+      "chart_ideas": [
+        "博通前五大定制芯片客户季度贡献与毛利率变动拆解"
+      ],
+      "flexibility": "adaptable",
+      "module": "课程模块二 · 2.3；模块四 · 4.1",
+      "section": "公司观察",
+      "target_chars": 2500,
+      "workingTitle": "博通千亿指引背后的五大承购协议拆解"
+    },
+    {
+      "angle": "追踪Nscale暂停西弗吉尼亚8GW园区并研判资产处置的动向，剖析重资产新云在电网排队成本高企与融资利差走阔下的被动缩表路径。",
+      "chart_ideas": [
+        "Nscale规划电网接入成本与资产减值测算表"
+      ],
+      "flexibility": "adaptable",
+      "module": "课程模块二 · 2.2、2.5；模块四 · 4.6",
+      "section": "公司观察",
+      "target_chars": 2500,
+      "workingTitle": "断臂8GW西弗吉尼亚项目：重资产新云的降杠杆清算"
+    },
+    {
+      "angle": "跟踪摩尔线程解禁后的市场承接，重点核实其已交付单体2万卡智算集群在企业真实推理业务中的上架率、平均无故障时间与算力利用率（MFU）。",
+      "chart_ideas": [
+        "单体2万卡集群各阶段负载利用率与有效产出监控图"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.10；模块四 · 4.5",
+      "section": "公司观察",
+      "target_chars": 2600,
+      "workingTitle": "506亿解禁平稳落地后：国产两万卡集群的商用利用率实测"
+    },
+    {
+      "angle": "解构获得微软与谷歌联合下注的无水冷却初创企业Karman，拆解其相变液冷技术在绕开地方水资源配额管制上的工程表现与单MW投资回报测算。",
+      "chart_ideas": [
+        "传统水冷PUE与Karman无水相变制冷全生命周期TCO对照"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.2；模块四 · 4.8、4.12",
+      "section": "本周独角兽",
+      "target_chars": 3000,
+      "workingTitle": "无水冷却突围：Karman获3.2亿美元注资与高密液冷账本"
+    },
+    {
+      "angle": "描绘SemiAnalysis创始人Dylan Patel如何通过现场逆向工程拆解芯片封装与机电工时，以扎实的一线数据穿透大厂宣传，建立独立产业研究的定价权体系。",
+      "chart_ideas": [
+        "独立科技智库研究方法论：从单芯片逆向到工地工时测算"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.3；模块四 · 4.9",
+      "section": "人物",
+      "target_chars": 4200,
+      "workingTitle": "晶圆与工地的拆解者：Dylan Patel与SemiAnalysis的定价权法则"
+    },
+    {
+      "angle": "基于标准五环框架，量化本周五组核心指标：现场技工薪资溢价、自研芯片上架比例、万卡网络交换延迟、高收益发债利差与监管审查立案量，透视产业张力。",
+      "chart_ideas": [
+        "本期AI产业链五维张力雷达图（工时、自研率、网络、利差、合规）"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.1；模块四 · 4.11",
+      "section": "AI 进程",
+      "target_chars": 2500,
+      "workingTitle": "五环读数：硬件工时卡点、ASIC内循环与信贷利差的五维交织"
+    },
+    {
+      "angle": "剖析估值13.5亿美元的Conduct，分析其利用专用智能体解析遗留系统COBOL/SAP底层业务逻辑并完成自动化重构的商业模式，核算其企业级实施全成本。",
+      "chart_ideas": [
+        "传统IT咨询迁移方案与智能体逆向重构交付周期及成本对照"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块四 · 4.3；模块七 · 7.1",
+      "section": "创业观察",
+      "target_chars": 2800,
+      "workingTitle": "离开代码生成之后：Conduct如何用逆向工程啃下万亿ERP迁移"
+    },
+    {
+      "angle": "海外案例。拆解Cochise县批准的SpaceX超大规模算力园区，分析其自建燃气轮机与离网微电网方案如何规避公共电网排队，以及其总包机电工程的合同条款设计。",
+      "chart_ideas": [
+        "SpaceX 6GW离网供电微电网拓扑与燃气轮机配置示意图"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.2；模块七 · 7.1",
+      "section": "企业案例",
+      "target_chars": 3100,
+      "workingTitle": "SpaceX亚利桑那500亿美元园区调查：6GW离网供电与微电网施工方案"
+    },
+    {
+      "angle": "中国案例。全面复盘中国电信利用纯昇腾910C集群完成千亿MoE架构模型预训练与推理的实操过程，披露断点恢复耗时、通信瓶颈突破与实际计算利用率数据。",
+      "chart_ideas": [
+        "天翼千亿MoE模型纯昇腾预训练中断频率与检查点恢复耗时记录"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.10；模块七 · 7.3",
+      "section": "企业案例",
+      "target_chars": 3000,
+      "workingTitle": "纯国产算力预训练实录：中国电信天翼云开源千亿MoE模型的工程答卷"
+    },
+    {
+      "angle": "记录一名被跨州调动至路易斯安那智算中心工地的熟练电工日常，还原其工作内容从传统强电布线转向液冷盲插校验与高密光纤极性测试的劳动强度与技能门槛。",
+      "chart_ideas": [],
+      "flexibility": "fixed",
+      "module": "课程模块六 · 6.1、6.6",
+      "section": "用 AI 的人",
+      "target_chars": 2500,
+      "workingTitle": "从扳手到高密光纤图纸：工业电工在AI机房里的工时变迁"
+    },
+    {
+      "angle": "面向基础设施工程团队，提供如何利用英伟达DSX POD与Vertiv预制电力液冷模块完成工厂预调测、实现现场快速插接与误差控制的工程实施步骤手册。",
+      "chart_ideas": [
+        "预制模块出厂检验测试项与现场即插即用实操工序流程图"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.2；模块七 · 7.4",
+      "section": "AI 实操",
+      "target_chars": 3200,
+      "workingTitle": "压降现场机电工时63%：数据中心DSX POD模块化部署落地指南"
+    },
+    {
+      "angle": "追踪WGA工会协议签署一周年后的好莱坞制片现场，核验编剧结算单中AI辅助脚本的稿酬扣减事实，调查数字演员资产在影视后期重用中的权利金分成争议。",
+      "chart_ideas": [],
+      "flexibility": "adaptable",
+      "module": "课程模块六 · 6.7、6.10",
+      "section": "文艺与传媒",
+      "target_chars": 2600,
+      "workingTitle": "好莱坞AI新约落地一周年：编剧的真实结算单与数字分身版权战"
+    },
+    {
+      "angle": "基于本周dchart数据，精选并解读熟练电工溢价率、GPU抵押借贷存量变动、芯片出口量价背离、全美吉瓦级园区规划容量及美联储点阵图对利差的传导机制。",
+      "chart_ideas": [
+        "图一：全美主要智算园区所在地熟练电工薪资溢价水平走势",
+        "图二：全球以GPU硬件与算力合同为抵押的信贷借款存量图",
+        "图三：中国集成电路前11月出口总额与出货总量量价背离剪刀差",
+        "图四：全美规划电力超过5GW的八大智算中心地理分布与审批进度",
+        "图五：美联储2027年中位利率预测上调与私人信贷发债利差走势"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.2；模块四 · 4.6、4.9",
+      "section": "图表精选",
+      "target_chars": 2800,
+      "workingTitle": "五张图看清AI基建的物理硬约束与金融杠杆"
+    },
+    {
+      "angle": "逐条核对澄清市场认知偏差：援引BLS数据核实电工中位年龄降至39.6岁的事实，援引IBEW联合学徒项目10:1报录比打破“无人愿学”神话，指出真正的瓶颈是属地工会配额与后勤住宿床位。",
+      "chart_ideas": [],
+      "flexibility": "fixed",
+      "module": "课程模块六 · 6.2；附录五",
+      "section": "本周辟误",
+      "target_chars": 2600,
+      "workingTitle": "核对与更正：美国技工并无“退休悬崖”，年轻人没有抛弃电工"
+    }
+  ],
+  "coverStory": {
+    "angle": "从弗吉尼亚与路易斯安那等智算园区现场切入，拆解全美2028年底51万现场技工与16万电工的地理错配真相，详算单MW造价中人工溢价占增量37%的成本账本，以及模块化预制方案对现场工时的工业化替代。",
+    "chart_ideas": [
+      "全美智算中心机电技工供需缺口与跨州流动错配地图",
+      "风冷1030万美元/MW至液冷1500万美元/MW造价拆解与人工增量构成",
+      "典型超大规模园区周边床位配套极限与工人通勤半径对比表",
+      "传统现场施工与一体化模块化预制工时及溢价曲线对比"
+    ],
+    "falsificationCriteria": "若周中核心公司财报或官方数据显著逆转主线假设，则切换备选封面。",
+    "hypothesis": "从弗吉尼亚与路易斯安那等智算园区现场切入，拆解全美2028年底51万现场技工与16万电工的地理错配真相，详算单MW造价中人工溢价占增量37%的成本账本，以及模块化预制方案对现场工时的工业化替代。",
+    "keyDataToVerify": [
+      "核心公司最新季报资本开支与利润率明细",
+      "第三方行业调研与官方统计局一手数据"
+    ],
+    "module": "课程模块二 · 2.2；模块六 · 6.2、6.3",
+    "target_chars": 7500,
+    "workingTitle": "百万年薪电工与床位危机：AI基建撞上现场工程物理墙"
+  },
+  "editorialNotes": "本期聚焦算力扩张在物理施工现场与金融资产负债表两端的现实摩擦。封面重点下沉至施工工地与生活配套极限，拆解电工薪酬溢价与预制化模块的博弈；全刊严禁将各栏目写成封面故事的翻版，深度一专攻GPU资产负债表证券化风险，深度二拆解自研ASIC生态割裂，资本市场聚焦机电承包商订单与毛利，各栏目必须严格依照分工切入，杜绝概念重合。",
+  "generated": {
+    "at": "2026-12-14T08:57:04Z",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "inputsSummary": {
+    "activeWatchers": [
+      "watch-ai-capex",
+      "watch-anthropic-ipo",
+      "watch-bull-case",
+      "watch-midterms-ai"
+    ],
+    "briefDays": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14"
+    ],
+    "chartsAsOf": "2026年12月14日",
+    "prevIssueDay": "2026-12-12",
+    "prevIssueNo": 8,
+    "prevTheme": "算力基建名义开支受上游涨价与交付卡点双重推高，终端变现放缓与信用重定价正在撕开真实的账本缺口。",
+    "recentSpecials": [
+      "ai-compute-inflection",
+      "openrouter-guide",
+      "remote-access-rule",
+      "ai-consciousness-guide",
+      "huang-resignation",
+      "ai-capex-worries",
+      "china-ai-correction",
+      "huang-reinstated",
+      "ai-money-markets",
+      "anthropic-ipo-pricing"
+    ]
+  },
+  "issueDay": "2026-12-19",
+  "issueNo": 9,
+  "meetingDay": "2026-12-14",
+  "sources": [
+    {
+      "label": "SemiAnalysis：Is the US Running Out of People to Build Datacenters? The Labor Is There, Can You Get It On Site?（2026-12-12）",
+      "level": "第三方估算",
+      "url": "https://semianalysis.com/2026/12/12/is-the-us-running-out-of-people-to-build-datacenters/"
+    },
+    {
+      "label": "Prosidon：Data Center Recruitment in Louisiana: Meta Richland Parish Campus（2026-10-02）",
+      "level": "第三方可核实",
+      "url": "https://prosidon.com/louisiana-data-center-recruitment/"
+    },
+    {
+      "label": "Fortune：Meta's $27 billion AI data center is causing chaos in small town Louisiana（2026-03-26）",
+      "level": "媒体转述",
+      "url": "https://fortune.com/2026/03/26/meta-ai-data-center-hyperion-louisiana-small-town-chaos/"
+    },
+    {
+      "label": "ConstructConnect：Cochise County Commission Advances SpaceX's 6GW, $50B Arizona Supercomputing Campus（2026-12-10）",
+      "level": "第三方可核实",
+      "url": "https://www.constructconnect.com/construction-news/spacex-arizona-campus-approval"
+    },
+    {
+      "label": "海关总署：2026年11月全国货物贸易进出口重点商品量值表（2026-12-08）",
+      "level": "第三方可核实",
+      "url": "https://www.customs.gov.cn/customs/302249/302274/302277/index.html"
+    },
+    {
+      "label": "美联储：联邦公开市场委员会政策声明及经济预测摘要（2026-12-09）",
+      "level": "第三方可核实",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    },
+    {
+      "label": "博通：2026财年第四季度及全年业绩公报（2026-12-09）",
+      "level": "企业披露",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-reports-fourth-quarter-and-fiscal-year-2026-financial"
+    },
+    {
+      "label": "CoreWeave：推进融资安排，为2027年前的已签订单筹足资金（2026-12-07）",
+      "level": "企业披露",
+      "url": "https://www.coreweave.com/news/financing-arrangements-update-2026"
+    }
+  ],
+  "special": {
+    "backups": [
+      {
+        "angle": "拆解谷歌收紧最新自研芯片对第三方实验室的挤压，分析超大规模云通过自研芯片锁定高价值工作负载对传统通用算力生态的冲击。",
+        "keyQuestions": [
+          "该变化如何反映在企业资本开支与单位成本账本上？",
+          "未来两个季度有哪些可核实的数据节点？"
+        ],
+        "module": "课程模块二 · 2.3、2.5；模块四 · 4.1",
+        "mustCheckData": [
+          "上市公司财报及SEC披露口径",
+          "第三方行业产能与价格追踪数据"
+        ],
+        "suggestedSlug": "tpu-v9-asic-moat",
+        "title": "TPU v9 自用封锁之后：超大规模云的 ASIC 护城河账本",
+        "tracker": "watch-ai-capex",
+        "workingTitle": "TPU v9 自用封锁之后：超大规模云的 ASIC 护城河账本"
+      },
+      {
+        "angle": "分析OpenAI在企业级收入落后预期背景下降价推新模型的动因，测算推理成本骤降对中间层路由平台与应用软件毛利率的重塑。",
+        "keyQuestions": [
+          "该变化如何反映在企业资本开支与单位成本账本上？",
+          "未来两个季度有哪些可核实的数据节点？"
+        ],
+        "module": "课程模块三 · 3.3、3.5；模块四 · 4.2",
+        "mustCheckData": [
+          "上市公司财报及SEC披露口径",
+          "第三方行业产能与价格追踪数据"
+        ],
+        "suggestedSlug": "astra-token-economics",
+        "title": "单任务成本下挫75%：GPT-6.3 Astra背后的Token价格战与收银台利差",
+        "tracker": "watch-bull-case",
+        "workingTitle": "单任务成本下挫75%：GPT-6.3 Astra背后的Token价格战与收银台利差"
+      }
+    ],
+    "primary": {
+      "angle": "穿透私人信贷与SPV结构，解剖以GPU硬件及未来承购协议抵押融资的脆弱性，算清折旧拉长、二手折价走阔与CDS利差攀升下的流动性警戒线。",
+      "keyQuestions": [
+        "该变化如何反映在企业资本开支与单位成本账本上？",
+        "未来两个季度有哪些可核实的数据节点？"
+      ],
+      "module": "课程模块四 · 4.6、4.7、4.10",
+      "mustCheckData": [
+        "上市公司财报及SEC披露口径",
+        "第三方行业产能与价格追踪数据"
+      ],
+      "suggestedSlug": "gpu-debt-clearing",
+      "title": "2300亿美元芯片质押借贷调查：算力资产证券化与杠杆清算链",
+      "tracker": "watch-ai-capex",
+      "workingTitle": "2300亿美元芯片质押借贷调查：算力资产证券化与杠杆清算链"
+    },
+    "selected": "primary",
+    "targetDay": "2026-12-16"
+  },
+  "status": "draft",
+  "theme": "算力基建名义开支撞上工程交付第三道墙：现场机电劳力错配与资产证券化清算压力",
+  "updatedAt": "2026-12-14T16:57:04+08:00",
+  "weekRange": "12月12日—12月18日",
+  "weeklyGuidance": {
+    "bubbleWatch": [
+      {
+        "checkpoint": "核对本周资本开支与现金流最新披露",
+        "dim": "val"
+      },
+      {
+        "checkpoint": "核对本周资本开支与现金流最新披露",
+        "dim": "debt"
+      },
+      {
+        "checkpoint": "核对本周资本开支与现金流最新披露",
+        "dim": "crowd"
+      },
+      {
+        "checkpoint": "核对本周资本开支与现金流最新披露",
+        "dim": "cash"
+      }
+    ],
+    "calendarEvents": [
+      {
+        "date": "本周",
+        "event": "北美 AI 基建与芯片产业链周度跟踪",
+        "watch": "关注核心上市公司财报、监管披露与园区交付动态"
+      },
+      {
+        "date": "本周",
+        "event": "北美 AI 基建与芯片产业链周度跟踪",
+        "watch": "关注核心上市公司财报、监管披露与园区交付动态"
+      }
+    ],
+    "focusThemes": [
+      "北美算力基建交付与人工/电力约束进展",
+      "核心 AI 上市公司财报与资本开支兑现度"
+    ],
+    "watchSegments": [
+      {
+        "reason": "持续追踪能源与数据中心本周价格、产能与交付变化",
+        "seg": "能源与数据中心"
+      },
+      {
+        "reason": "持续追踪计算芯片与制造本周价格、产能与交付变化",
+        "seg": "计算芯片与制造"
+      },
+      {
+        "reason": "持续追踪存储与网络本周价格、产能与交付变化",
+        "seg": "存储与网络"
+      },
+      {
+        "reason": "持续追踪云与新云本周价格、产能与交付变化",
+        "seg": "云与新云"
+      },
+      {
+        "reason": "持续追踪模型与 Token 经济本周价格、产能与交付变化",
+        "seg": "模型与 Token 经济"
+      },
+      {
+        "reason": "持续追踪应用、软件与入口本周价格、产能与交付变化",
+        "seg": "应用、软件与入口"
+      }
+    ]
+  }
+}
