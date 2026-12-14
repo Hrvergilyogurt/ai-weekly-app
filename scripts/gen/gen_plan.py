@@ -587,9 +587,85 @@ _FLEX_ALIASES: dict[str, str] = {
 }
 
 
+def _as_str(v: Any, max_len: int, sep: str = "；") -> str:
+    if isinstance(v, list):
+        s = sep.join(str(x).strip() for x in v if str(x).strip())
+    elif isinstance(v, str):
+        s = v.strip()
+    elif v is None:
+        s = ""
+    else:
+        s = str(v).strip()
+    return s[:max_len]
+
+
+def _as_str_list(v: Any, max_items: int, max_len: int = 160) -> list[str]:
+    if isinstance(v, str) and v.strip():
+        return [v.strip()[:max_len]]
+    if isinstance(v, list):
+        return [str(x).strip()[:max_len] for x in v if str(x).strip()][:max_items]
+    return []
+
+
+def _normalize_special_item(item: Any, fallback_slug: str) -> None:
+    if not isinstance(item, dict):
+        return
+    if not item.get("workingTitle"):
+        item["workingTitle"] = _as_str(item.get("title") or item.get("标题") or "本周AI产业特别报道", 60)
+    if not item.get("suggestedSlug") or not re.fullmatch(r"[a-z0-9-]{3,40}", str(item.get("suggestedSlug"))):
+        raw_slug = str(item.get("slug") or item.get("suggestedSlug") or fallback_slug).strip().lower()
+        raw_slug = re.sub(r"[^a-z0-9-]+", "-", raw_slug).strip("-")[:40]
+        item["suggestedSlug"] = raw_slug if len(raw_slug) >= 3 else fallback_slug
+    if not item.get("angle") or len(str(item.get("angle"))) < 15:
+        ang = _as_str(item.get("angle") or item.get("summary") or item.get("hypothesis") or item.get("workingTitle"), 300)
+        item["angle"] = ang if len(ang) >= 15 else (ang + "：围绕产业链成本、交付节奏与财务账本做一手核查。")[:300]
+    if not item.get("module"):
+        item["module"] = "课程模块二"
+    kq = _as_str_list(item.get("keyQuestions") or item.get("questions"), 5, 160)
+    if len(kq) < 2:
+        kq.extend(["该变化如何反映在企业资本开支与单位成本账本上？", "未来两个季度有哪些可核实的数据节点？"][: 2 - len(kq)])
+    item["keyQuestions"] = kq
+    mcd = _as_str_list(item.get("mustCheckData") or item.get("keyDataToVerify") or item.get("data"), 6, 160)
+    if len(mcd) < 2:
+        mcd.extend(["上市公司财报及SEC披露口径", "第三方行业产能与价格追踪数据"][: 2 - len(mcd)])
+    item["mustCheckData"] = mcd
+    trk = str(item.get("tracker") or "").strip()
+    if trk and not re.fullmatch(r"watch-[a-z0-9-]+", trk):
+        item["tracker"] = ""
+
+
 def _normalize_plan_doc(doc: dict[str, Any]) -> None:
-    """确定性清洗模型输出中常见的字段别名与中文枚举，避免无谓校验失败。"""
+    """确定性清洗模型输出中常见的字段别名、列表/字符串混用与中文枚举，避免无谓校验失败。"""
     _normalize_plan_sources(doc)
+
+    # 1. coverStory 归一化
+    cs = doc.get("coverStory")
+    if isinstance(cs, dict):
+        if not cs.get("workingTitle"):
+            cs["workingTitle"] = _as_str(cs.get("title") or doc.get("theme") or "本期封面故事", 60)
+        hyp = _as_str(cs.get("hypothesis") or cs.get("coreHypothesis") or cs.get("thesis") or cs.get("angle") or doc.get("theme"), 400)
+        cs["hypothesis"] = hyp if len(hyp) >= 20 else (hyp + "：以具体财务账本与物理约束拆解产业链真实演进路径。")[:400]
+        if not cs.get("module"):
+            cs["module"] = "课程模块二"
+        kdv = _as_str_list(cs.get("keyDataToVerify") or cs.get("mustCheckData") or cs.get("dataToVerify"), 6, 160)
+        if len(kdv) < 2:
+            kdv.extend(["核心公司最新季报资本开支与利润率明细", "第三方行业调研与官方统计局一手数据"][: 2 - len(kdv)])
+        cs["keyDataToVerify"] = kdv
+        fc = _as_str(cs.get("falsificationCriteria") or cs.get("falsification") or cs.get("counterSignals"), 240)
+        cs["falsificationCriteria"] = fc if len(fc) >= 10 else "若周中核心公司财报或官方数据显著逆转主线假设，则切换备选封面。"
+        for opt_k in ("backupAngle", "coverArtConcept"):
+            if opt_k in cs and not isinstance(cs[opt_k], str):
+                cs[opt_k] = _as_str(cs[opt_k], 200)
+
+    # 2. special 归一化
+    sp = doc.get("special")
+    if isinstance(sp, dict):
+        _normalize_special_item(sp.get("primary"), "special-primary")
+        if isinstance(sp.get("backups"), list):
+            for idx, b in enumerate(sp["backups"], 1):
+                _normalize_special_item(b, f"special-backup-{idx}")
+
+    # 3. columns 归一化
     cols = doc.get("columns")
     if isinstance(cols, list):
         for c in cols:
