@@ -60,22 +60,24 @@
       "workingTitle": "数据中心下乡：地方经济的提振引擎，还是公共资源的流动挤出？"
     },
     {
-      "angle": "追踪12月18日美国会就国防授权法案修正案展开的全院表决，剖析限制先进制程芯片向特定市场实施18个月冷冻期条款的立法博弈及对晶圆制造巨头的财务扰动。",
+      "angle": "剖析国会两党塞入NDAA的《芯片安全法案》与光速1毫秒地理围栏机制（往返≤93英里，年运维费300万-7200万美元；IFP估算走私占22%算力），追踪黄仁勋从称无法追踪到推Fleet Intelligence并保留海外所有权的转变，评估物理验证局限。",
+      "chart_ideas": [
+        "光速1毫秒物理延迟验证与Fleet Intelligence软件定位原理、成本及抗伪造机制对比图"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.8、2.11；模块六 · 6.8",
+      "section": "热点话题",
+      "target_chars": 2600,
+      "workingTitle": "“一毫秒测试”进国会：物理定律围堵AI芯片走私，英伟达为何改口保留海外所有权？"
+    },
+    {
+      "angle": "追踪检方起诉Megaspeed链条案、商务部长卢特尼克参院听证及众议员致函SEC质疑，分析白宫倒向NDAA出口管制后对东南亚数据中心与跨境算力托管商的合规重定价账本。",
       "chart_ideas": [],
       "flexibility": "fixed",
       "module": "课程模块二 · 2.8、2.11；模块六 · 6.8",
       "section": "热点话题",
       "target_chars": 2600,
-      "workingTitle": "国会山的冷冻期算盘：NDAA修正案表决与先进制程供应链防线"
-    },
-    {
-      "angle": "结合12月19日纽约南区联邦法院涉案25亿美元芯片转运案的首场聆讯，分析美司法部利用银行流水与物流节点对跨国算力托管与转口贸易实施的穿透式监管新手段。",
-      "chart_ideas": [],
-      "flexibility": "adaptable",
-      "module": "课程模块二 · 2.8、2.11",
-      "section": "热点话题",
-      "target_chars": 2500,
-      "workingTitle": "25亿美元芯片案纽约开庭：司法部长臂管辖下的区域云穿透审查"
+      "workingTitle": "国会山风暴烧向白宫与东南亚：卢特尼克迎考听证会，NDAA转向如何重定价跨境算力链？"
     },
     {
       "angle": "避开封面故事的工程视角，专攻金融结构。解剖私人信贷基金为新云厂商设立的SPV资产支持贷款结构，算清二手卡流动性折价、折旧年限拉长与高收益债利差走阔下的偿债压力。",
@@ -102,16 +104,16 @@
       "workingTitle": "ASIC围城：从自研代工到云巨头封闭生态割裂"
     },
     {
-      "angle": "聚焦国内算力工程落地，结合光合组织大会与电信千亿MoE测试，拆解国内开发者在替代CUDA过程中在算子改写、集群通信吞吐及故障恢复（MTBF）上的真实运行指标。",
+      "angle": "聚焦地方风投竞速与中央统筹路线分化，剖析MiniMax、沐曦、壁仞上市后股价回调与阶跃星辰赴港推迟，对比DeepSeek低资本突围，算清独角兽政策折价与退出周期重估。",
       "chart_ideas": [
-        "国产千卡集群主流模型有效训练吞吐（MFU）实测对比",
-        "通信算子优化前后显存占用与故障恢复耗时对照表"
+        "上海系已上市与拟上市AI企业估值及股价回调幅度对比图",
+        "地方补贴与外资风投驱动模式vs低资本技术突围模式资本效率对照表"
       ],
       "flexibility": "fixed",
-      "module": "课程模块二 · 2.3、2.10；模块七 · 7.4",
+      "module": "课程模块二 · 2.10、2.11；模块四 · 4.8、4.9",
       "section": "行业分析",
-      "target_chars": 3800,
-      "workingTitle": "国产超节点集群的实测账本：七家模型厂商适配昇腾与海光生态录"
+      "target_chars": 4000,
+      "workingTitle": "“地方竞速”撞上“全国一盘棋”：上海AI样本调整下的补贴账本、IPO折价与路线分化"
     },
     {
       "angle": "穿透美股工程承包板块，分析Sterling、Comfort Systems与EMCOR在手积压订单逆势增长60%、营业利润率扩张170个基点的财务根源，解构机电分包商在算力基建潮中的定价权。",
@@ -126,15 +128,15 @@
       "workingTitle": "隐形收割者：机电EPC巨头的利润率扩张与订单溢价"
     },
     {
-      "angle": "跟进英伟达承认内控重大缺陷后的治理整改，分析黄仁勋通过自持区域云算力设备规避违规转运风险对公司存货与固定资产账面价值的实际影响。",
+      "angle": "跟进内控缺陷整改，剖析黄仁勋承诺海外系统保留所有权对硬件买断转固定资产租赁及收入确认的冲击，评估法务涉华言论遭参院追责与Fleet Intelligence落地带来的合规新增成本。",
       "chart_ideas": [
-        "英伟达存货周转天数与直营/自持算力资产规模变化图"
+        "英伟达存货周转天数与直营及保留所有权算力资产账面规模测算图"
       ],
       "flexibility": "fixed",
-      "module": "课程模块二 · 2.3、2.8；模块四 · 4.9",
+      "module": "课程模块二 · 2.3、2.8；模块四 · 4.5、4.9",
       "section": "公司观察",
       "target_chars": 2600,
-      "workingTitle": "英伟达的合规自持账本：从补交内控缺陷季报到区域云资产收归"
+      "workingTitle": "英伟达的合规自持账本：从承诺海外系统所有权到Fleet Intelligence重估"
     },
     {
       "angle": "拆解博通单季223亿美元AI芯片收入背后的客户集中度，分析前五大客户承购协议中的保底条款、晶圆配额锁定与毛利率结算机制。",
@@ -307,7 +309,7 @@
     "target_chars": 7500,
     "workingTitle": "百万年薪电工与床位危机：AI基建撞上现场工程物理墙"
   },
-  "editorialNotes": "本期聚焦算力扩张在物理施工现场与金融资产负债表两端的现实摩擦。封面重点下沉至施工工地与生活配套极限，拆解电工薪酬溢价与预制化模块的博弈；全刊严禁将各栏目写成封面故事的翻版，深度一专攻GPU资产负债表证券化风险，深度二拆解自研ASIC生态割裂，资本市场聚焦机电承包商订单与毛利，各栏目必须严格依照分工切入，杜绝概念重合。",
+  "editorialNotes": "本期根据主编审定意见完成4项重点槽位精准升级：1.【热点话题一】聚焦国会两党《芯片安全法案》与光速1毫秒地理围栏机制（CSET运维成本测算与IFP走私算力估算），拆解黄仁勋立场逆转及物理延迟验证局限，新增对比图，并精简angle控制字数；2.【热点话题二】结合卢特尼克听证会、Megaspeed转运诉讼案与白宫对NDAA立场的转向，核算东南亚算力链合规重定价；3.【行业分析】对齐财新克制口径，深入剖析上海AI产业路线调整、已上市与拟上市企业估值及IPO折价，对比DeepSeek模式核算资本效率，替换原国产超节点（已由电信案例承接避免撞题）；4.【公司观察一】英伟达篇补全黄仁勋对国会承诺海外保留所有权对收入确认模式与资产负债表的重构，以及法务反馈引发追责与Fleet Intelligence合规成本。全刊严格保持27篇标准版式与零撞题。",
   "generated": {
     "at": "2026-12-14T08:57:04Z",
     "by": "AI商业周刊（自动采编）"
@@ -348,6 +350,8 @@
   "issueDay": "2026-12-19",
   "issueNo": 9,
   "meetingDay": "2026-12-14",
+  "reviewedAt": "2026-12-14T17:26:28+08:00",
+  "reviewedBy": "Hrvergilyogurt",
   "sources": [
     {
       "label": "SemiAnalysis：Is the US Running Out of People to Build Datacenters? The Labor Is There, Can You Get It On Site?（2026-12-12）",
@@ -388,6 +392,21 @@
       "label": "CoreWeave：推进融资安排，为2027年前的已签订单筹足资金（2026-12-07）",
       "level": "企业披露",
       "url": "https://www.coreweave.com/news/financing-arrangements-update-2026"
+    },
+    {
+      "label": "华尔街日报：Lawmakers Push 'Speed of Light' Test to Stop Smuggled AI Chips to China（2026-12-14）",
+      "level": "媒体转述",
+      "url": "https://www.wsj.com/tech/ai/lawmakers-push-speed-of-light-test-to-stop-smuggled-ai-chips-to-china-20261214"
+    },
+    {
+      "label": "华尔街日报：Washington Widens AI Chip Crackdown as Lutnick Faces Senate Scrutiny（2026-12-12）",
+      "level": "媒体转述",
+      "url": "https://www.wsj.com/politics/policy/washington-widens-ai-chip-crackdown-lutnick-senate-20261212"
+    },
+    {
+      "label": "华尔街日报：China Rethinks Its AI Playbook as Shanghai Hub Faces Headwinds（2026-12-13）",
+      "level": "媒体转述",
+      "url": "https://www.wsj.com/world/china/china-rethinks-ai-playbook-shanghai-hub-20261213"
     }
   ],
   "special": {
@@ -446,7 +465,7 @@
   },
   "status": "draft",
   "theme": "算力基建名义开支撞上工程交付第三道墙：现场机电劳力错配与资产证券化清算压力",
-  "updatedAt": "2026-12-14T16:57:04+08:00",
+  "updatedAt": "2026-12-14T17:26:28+08:00",
   "weekRange": "12月12日—12月18日",
   "weeklyGuidance": {
     "bubbleWatch": [
