@@ -1,0 +1,132 @@
+{
+  "asOf": "北京时间 12 月 14 日 16:24",
+  "date": "2026年12月14日",
+  "day": "2026-12-14",
+  "figure": {
+    "src": {
+      "label": "CRN Asia：IDC预计2027年全球存储芯片产值突破2万亿美元（2026-12-14）",
+      "level": "第三方可核实",
+      "url": "https://www.crnasia.com/news/2026/data-center/memory-drives-idc-s-us-2"
+    },
+    "text": "IDC预测2027年全球存储芯片产值将达2.05万亿美元，占半导体全行业超七成，HBM与先进封装推高硬件成本瓶颈。",
+    "unit": "美元",
+    "value": "2.05万亿"
+  },
+  "generated": {
+    "at": "2026-12-14T08:25:31Z",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "items": [
+    {
+      "link": {
+        "label": "查看全球芯片与云板块",
+        "view": "board"
+      },
+      "srcs": [
+        {
+          "label": "OfficeChai：谷歌调整ASIC策略收紧TPU v9为自用（2026-12-14）",
+          "level": "媒体转述",
+          "url": "https://officechai.com/ai/google-to-keep-tpu-v9-mostly-for-itself-openai-and-anthropic-to-get-older-v8-chips-report/"
+        }
+      ],
+      "tag": "芯片与云",
+      "text": "供应链消息显示，谷歌已调整其自研专用集成电路（ASIC）策略，拟自2028年起将其第九代张量处理器（TPU v9）产能全部留作自营，仅用于Gemini模型训练与Google Cloud自有集群，不再向第三方开发商开放租售。受此调整影响，OpenAI与Anthropic等外部核心客户未来将维持TPU v8系列算力供给。此前，Anthropic曾与谷歌及博通锁定数吉瓦（GW）级长期协议。第三方分析测算，2028年谷歌自有超大规模算力集群对TPU v9的消纳量将占其定制ASIC出货量的80%以上。",
+      "title": "谷歌收紧TPU v9仅供自用，外部大模型客户止步前代v8",
+      "why": "超大规模云厂商在“算力供应商”与“终端模型竞品”之间的利益冲突走向台前。通过在硬件架构上保留一代代际差，谷歌意在削弱竞品反超的技术杠杆，亦倒逼头部模型团队重新审视多云对冲与自研芯片的技术路径。"
+    },
+    {
+      "link": {
+        "label": "查看数据中心信用追踪",
+        "view": "dccredit"
+      },
+      "srcs": [
+        {
+          "label": "BigGo Finance：全球AI芯片抵押债务突破2320亿美元（2026-12-14）",
+          "level": "第三方估算",
+          "url": "https://finance.biggo.com/news/554576bc-58d1-445d-a4c2-6d772eb52553"
+        },
+        {
+          "label": "Fortune：Applied Digital为Meta项目发售14.9亿美元高息债（2026-12-10）",
+          "level": "企业披露",
+          "url": "https://fortune.com/2026/12/10/meta-ai-data-center-developer-louisiana-debt/"
+        }
+      ],
+      "tag": "信用",
+      "text": "截至2026年12月中旬，全球以英伟达GPU硬件资产及其长期算力租约为抵押的债务存量已攀升至2320亿美元，其中逾85%为年内发行的结构化信贷与算力资产支持证券（ABS）。随基准利率上行，专业算力云（Neocloud）债务成本激增。数据中心开发商Applied Digital近日为Meta承租项目发行14.9亿美元债券，以面值95.6%折价发售，年化票面利率达8.5%，较今年3月项目债跳升175个基点，被评为BB-投机级。头部租赁商CoreWeave账面负债已逼近300亿美元，负债率接近60%。",
+      "title": "全球GPU抵押借贷累积至2320亿美元，算力云利差走阔逼近整合",
+      "why": "“芯片质押—发债购卡—租约回购”的高杠杆循环链条正遭遇二级流动性折价。2027年上半年即将迎来到期付息高峰，现金流偏弱的算力运营商将面临资产折价出售压力，或加速头部超大规模云厂商的兼并收编。"
+    },
+    {
+      "link": {
+        "label": "查看模型公司财务跟踪",
+        "view": "unicorns"
+      },
+      "srcs": [
+        {
+          "label": "Gotrade：OpenAI四季度商业化收入落后预定目标42%（2026-12-14）",
+          "level": "媒体转述",
+          "url": "https://www.heygotrade.com/en/news/openai-revenue-trails-business-goal-device-delay/"
+        },
+        {
+          "label": "Seeking Alpha：Astra发布后OpenAI隐含股权估值回弹至1.4万亿美元（2026-12-14）",
+          "level": "第三方可核实",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEotTEBPyblLsufgrTbiOEpWKuCyT8VkyI4LINV94dA3iKd1Jd7JCp98GEY3Nd_vxLMyhKpd_K2TSu_V_j_yEEevmM9GIMcwO8pUAjAe-m_oz_jqpzj0nRMo_ClbzmYK3Gmh4vuzgqV1EadxD-SBuhWMhkbUGI0rvdkYp7UQpinwtEolFikYIRdNshGNyYzvhPgE33FNWUJWKqZRZ9iqw=="
+        }
+      ],
+      "tag": "模型公司",
+      "text": "据《华尔街日报》等披露，OpenAI商业化产品线（企业端与API）11月实际收入较四季度内部目标落后42%，截至11月底年化营收（ARR）停滞在约500亿美元，GitHub与部分对冲基金客户四季度削减了商业API调用预算；同期竞品Anthropic三季度单季营收达17亿美元，同比增逾11倍。为遏制调用流失，OpenAI紧急上线GPT-6.3 Astra，二级衍生品市场对其隐含估值自1.31万亿美元回升至1.42万亿美元。公司首席财务官Sarah Friar明确将IPO窗口期指向2027年上半年。",
+      "title": "OpenAI企业收入落后目标42%，Astra上线后二级估值回弹至1.4万亿美元",
+      "why": "独立模型厂商面临愈发苛刻的单位经济学审视。企业IT采购正由盲目扩容转向ROI精细化核算，长程推理工具降价虽能在短期稳住调用量，但收入增速放缓正直接压缩其万亿美元级公开上市的估值容错空间。"
+    },
+    {
+      "link": {
+        "label": "查看国内产业追踪",
+        "view": "domestic"
+      },
+      "srcs": [
+        {
+          "label": "东方财富网：七家国产大模型加速跑通昇腾生态（2026-12-14）",
+          "level": "第三方可核实",
+          "url": "https://wap.eastmoney.com/a/202612133954296687.html"
+        },
+        {
+          "label": "钜亨网：DeepSeek筹备推进科创板IPO与工程落地（2026-12-12）",
+          "level": "媒体转述",
+          "url": "https://news.cnyes.com/news/id/6691697"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "DeepSeek、MiniMax、阿里千问等七家大模型团队相继披露与华为昇腾950DT集群的生产级原生适配。DeepSeek开源了推理组件DeepInfer以承载其公网版本商业流量；MiniMax开源MFlashKV，利用国产SSD固态硬盘分层存储冷上下文，将KV Cache硬件成本降至HBM方案的0.6%。伯恩斯坦研报测算，软硬协同优化使DeepSeek在昇腾单卡吞吐提升1.85倍，60%利用率下推理毛利率接近80%，硬件回本周期压缩至11.4个月。华为披露2026年昇腾AI芯片出货已突破100万颗。",
+      "title": "七家国内模型厂商适配昇腾集群，推理优化驱动词元经济转向",
+      "why": "国内大模型竞争由参数竞赛全面转向词元交付成本比拼。随着软件栈调优抹平部分算子损耗，真实毛利率推动大厂在2027年预算中调减部分海外卡采购比例，国产算力正从合规性试用转向以ROI驱动的规模化部署。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "The Wall Street Journal",
+      "src": {
+        "label": "Gotrade：OpenAI商业化收入节奏与企业级预算管控（2026-12-14）",
+        "level": "媒体转述",
+        "url": "https://www.heygotrade.com/en/news/openai-revenue-trails-business-goal-device-delay/"
+      },
+      "text": "穿透企业客户对模型调用配额的削减动向，拆解其算力固定承付合同下的真实烧钱速率与万亿IPO定价张力。",
+      "title": "500亿美元ARR平台的冷思考：OpenAI的现金流与客户预算管控"
+    }
+  ],
+  "watch": [
+    {
+      "text": "美联储利率决议与点阵图发布，关注高收益算力ABS与算力云存量债务二级利差是否进一步走阔。",
+      "when": "美东时间 12 月 17 日"
+    },
+    {
+      "text": "DeepSeek传推进科创板上市辅导，需重点核查监管申报材料中底层算力供应链国产化率与国资持股披露。",
+      "when": "未来两周"
+    },
+    {
+      "text": "海光信息深算四号DCU发布节点，评估其互联带宽与大模型开源框架原生兼容进展。",
+      "when": "2026年12月下旬"
+    }
+  ],
+  "weekday": "周一"
+}
