@@ -565,6 +565,57 @@ def _normalize_plan_sources(doc: dict[str, Any]) -> None:
                 s["url"] = normalize_url_https(s["url"])
 
 
+_SECTION_ALIASES: dict[str, str] = {
+    "AI进程": "AI 进程",
+    "AI实操": "AI 实操",
+    "用AI的人": "用 AI 的人",
+}
+
+_FLEX_ALIASES: dict[str, str] = {
+    "fixed": "fixed",
+    "固定": "fixed",
+    "强约束": "fixed",
+    "锁定": "fixed",
+    "adaptable": "adaptable",
+    "可调": "adaptable",
+    "微调": "adaptable",
+    "灵活": "adaptable",
+    "open": "open",
+    "开放": "open",
+    "机动": "open",
+    "自选": "open",
+}
+
+
+def _normalize_plan_doc(doc: dict[str, Any]) -> None:
+    """确定性清洗模型输出中常见的字段别名与中文枚举，避免无谓校验失败。"""
+    _normalize_plan_sources(doc)
+    cols = doc.get("columns")
+    if isinstance(cols, list):
+        for c in cols:
+            if not isinstance(c, dict):
+                continue
+            sec = str(c.get("section") or c.get("栏目") or c.get("category") or c.get("column") or c.get("name") or "").strip()
+            if sec in _SECTION_ALIASES:
+                sec = _SECTION_ALIASES[sec]
+            if sec:
+                c["section"] = sec
+            if not c.get("workingTitle"):
+                wt = str(c.get("title") or c.get("标题") or "").strip()
+                if wt:
+                    c["workingTitle"] = wt[:60]
+            if not c.get("angle"):
+                ang = str(c.get("切入点") or c.get("summary") or c.get("description") or "").strip()
+                if ang:
+                    c["angle"] = ang[:260]
+            if not c.get("module"):
+                c["module"] = "课程模块二"
+            raw_flex = str(c.get("flexibility") or c.get("弹性") or "adaptable").strip().lower()
+            c["flexibility"] = _FLEX_ALIASES.get(raw_flex, "adaptable")
+            if isinstance(c.get("target_chars"), str) and c["target_chars"].isdigit():
+                c["target_chars"] = int(c["target_chars"])
+
+
 def _append_editorial_note(existing: str, feedback: str) -> str:
     fb = feedback.strip()
     if not fb:
@@ -677,7 +728,7 @@ def generate_plan(
                 doc["reviewedAt"] = doc["updatedAt"]
             if preserved_inputs is not None:
                 doc["inputsSummary"] = preserved_inputs
-            _normalize_plan_sources(doc)
+            _normalize_plan_doc(doc)
 
             last_errs = _validate_plan_doc(doc)
             if not last_errs:
@@ -737,7 +788,7 @@ def generate_plan(
 【硬性规则】
 1. `columns` 必须覆盖全部 18 个固定栏目，并按 **27 篇标准版式**（允许 25–29 篇，整期目标 7.8–9.2 万字 / 16–22 张内嵌图表）规划多篇条目：
    {QUOTA_GUIDE_TEXT}
-   每篇文章必须填写 `target_chars`（整数目标字数）与 `chart_ideas`（计划配图说明数组；无需配图的短评可为空数组 `[]`，封面故事 3–4 张、深度各 2 张、公司观察各 1 张、行业分析 2 张、资本市场 2 张、图表精选 4–5 张）。
+   每条 `columns[]` 元素**必须包含英文键名**：`section`（精确匹配上述 18 个栏目名之一）、`workingTitle`、`angle`、`module`、`flexibility`（**必须用英文三选一**：`"fixed"` / `"adaptable"` / `"open"`，严禁写中文「固定」），并填写 `target_chars`（整数目标字数）与 `chart_ideas`（计划配图说明数组；无需配图的短评可为空数组 `[]`，封面故事 3–4 张、深度各 2 张、公司观察各 1 张、行业分析 2 张、资本市场 2 张、图表精选 4–5 张）。
 2. **全刊严禁撞题**：`columns` 中所有文章的 `workingTitle` 必须互不重复，且所有非封面栏目的 `workingTitle` 与 `angle` 必须与「封面故事」及 `coverStory.workingTitle` 有清晰区分。
 3. `special.primary` 与 `special.backups`（1–2 项）的 `suggestedSlug` 必须是英文小写字母+数字+连字符（3–40 字符），且不得与近期已发布特别报道重复；`tracker` 只能填既有 `watch-*` 面板 ID（{json.dumps(inputs_summary.get('activeWatchers', []), ensure_ascii=False)}）或空字符串 `""`。
 4. `weeklyGuidance.watchSegments[].seg` 必须从 10 个固定产业链环节精确选取：{json.dumps(SEGMENTS_10, ensure_ascii=False)}。
@@ -788,7 +839,7 @@ def generate_plan(
         if isinstance(doc.get("special"), dict):
             doc["special"].setdefault("targetDay", wed.isoformat())
             doc["special"].setdefault("selected", "primary")
-        _normalize_plan_sources(doc)
+        _normalize_plan_doc(doc)
 
         last_errs = _validate_plan_doc(doc)
         if not last_errs:
