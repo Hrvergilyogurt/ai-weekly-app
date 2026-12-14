@@ -666,7 +666,64 @@ def _normalize_plan_doc(doc: dict[str, Any]) -> None:
             for idx, b in enumerate(sp["backups"], 1):
                 _normalize_special_item(b, f"special-backup-{idx}")
 
-    # 3. columns 归一化
+    # 3. weeklyGuidance 归一化
+    wg = doc.get("weeklyGuidance")
+    if not isinstance(wg, dict):
+        wg = {}
+        doc["weeklyGuidance"] = wg
+    ft = _as_str_list(wg.get("focusThemes") or wg.get("themes") or wg.get("focus"), 5, 120)
+    if len(ft) < 2:
+        ft.extend(["北美算力基建交付与人工/电力约束进展", "核心 AI 上市公司财报与资本开支兑现度"][: 2 - len(ft)])
+    wg["focusThemes"] = ft
+
+    raw_ws = wg.get("watchSegments") if isinstance(wg.get("watchSegments"), list) else []
+    clean_ws = []
+    for item in raw_ws[:6]:
+        if not isinstance(item, dict):
+            continue
+        seg = str(item.get("seg") or item.get("segment") or "").strip()
+        if seg not in SEGMENTS_10:
+            seg = next((s for s in SEGMENTS_10 if seg and (seg in s or s in seg)), SEGMENTS_10[0])
+        rsn = _as_str(item.get("reason") or item.get("why") or item.get("focus") or item.get("note") or f"持续追踪{seg}本周价格、产能与交付变化", 160)
+        if len(rsn) < 8:
+            rsn = (rsn + "：追踪本周产能与交付节点变化")[:160]
+        clean_ws.append({"seg": seg, "reason": rsn})
+    while len(clean_ws) < 2:
+        seg = SEGMENTS_10[len(clean_ws)]
+        clean_ws.append({"seg": seg, "reason": f"追踪{seg}本周核心财报、产能与交付进展"})
+    wg["watchSegments"] = clean_ws
+
+    raw_bw = wg.get("bubbleWatch") if isinstance(wg.get("bubbleWatch"), list) else []
+    clean_bw = []
+    valid_dims = ("val", "debt", "crowd", "cash")
+    for idx, item in enumerate(raw_bw[:4]):
+        if not isinstance(item, dict):
+            continue
+        dim = str(item.get("dim") or item.get("dimension") or "").strip().lower()
+        if dim not in valid_dims:
+            dim = valid_dims[idx % len(valid_dims)]
+        cp = _as_str(item.get("checkpoint") or item.get("watch") or item.get("focus") or item.get("note") or item.get("reason") or "核对本周资本开支与现金流最新披露", 160)
+        if len(cp) < 8:
+            cp = (cp + "：核对本周最新市场与财报读数")[:160]
+        clean_bw.append({"dim": dim, "checkpoint": cp})
+    if not clean_bw:
+        clean_bw = [{"dim": "cash", "checkpoint": "追踪头部云厂商与新云算力资本开支与自由现金流缺口变化"}]
+    wg["bubbleWatch"] = clean_bw
+
+    raw_ce = wg.get("calendarEvents") if isinstance(wg.get("calendarEvents"), list) else []
+    clean_ce = []
+    for item in raw_ce[:8]:
+        if not isinstance(item, dict):
+            continue
+        dt_s = _as_str(item.get("date") or item.get("day") or "本周", 16) or "本周"
+        ev = _as_str(item.get("event") or item.get("title") or item.get("name") or "重要行业节点", 120) or "重要行业节点"
+        wt = _as_str(item.get("watch") or item.get("focus") or item.get("significance") or item.get("note") or f"关注{ev}披露的核心财务与交付指引", 240)
+        clean_ce.append({"date": dt_s, "event": ev, "watch": wt})
+    while len(clean_ce) < 2:
+        clean_ce.append({"date": "本周", "event": "北美 AI 基建与芯片产业链周度跟踪", "watch": "关注核心上市公司财报、监管披露与园区交付动态"})
+    wg["calendarEvents"] = clean_ce
+
+    # 4. columns 归一化
     cols = doc.get("columns")
     if isinstance(cols, list):
         for c in cols:
