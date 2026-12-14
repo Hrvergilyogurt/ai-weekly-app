@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 14 日 16:27",
+  "asOf": "北京时间 2026 年 12 月 14 日 22:00",
   "groups": [
     {
       "id": "events",
@@ -519,6 +519,10 @@
       "group": "readings",
       "history": [
         {
+          "date": "2026-12-03",
+          "text": "据本刊测算，按12月3日收盘价121.04美元（据 Chip Dispatch 引 CNBC 数据），沿用此前读数所用的股数：超额配售全额行使后的各类股约133.67亿股对应约1.618万亿美元，加期权和限制性股票单位约162.1亿股、约1.962万亿美元，再加捐赠配比储备和滚存票据调整项约187.0亿股、约2.263万亿美元；三种口径都高于1.5万亿美元。CNBC 按约132.2亿股给出的市值约1.60万亿美元。卖方一侧，汇丰、里昂证券12月1日首次覆盖的目标价为90美元和105美元，另有多家给出120—135美元（据 Investing.com，本刊未读到研报原文）。目标价是机构观点，不是本刊预测。"
+        },
+        {
           "date": "2026-11-19",
           "text": "最终招股书「本次发行」一节列明，发行和同步私募完成后各类股合计13,219,642,276股（超额配售全部行使时13,366,642,276股），含按持股上限转换的约2.93亿股亚马逊可转债 N 类股和约8.47亿股公益发行股；未计入期权约17.74亿股（加权平均行权价2.91美元）、限制性股票单位约10.74亿股和捐赠配比计划储备约9.34亿股，另列有约15.48亿股滚存票据 N 类股调整项（企业披露）。本次读到的部分没有给出完全摊薄总股数。据本刊测算，按83美元，发行后总股数对应约1.097万亿美元；加期权和全部限制性股票单位，约160.7亿股、约1.334万亿美元；再加捐赠配比储备和滚存票据调整项，约185.5亿股、约1.540万亿美元；此前按修订稿推算的约181.22亿股、约1.504万亿美元在这一区间内。媒体报道按发行价的完全摊薄估值约1.5万亿美元，按首日收盘价约1.75万亿美元（据 Streamline 转述《卫报》）。"
         },
@@ -553,13 +557,23 @@
       ],
       "id": "valuation",
       "latest": {
-        "date": "2026-12-03",
-        "text": "据本刊测算，按12月3日收盘价121.04美元（据 Chip Dispatch 引 CNBC 数据），沿用此前读数所用的股数：超额配售全额行使后的各类股约133.67亿股对应约1.618万亿美元，加期权和限制性股票单位约162.1亿股、约1.962万亿美元，再加捐赠配比储备和滚存票据调整项约187.0亿股、约2.263万亿美元；三种口径都高于1.5万亿美元。CNBC 按约132.2亿股给出的市值约1.60万亿美元。卖方一侧，汇丰、里昂证券12月1日首次覆盖的目标价为90美元和105美元，另有多家给出120—135美元（据 Investing.com，本刊未读到研报原文）。目标价是机构观点，不是本刊预测。"
+        "date": "2026-12-14",
+        "text": "美东时间12月14日晨，IPO研究静默期届满，高盛、摩根士丹利、摩根大通、花旗等投行密集启动覆盖，普遍给出买入评级。据路透与GuruFocus统计，19家投行目标价区间为140至185美元，均价约158.37美元。花旗给出最高185美元；摩根士丹利列其为行业首选，测算2026至2031年收入复合增速达78%；巴克莱则提示巨额算力资本承诺与数据中心扩建风险。"
       },
       "name": "估值讨论区间",
       "pro": "讨论区间回到 1.5 万亿美元以上",
       "question": "上市前讨论的估值往哪个方向走？",
       "sources": [
+        {
+          "label": "GuruFocus：Anthropic (ANT) Draws Bullish Wall Street Coverage With $140-$185 Targets（2026-12-14）",
+          "level": "第三方估算",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGqRByJCPbIbiK_tCEciwdwYxKwLUfplREkna3nlk7rXzfDNwo81hpTcoBhK54RZszFDqiG4XGsgpky2VjaMcuolepR5fspsVKi9-r0fE_QACQnuwItrDz0K8EwqIZ_r60z89qSG5GumnMiLwp9FtBvQbAd5XXtJ84svq771ZnYAezeqFWoEYlJ5JMSxDSIdWE9a5_gHTonfw-esoLzbBFcw=="
+        },
+        {
+          "label": "Reuters：Wall Street bullish on Anthropic as analysts initiate coverage after IPO（2026-12-14）",
+          "level": "媒体转述",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFXiqtgWWTLFeuuf87baRPfKJEfgy817qGk4VXfYuWf8OzoZd_zVBtPNyR4y6mC15vREFEvo6gw8ZedeijRGTDeiiXL6JMwn_SLyjIfy24BuWHG4mz9B2kJDmhzANIjwLiJbbvIg3UVipN_8ynooiSCII01s2X9MsnVefcd-SOY7NmW0SxbFXaEgI9W6jC2im5-oXzJ-xlZDj8XZ1aanVG5KlzJOtUWEUEGhX8Qkk_iKNxWlKMDjVV"
+        },
         {
           "label": "美国证交会 EDGAR：Anthropic, PBC 最终招股书（424B4，招股书日期 2026-11-18）",
           "level": "企业披露",
@@ -592,7 +606,7 @@
         }
       ],
       "status": "pro",
-      "statusLabel": "正方：三种口径均超1.5万亿美元",
+      "statusLabel": "正方：静默期结束，投行密集覆盖予买入评级",
       "when": "",
       "whenLabel": "持续"
     },
@@ -671,6 +685,10 @@
       "group": "readings",
       "history": [
         {
+          "date": "2026-12-11",
+          "text": "美东12月11日科技股企稳反弹。Anthropic（ANT）全天收涨4.68%至121.64美元，比83美元发行价高约46.6%（本刊推算）。纳斯达克综指当天涨1.09%至23587.96点，较10月6日高点仍低约14.5%（本刊推算），依然处于调整区间。同日美股收盘后，富时罗素按计划正式将Anthropic纳入Russell 1000与Russell Top 200指数。"
+        },
+        {
           "date": "2026-12-10",
           "text": "美东12月10日，A 类股报116.20美元，跌1.92%，比83美元发行价高约40.0%（据 Vista Partners，未注明是否为收盘价；比例为本刊推算）。当天纳指收跌3.03%至23334.34点，据本刊测算比10月6日的纪录收盘27599.79点低约15.5%，离10%的门槛更远。FRED 高收益债利差12月9日为3.65%，仍在4%以下。融资一侧，据 Motley Fool 和 Vista Partners（后者援引彭博），Nscale 开始放缓西弗吉尼亚 Monarch 园区建设、先解决项目融资，Anthropic 在该园区约446亿美元的算力合同受到关注；这是单个供应商的项目融资，不是 Anthropic 自身发行受阻。单日涨跌只作读数。"
         },
@@ -709,13 +727,23 @@
       ],
       "id": "market",
       "latest": {
-        "date": "2026-12-11",
-        "text": "美东12月11日科技股企稳反弹。Anthropic（ANT）全天收涨4.68%至121.64美元，比83美元发行价高约46.6%（本刊推算）。纳斯达克综指当天涨1.09%至23587.96点，较10月6日高点仍低约14.5%（本刊推算），依然处于调整区间。同日美股收盘后，富时罗素按计划正式将Anthropic纳入Russell 1000与Russell Top 200指数。"
+        "date": "2026-12-14",
+        "text": "美东时间12月14日美股盘前，Anthropic（ANT）股价下跌约2.6%至118美元附近。招股书载明，12月15日（上市第27天）迎来首波解禁，最多3.03亿股老股进入流通，按当前市价对应流通规模约350亿至370亿美元。二级市场正围绕解禁抛压进行头寸对冲，即便承销商投行研报多呈看多评级，短线交易情绪仍显谨慎。"
       },
       "name": "市场环境：AI 股与信用",
       "pro": "美国高收益债利差保持在 4% 以下，纳指回到 10 月 6 日纪录高点 10% 以内",
       "question": "发行窗口是在变宽还是变窄？",
       "sources": [
+        {
+          "label": "Fast Company：Anthropic's first share lockup period is expiring: What it means for ANT stock（2026-12-14）",
+          "level": "媒体转述",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyBKrg0pL3xZBvCcZ_83GK2ZZHFWXajvPMMMEhpwmPYqnYobDqUpuO713x_5zCxbjPcxVIDzAqLsvxL52W7l_RlGBtp5u_tRxGocwMxQGMmMAs5vOSCPy-n_wumlogG8kAtYrGaPBKjbd-4-oq0KHK7KdsutxXwU96-2D7eXbwKub3aP9PFuH1iDrFunP4SSNhU_s_nt-0WhPl9OSoBA=="
+        },
+        {
+          "label": "Investing.com：Anthropic shares dip premarket as big lockup expiry looms（2026-12-14）",
+          "level": "媒体转述",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmcP3HQo_uGhHqBp4nWVk1fnBEKhxjh-xGJHsgCquA8skADkYfZzJHpUIgg_JpA4Jjh346s1XK9Pdnd6leZZweqiMwcSkXsYDTn0iQsbGqnUht-V0XWbX3fBiAhaWyqGSLZqZxh6SzqJHb4JstTtYaBcdIReFKW7oJyXfx4FlTGSxKcGAjGXOklw3L7l86NLTYq5O-0sNuqUj78mGTIxRLBd9uyTqUEQeEjAwqvGkkmWM="
+        },
         {
           "label": "AP News：How major US stock indexes fared Friday 12/11/2026（2026-12-11）",
           "level": "第三方可核实",
@@ -758,7 +786,7 @@
         }
       ],
       "status": "mixed",
-      "statusLabel": "各有支撑：纳指回调14.5%，ANT收高",
+      "statusLabel": "各有支撑：首波解禁压制，盘前跌逾2%",
       "when": "",
       "whenLabel": "持续"
     },
@@ -766,6 +794,10 @@
       "con": "首次交割低于约 110 亿美元，或估值再下调",
       "group": "readings",
       "history": [
+        {
+          "date": "2026-12-11",
+          "text": "据 Business Insider 报道，受 Anthropic 挂牌表现提振，OpenAI 近日向业界人士透露对 2027 上半年推进 IPO 持乐观态度，争取尽早完成准备；OpenAI 拟将 Anthropic 超 1.5 万亿美元二级市场估值作为公众推介的核心对标。OpenAI 官方拒绝置评。其上一轮融资交割总额未见确凿公开披露，维持跟踪（媒体转述）。"
+        },
         {
           "date": "2026-12-01",
           "text": "据 FT 美东12月1日报道（经 CoinDesk、Tech Funding News 转述），OpenAI 本轮融资仍未完成，已给投资者更多时间认购；目标为按1.25万亿美元估值筹集最多200亿美元（9月最初为至少1.4万亿美元估值、最多300亿美元），上市计划推迟到2027年上半年。报道没有给出已筹金额，CNBC 11月12日报道为约150亿美元。估值没有再下调，首次交割也未见达到200亿美元，仍为跟踪中。未见公司公开置评。"
@@ -785,13 +817,18 @@
       ],
       "id": "openai",
       "latest": {
-        "date": "2026-12-11",
-        "text": "据 Business Insider 报道，受 Anthropic 挂牌表现提振，OpenAI 近日向业界人士透露对 2027 上半年推进 IPO 持乐观态度，争取尽早完成准备；OpenAI 拟将 Anthropic 超 1.5 万亿美元二级市场估值作为公众推介的核心对标。OpenAI 官方拒绝置评。其上一轮融资交割总额未见确凿公开披露，维持跟踪（媒体转述）。"
+        "date": "2026-12-14",
+        "text": "据《商业内幕》12月14日报道，私股交易平台Caplight数据显示，Anthropic完成IPO后，OpenAI在未上市股权二级交易市场的买卖意向比拉大至约1:30。私股经纪商Rainmaker证实，针对OpenAI的新增买盘买意显著稀疏，观望情绪浓厚。已挂牌AI标的定价锚确立后，一级半与二级私股市场面临明显的流动性吸附分流效应。"
       },
       "name": "对照：OpenAI 融资",
       "pro": "年底前首次交割达到 200 亿美元，估值不低于约 1.25 万亿美元",
       "question": "最直接的同类公司在一级市场拿钱是否顺利？",
       "sources": [
+        {
+          "label": "Business Insider：After Anthropic IPO, Interest in OpenAI Secondary Shares Cratered（2026-12-14）",
+          "level": "媒体转述",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlXSaatYMQ5V4HMqmM0d9rZKAdAYK3rz6RdojwWJ1Ew9PyCc4w8OVz1PEW3aVW51_cjqsa1NAU0dGulaqExJOubl7ZxQFZtTG3rnks6pzHd8fAtVKyBpSTtRTBbQKZ9njhMRlJuWay1r9QLxc5-J5wu_Yfiz1JPkGaPmfPQHf1NsZlEJ4xbitIH3FQR4Y4UZU_DGtUc1j8Gq71EeSVcQ=="
+        },
         {
           "label": "Business Insider：OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut（2026-12-11）",
           "level": "媒体转述",
@@ -829,7 +866,7 @@
         }
       ],
       "status": "watching",
-      "statusLabel": "跟踪中：传拟2027年上半年推进IPO",
+      "statusLabel": "跟踪中：私股卖压陡增，买卖意向比达1:3",
       "when": "",
       "whenLabel": "持续"
     },
@@ -883,6 +920,10 @@
     }
   ],
   "log": [
+    {
+      "at": "12 月 14 日 22:00",
+      "text": "美东时间12月14日早间，Anthropic上市静默期届满，主承销商与参销投行密集启动覆盖，19家机构目标价区间在140至185美元，均价约158.37美元。受12月15日首波最多3.03亿股（对应逾350亿美元）流通解禁预期压制，二级市场避险情绪抬升，美股盘前跌约2.6%。与此同时，未上市公司股权交易平台显示，Anthropic上市后，私股市场上针对OpenAI的卖盘与买盘意向比扩大至约30:1，已上市头部对流动性的吸附效应显著显现。"
+    },
     {
       "at": "12 月 13 日 21:27",
       "text": "截至北京时间 2026 年 12 月 13 日，周末美股休市期间无新 SEC 申报或信用评级公布。监测面板更新「纳斯达克 100 快速纳入」（ndx）条目：美国五州财政主管与纽约市审计长联名施压指数机构暂缓纳入以防养老金波动风险；纳斯达克既定于 12 月 21 日生效的名单未作调整。摩根大通测算调入带动逾 120 亿美元被动买盘，将正面迎碰 12 月 15 日约 368.6 亿美元的首波解禁洪峰。"
@@ -1015,5 +1056,5 @@
   "note": "利益披露：本刊借助 Anthropic 开发的 AI 助手 Claude 检索资料、起草本文并维护本面板；涉及 Anthropic 的节点只依据其公开文件和媒体报道，不作褒贬。不构成投资建议。",
   "special": "anthropic-ipo",
   "title": "Anthropic 上市：关键节点监测",
-  "updatedAt": "2026-12-14T16:27:51+08:00"
+  "updatedAt": "2026-12-14T22:00:52+08:00"
 }
