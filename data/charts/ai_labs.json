@@ -1,6 +1,6 @@
 {
-  "asOf": "2026年12月7日",
-  "report": "数据周报 2026-12-07",
+  "asOf": "2026年12月14日",
+  "report": "数据周报 2026-12-14",
   "rows": [
     {
       "company": "Anthropic",
@@ -51,6 +51,176 @@
       "source_url": "https://forbes.it/2026/10/28/anthropic-1000-miliardi-investimenti-chip-data-center",
       "unit": "亿美元",
       "value": 5870
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "企业披露（S-1/A，经 PPC Land 转引）",
+      "item": "Anthropic 三季度营业亏损",
+      "period": "2026 Q3（二季度为经营盈利）",
+      "report": "数据周报 2026-11-09",
+      "source_url": "https://ppc.land/anthropic-swings-to-567m-q3-operating-loss-on-5bn-of-short-term-compute/",
+      "unit": "亿美元",
+      "value": -5.67
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "企业披露（SEC S-1/A-2）",
+      "item": "Anthropic 采购承诺与租约（9 月末）",
+      "period": "2026-09-30（已由 8954 亿确认为 9009 亿）",
+      "report": "数据周报 2026-12-14",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "unit": "亿美元",
+      "value": 9009
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "企业披露（S-1/A，经 StockTitan 转引）",
+      "item": "Anthropic 9 月末现金及短期投资",
+      "period": "2026-09-30",
+      "report": "数据周报 2026-11-09",
+      "source_url": "https://www.stocktitan.net/articles/anthropic-ipo-amended-s1-2026-guide",
+      "unit": "亿美元",
+      "value": 1318
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "企业披露（S-1/A-3 资本化表）",
+      "item": "Anthropic 备考调整后现金及等价物资源",
+      "period": "2026-11-17（含 IPO 及私募入账后 Pro Forma）",
+      "report": "数据周报 2026-12-14",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+      "unit": "亿美元",
+      "value": 2126.84
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "媒体转述（彭博）",
+      "item": "Anthropic 上市估值讨论下限",
+      "period": "2026-11-06（彭博；此前 1.4 万亿—1.5 万亿）",
+      "report": "数据周报 2026-11-09",
+      "source_url": "https://www.investing.com/news/stock-market-news/anthropic-ipo-valuation-discussions-fall-to-13-trillion-bloomberg-reports-5008125",
+      "unit": "亿美元",
+      "value": 12000
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "媒体转述（彭博）",
+      "item": "Anthropic 上市估值讨论上限",
+      "period": "2026-11-06（彭博）",
+      "report": "数据周报 2026-11-09",
+      "source_url": "https://www.investing.com/news/stock-market-news/anthropic-ipo-valuation-discussions-fall-to-13-trillion-bloomberg-reports-5008125",
+      "unit": "亿美元",
+      "value": 13000
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "企业披露",
+      "item": "Anthropic IPO 区间下限",
+      "period": "2026-11-10 路演公告：8.25 亿股 A 类股（公司发售 8.01 亿股，老股东 0.24 亿股），另有 1.2375 亿股超额配售权",
+      "report": "数据周报 2026-11-15",
+      "source_url": "https://www.anthropic.com/news/roadshow-launch",
+      "unit": "美元/股",
+      "value": 70
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "企业披露",
+      "item": "Anthropic IPO 区间上限",
+      "period": "2026-11-10 路演公告：8.25 亿股 A 类股（公司发售 8.01 亿股，老股东 0.24 亿股），另有 1.2375 亿股超额配售权",
+      "report": "数据周报 2026-11-15",
+      "source_url": "https://www.anthropic.com/news/roadshow-launch",
+      "unit": "美元/股",
+      "value": 78
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "媒体转述",
+      "item": "Anthropic 区间上沿对应估值",
+      "period": "2026-11-10（完全摊薄，TechCrunch 计算）",
+      "report": "数据周报 2026-11-15",
+      "source_url": "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/",
+      "unit": "亿美元",
+      "value": 14040
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "媒体转述",
+      "item": "Anthropic 同步私募（七家供应商）",
+      "period": "2026-11-10，按发行价向 AMD、博通、谷歌、美光、微软、英伟达、台积电发售无投票权股",
+      "report": "数据周报 2026-11-15",
+      "source_url": "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/",
+      "unit": "亿美元",
+      "value": 260
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "企业披露（SEC Form FWP）",
+      "item": "Anthropic IPO 发行价",
+      "period": "2026-11-18 定价，高于 70—78 美元区间；9.8 亿股 A 类股（公司约 9.56 亿股、老股东约 0.24 亿股），另有至多 1.47 亿股超额配售权",
+      "report": "数据周报 2026-12-14",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+      "unit": "美元/股",
+      "value": 83
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "媒体转述",
+      "item": "Anthropic IPO 募资额",
+      "period": "2026-11-18（9.8 亿股 × 83 美元；其中公司约 790 亿、老股东约 20 亿；不含超额配售和 260 亿私募）",
+      "report": "数据周报 2026-11-23",
+      "source_url": "https://investinglive.com/stocks/anthropic-confirms-83-ipo-price-on-980-million-shares-in-an-81-billion-deal/",
+      "unit": "亿美元",
+      "value": 813
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "媒体转述（美联社，经 Korea JoongAng Daily）",
+      "item": "Anthropic 发行价对应估值",
+      "period": "2026-11-18（约 1.5 万亿美元；完全摊薄与否各报道说法不一）",
+      "report": "数据周报 2026-11-23",
+      "source_url": "https://www.koreajoongangdaily.com/business/anthropic-prices-its-ipo-at-83-per-share-valuing-the-ai-giant-at-15-trillion/12980374",
+      "unit": "亿美元",
+      "value": 15000
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "第三方可核实（行情，经媒体）",
+      "item": "Anthropic 首日收盘价",
+      "period": "2026-11-19 纳斯达克（ANT）：开盘 111.50、盘中高点 115.10，收 97.17，较发行价 +17.1%",
+      "report": "数据周报 2026-11-23",
+      "source_url": "https://www.36kr.com/p/4077873869099904",
+      "unit": "美元/股",
+      "value": 97.17
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "第三方可核实（行情，经 Motley Fool）",
+      "item": "Anthropic 11 月 27 日收盘价",
+      "period": "2026-11-27 纳斯达克（ANT）：单日 +10.98%，重回 83 美元发行价之上；11/24、11/25 曾收于发行价下方",
+      "report": "数据周报 2026-11-30",
+      "source_url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/",
+      "unit": "美元/股",
+      "value": 91.88
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "媒体转述",
+      "item": "Anthropic 12 月 3 日收盘价",
+      "period": "2026-12-03 纳斯达克（ANT）：+8.28%，上市以来最高收盘，较 83 美元发行价约 +46%；市值约 1.6 万亿美元；12/21 起纳入纳斯达克 100",
+      "report": "数据周报 2026-12-07",
+      "source_url": "https://blockonomi.com/anthropic-ant-stock-rises-8-to-record-close-before-nasdaq-100-entry/",
+      "unit": "美元/股",
+      "value": 121.04
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "第三方可核实（Nasdaq/Tickeron）",
+      "item": "Anthropic 最新二级市场收盘价",
+      "period": "2026-12-14",
+      "report": "数据周报 2026-12-14",
+      "source_url": "https://tickeron.com/news/anthropic-ant-up-252-in-30-days-as-ipo-momentum-meets-key-risks-2026-12-14",
+      "unit": "美元/股",
+      "value": 121.64
     },
     {
       "company": "OpenAI",
@@ -104,6 +274,16 @@
     },
     {
       "company": "OpenAI",
+      "evidence": "第三方估算（Seeking Alpha）",
+      "item": "OpenAI 二级市场隐含估值",
+      "period": "2026-12-14",
+      "report": "数据周报 2026-12-14",
+      "source_url": "https://seekingalpha.com/news/openai-implied-valuation-rebounds-14t-gpt-63-astra-launch",
+      "unit": "亿美元",
+      "value": 14000
+    },
+    {
+      "company": "OpenAI",
       "evidence": "媒体转述（WSJ）",
       "item": "OpenAI 二季度收入",
       "period": "2026 Q2（+18%）",
@@ -113,62 +293,12 @@
       "value": 67
     },
     {
-      "company": "Anthropic",
-      "evidence": "企业披露（S-1/A，经 PPC Land 转引）",
-      "item": "Anthropic 三季度营业亏损",
-      "period": "2026 Q3（二季度为经营盈利）",
-      "report": "数据周报 2026-11-09",
-      "source_url": "https://ppc.land/anthropic-swings-to-567m-q3-operating-loss-on-5bn-of-short-term-compute/",
-      "unit": "亿美元",
-      "value": -5.67
-    },
-    {
-      "company": "Anthropic",
-      "evidence": "企业披露（S-1/A，经 StockTitan 转引）",
-      "item": "Anthropic 采购承诺与租约（9 月末）",
-      "period": "2026-09-30（口径与 6 月末承诺不同，不可比）",
-      "report": "数据周报 2026-11-09",
-      "source_url": "https://www.stocktitan.net/articles/anthropic-ipo-amended-s1-2026-guide",
-      "unit": "亿美元",
-      "value": 8954
-    },
-    {
-      "company": "Anthropic",
-      "evidence": "企业披露（S-1/A，经 StockTitan 转引）",
-      "item": "Anthropic 9 月末现金及短期投资",
-      "period": "2026-09-30",
-      "report": "数据周报 2026-11-09",
-      "source_url": "https://www.stocktitan.net/articles/anthropic-ipo-amended-s1-2026-guide",
-      "unit": "亿美元",
-      "value": 1318
-    },
-    {
-      "company": "Anthropic",
-      "evidence": "媒体转述（彭博）",
-      "item": "Anthropic 上市估值讨论下限",
-      "period": "2026-11-06（彭博；此前 1.4 万亿—1.5 万亿）",
-      "report": "数据周报 2026-11-09",
-      "source_url": "https://www.investing.com/news/stock-market-news/anthropic-ipo-valuation-discussions-fall-to-13-trillion-bloomberg-reports-5008125",
-      "unit": "亿美元",
-      "value": 12000
-    },
-    {
-      "company": "Anthropic",
-      "evidence": "媒体转述（彭博）",
-      "item": "Anthropic 上市估值讨论上限",
-      "period": "2026-11-06（彭博）",
-      "report": "数据周报 2026-11-09",
-      "source_url": "https://www.investing.com/news/stock-market-news/anthropic-ipo-valuation-discussions-fall-to-13-trillion-bloomberg-reports-5008125",
-      "unit": "亿美元",
-      "value": 13000
-    },
-    {
       "company": "OpenAI",
-      "evidence": "媒体转述",
+      "evidence": "媒体转述（WSJ/Dealroom）",
       "item": "OpenAI 三季度收入",
-      "period": "2026 Q3（环比约 +50%，投资者材料，据报）",
-      "report": "数据周报 2026-11-15",
-      "source_url": "https://www.pymnts.com/earnings/2026/openai-revenue-hits-10-billion-as-losses-mount/",
+      "period": "2026 Q3（环比约 +49.3%）",
+      "report": "数据周报 2026-12-14",
+      "source_url": "https://www.investing.com/news/economy-news/openai-revenue-stalls-at-50b-run-rate-wsj-reports-5041235",
       "unit": "亿美元",
       "value": 100
     },
@@ -183,104 +313,45 @@
       "value": -109
     },
     {
-      "company": "Anthropic",
-      "evidence": "企业披露",
-      "item": "Anthropic IPO 区间下限",
-      "period": "2026-11-10 路演公告：8.25 亿股 A 类股（公司发售 8.01 亿股，老股东 0.24 亿股），另有 1.2375 亿股超额配售权",
-      "report": "数据周报 2026-11-15",
-      "source_url": "https://www.anthropic.com/news/roadshow-launch",
-      "unit": "美元/股",
-      "value": 70
-    },
-    {
-      "company": "Anthropic",
-      "evidence": "企业披露",
-      "item": "Anthropic IPO 区间上限",
-      "period": "2026-11-10 路演公告：8.25 亿股 A 类股（公司发售 8.01 亿股，老股东 0.24 亿股），另有 1.2375 亿股超额配售权",
-      "report": "数据周报 2026-11-15",
-      "source_url": "https://www.anthropic.com/news/roadshow-launch",
-      "unit": "美元/股",
-      "value": 78
-    },
-    {
-      "company": "Anthropic",
-      "evidence": "媒体转述",
-      "item": "Anthropic 区间上沿对应估值",
-      "period": "2026-11-10（完全摊薄，TechCrunch 计算）",
-      "report": "数据周报 2026-11-15",
-      "source_url": "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/",
+      "company": "OpenAI",
+      "evidence": "媒体转述（WSJ）",
+      "item": "OpenAI 年化收入（ARR）",
+      "period": "截至 2026-11-30",
+      "report": "数据周报 2026-12-14",
+      "source_url": "https://www.investing.com/news/economy-news/openai-revenue-stalls-at-50b-run-rate-wsj-reports-5041235",
       "unit": "亿美元",
-      "value": 14040
+      "value": 500
     },
     {
-      "company": "Anthropic",
-      "evidence": "媒体转述",
-      "item": "Anthropic 同步私募（七家供应商）",
-      "period": "2026-11-10，按发行价向 AMD、博通、谷歌、美光、微软、英伟达、台积电发售无投票权股",
-      "report": "数据周报 2026-11-15",
-      "source_url": "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/",
+      "company": "OpenAI",
+      "evidence": "媒体转述（FT/WSJ 援引内部预测）",
+      "item": "OpenAI 2026 年现金消耗预测",
+      "period": "2026 年度预测",
+      "report": "数据周报 2026-12-14",
+      "source_url": "https://www.investing.com/news/economy-news/openai-burn-rate-surges-ft-reports-5038910",
       "unit": "亿美元",
-      "value": 260
+      "value": 450
     },
     {
-      "company": "Anthropic",
-      "evidence": "媒体转述（经 SEC 文件）",
-      "item": "Anthropic IPO 发行价",
-      "period": "2026-11-18 定价，高于 70—78 美元区间；9.8 亿股 A 类股（公司约 9.56 亿股、老股东约 0.24 亿股），另有至多 1.47 亿股超额配售权",
-      "report": "数据周报 2026-11-23",
-      "source_url": "https://investinglive.com/stocks/anthropic-confirms-83-ipo-price-on-980-million-shares-in-an-81-billion-deal/",
-      "unit": "美元/股",
-      "value": 83
-    },
-    {
-      "company": "Anthropic",
-      "evidence": "媒体转述",
-      "item": "Anthropic IPO 募资额",
-      "period": "2026-11-18（9.8 亿股 × 83 美元；其中公司约 790 亿、老股东约 20 亿；不含超额配售和 260 亿私募）",
-      "report": "数据周报 2026-11-23",
-      "source_url": "https://investinglive.com/stocks/anthropic-confirms-83-ipo-price-on-980-million-shares-in-an-81-billion-deal/",
+      "company": "OpenAI",
+      "evidence": "媒体转述（FT/WSJ 援引内部预测）",
+      "item": "OpenAI 算力与基础设施承诺（至 2030 年）",
+      "period": "至 2030 年（区间 7500 亿—8560 亿美元）",
+      "report": "数据周报 2026-12-14",
+      "source_url": "https://www.investing.com/news/economy-news/openai-burn-rate-surges-ft-reports-5038910",
       "unit": "亿美元",
-      "value": 813
+      "value": 7500
     },
     {
-      "company": "Anthropic",
-      "evidence": "媒体转述（美联社，经 Korea JoongAng Daily）",
-      "item": "Anthropic 发行价对应估值",
-      "period": "2026-11-18（约 1.5 万亿美元；完全摊薄与否各报道说法不一）",
-      "report": "数据周报 2026-11-23",
-      "source_url": "https://www.koreajoongangdaily.com/business/anthropic-prices-its-ipo-at-83-per-share-valuing-the-ai-giant-at-15-trillion/12980374",
+      "company": "OpenAI",
+      "evidence": "媒体转述（FT/WSJ 援引内部预测）",
+      "item": "OpenAI 2026-2030 累计负自由现金流预测",
+      "period": "2026—2030 年累计",
+      "report": "数据周报 2026-12-14",
+      "source_url": "https://www.investing.com/news/economy-news/openai-burn-rate-surges-ft-reports-5038910",
       "unit": "亿美元",
-      "value": 15000
-    },
-    {
-      "company": "Anthropic",
-      "evidence": "第三方可核实（行情，经媒体）",
-      "item": "Anthropic 首日收盘价",
-      "period": "2026-11-19 纳斯达克（ANT）：开盘 111.50、盘中高点 115.10，收 97.17，较发行价 +17.1%",
-      "report": "数据周报 2026-11-23",
-      "source_url": "https://www.36kr.com/p/4077873869099904",
-      "unit": "美元/股",
-      "value": 97.17
-    },
-    {
-      "company": "Anthropic",
-      "evidence": "第三方可核实（行情，经 Motley Fool）",
-      "item": "Anthropic 11 月 27 日收盘价",
-      "period": "2026-11-27 纳斯达克（ANT）：单日 +10.98%，重回 83 美元发行价之上；11/24、11/25 曾收于发行价下方",
-      "report": "数据周报 2026-11-30",
-      "source_url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/",
-      "unit": "美元/股",
-      "value": 91.88
-    },
-    {
-      "evidence": "媒体转述",
-      "item": "Anthropic 12 月 3 日收盘价",
-      "period": "2026-12-03 纳斯达克（ANT）：+8.28%，上市以来最高收盘，较 83 美元发行价约 +46%；市值约 1.6 万亿美元；12/21 起纳入纳斯达克 100",
-      "report": "数据周报 2026-12-07",
-      "source_url": "https://blockonomi.com/anthropic-ant-stock-rises-8-to-record-close-before-nasdaq-100-entry/",
-      "unit": "美元/股",
-      "value": 121.04
+      "value": -2780
     }
   ],
-  "updatedAt": "2026-12-06T23:55:32Z"
+  "updatedAt": "2026-12-14T08:37:51Z"
 }

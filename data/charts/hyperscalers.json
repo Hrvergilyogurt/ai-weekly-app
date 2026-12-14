@@ -1,6 +1,6 @@
 {
-  "asOf": "2026年12月7日",
-  "report": "数据周报 2026-12-07",
+  "asOf": "2026年12月14日",
+  "report": "数据周报 2026-12-14",
   "rows": [
     {
       "backlog_yi": 6770,
@@ -42,15 +42,15 @@
       "cloud_growth_pct": 39.3,
       "company": "Amazon",
       "company_cn": "亚马逊",
-      "evidence": "企业披露（经第三方汇总）",
+      "evidence": "企业披露（SEC 8-K 及经第三方汇总）",
       "fcf_q3_yi": null,
       "fcf_ttm_yi": -424,
       "guide_2026_high_yi": 2200,
       "guide_2026_low_yi": 2200,
-      "note": "资本开支为现金口径净额（总额 773 亿）；当季自由现金流未单独汇总，过去 12 个月为 −424 亿美元；云为 AWS",
-      "report": "数据周报 2026-11-01",
+      "note": "资本开支为现金口径净额（总额 773 亿）；当季自由现金流未单独汇总，过去 12 个月为 −424 亿美元；云为 AWS；12 月 4 日完成交割 130 亿美元 0.75% 2030 年到期可转换优先票据以补充流动性",
+      "report": "数据周报 2026-12-14",
       "report_date": "2026-10-29",
-      "source_url": "https://www.useluminix.com/reports/industry-analysis/hyperscaler-capex-q3-2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-2.htm",
       "stock_reaction": null
     },
     {
@@ -71,5 +71,5 @@
       "stock_reaction": null
     }
   ],
-  "updatedAt": "2026-12-06T23:55:32Z"
+  "updatedAt": "2026-12-14T08:38:50Z"
 }
