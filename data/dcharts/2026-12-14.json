@@ -1,84 +1,89 @@
 {
-  "alt": "柱状图：全球以AI芯片及承购合约抵押的债务存量规模（2023Q3–2026Q4，亿美元）。2023Q3为23亿美元，2023Q4为35亿美元，2024Q2为110亿美元，2024Q4为180亿美元，2025Q2为420亿美元，2025Q4为760亿美元，2026Q2为1350亿美元，2026Q4达到2320亿美元。",
-  "asOf": "北京时间 12 月 14 日 16:26",
-  "caption": "来源：英国《金融时报》（2026-12-13）〔第三方估算〕；CoreWeave公司融资公告（2023-08-03）〔企业披露〕；USD.AI研究简报（2026-12-09）〔第三方可核实〕。统计口径为全球以GPU及ASIC硬件资产与长期承购合约抵押发行的存量债务余额，不含数据中心土建CMBS。",
-  "checks": [
-    "2320亿",
-    "23亿",
-    "350亿",
-    "16.7%"
-  ],
-  "date": "2026年12月14日",
   "day": "2026-12-14",
-  "file": "d20261214-gpu-debt.svg",
-  "generated": {
-    "at": "2026-12-14T16:26:36+08:00",
-    "by": "AI商业周刊（自动采编）"
-  },
-  "link": {
-    "anchor": "m-credit",
-    "label": "资本 · 信用市场",
-    "view": "markets"
-  },
-  "read": [
-    "截至2026年四季度，全球以AI芯片硬件资产及承购合约为底层抵押物的存量债务余额达2320亿美元，较2023年三季度发端时的23亿美元激增百倍。该类融资在2026年下半年明显提速，新增额度主要由少数巨额项目拉动，包括博通协助设立的630亿美元定制芯片融资载体、SpaceX的440亿美元算力租赁协议，以及CoreWeave累计形成的469亿美元债务池，借贷模式已由早期散单动产抵押演进为巨头主导的表外项目融资。",
-    "此轮杠杆扩张的直接诱因在于北美主要科技公司的季度资本开支在2026年三季度整体超越经营性现金流，促使其通过破产隔离特殊目的载体（SPV）引入私募信贷资金。然而，与传统数据中心土建20年以上的折旧周期不同，高阶算力芯片面临3至5年的技术淘汰与折旧风险，早期H100在二手市场的评估残值三年内已缩水逾七成。债权方的实质风控依托于科技大厂不可撤销的最低承购承诺，一旦终端租户削减租约，底层抵押物价值将难以覆盖未清偿本息。",
-    "市场分化风险正在向利差定价端传导。目前获微软、Meta等一手合约背书的A级SPV贷款成本维持在SOFR加225至325个基点，而缺乏巨头包销协议的二线算力服务商，其二级市场债券收益率已推升至15%至16.7%。2027年上半年即将迎来首批约350亿美元早期机队抵押贷款的到期展期窗口，若二手算力租赁单价持续下滑无法覆盖利息支出，二线算力服务商或将面临资产折价清算与债务重组。"
+  "date": "2026年12月14日",
+  "weekday": "周一",
+  "asOf": "北京时间 12 月 15 日 22:00（口径复核更正版）",
+  "tag": "企业应用",
+  "title": "OpenAI企业样本：高阶功能使用差距拉大至7.5倍",
+  "alt": "哑铃图：OpenAI企业样本进阶功能周活使用占比对照（典型企业 vs 领先企业）。技能16%对42%，插件6%对23%，电脑操控2%对15%（7.5倍），定时任务5%对10%。同期人均输出Token比值由5月4.9倍扩至11月8.1倍。",
+  "file": "d20261214-enterprise-ai-gap.svg",
+  "url": "/_blob/b37a38d3ab22cdf683e95c45dfdacd91",
+  "caption": "来源：OpenAI《Enterprise AI in 2027》（2026-12-15）〔企业披露〕；《华尔街日报》（2026-12-14）〔媒体转述〕。样本仅限OpenAI企业客户；「领先企业」按AI使用强度而非生产率划分。",
+  "checks": [
+    "42%",
+    "15%",
+    "8.1倍",
+    "42%"
   ],
+  "read": [
+    "OpenAI于12月15日发布的企业应用报告显示，其付费企业客户内部的AI使用强度正在迅速分层：领先企业与典型企业的每活跃用户输出Token比值，已从今年5月的4.9倍扩大至11月的8.1倍。在四项进阶代理功能中，差距最大的是电脑操控（Computer Use），领先企业周活占比达15%，为典型企业（2%）的7.5倍；技能（42%对16%）与插件（23%对6%）同样呈现3至4倍鸿沟。",
+    "审视这组数据时须严守两重统计口径：其一，样本仅覆盖OpenAI自家付费企业客户，且所谓「领先企业」是按AI使用强度而非企业财务生产率分组，存在「按强度分组再证强度差」的循环定义，高Token消耗并不自动等同于高投资回报（ROI）；其二，报告发布的前一天，《华尔街日报》刚披露OpenAI 11月商业化收入较四季度内部目标落后42%，厂商此时公布企业深化使用数据具有明显的叙事对冲背景。",
+    "同期Anthropic经济指数也给出交叉印证：美国AI高暴露前四分之一行业的生产率增速虽较其余行业快约6个百分点，但同样警示不可将增速全部归因于AI，其中夹杂了资本深化与局部裁员抬升人均产出的效应。对企业决策者而言，真正的分水岭不在是否采购模型，而在能否把电脑操控、插件与定时任务接进可审计的业务流水线。"
+  ],
+  "link": {
+    "view": "cases",
+    "anchor": "c-roi",
+    "label": "企业案例 · 落地账本"
+  },
   "spec": {
-    "alt": "柱状图：全球以AI芯片及承购合约抵押的债务存量规模（2023Q3–2026Q4，亿美元）。2023Q3为23亿美元，2023Q4为35亿美元，2024Q2为110亿美元，2024Q4为180亿美元，2025Q2为420亿美元，2025Q4为760亿美元，2026Q2为1350亿美元，2026Q4达到2320亿美元。",
-    "decimals": 0,
-    "file": "d20261214-gpu-debt.svg",
-    "note": "口径包含全球以GPU/ASIC加速芯片及多年期算力租赁协议打包抵押发行的SPV贷款、DDTL及私募ABS存量余额；剔除数据中心通用土建与机电工程商业不动产抵押贷款（CMBS）。",
-    "series": [
-      {
-        "name": "芯片抵押债务存量",
-        "values": [
-          23,
-          35,
-          110,
-          180,
-          420,
-          760,
-          1350,
-          2320
-        ]
-      }
-    ],
-    "type": "column",
-    "unit": "存量债务规模（亿美元）",
+    "type": "dumbbell",
+    "theme": "slate_eng",
     "width": "wide",
-    "x": [
-      "2023Q3",
-      "2023Q4",
-      "2024Q2",
-      "2024Q4",
-      "2025Q2",
-      "2025Q4",
-      "2026Q2",
-      "2026Q4"
-    ],
-    "theme": "ft_warm"
+    "unit": "周活用户使用占比（%） · 同期领先/典型企业人均Token比值：5月 4.9倍 → 11月 8.1倍",
+    "startName": "典型企业",
+    "endName": "领先企业",
+    "decimals": 0,
+    "min": 0,
+    "max": 50,
+    "alt": "哑铃图：OpenAI企业样本进阶功能周活使用占比对照（典型企业 vs 领先企业）。技能16%对42%，插件6%对23%，电脑操控2%对15%（7.5倍），定时任务5%对10%。同期人均输出Token比值由5月4.9倍扩至11月8.1倍。",
+    "note": "来源：OpenAI《Enterprise AI in 2027》（2026-12-15）〔企业披露〕。注：样本仅限OpenAI付费企业客户；「领先企业」按AI使用强度而非全要素生产率划分，高Token消耗不等于高ROI；Token倍数与功能占比为不同统计量。",
+    "file": "d20261214-enterprise-ai-gap.svg",
+    "rows": [
+      {
+        "label": "技能（Skills）",
+        "start": 16,
+        "end": 42,
+        "startText": "16%",
+        "endText": "42%"
+      },
+      {
+        "label": "插件（Plugins）",
+        "start": 6,
+        "end": 23,
+        "startText": "6%",
+        "endText": "23%"
+      },
+      {
+        "label": "电脑操控（Computer Use）",
+        "start": 2,
+        "end": 15,
+        "startText": "2%",
+        "endText": "15% (7.5x)",
+        "highlight": true
+      },
+      {
+        "label": "定时任务（Scheduled）",
+        "start": 5,
+        "end": 10,
+        "startText": "5%",
+        "endText": "10%"
+      }
+    ]
   },
   "srcs": [
     {
-      "label": "金融时报：Chip-backed AI debt deals surpass $200bn（2026-12-13）",
-      "level": "第三方估算",
-      "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7"
+      "label": "OpenAI：AI use is accelerating. So is the gap between companies.（2026-12-15）",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "level": "企业披露"
     },
     {
-      "label": "美通社：CoreWeave Secures $2.3 Billion Debt Financing Facility（2023-08-03）",
-      "level": "企业披露",
-      "url": "https://www.coreweave.com/news/coreweave-secures-2-3-billion-debt-financing-facility-led-by-magnetar-capital-and-blackstone-to-meet-surging-demand-and-ongoing-expansion-of-specialized-cloud-infrastructure-to-power-ai"
-    },
-    {
-      "label": "USD.AI：Middle-Market GPU Loans Cost More（2026-12-09）",
-      "level": "第三方可核实",
-      "url": "https://www.briefs.co/news/usd-ai-report-sizes-the-compute-middle-market-and-explains-w/"
+      "label": "Gotrade转述WSJ：OpenAI四季度商业化收入落后预定目标42%（2026-12-14）",
+      "url": "https://www.heygotrade.com/en/news/openai-revenue-trails-business-goal-device-delay/",
+      "level": "媒体转述"
     }
   ],
-  "tag": "信用市场",
-  "title": "全球AI芯片抵押借贷存量突破2300亿美元",
-  "url": "/_blob/1d6941ef363424d13c06271c1b832403",
-  "weekday": "周一"
+  "generated": {
+    "at": "2026-12-16T06:01:49+08:00",
+    "by": "AI商业周刊（自动采编）"
+  }
 }
