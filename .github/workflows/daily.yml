@@ -2,12 +2,10 @@ name: Daily Content (简报 / 监测 / 今日图表)
 
 on:
   schedule:
-    # 北京时间 07:25（UTC 23:25）：每日简报
-    - cron: "25 23 * * *"
-    # 北京时间 08:15（UTC 00:15）：监测面板巡检
-    - cron: "15 0 * * *"
-    # 北京时间 08:45（UTC 00:45）：今日图表
-    - cron: "45 0 * * *"
+    # 主调度：北京时间 06:17（UTC 22:17，美股收盘后且避开 UTC 00:xx 拥堵高峰），一次跑完 brief + watch + dchart
+    - cron: "17 22 * * *"
+    # 兜底调度：北京时间 09:43（UTC 01:43），若当日简报与今日图表均已生成则 2 秒跳过，否则自动补跑
+    - cron: "43 1 * * *"
   workflow_dispatch:
     inputs:
       task:
@@ -62,17 +60,25 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "task=${{ inputs.task }}" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "25 23 * * *" ]; then
-            echo "task=brief" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "15 0 * * *" ]; then
-            echo "task=watch" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "45 0 * * *" ]; then
-            echo "task=dchart" >> "$GITHUB_OUTPUT"
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "43 1 * * *" ]; then
+            TODAY_BJ=$(TZ=Asia/Shanghai date +%Y-%m-%d)
+            if [ -f "data/briefs/${TODAY_BJ}.json" ] && [ -f "data/dcharts/${TODAY_BJ}.json" ]; then
+              echo "当日 (${TODAY_BJ}) 简报与今日图表均已存在，兜底调度跳过"
+              echo "task=daily" >> "$GITHUB_OUTPUT"
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "检测到当日 (${TODAY_BJ}) 缺失更新，兜底调度触发补跑"
+              echo "task=daily" >> "$GITHUB_OUTPUT"
+              echo "skip=false" >> "$GITHUB_OUTPUT"
+            fi
           else
             echo "task=daily" >> "$GITHUB_OUTPUT"
+            echo "skip=false" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Generate content and rebuild docs
+        if: steps.pick.outputs.skip != 'true'
         run: |
           ARGS=("${{ steps.pick.outputs.task }}")
           if [ -n "${{ inputs.day }}" ]; then
