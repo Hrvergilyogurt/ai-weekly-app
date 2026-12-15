@@ -92,16 +92,16 @@
       "workingTitle": "芯片抵押融资：额度、定价与未偿余额账本"
     },
     {
-      "angle": "避开封面施工视角，专攻计算架构。解构谷歌TPU、Meta MTIA及亚马逊Trainium部署，拆解博通FY26 Q4单季223亿美元AI半导体总收入（注明含定制芯片与AI网络芯片，非单纯定制芯片收入）背后的承购模式与生态格局。",
+      "angle": "避开封面施工与深度一金融视角，专攻模型层商业博弈。对比12月11–14日两家背靠背发新：OpenAI在商业收入落后目标42%压力下连发GPT-6.3 Astra（24小时常驻模式、API约$8/$40、单任务成本降75%）与语音控电脑Skydive；DeepSeek开源V4.1-Flash-1214（华为与英伟达混训、并行工具调用、OSWorld 83.3、API约$0.15/$0.60），算清桌面智能体采购账本。",
       "chart_ideas": [
-        "头部超大规模云自研芯片算力占比与采购成本对比表",
-        "博通AI半导体总收入（含定制芯片与AI网络芯片）季度演进图"
+        "scatter（ft_warm主题）：主流模型API输出单价（$/百万Token）与智能体/桌面操控基准得分象限对比图（GPT-6.3 Astra vs DeepSeek-V4.1-Flash-1214 vs MiniMax M4等）",
+        "dumbbell（slate_eng主题）：DeepSeek-V4.1-Flash-1214较1017旧版在Terminal-Bench 4.1（39.2→61.1）、OSWorld V2.1（74.9→83.3）、Terminal-Bench Science（11.3→46.5）等实测跃升对比"
       ],
       "flexibility": "fixed",
-      "module": "课程模块二 · 2.3、2.5；模块四 · 4.1",
+      "module": "课程模块三 · 3.3、3.5；模块四 · 4.2",
       "section": "深度",
       "target_chars": 4800,
-      "workingTitle": "ASIC围城：从自研代工到云巨头封闭生态割裂"
+      "workingTitle": "接管电脑之战：DeepSeek与OpenAI新模型算账"
     },
     {
       "angle": "聚焦地方风投竞速与中央统筹路线分化，剖析MiniMax、沐曦、壁仞上市后股价回调与阶跃星辰赴港推迟，对比DeepSeek低资本突围，算清独角兽政策折价与退出周期重估。",
@@ -355,6 +355,31 @@
   "reviewedBy": "Hrvergilyogurt",
   "sources": [
     {
+      "label": "DeepSeek：DeepSeek-V4.1-Flash-1214 发布公告（2026-12-14）",
+      "level": "企业披露",
+      "url": "https://api-docs.deepseek.com/news/news261214/"
+    },
+    {
+      "label": "OpenAI：Introducing GPT-6.3 Astra（2026-12-11）",
+      "level": "企业披露",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "label": "OpenAI：Meet Skydive 语音操控电脑发布公告（2026-12-14）",
+      "level": "企业披露",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "label": "Cloudflare Workers AI：DeepSeek-V4.1-Flash-1214 参数与基准变更日志（2026-12-14）",
+      "level": "第三方可核实",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-14-deepseek-v4.1-flash-1214-workers-ai/"
+    },
+    {
+      "label": "南华早报：DeepSeek新开源模型由华为与英伟达芯片混合训练（2026-12-14）",
+      "level": "媒体转述",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips"
+    },
+    {
       "label": "博通：2026财年第四季度及全年财务业绩公告（AI半导体总收入223亿美元）",
       "level": "企业披露",
       "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
@@ -487,7 +512,7 @@
   },
   "status": "draft",
   "theme": "算力基建名义开支撞上工程交付第三道墙：现场机电劳力错配与资产证券化清算压力",
-  "updatedAt": "2026-12-16T00:50:04+08:00",
+  "updatedAt": "2026-12-16T01:37:30+08:00",
   "weekRange": "12月12日—12月18日",
   "weeklyGuidance": {
     "bubbleWatch": [
