@@ -168,25 +168,36 @@ FLAGSHIP_SECTIONS = {"封面故事", "深度", "辩论", "行业分析", "资本
 
 ALLOWED_BLOCKS = {"h", "p", "list", "table", "note", "ask", "quote", "formula", "steps"}
 
-CHART_SPEC_GUIDE = """【内嵌数据图表 chart_specs 规范（由 svgchart.py 自动渲染成原刊三色 SVG）】
+CHART_SPEC_GUIDE = """【内嵌数据图表与机制信息图 chart_specs 规范（由 svgchart.py 自动渲染为多主题高清 SVG）】
 当本篇要求配图时，请在文章对象里返回 `chart_specs` 数组（程序会自动渲染为 SVG 写入 `assets/blob/` 并挂载到 `figures`）：
 每项结构：
 {
-  "title": "10–30字图表标题（带核心数字或结论）",
+  "title": "10–24字图表标题（言简意赅，带核心数字或结论）",
   "caption": "25–120字图注（说明统计口径、时间点与来源）",
   "after": "正文某个 `h` 小标题文本，图表将插在该节之后",
-  "kind": "chart",
+  "kind": "chart 或 infographic",
   "span": "wide",
   "spec": { ... }
 }
-`spec` 支持 7 种类型（请优先按数据形态混排，不要全用单一图型）：
-1. `hbar`（横向条形图，适合排名/对比）：`{"type":"hbar","width":"wide","unit":"单位","note":"口径与来源","alt":"图意概括","decimals":1,"data":[{"label":"项目","value":12.3,"note":"可选备注"}]}`
-2. `column`（纵向柱状图，适合季度/年度趋势或分组对比）：`{"type":"column","width":"wide","unit":"单位","note":"口径与来源","alt":"图意概括","decimals":1,"x":["2024","2025","2026E"],"series":[{"name":"系列1","values":[10,20,30]}],"highlight":["2026E"]}`
-3. `line`（折线图，适合时间序列走势）：`{"type":"line","width":"wide","unit":"单位","note":"口径与来源","alt":"图意概括","decimals":1,"x":["Q1","Q2","Q3","Q4"],"ymin":0,"ymax":100,"series":[{"name":"系列1","values":[20,35,50,68]}]}`
-4. `dumbbell`（哑铃图，适合前后/预期与实际对比）：`{"type":"dumbbell","width":"wide","unit":"单位","note":"口径与来源","alt":"图意概括","decimals":1,"startName":"期初","endName":"期末","data":[{"label":"项目","start":10,"end":25}]}`
-5. `stacked_hbar`（堆叠横条图，适合结构占比对比）：`{"type":"stacked_hbar","width":"wide","unit":"%","note":"口径与来源","alt":"图意概括","series":[{"name":"部分A"},{"name":"部分B"},{"name":"部分C"}],"data":[{"label":"公司","values":[40,35,25]}]}`
-6. `stacked_column`（堆叠柱状图，适合结构随时间演变）：`{"type":"stacked_column","width":"wide","unit":"亿美元","note":"口径与来源","alt":"图意概括","x":["2024","2025","2026E"],"series":[{"name":"算力","values":[100,180,260]},{"name":"电力","values":[20,40,70]}]}`
-7. `bignum`（大数字指标卡，适合 3–4 组关键读数并列）：`{"type":"bignum","width":"wide","unit":"","note":"口径与来源","alt":"图意概括","items":[{"value":"8650亿","label":"2026年名义AI资本开支","sub":"口径说明"}]}`
+【多主题配色（`spec.theme`，请按栏目主动区分视觉风格，不要全刊清一色墨绿）】
+- `"ft_warm"`（FT 暖米纸 + 深蓝/赤陶红）：推荐用于 封面成本桥、资本市场、深度金融账本、公司财报
+- `"slate_eng"`（冷灰蓝 + 钢青/赤陶红）：推荐用于 工程/硬件、行业分析、AI 实操、人力/产能漏斗
+- `"indigo_tech"`（深靛青科技报刊风）：推荐用于 热点话题、出口管制/政策机制、技术原理信息图
+- `"house"`（经典刊社灰绿）：推荐用于 社论、企业案例、常规对比
+
+【`spec` 支持 12 种高信息密度图型（请积极混排，避免连续多篇重复同一图型）】
+1. `waterfall`（瀑布拆解桥，适合成本增量/利润桥/现金流增减）：`{"type":"waterfall","theme":"ft_warm","width":"wide","unit":"百万美元/MW","prefix":"$","suffix":"M","decimals":2,"note":"口径与来源","alt":"图意","steps":[{"label":"风冷基准","value":10.3,"kind":"total"},{"label":"额外工时","value":0.48},{"label":"工资溢价","value":0.78,"highlight":true},{"label":"液冷总计","value":15.0,"kind":"total"}],"group_highlight":{"start_idx":1,"end_idx":2,"label":"人工增量说明"}}`
+2. `funnel`（漏斗衰减图，适合供需池/审批转化率/良率筛选）：`{"type":"funnel","theme":"slate_eng","width":"wide","unit":"万人","suffix":" 万","decimals":1,"note":"口径与来源","alt":"图意","stages":[{"label":"全国在岗","value":75.7,"pct":"100%","desc":"口径说明"},{"label":"可部署池","value":23.5,"pct":"31%","desc":"扣除筛查"},{"label":"峰值需求","value":16.0,"pct":"占61%","desc":"局部短缺","compare":true}]}`
+3. `scatter`（散点/四象限气泡图，适合估值vs增速、缺口vs溢价）：`{"type":"scatter","theme":"ft_warm","width":"wide","unit":"单位","x_label":"横轴名称","y_label":"纵轴名称","x_ref":50,"y_ref":20,"quadrants":["高增低投","高增高投","低增低投","低增高投"],"note":"口径与来源","alt":"图意","points":[{"label":"公司A","x":65,"y":32,"r":14,"highlight":true}]}`
+4. `donut`（环形占比图+右侧明细，适合营收/预算/份额结构）：`{"type":"donut","theme":"slate_eng","width":"wide","unit":"亿美元","suffix":"亿","center_value":"223亿","center_label":"AI半导体","note":"口径与来源","alt":"图意","slices":[{"label":"定制芯片","value":140,"note":"口径备注"},{"label":"AI网络","value":83,"note":"交换机/光互连"}]}`
+5. `infographic`（双栏机制流程+方案对比信息图，适合技术原理/SPV交易结构/政策对比）：`{"type":"infographic","theme":"indigo_tech","width":"wide","unit":"机制与对比","left_title":"物理延迟探测流程","left_steps":[{"title":"1. 发起探测","detail":"中央服务器下发挑战信号"},{"title":"2. 光速校验","detail":"1ms内回应则距离≤93英里","highlight":true}],"right_cards":[{"title":"方案一：光速物理验证","bullets":["抗伪造力强","年运维300万-7200万美元"],"footer":"来源：CSET"},{"title":"方案二：软件定位","bullets":["易被伪造数字位置"],"footer":"来源：WSJ"}],"note":"口径与来源","alt":"图意"}`
+6. `hbar`（横向条形图，适合排名/对比）：`{"type":"hbar","theme":"house","width":"wide","unit":"单位","note":"口径与来源","alt":"图意","decimals":1,"data":[{"label":"项目","value":12.3,"note":"可选备注"}]}`
+7. `column`（纵向柱状图，适合季度/年度趋势或分组对比）：`{"type":"column","theme":"ft_warm","width":"wide","unit":"单位","note":"口径与来源","alt":"图意","decimals":1,"x":["2024","2025","2026E"],"series":[{"name":"系列1","values":[10,20,30]}],"highlight":["2026E"]}`
+8. `line`（折线图，适合时间序列走势）：`{"type":"line","theme":"slate_eng","width":"wide","unit":"单位","note":"口径与来源","alt":"图意","decimals":1,"x":["Q1","Q2","Q3","Q4"],"ymin":0,"ymax":100,"series":[{"name":"系列1","values":[20,35,50,68]}]}`
+9. `dumbbell`（哑铃图，适合前后/预期与实际对比）：`{"type":"dumbbell","theme":"ft_warm","width":"wide","unit":"单位","note":"口径与来源","alt":"图意","decimals":1,"startName":"期初","endName":"期末","data":[{"label":"项目","start":10,"end":25}]}`
+10. `stacked_hbar`（堆叠横条图，适合多主体结构占比对比）：`{"type":"stacked_hbar","theme":"slate_eng","width":"wide","unit":"%","note":"口径与来源","alt":"图意","series":[{"name":"部分A"},{"name":"部分B"},{"name":"部分C"}],"data":[{"label":"公司","values":[40,35,25]}]}`
+11. `stacked_column`（堆叠柱状图，适合结构随时间演变）：`{"type":"stacked_column","theme":"ft_warm","width":"wide","unit":"亿美元","note":"口径与来源","alt":"图意","x":["2024","2025","2026E"],"series":[{"name":"算力","values":[100,180,260]},{"name":"电力","values":[20,40,70]}]}`
+12. `bignum`（大数字指标卡，适合 3–4 组关键读数并列）：`{"type":"bignum","theme":"indigo_tech","width":"wide","unit":"","note":"口径与来源","alt":"图意","items":[{"value":"16万","label":"2028年11月电工峰值需求","sub":"SemiAnalysis估算"}]}`
 所有图表的数值必须来自真实检索数据或本周档案，严禁编造数字。"""
 
 FALLBACK_COVER_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
@@ -1128,8 +1139,48 @@ def generate_issue(
             art_idx += 1
 
     cover_title = next((a.get("title", theme) for a in articles if a.get("section") == "封面故事"), theme)
-    print(f"[issue] 正在创作封面版画插图（{cover_title}）...")
-    if dry_run:
+
+    # 优先加载已批准的编辑插图包（data/art/<day>.json：含封面插图与旗舰长文题图）
+    art_pack: dict[str, Any] = {}
+    art_pack_path = DATA_DIR / "art" / f"{day_iso}.json"
+    if art_pack_path.exists():
+        try:
+            art_pack = json.loads(art_pack_path.read_text("utf-8"))
+            print(f"[issue] 已加载预制编辑插图包：{art_pack_path.name}")
+        except Exception as e:
+            print(f"[issue] 读取编辑插图包失败（回退默认封面）：{e}", file=sys.stderr)
+
+    # 挂载预制文章题图（按 section 或 title_contains 匹配）
+    for spec_art in art_pack.get("articleArts") or []:
+        if not isinstance(spec_art, dict) or not spec_art.get("url"):
+            continue
+        sec_m = str(spec_art.get("section") or "").strip()
+        kw_m = str(spec_art.get("title_contains") or "").strip()
+        for a in articles:
+            if a.get("art"):
+                continue
+            if sec_m and a.get("section") != sec_m:
+                continue
+            if kw_m and kw_m not in str(a.get("title") or ""):
+                continue
+            a["art"] = {
+                "url": spec_art["url"],
+                "file": spec_art.get("file", f"art-{a.get('id', 'x')}.jpg"),
+                "alt": spec_art.get("alt", a.get("title", "")),
+                "credit": spec_art.get("credit", "插图：AI商业周刊"),
+            }
+            break
+
+    preset_cover = art_pack.get("coverArt") if isinstance(art_pack.get("coverArt"), dict) else None
+    if preset_cover and preset_cover.get("url"):
+        cover_art = {
+            "url": preset_cover["url"],
+            "file": preset_cover.get("file", f"cover-n{no:02d}.jpg"),
+            "alt": preset_cover.get("alt") or cover_title,
+            "credit": preset_cover.get("credit", "插图：AI商业周刊"),
+        }
+        print(f"[issue] 已采用预制封面编辑插图：{cover_art['file']} ({cover_art['url']})")
+    elif dry_run:
         cover_art = {
             "url": "/_blob/00000000000000000000000000000000",
             "file": f"cover-n{no:02d}.svg",
@@ -1137,6 +1188,7 @@ def generate_issue(
             "credit": "插图：AI商业周刊",
         }
     else:
+        print(f"[issue] 正在创作封面版画插图（{cover_title}）...")
         _, cover_url, cover_alt = _generate_cover_svg(theme, cover_title)
         cover_art = {
             "url": cover_url,

@@ -1,0 +1,20 @@
+{
+  "issueDay": "2026-12-19",
+  "issueNo": 9,
+  "coverArt": {
+    "url": "/_blob/c321edff97c36c5e628b3089251b0f59",
+    "file": "cover-n09.jpg",
+    "alt": "美国不缺电工，为什么数据中心工地还是招不到人？——液冷智算中心剖面与偏远工地电力车队建筑轴测插图",
+    "credit": "插图：AI商业周刊"
+  },
+  "articleArts": [
+    {
+      "section": "热点话题",
+      "title_contains": "一毫秒",
+      "url": "/_blob/86d45626c4c9853c01912390b5a3d3f1",
+      "file": "art-n09-1ms-chip.jpg",
+      "alt": "AI芯片光速一毫秒物理延迟验证概念编辑插图",
+      "credit": "插图：AI商业周刊"
+    }
+  ]
+}
