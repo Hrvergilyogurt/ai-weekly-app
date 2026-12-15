@@ -1,0 +1,85 @@
+{
+  "alt": "柱状图：甲骨文待履约义务（RPO）规模变化（2025财年Q2至2027财年Q2，亿美元）。FY2025 Q2为973亿美元，Q3为1302亿美元，Q4为1378亿美元；FY2026 Q1为4553亿美元，Q2为5233亿美元，Q3为5526亿美元，Q4达到6380亿美元；FY2027 Q1增至6640亿美元，Q2回落至6380亿美元。",
+  "asOf": "北京时间 12 月 16 日 00:55",
+  "caption": "来源：甲骨文公司SEC财报附注（2026-12-14）〔企业披露〕；TipRanks研究报告（2026-12-15）〔第三方可核实〕。统计口径为甲骨文合并资产负债表披露的剩余履约义务（RPO，指已签署约束性合同但尚未确认收入的总额，含递延收入与未开票承诺）。",
+  "checks": [
+    "6380亿",
+    "-260亿",
+    "146%",
+    "-244亿"
+  ],
+  "date": "2026年12月15日",
+  "day": "2026-12-15",
+  "file": "d20261215-oracle-rpo.svg",
+  "generated": {
+    "at": "2026-12-16T00:55:30+08:00",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "link": {
+    "anchor": "m-cloud",
+    "label": "资本 · 云基础设施",
+    "view": "markets"
+  },
+  "read": [
+    "截至2026年11月30日的2027财年第二财季，甲骨文待履约义务（RPO）报6380亿美元，环比减少260亿美元，降幅3.9%，终结了此前连续七个季度的单向扩张。尽管当季甲骨文从Meta、Alphabet等客户斩获420亿美元新增基础设施合同，带动云基础设施（IaaS）营收同比大增146%至100亿美元，但新签订单增量未能覆盖存量订单冲减，在手订单总池回落至半年前水平。",
+    "在手订单首次收缩由产能交付与合规出清双重驱动。一方面，得克萨斯州阿比林等吉瓦级AI智算园区提前通电投产，积压的高额算力负荷按工程节点集中结转为当期营业收入；另一方面，美国商务部工业与安全局（BIS）于11月中旬强化算力远程访问合规指引，限制离岸主体通过第三方代租高阶GPU集群，甲骨文依照最新审查条款对部分不合规长期存量协议执行了合同注销。",
+    "后续检验点聚焦在现金流失血与次季转单兑现。当季甲骨文客户预付算力款由上季度的114亿美元骤降至约50亿美元，叠加重资产投入，单季自由现金流录得负244亿美元。管理层表示12月已引入新一批本土大型企业补齐缺口，市场需重点观察截至2027年2月底的第三财季RPO能否企稳重拾升势，以及全财年900亿至950亿美元资本开支规划对账面流动性的实质考验。"
+  ],
+  "spec": {
+    "alt": "柱状图：甲骨文待履约义务（RPO）规模变化（2025财年Q2至2027财年Q2，亿美元）。FY2025 Q2为973亿美元，Q3为1302亿美元，Q4为1378亿美元；FY2026 Q1为4553亿美元，Q2为5233亿美元，Q3为5526亿美元，Q4达到6380亿美元；FY2027 Q1增至6640亿美元，Q2回落至6380亿美元。",
+    "decimals": 0,
+    "file": "d20261215-oracle-rpo.svg",
+    "note": "口径为甲骨文各财季末合并财务报表附注披露的剩余履约义务（RPO）；自然季度对应2024年11月至2026年11月。",
+    "series": [
+      {
+        "name": "待履约义务（RPO）",
+        "values": [
+          973,
+          1302,
+          1378,
+          4553,
+          5233,
+          5526,
+          6380,
+          6640,
+          6380
+        ]
+      }
+    ],
+    "type": "column",
+    "unit": "待履约义务余额（亿美元）",
+    "width": "wide",
+    "x": [
+      "FY25 Q2",
+      "FY25 Q3",
+      "FY25 Q4",
+      "FY26 Q1",
+      "FY26 Q2",
+      "FY26 Q3",
+      "FY26 Q4",
+      "FY27 Q1",
+      "FY27 Q2"
+    ]
+  },
+  "srcs": [
+    {
+      "label": "TipRanks：Oracle Stock Pops on Q2 Revenue Beat Even as Backlog Drops $26 Billion（2026-12-15）",
+      "level": "第三方可核实",
+      "url": "https://www.tipranks.com/news/oracle-stock-pops-on-q2-revenue-and-profit-beat-even-as-a-u-s-export-rule-cuts-backlog-by-26-billion"
+    },
+    {
+      "label": "Calcbench：Oracle Latest Remaining Performance Obligations (RPO) and Commitments（2026-03-12）",
+      "level": "第三方可核实",
+      "url": "https://www.calcbench.com/blog/post/blogger9214911805281897573/Oracle--Latest-Remaining-Performance-Obligations-(RPO)-and-Off-Balance-Sheet-Commitments"
+    },
+    {
+      "label": "TradingKey：Oracle Q2 Earnings Analysis and Free Cash Flow Tracking（2026-12-15）",
+      "level": "第三方可核实",
+      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262348498-oracle-q2-earnings-oci-free-cash-flow-tradingkey"
+    }
+  ],
+  "tag": "企业软件",
+  "title": "甲骨文在手订单七个季度来首现回落",
+  "url": "/_blob/6f5a96533caba1f3bd46228952bfcb40",
+  "weekday": "周二"
+}

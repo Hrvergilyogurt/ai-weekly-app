@@ -1,0 +1,159 @@
+{
+  "asOf": "北京时间 12 月 16 日 00:53",
+  "date": "2026年12月15日",
+  "day": "2026-12-15",
+  "figure": {
+    "src": {
+      "label": "Epoch AI：流向中国转运AI芯片占全球供给比重（2026-12-14）",
+      "level": "第三方估算",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3zqTEleALpQNCi6udTZ3z3qBffBiXDx-OjRorAJuWi6xxDxGTrdSts1uRP1_h8XQupjR5drEbTV2iYGTC949MBTG6iqkS1XsljT18AtSNbtuHqs3JCMSc3CcjWonto52cMvvEENapuyM3tjjOYHCXS5B-f2Isblg9ItmW6IAhHT9HhzRpzzBg26sxf38gNDcoPZNqmcP4sVuCZrMLfidrjIuk-qUOmYzxyd5pajrwWTKJJj8L-7t5"
+    },
+    "text": "Epoch AI测算显示，未授权或转运至中国市场的AI芯片在同批次全球总供给中的占比，已从2025年二季度的8.83%大幅收窄至0.79%，跨境监管与转租筛查成效显现。",
+    "unit": "%",
+    "value": "0.79%"
+  },
+  "generated": {
+    "at": "2026-12-15T16:54:23Z",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "items": [
+    {
+      "link": {
+        "label": "查看算力云与资本市场",
+        "view": "board"
+      },
+      "srcs": [
+        {
+          "label": "路透社：甲骨文待履约订单不增反降（2026-12-14）",
+          "level": "企业披露",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmjokpeQVDCAai6aEaqUF1_BIYtAhUfqQOh2CiLJgZ1s08qwRD_fX5AEMwGjuUXJc2wjOZJb-jeqY-MDEWxTgEfJYsoYadXOeW4O_F1Xr_yvXecQkZbQQ47xPZpwVYvgq-OZjy64o4s2oy5om5Q6d228lH56djDjyuFelnQUctQIRP0z8bx7nVd7WQRUGZwWDAxCWDAdloXvwdPfv-SRG4Qysv0AyKI9M="
+        },
+        {
+          "label": "TrendForce：美AI芯片禁令挤压甲骨文订单储备（2026-12-15）",
+          "level": "第三方可核实",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWzMKyb4HNWxy3BQk0cijdaoQpYKYn2SJdXQY-qLFYgbeiIjzv4PcrR9ubAwm3Xdd8JXLj5zI5r3Utg_ujhLL6wMr7ZN0fpnIz4x9hiZ5ZavYZdUwxRqA2Ud5jTxAD9_5mC47UCENLmuAZlDalmfaE8z7pTIrzzvpNxsxE8suDENV6j7GFhL7Z0mC5i9zJJvlIV4Zr-rU9XjcXO-fR5ZG_WHKxxu5E0oIiHPs4gOIOTx2qbfUqixAy"
+        }
+      ],
+      "tag": "云与新云",
+      "text": "甲骨文发布2027财年第二财季财报，总营收221亿美元（同比增38%），其中云基础设施（OCI）营收100亿美元，单季资本开支达308亿美元，自由现金流为负244亿美元。核心前瞻指标剩余履约义务（RPO）环比净减260亿美元至6380亿美元，为近两年来首次负增长。管理层在电话会上证实，主因是主动剔除与取消了受美国商务部BIS远程访问最终临时规则限制的算力合同。尽管季内新签420亿美元订单（主要来自Meta与谷歌），仍未完全抵消违规存量合同出清的缺口。",
+      "title": "远程访问新规出清代租合同，甲骨文待履约订单净减260亿美元",
+      "why": "长周期未交付订单支撑高估值与高举债的财务模型遭遇制度硬约束。远程访问许可落地使得离岸“影子算力代租”合同难以计入资产负债表，第三方算力云正面临新一轮合规坏账重估。"
+    },
+    {
+      "link": {
+        "label": "查看芯片与地缘监管",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "华盛顿邮报：参议员要求撤销英伟达许可并调查转运（2026-12-14）",
+          "level": "媒体转述",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF76ZnSax4TrxA7FAD9qICpJxJ5x2INzwjZQFCbvtUBzvzfVSJK6_Klb5R-GuMrNn4C0IySTMRPdLsmQ00l2yZ-6AE2TVvfYHFGIUF1x8O03nX2kHbL_qBJUbFQmvJlcu9mV5jO3et31WxobAmJsAzrrsa64svKESgJZm5QgLmvMm3jFsPrS5bTop5y4C8eMSeDjFKcgBezKReytBnGX5mKkvAZkdqQ9lnyzTgRJQ=="
+        },
+        {
+          "label": "CASRAI：霍利提案拟切断美中AI科研合作（2026-12-15）",
+          "level": "第三方可核实",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzF8uhS6l0FAIXFJjgIP05Q2sX0TiH741FtzO9E_39iC3wH7xuI-kFuxbEZ-H6yAEqRk4hjQ7EJO64QBHvaOClenMXcnCtwsTdaNYEo2BeXkt4Rarv-wLobSFhQZG-4wNxTNdDjcA7_U6CJpWtAhd84DkK6ImPeQd5lD3M9kTVwbiB"
+        }
+      ],
+      "tag": "芯片与监管",
+      "text": "12月14日，美国两党参议员致信商务部长卢特尼克，要求立即撤销英伟达向中资及东南亚中转枢纽出口AI硬件的现有许可，并就涉及130亿美元服务器的新加坡Megaspeed转运交易启动内部调查；同日参议员霍利提出新法案，拟将限制由硬件出口延伸至跨国算法联合研发，违规最高罚款1亿美元。受双重监管预期压制，英伟达股价单日收跌3.07%至123.62美元，总市值降至2.97万亿美元，自历史高点回撤48%。",
+      "title": "两党施压撤回对华出口许可，英伟达市值跌破3万亿美元",
+      "why": "美方审查正从离岸硬件追踪升级为撤销既有特供许可与切断跨国科研协同。除海外中转云业务预期受到挤压外，算法与底层架构层面的联合研究也面临制度性脱钩风险。"
+    },
+    {
+      "link": {
+        "label": "查看半导体制造与供应链",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "南华早报：美制零部件致ASML卷入对华管制风波（2026-12-14）",
+          "level": "媒体转述",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfqFbfuAfTQv65K1U3Bd7qqbAGB4hPNGDPS9p7HQ268YenUlALD44mLpE3pq9t-XNicXqQXfPbpIfT4yb_3HRpk_ZhVvhCSLh1qKnTIt6rJDf7ih_U-f2lKnecNY_4dQPA8Hm95_qYzl0n0Y21PG87LAR4HGa-4D3AkJqsLiJJ6mxPn1qS1UXMbbEJw5kp01XTnzc7NYanpdSenU8V6dOq8lm8SxdqVWn4QOj8hBc5e6W1UzKKuqcU7iMqXdw="
+        },
+        {
+          "label": "Briefs Finance：荷兰敦促特朗普在MATCH法案上豁免ASML（2026-12-14）",
+          "level": "媒体转述",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgyudy4_z_QzlEarUMRzAjM6pJI3ugfaa8HJeTcHErv0l1URTHIPgdcTTYpSmPkDQm4RQuK3tNrbu0xkozjlxOHaKUcSyym4a8r0uFIsrF7NcjlXoFyKzpApMBQaXScS8Rj9pshHcD0Sd-MbEEH2kPPJBR7ndZ-y2c5_dtaG8_qNkFsfsLx7vFcq0GXccs"
+        }
+      ],
+      "tag": "芯片",
+      "text": "G20峰会期间，荷兰首相耶滕就美国国会推进的《MATCH法案》向美方交涉，反对美方利用光刻机内含的美国Cymer激光器等零部件实施长臂管辖。该法案拟将出口与运维管制自EUV光刻机延伸至成熟制程的主流DUV浸没式机台，并对在华存量设备零部件更换实行单项许可。中国市场约占ASML净销售额的20%。摩根大通测算，若维保与配件受阻，ASML至2028年面临最高85亿美元的销售与售后损失，约占其总预期营收的一成。",
+      "title": "美拟收紧光刻机维保长臂管辖，ASML在华85亿美元营收面临风险",
+      "why": "管辖边界向存量成熟制程维保链条延伸。若在华DUV机台日常运维被阻断，将直接压制晶圆厂既有产能稼动率，同时倒逼国内在备品备件与核心耗材上全面提速自主替换。"
+    },
+    {
+      "link": {
+        "label": "查看中国前沿模型生态",
+        "view": "domestic"
+      },
+      "srcs": [
+        {
+          "label": "福布斯：美议员质询四家数据初创对华出售语料（2026-12-14）",
+          "level": "第三方可核实",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIPXjfPtZcIH9fMwBpgAMpZEIuO4eeFQ-hflq5j8SXOdi1Ouscplj_9qipcsgUKgRa3g3yO3ahNoXBg1nnRv3rxddjHwZW9znO9tj-608rauSqnYUWcrTm3-gCnFVAACbI1qtcnMA9Zg0VKuP40iTo_2Aqnwlb6tP2zfI7lH9uI7s5rmuEs89DDBHy_ap01Y_T1jeTZrvL5XHGPZfFTeIcdFTmQ55n8pbo908ZLoi8jWnSmChH"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "美国众议院两党议员联名向Surge AI、Mercor、AfterQuery和Turing四家硅谷数据标注企业发函展开质询。信函指出，上述企业在服务OpenAI与谷歌的同时，持续向字节跳动、阿里巴巴和腾讯输出高质量结构化训练语料与代码反馈数据。调查援引估算称，中国六家头部模型实验室每年向美资供应商采购的高水准语料合计约5亿美元。两党议员要求排查是否涉及受限实体，并在规定期限内提交交易清单与合同明细。",
+      "title": "美众议院审查四家数据标注商，中国团队年购5亿美元语料承压",
+      "why": "地缘限制由芯片硬件拓展至上游工程语料。若美资高质量代码与逻辑推理RLHF微调数据流向受阻，国内大模型实验室将加速转向自主构建合成数据流水线与境内语料库。"
+    },
+    {
+      "link": {
+        "label": "查看AI终端应用落地",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "Silicon Republic：OpenAI发布Skydive桌面智能体（2026-12-15）",
+          "level": "企业披露",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk2snVBmL5--YJSIvLPjAbdJTkCcnrjwybprBWCELQVU2VnZ-rMx94-hKCwlYr70NN4FlA1FgStE39SJz4kuvETtCfMNOTVxoeqBzd0ETfxpLH7pue5SGkwvKY0nY8ZsVxjR775zoL9ugiVgEIWJtSH0BtTvjUj-PnmrZva56aDYMPtTm5waKUpNI0wHAWDHxKXt_PxW0l3ZnzY9Y="
+        }
+      ],
+      "tag": "AI 应用",
+      "text": "OpenAI正式上线桌面智能体工具“Skydive”。该工具基于GPT-6.3 Astra多模态架构构建，具备端侧视觉感知能力，支持通过语音或文本指令直接读取屏幕画面，接管鼠标和键盘完成跨软件操作及交互指引。官方披露其桌面指令执行与导航速度较原有ChatGPT界面提升10倍以上，并内置了针对系统关键底层的防越权约束机制，以控制办公自动化中的合规与安全边界。",
+      "title": "OpenAI推出桌面智能体Skydive，直接接管键鼠跨软件操作",
+      "why": "模型交互由网页对话框走向全托管系统级操作员。此举将直接冲击传统RPA（机器人流程自动化）供应商的业务壁垒，同时推动操作系统厂商加速底层权限的重新分配。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "Forbes",
+      "src": {
+        "label": "福布斯：硅谷数据标注巨头卷入地缘审查（2026-12-14）",
+        "level": "媒体转述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIPXjfPtZcIH9fMwBpgAMpZEIuO4eeFQ-hflq5j8SXOdi1Ouscplj_9qipcsgUKgRa3g3yO3ahNoXBg1nnRv3rxddjHwZW9znO9tj-608rauSqnYUWcrTm3-gCnFVAACbI1qtcnMA9Zg0VKuP40iTo_2Aqnwlb6tP2zfI7lH9uI7s5rmuEs89DDBHy_ap01Y_T1jeTZrvL5XHGPZfFTeIcdFTmQ55n8pbo908ZLoi8jWnSmChH"
+      },
+      "text": "拆解四家硅谷头部标注企业如何在服务美军合同的同时，向中国科技大厂年售5亿美元精标语料，以及国会监管对上游数据链条的审查边界。",
+      "title": "Mercor与Surge AI面临国会对华语料销售审查"
+    },
+    {
+      "from": "24/7 Wall St.",
+      "src": {
+        "label": "24/7 Wall St.：从甲骨文财报看AI算力账本演变（2026-12-15）",
+        "level": "媒体转述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH31_c0fnQhF9QnfEbZnMxm9wEfIrvxIDW1vPG0KO0L2V98lXEofCCLoL5fWyJ05x4UOyxOLJCSLqQ3NMPsQInIm0UIxNDSbL82kPdy4j1aY8WMFrv5yjpKJMGW_vYBOxdUTwFkx0u0VYo_TpwkGv4k5kyD5xgwz8wxpRwICmQXBQACxZzzXkfNg1hJ1ssOilwEW3YHc9Ptxo3RybWo7DA1a0aknGB9"
+      },
+      "text": "从甲骨文260亿美元RPO缩水与负244亿美元自由现金流切入，剖析算力云在提前通电交付与海外代租合规风险之间的资本支出平衡难题。",
+      "title": "闲置算力与未融资扩建：甲骨文揭示算力财务风险"
+    }
+  ],
+  "watch": [
+    {
+      "text": "美商务部长卢特尼克接受参议院质询，关注英伟达出口许可审查及离岸算力转运排查结论。",
+      "when": "美东 12 月 17 日"
+    },
+    {
+      "text": "美国防授权法案（NDAA）闭门协调会表决《MATCH法案》，关注在华DUV光刻机零部件管控范围。",
+      "when": "北京时间 12 月 18 日"
+    },
+    {
+      "text": "欧盟《人工智能法案》对通用大模型（GPAI）首阶段合规核查反馈窗口关闭，关注整改细则。",
+      "when": "北京时间 12 月 22 日"
+    }
+  ],
+  "weekday": "周二"
+}

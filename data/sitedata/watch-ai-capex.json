@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 14 日 21:59",
+  "asOf": "北京时间 2026 年 12 月 16 日 00:55",
   "groups": [
     {
       "id": "events",
@@ -213,19 +213,38 @@
       "group": "events",
       "history": [
         {
+          "date": "2026-12-07",
+          "text": "甲骨文美东12月7日公告，二财季（截至11月30日）业绩定于美东12月14日收盘后公布，当天中部时间16:00召开电话会（公司新闻稿）。上一读数：截至8月31日的季度剩余履约义务6640亿美元，自由现金流约 −50亿美元；11月2日定价100亿美元票据并增发约100亿美元股票；据路透11月25日报道，五年期 CDS 为356个基点。"
+        },
+        {
           "date": "2026-11-25",
           "text": "甲骨文截至 8 月 31 日的季度剩余履约义务 6640 亿美元，同比增加 2090 亿美元；经营现金流约 230 亿美元，自由现金流约 −50 亿美元。11 月 2 日定价 100 亿美元票据，到期收益率 7.062%—8.667%，比同期美债高 240—335 个基点，同时以每股 116 美元增发约 100 亿美元股票。据路透 11 月 25 日报道，其五年期 CDS 为 356 个基点，创纪录。"
         }
       ],
       "id": "oracle-q2",
       "latest": {
-        "date": "2026-12-07",
-        "text": "甲骨文美东12月7日公告，二财季（截至11月30日）业绩定于美东12月14日收盘后公布，当天中部时间16:00召开电话会（公司新闻稿）。上一读数：截至8月31日的季度剩余履约义务6640亿美元，自由现金流约 −50亿美元；11月2日定价100亿美元票据并增发约100亿美元股票；据路透11月25日报道，五年期 CDS 为356个基点。"
+        "date": "2026-12-15",
+        "text": "甲骨文美东12月14日盘后发布2027财年二季报：总营收220.89亿美元，同比增长38%；但单季资本开支激增至308亿美元，自由现金流从一财季的-50亿美元恶化至-244亿美元，11月发债与配股筹得的200亿美元单季即被完全透支。当季剩余履约义务（RPO）报6380亿美元，低于市场预期的6918亿美元，环比净缩水260亿美元，为2024年底以来首次环比下滑。现金缺口剧烈扩大且订单积压萎缩，符合正方标准。"
       },
       "name": "甲骨文二财季财报",
       "pro": "自由现金流更负，或宣布超出此前承诺的新增外部融资，或评级被下调",
       "question": "中层借款人的现金缺口在收窄还是扩大？",
       "sources": [
+        {
+          "label": "Akka App：Oracle Earnings Cloud Growth and Backlog Explained（2026-12-15）",
+          "level": "第三方可核实",
+          "url": "https://www.akka.app/post/oracle-earnings"
+        },
+        {
+          "label": "Vested Finance：Oracle Q2 FY2027 Results（2026-12-15）",
+          "level": "第三方可核实",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsHd8NW_m0Py52G-cMxCP7P4Ybp6_gyxfuPoq5Fl9MCzV1ip6y53FO91yUAwRR3dQGwOuZjdsP1s7otHok0Fy8nE5Si-ThgyglGkUBX2_29ChxxEN6mRR9OQ9mWwTHQ52S7CWSNFYXDwU0GnYShuUtSq9TaCQuzVAJZ-HePUQG6BEEPFvJAIa7krSvx2EtmB_Hspuskyecr9Rm0wV5TiqN4JhkiQ=="
+        },
+        {
+          "label": "Midgard Finance：Oracle Q2 FY2027（2026-12-15）",
+          "level": "第三方可核实",
+          "url": "https://www.midgardfinance.com/blog/2026/12/15/oracle-q2-fy2027/"
+        },
         {
           "label": "甲骨文：2027 财年一季度业绩（2026-09-10）",
           "level": "企业披露",
@@ -252,8 +271,8 @@
           "url": "https://www.stocktitan.net/news/ORCL/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-l6uhr7b1tkes.html"
         }
       ],
-      "status": "pending",
-      "statusLabel": "待发生",
+      "status": "pro",
+      "statusLabel": "正方：自由现金流-244亿",
       "when": "2026-12-14",
       "whenLabel": "美东12月14日盘后公布"
     },
@@ -262,19 +281,33 @@
       "group": "events",
       "history": [
         {
+          "date": "2026-12-11",
+          "text": "美银12月全球基金经理调查（FMS）定于美东12月15日正式公布。美银策略主管苏布拉马尼安在12月11日报告中提前引用其宏观读数：机构预期呈滞胀防御特征，47%受访买方预期未来12个月出现「滞胀」（低增长+高通胀），41%预期「经济繁荣」，仅4%看好「金发姑娘」；美银据此指出AI资本开支温和放缓有助延长周期（据华尔街见闻转述与Tickmill）。"
+        },
+        {
           "date": "2026-11-17",
           "text": "据《财富》和 Stocktwits 报道，美银 11 月调查（169 位受访者、管理资产 4610 亿美元）中，52% 预期半年内至少一家大型云厂商宣布削减资本开支；净 38% 认为企业在 AI 上投资过度，创纪录；只有 16% 希望企业增加资本开支；科技股净超配由 10 月的 37% 降到 12%；38% 认为最可能的信用事件来自 AI 云厂商债券，私募信贷为 30%。"
         }
       ],
       "id": "bofa-fms",
       "latest": {
-        "date": "2026-12-11",
-        "text": "美银12月全球基金经理调查（FMS）定于美东12月15日正式公布。美银策略主管苏布拉马尼安在12月11日报告中提前引用其宏观读数：机构预期呈滞胀防御特征，47%受访买方预期未来12个月出现「滞胀」（低增长+高通胀），41%预期「经济繁荣」，仅4%看好「金发姑娘」；美银据此指出AI资本开支温和放缓有助延长周期（据华尔街见闻转述与Tickmill）。"
+        "date": "2026-12-15",
+        "text": "美银美东12月15日正式公布12月全球基金经理调查（共161位管理4640亿美元资产的机构参与）：仅14%受访买方主张企业「增加资本开支」，创2020年4月以来近七年新低；43%要求优先「改善资产负债表」，35%要求「增加股东回报」。极端尾部风险中，35%视AI泡沫破裂为最大风险，34%将「AI超大规模企业信用事件」列为主要尾部风险。买方逼迫大厂削减资本开支的意向确立，符合正方标准。"
       },
       "name": "美银 12 月基金经理调查",
       "pro": "预期半年内有云厂商削减资本开支的比例继续上升，或认为企业投资过度的净比例再创新高",
       "question": "买方是不是越来越相信大厂会削减资本开支？",
       "sources": [
+        {
+          "label": "investingLive：Long US Dollar Becomes Most Crowded Trade According to BofA Survey（2026-12-15）",
+          "level": "第三方可核实",
+          "url": "https://investinglive.com/news/long-us-dollar-becomes-the-most-crowded-trade-for-the-first-time-since-january-2023-according-to-bofa-survey/"
+        },
+        {
+          "label": "路透社：Global Investors Stay Bullish in December Despite AI Fears（2026-12-15）",
+          "level": "媒体转述",
+          "url": "https://live.euronext.com/en/financial-news/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows"
+        },
         {
           "label": "华尔街见闻：美银称AI资本开支温和放缓或延长经济周期（2026-12-11）",
           "level": "媒体转述",
@@ -296,8 +329,8 @@
           "url": "https://stocktwits.com/news-articles/markets/equity/bofa-says-ai-euphoria-is-over-after-fund-managers-cut-tech-exposure-by-most-since-2006/cNbawnMR9WF"
         }
       ],
-      "status": "pending",
-      "statusLabel": "待发生：宏观读数提前披露",
+      "status": "pro",
+      "statusLabel": "正方：仅14%支持扩开支",
       "when": "",
       "whenLabel": "12 月中旬（按惯例）"
     },
@@ -956,6 +989,10 @@
   ],
   "log": [
     {
+      "at": "12 月 16 日 00:55",
+      "text": "甲骨文二财季自由现金流骤降至-244亿美元，单季资本开支达308亿美元，剩余履约义务净减260亿美元，现金缺口急剧走阔触发转入正方；美银12月基金经理调查正式出炉，仅14%受访买方支持增加资本开支创近七年新低，AI信用事件并列头号尾部风险，亦触发转入正方。此外，高频指标中H100新云租价确核微升至3.20美元，10年期美债收益率官方确核回落至4.88%，维持原状态。"
+    },
+    {
       "at": "12 月 14 日 16:26",
       "text": "截至12月14日，监测面板录得实质更新：投机级算力商Nscale收缩运营并叫停16.5亿美元并购， Anthropic最高44.6亿美元合同附带逾期单方解约条款，印证边缘借款人信用链条承压；10年期美债收盘收益率进一步降至4.88%，脱离5%警戒线，长端资金成本边际压制暂时钝化；甲骨文二季报与美银调查分别将于美东14日盘后和15日公布，处待披露窗口期。"
     },
@@ -1047,5 +1084,5 @@
   "note": "每个交易日北京时间约 08:13（美股收盘后）和 16:13（亚洲收盘后）更新，12 月 11 日以后随任务改为每周一更新。本面板只呈现可检验的读数，不预测股价，不提供投资建议。利益披露：本刊借助 Anthropic 开发的 AI 助手 Claude 检索资料、起草本文并维护本面板；面板涉及 Anthropic 的投资方、供应商和客户（英伟达、微软、谷歌、亚马逊等）以及竞争对手 OpenAI，只依据公开文件和媒体报道。",
   "special": "ai-capex-worries",
   "title": "关键节点监测：AI 基建的五种担忧",
-  "updatedAt": "2026-12-14T21:59:52+08:00"
+  "updatedAt": "2026-12-16T00:55:30+08:00"
 }
