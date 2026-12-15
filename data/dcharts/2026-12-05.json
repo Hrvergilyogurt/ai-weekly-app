@@ -57,7 +57,8 @@
       "第三财季总收入",
       "剩余履约义务",
       "第四财季收入指引（上限）"
-    ]
+    ],
+    "theme": "indigo_tech"
   },
   "srcs": [
     {
@@ -73,6 +74,6 @@
   ],
   "tag": "应用与软件",
   "title": "数据平台收入增速43%，席位软件仅13%",
-  "url": "/_blob/8abbccf62cbea7d797a66b2c7e9d76e9",
+  "url": "/_blob/f9dfbae3a5e9a5980774711a1e8c97ff",
   "weekday": "周六"
 }

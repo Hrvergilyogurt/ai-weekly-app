@@ -67,7 +67,8 @@
     "note": "数据为Adobe Analytics统计的美国零售网站黑色星期五单日读数，经CMSWire、Marketing Newsroom转述。AI来源指从AI聊天工具、AI搜索等点击进入零售网站的访问，对照组为社交媒体、付费搜索等其他来源。跳出率为负，表示AI来源访客进站即走的比例更低。一年前的黑五，转化率差距为38%。Adobe未披露AI来源占全部访问的比重。",
     "type": "hbar",
     "unit": "经AI工具进店的访问与其他来源相比（%），美国零售网站，2026年11月27日",
-    "width": "wide"
+    "width": "wide",
+    "theme": "indigo_tech"
   },
   "srcs": [
     {
@@ -93,6 +94,6 @@
   ],
   "tag": "AI应用",
   "title": "黑五经AI进店的访客，单次访问收入高126%",
-  "url": "/_blob/bc9ce8b4ae490cec2c888d544e2db5df",
+  "url": "/_blob/06c23b19997e991bb4cbf213c0c1945f",
   "weekday": "周一"
 }

@@ -79,7 +79,8 @@
       "26年6月"
     ],
     "ymax": 113000,
-    "ymin": 104000
+    "ymin": 104000,
+    "theme": "house"
   },
   "srcs": [
     {
@@ -105,6 +106,6 @@
   ],
   "tag": "就业",
   "title": "上轮裁员重组后，SAP员工数反增4%",
-  "url": "/_blob/934c6b2f65edc89311ea75ab06a7a8df",
+  "url": "/_blob/8e6a9bd3a74ca6a63d5f5d7f12f2da31",
   "weekday": "周五"
 }

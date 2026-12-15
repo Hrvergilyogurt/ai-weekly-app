@@ -59,7 +59,8 @@
       "FY26 Q4",
       "FY27 Q1",
       "FY27 Q2"
-    ]
+    ],
+    "theme": "indigo_tech"
   },
   "srcs": [
     {
@@ -80,6 +81,6 @@
   ],
   "tag": "企业软件",
   "title": "甲骨文在手订单七个季度来首现回落",
-  "url": "/_blob/6f5a96533caba1f3bd46228952bfcb40",
+  "url": "/_blob/e3aed1faf1342a4e4b4c76b1f36f53f9",
   "weekday": "周二"
 }

@@ -82,7 +82,8 @@
       "26年7月",
       "26年10月",
       "27年1月（指引）"
-    ]
+    ],
+    "theme": "indigo_tech"
   },
   "srcs": [
     {
@@ -108,6 +109,6 @@
   ],
   "tag": "企业软件",
   "title": "AI产品未能扭转Workday订阅增速下滑",
-  "url": "/_blob/1521759376a2faee60b7e1aa61e93c4c",
+  "url": "/_blob/ae0f56b33ae1ad858de6a9e7d69b4a5a",
   "weekday": "周四"
 }

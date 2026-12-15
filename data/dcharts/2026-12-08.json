@@ -63,7 +63,8 @@
     "note": "股权按每股60美元发行，较12月4日收盘价溢价约25%；贷款利率为SOFR加300个基点。各项性质不同，未相加。",
     "type": "hbar",
     "unit": "亿美元（2026年第三季度财报后宣布的各项资金）",
-    "width": "wide"
+    "width": "wide",
+    "theme": "ft_warm"
   },
   "srcs": [
     {
@@ -84,6 +85,6 @@
   ],
   "tag": "新云",
   "title": "CoreWeave最大一笔资金来自客户预付",
-  "url": "/_blob/a2c51d9ed41203369e93288107fca7a4",
+  "url": "/_blob/d79b271b3a7a54c28aeb7f0611654869",
   "weekday": "周二"
 }

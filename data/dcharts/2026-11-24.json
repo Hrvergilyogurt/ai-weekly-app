@@ -90,7 +90,8 @@
       "11/23"
     ],
     "ymax": 190,
-    "ymin": 100
+    "ymin": 100,
+    "theme": "ft_warm"
   },
   "srcs": [
     {
@@ -116,6 +117,6 @@
   ],
   "tag": "资本市场",
   "title": "黄仁勋回任当日，英伟达收复八成跌幅",
-  "url": "/_blob/a710ceed81c55a25286cee37bdef44d6",
+  "url": "/_blob/c3772655c13d6da2778f806174f04ed9",
   "weekday": "周二"
 }

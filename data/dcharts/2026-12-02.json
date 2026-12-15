@@ -62,7 +62,8 @@
     "note": "前三项为OpenAI公布的一级融资投后估值；后两项为媒体报道的新一轮融资目标估值，报道未说明投前或投后，尚未成交。二级市场股份交易不在统计范围内。12月目标比9月低1500亿美元（本刊推算）。",
     "type": "hbar",
     "unit": "OpenAI历次融资对应的估值（美元）",
-    "width": "wide"
+    "width": "wide",
+    "theme": "indigo_tech"
   },
   "srcs": [
     {
@@ -88,6 +89,6 @@
   ],
   "tag": "模型公司",
   "title": "OpenAI新一轮估值目标下调1500亿美元",
-  "url": "/_blob/82749f5536d12599e58750b55b589049",
+  "url": "/_blob/45ec9c82ddd1856dd4acc366fcf6e37b",
   "weekday": "周三"
 }

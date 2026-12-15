@@ -145,6 +145,16 @@ def _post_normalize(doc: dict[str, Any], day_str: str, date_cn: str, wday: str, 
     doc["file"] = raw_file
     spec["file"] = raw_file
     spec["width"] = "wide"
+    if not spec.get("theme"):
+        tag = str(doc.get("tag") or "").strip()
+        if any(k in tag for k in ("资本", "信用", "金融", "新云", "财报", "宏观", "市场")):
+            spec["theme"] = "ft_warm"
+        elif any(k in tag for k in ("数据中心", "芯片", "算力", "服务器", "供应", "硬件", "电力", "能源")):
+            spec["theme"] = "slate_eng"
+        elif any(k in tag for k in ("软件", "应用", "模型", "智能体", "监管", "政策")):
+            spec["theme"] = "indigo_tech"
+        else:
+            spec["theme"] = "house"
     if not spec.get("alt") and doc.get("alt"):
         spec["alt"] = doc["alt"]
     if not doc.get("alt") and spec.get("alt"):

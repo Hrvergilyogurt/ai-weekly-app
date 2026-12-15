@@ -72,7 +72,8 @@
       "长期"
     ],
     "ymax": 5,
-    "ymin": 3
+    "ymin": 3,
+    "theme": "ft_warm"
   },
   "srcs": [
     {
@@ -93,6 +94,6 @@
   ],
   "tag": "资本市场",
   "title": "美联储把2027年底利率预期上调至4.6%",
-  "url": "/_blob/6728a1d7d9fd8b12a0c6418d403698a6",
+  "url": "/_blob/7658fe2329df2e2be1e19fc2b95b006f",
   "weekday": "周五"
 }
