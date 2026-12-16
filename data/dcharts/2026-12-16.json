@@ -1,0 +1,91 @@
+{
+  "alt": "柱状图：甲骨文单季资本开支与自由现金流走势（FY2026 Q1至FY2027 Q2，亿美元）。资本开支从FY2026 Q1的85.02亿美元升至FY2027 Q2的308.25亿美元；同期自由现金流赤字自3.62亿美元扩大至244.18亿美元。",
+  "asOf": "北京时间 12 月 16 日 12:05",
+  "caption": "来源：甲骨文公司SEC Form 8-K财报附注（2026-12-14）〔企业披露〕；CRN产业分析（2026-12-15）〔第三方可核实〕。统计口径按甲骨文财年披露，资本开支为现金流量表中购置不动产、厂房与设备的现金支出，自由现金流为经营活动现金流扣除资本开支；FY2027 Q2对应自然年2026年9月至11月。",
+  "checks": [
+    "308.25",
+    "-244.18",
+    "139.6%",
+    "593.24"
+  ],
+  "date": "2026年12月16日",
+  "day": "2026-12-16",
+  "file": "d20261216-oracle-capex-fcf.svg",
+  "generated": {
+    "at": "2026-12-16T12:05:35+08:00",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "link": {
+    "anchor": "m-cloud",
+    "label": "资本 · 云基础设施",
+    "view": "markets"
+  },
+  "read": [
+    "截至2026年11月30日的2027财年第二财季，甲骨文单季资本开支达308.25亿美元，较上年同期的120.33亿美元增长156.2%，相当于当季总营收的139.6%。尽管单季经营现金流受算力预付回款带动升至64.07亿美元，但重资产建设开支大幅超出经营积累，单季自由现金流赤字扩大至244.18亿美元，创下公司有财务记录以来的资金缺口峰值。",
+    "现金失血的主要根源在于大规模智算中心的工程节点集中提前兑现。得克萨斯州阿比林吉瓦级智算集群上电投产节奏加快，从采购高阶服务器到工程土建结算的付款账期密集承压。由于OpenAI等超大规模算力租约多按月度分批确认收入，重资产机房的前期垫资与现金回流之间出现数个季度的错配，迫使公司动用英伟达157亿美元卖方信贷等非传统融资工具补齐流动性。",
+    "下半财年的检验重点在债务承压与开支节奏的实质收敛。管理层维持全财年900亿至950亿美元的资本开支指引，意味着FY2027下半财年总开支须压降至310亿至360亿美元区间。截至11月底甲骨文总债务达1349亿美元，单季利息支出已升至15.31亿美元，市场正密切观察第三财季新机房上电后的算力消耗能否按期转为正向经营现金流。"
+  ],
+  "spec": {
+    "alt": "柱状图：甲骨文单季资本开支与自由现金流走势（FY2026 Q1至FY2027 Q2，亿美元）。资本开支从FY2026 Q1的85.02亿美元升至FY2027 Q2的308.25亿美元；同期自由现金流赤字自3.62亿美元扩大至244.18亿美元。",
+    "decimals": 1,
+    "file": "d20261216-oracle-capex-fcf.svg",
+    "note": "口径为甲骨文合并现金流量表披露数据；自由现金流（FCF）= 经营活动产生的现金流量净额 - 资本开支；自然季度对应2025年6月至2026年11月。",
+    "series": [
+      {
+        "name": "资本开支（Capex）",
+        "values": [
+          85.02,
+          120.33,
+          186.35,
+          164.93,
+          284.99,
+          308.25
+        ]
+      },
+      {
+        "name": "自由现金流（FCF）",
+        "values": [
+          -3.62,
+          -99.67,
+          -114.84,
+          -18.73,
+          -53.96,
+          -244.18
+        ]
+      }
+    ],
+    "theme": "indigo_tech",
+    "type": "column",
+    "unit": "金额（亿美元）",
+    "width": "wide",
+    "x": [
+      "FY26 Q1",
+      "FY26 Q2",
+      "FY26 Q3",
+      "FY26 Q4",
+      "FY27 Q1",
+      "FY27 Q2"
+    ]
+  },
+  "srcs": [
+    {
+      "label": "甲骨文：Q2 FY2027 Form 8-K Earnings Release（2026-12-14）",
+      "level": "企业披露",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+    },
+    {
+      "label": "CRN：Oracle Q2 FY27 Earnings Analysis and Capex Spike（2026-12-15）",
+      "level": "第三方可核实",
+      "url": "https://www.crn.com/news/ai/2026/oracle-q2-fy27-earnings-co-ceo-sicilia-touts-ai-consumption-outcome-based-pricing-growth"
+    },
+    {
+      "label": "Newsquawk：Nvidia Finalised USD 15.7bln Supplier Financing Deal with Oracle（2026-12-15）",
+      "level": "媒体转述",
+      "url": "https://www.newsquawk.com/headlines/nvidia-nvda-finalised-a-usd-157bln-supplier-financed-equipment-deal-with-oracle-orcl-according-to-semafor"
+    }
+  ],
+  "tag": "新云",
+  "title": "甲骨文单季开支破300亿，现金缺口扩至244亿",
+  "url": "/_blob/be59d9be4ad653ec6cca5e6394b5eb84",
+  "weekday": "周三"
+}

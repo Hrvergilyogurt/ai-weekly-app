@@ -1,0 +1,147 @@
+{
+  "asOf": "北京时间 12 月 16 日 12:03",
+  "date": "2026年12月16日",
+  "day": "2026-12-16",
+  "figure": {
+    "src": {
+      "label": "Cybernews：DeepSeek V4.1 Flash刷新平台调用纪录（2026-12-15）",
+      "level": "第三方可核实",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGU1RdnFFK-xBX8_v13ofR7KyK8T4QEorIvCJbBtjqUJsJa8ZgExqI_dmbhssH8tJu4RYYHmhi-peA9DV0CjwrF06Y3vIZEjz9ohmNjOVnUxnGZzIE2BjfxUf8ZLlFBuUiAqVtHxO78RQ_HWG1l8NNQ6cEEpWM0lhmc-GfF"
+    },
+    "text": "DeepSeek V4.1-Flash 上线首日在中立聚合平台 OpenRouter 录得的付费 Token 消耗总量，刷新该平台单日调用纪录，显现长上下文工具调用的吞吐需求。",
+    "unit": "Tokens",
+    "value": "5.29 万亿"
+  },
+  "generated": {
+    "at": "2026-12-16T04:04:41Z",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "items": [
+    {
+      "link": {
+        "label": "查看算力云与资本市场",
+        "view": "board"
+      },
+      "srcs": [
+        {
+          "label": "富途资讯：英伟达为甲骨文提供157亿美元融资（2026-12-15）",
+          "level": "媒体转述",
+          "url": "https://news.futunn.com/en/post/1007466087/nvidia-reportedly-provided-15-7-billion-in-financing-to-oracle"
+        },
+        {
+          "label": "36氪：NVIDIA拉长账期、Anthropic补贴利息（2026-12-16）",
+          "level": "媒体转述",
+          "url": "https://eu.36kr.com/en/p/4114139096286729"
+        }
+      ],
+      "tag": "信用",
+      "text": "监管文件及财报电话会显示，甲骨文在2027财年二季度获得英伟达提供的最高157亿美元延期支取定期贷款，期限5年、固定年利率5.5%，以甲骨文采购的数据中心设备为抵押物。同时，英伟达针对超大规模云服务商放宽结算周期，将向亚马逊供应芯片的账期延长至364天，对Meta放宽至90天，并拟为英国算力商Nscale提供过桥贷款担保。模型层亦出现类似动向，Anthropic同意对数据中心运营商TeraWulf拟发行的52.5亿美元高收益债中、票面利率超出8.6%的部分进行全额利息补贴。",
+      "title": "英伟达放贷甲骨文，AI硬件链转向卖方信贷",
+      "why": "云厂商自由现金流在大规模资本开支下持续承压，芯片提供方与算法厂商不得不通过直接提供设备担保贷款、拉长应收账款周期及贴息来维持硬件出货节奏。产业链从“现款现货配给”滑向“卖方信贷与客商互保”，显著放大了上下游信用连带风险。"
+    },
+    {
+      "link": {
+        "label": "查看前沿模型进展",
+        "view": "progress"
+      },
+      "srcs": [
+        {
+          "label": "Tom's Hardware：DeepSeek采用昇腾950DT与英伟达混训（2026-12-15）",
+          "level": "第三方可核实",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor"
+        },
+        {
+          "label": "TechNode：DeepSeek更新V4.1 Flash混训模型（2026-12-15）",
+          "level": "第三方可核实",
+          "url": "https://technode.com/2026/12/15/deepseek-updates-v4-1-flash-trained-jointly-on-nvidia-and-huawei-ascend-chips/"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "深度求索（DeepSeek）发布轻量模型DeepSeek V4.1-Flash-1214。技术文档披露，该模型由英伟达GPU与华为昇腾950DT芯片异构组网协同训练完成，API输入输出定价维持每百万Token 0.15美元与0.60美元。新版本强化了计算机界面代理能力，支持调用工具自主执行长任务流；同时重点优化了对国产硬件底层算子的自主编写能力，在内部测试集中的算子编写成功率为65.3%，生成算子的实际运行速度较前代基线提升约3.57倍。上线首日该模型在中立平台OpenRouter记录的付费调用量达5.29万亿Tokens。",
+      "title": "DeepSeek混训昇腾英伟达，算子提速3.5倍",
+      "why": "验证了国产算力与海外主流硬件跨架构混合预训练的可行性，打破了昇腾芯片此前多局限于下游推理的格局。通过模型自主编译底层算子，大幅压缩了向国产软件栈迁移适配的工程周期与人力门槛。"
+    },
+    {
+      "link": {
+        "label": "查看算力基础设施财报",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "富途资讯：甲骨文业绩大涨超算中心提前交付（2026-12-14）",
+          "level": "媒体转述",
+          "url": "https://news.futunn.com/en/post/1007339688/big-surge-after-earnings-oracle-conference-call-openai-supercomputer-data"
+        },
+        {
+          "label": "Marketplace：甲骨文发布二季度财报（2026-12-15）",
+          "level": "媒体转述",
+          "url": "https://www.marketplace.org/story/2026/12/15/oracle-delivered-strong-q2-earnings-investors-remain-wary"
+        }
+      ],
+      "tag": "云与新云",
+      "text": "甲骨文公布2027财年第二财季财报，总营收同比增长38%至220.9亿美元，其中云业务营收同比增80%至143亿美元；但单季自由现金流录得净流出244亿美元。管理层解释，现金流承压主因是上游GPU硬件交付周期比预期提前至少六周，促使公司单季资本开支激增至310亿美元以完成设备接收与部署。期内算力出租保持满载，微软退租的集群在6.5小时内以溢价12%转售完毕；公司已向Meta交付逾10万张GPU，得州超算中心基础设施亦全部提前竣工。",
+      "title": "甲骨文单季资本开支310亿，现金流转负244亿",
+      "why": "凸显算力云“重资产杠杆代建”模式的现金流错配张力。上游硬件排产加速直接倒逼下游营运资本前置支出，尽管租金收入与合同负债高速增长，但垫资买卡、分期收租的模式将公司再融资与偿债敞口推至高位。"
+    },
+    {
+      "link": {
+        "label": "查看数据中心与能源投资",
+        "view": "dccredit"
+      },
+      "srcs": [
+        {
+          "label": "Seeking Alpha：OpenAI在得州筹建新数据中心（2026-12-14）",
+          "level": "媒体转述",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi5RD4vo0D9LV7lHHIhklvhzdpyoARlxWdRobv6-fBcubcoAL_9iZdhQbNdW_kR9yS-eKxuc8US2-Ez-9jAVrF98QKiPkHyeRHR1JzHby9PYDnL6_rkGvuX00CJJYjBEdkgPwFcr6u2l-RkyHKj7xGDbsVpHB9AsVJDkoKhnHTd4r70VAukHf5Ve48xb7rWhcPX3A_"
+        },
+        {
+          "label": "XTB：OpenAI推进AI数据中心建设投资（2026-12-14）",
+          "level": "媒体转述",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJYJfCiw7BFqY9W5BlTLCy058k8nJbuL80xcAYht1oyi-IJgYk-G4TrEZfop6SoIoDx-pykgQH1IQAPkEePHG6j0eK2LdA_rVR-3wrA6kBY9CdfXwQ7Y0ls-eHxkKVTsVdUy8uuqeSIrDidBGoQVrBLm9wAZo2hmFvE9Ryk3ppcPjJYTXSGTGyoiSjKpxmCx-D3khv-ehI_gQTF9oA0pu-7iv88ImdDVXq6__aGrp7e8dyluL0cv1kTqJBVTEFuNQ="
+        }
+      ],
+      "tag": "数据中心",
+      "text": "OpenAI推进在得克萨斯州伊斯特兰县筹建“报春花计划”（Project Primrose）数据中心集群。规划文件显示，项目包含两座独立超算设施，一期申报投资额40亿美元，累计规划投资达80亿美元。项目选址占地3500英亩，土地产权归属于得州水力压裂油气富豪Wilks家族旗下控股公司。为换取当地监管批准，OpenAI与伊斯特兰县达成协议，拟以每座设施每年固定支付600万美元的代税补偿替代常规财产税，并承诺向该县划拨5000万美元社区发展资金（首批250万美元专项用于消防设施采购）。",
+      "title": "OpenAI得州建80亿美元机房，绑定油气资本",
+      "why": "在传统机房聚集区面临电网并网排队与环评审批瓶颈的背景下，前沿模型实验室转向与油气腹地能源资本深度捆绑。通过“定额代税补偿加社区兜底”，在传统产油区锁定大面积土地与未饱和变电容量，开辟避开电网拥堵的交付路径。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "Financial Times",
+      "src": {
+        "label": "富途资讯：英伟达为甲骨文提供157亿美元融资（2026-12-15）",
+        "level": "媒体转述",
+        "url": "https://news.futunn.com/en/post/1007466087/nvidia-reportedly-provided-15-7-billion-in-financing-to-oracle"
+      },
+      "text": "测算显示云巨头自由现金流收缩正迫使硬件厂商提供卖方信贷。英伟达将部分大客户付款周期拉长至近一年并向甲骨文放贷，实质上将约25%的下游采购转为自身资产负债表承担的信用敞口。",
+      "title": "芯片巨头的影子银行游戏：英伟达延展账期背后的流动性隐忧"
+    },
+    {
+      "from": "The Information",
+      "src": {
+        "label": "36氪：NVIDIA拉长账期、Anthropic补贴利息（2026-12-16）",
+        "level": "媒体转述",
+        "url": "https://eu.36kr.com/en/p/4114139096286729"
+      },
+      "text": "分析模型厂商通过兜底TeraWulf 52.5亿美元高收益债超额利差锁定机房容量的金融机制。轻资产实验室正被迫承担物理基础设施的资产证券化利差风险，以换取长期排他性供电承诺。",
+      "title": "从硅谷租客到发债保荐人：Anthropic为机房贴息背后的算力对赌"
+    }
+  ],
+  "watch": [
+    {
+      "text": "赛力斯发布AIROB机器人品牌及首款四足机器人，市场关注其端侧具身模型采用昇腾还是高通方案，以及首期量产规模与硬件物料成本。",
+      "when": "北京时间 12 月 17 日"
+    },
+    {
+      "text": "得州伊斯特兰县就OpenAI报春花数据中心税收折让案进行最终表决，需跟踪定额代税条款通过情况及当地电网接入附带条件。",
+      "when": "美东 12 月 18 日"
+    },
+    {
+      "text": "美光科技披露2027财年一季报，关注HBM3E与HBM4产能配额、出货价格趋势及先进封装产能对下半年交付的约束。",
+      "when": "美东 12 月 22 日盘后"
+    }
+  ],
+  "weekday": "周三"
+}
