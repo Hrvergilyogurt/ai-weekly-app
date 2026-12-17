@@ -1,0 +1,137 @@
+{
+  "asOf": "北京时间 12 月 17 日 10:32",
+  "date": "2026年12月17日",
+  "day": "2026-12-17",
+  "figure": {
+    "src": {
+      "label": "美联社/HSTA：谷歌就FTC调查支付10亿美元和解金（2026-12-16）",
+      "level": "第三方可核实",
+      "url": "https://www.hsta.org/news/recent-stories/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-federal-settlement/"
+    },
+    "text": "美国联邦贸易委员会（FTC）针对谷歌未经监护人许可在未成年人及校园设备强推 Gemini 搜索开出的和解罚单金额，创下生成式 AI 商用以来最高监管处罚纪录。",
+    "unit": "美元",
+    "value": "10 亿"
+  },
+  "generated": {
+    "at": "2026-12-17T02:33:16Z",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "items": [
+    {
+      "link": {
+        "label": "查看半导体与供应链动态",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "36氪：OpenAI首款自研芯片Jalapeño架构披露（2026-12-15）",
+          "level": "媒体转述",
+          "url": "https://eu.36kr.com/zh/p/4114118685591047"
+        }
+      ],
+      "tag": "芯片",
+      "text": "第三方研究机构SemiAnalysis披露OpenAI首款自研ASIC芯片Jalapeño底层架构，该芯片由前沿模型辅助设计，专为智能体多步推理优化。博通已启动初期工程部署并交由台积电代工，其首席执行官陈福阳向供应链确认大规模交付节点定在2027年，预计贡献逾100亿美元ASIC代工及组装收入。测算显示其在复杂推演场景下的每瓦能效大幅优于通用GPU。",
+      "title": "OpenAI自研芯片架构曝光，博通2027年规模量产",
+      "why": "长期承受百亿美元算力租赁与折旧的前沿模型厂商，正通过定制硬件打破对通用GPU的单一依赖。专用架构若在推理端大规模替代通用算力，将直接冲击英伟达高毛利基本盘，并重塑芯片代工商业链条。"
+    },
+    {
+      "link": {
+        "label": "查看AI治理与反垄断专题",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "TechCrunch：美四州总检察长起诉前沿AI巨头（2026-12-16）",
+          "level": "第三方可核实",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+        },
+        {
+          "label": "Insurance Journal：四州诉中美AI企业（2026-12-16）",
+          "level": "媒体转述",
+          "url": "https://www.insurancejournal.com/news/national/2026/12/16/896100.htm"
+        }
+      ],
+      "tag": "监管",
+      "text": "罗德岛、肯塔基等美四州总检察长联合向罗德岛联邦地方法院提起诉讼，起诉OpenAI、谷歌、Meta及阿里、DeepSeek、月之暗面等中美九家模型机构。诉状未提金钱赔偿，而是援引侵权法中的异常危险活动法理申请初步禁令，要求叫停未通过独立第三方安全评估的高风险模型上线，并重点限制缺乏人类干预的递归自我改进系统。",
+      "title": "美四州联名起诉中美模型巨头，援引公害法求禁令",
+      "why": "州级司法权首次绕开联邦立法空白，以传统公害法理对跨国前沿大模型实施实质审查与长臂管辖。若禁令获准，中美头部模型下一代自进化版本推向市场的工程验证与合规阻力将大幅拉长。"
+    },
+    {
+      "link": {
+        "label": "查看中国大模型商业化进展",
+        "view": "domestic"
+      },
+      "srcs": [
+        {
+          "label": "澎湃新闻：苹果AI接入阿里千问落地中国（2026-12-16）",
+          "level": "媒体转述",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34706491?commTag=true"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "伴随iOS 27.3系统推送，苹果中国正式向本地用户开放Apple智能核心功能，确认在复杂问答、长文本改写与视觉智能等场景接入阿里巴巴千问（Qwen）大模型。用户指令经端侧隐私脱敏后分流至千问云端接口。该服务此前已完成国家生成式AI算法备案，直接覆盖中国市场逾2.5亿存量活跃苹果硬件设备。",
+      "title": "苹果中国上线系统级AI，阿里千问成底层服务商",
+      "why": "阿里千问拿下顶级硬件默认系统入口，显著重塑国内端侧大模型流量格局。苹果对推理延迟与服务稳定性的严苛协议，亦迫使国内模型竞争从单纯参数评测转向极高并发下的吞吐成本控制。"
+    },
+    {
+      "link": {
+        "label": "查看AI商业合规案例",
+        "view": "cases"
+      },
+      "srcs": [
+        {
+          "label": "美联社/HSTA：谷歌支付10亿美元和解金（2026-12-16）",
+          "level": "第三方可核实",
+          "url": "https://www.hsta.org/news/recent-stories/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-federal-settlement/"
+        },
+        {
+          "label": "K-12 Dive：学校可关闭谷歌搜索AI模式（2026-12-16）",
+          "level": "媒体转述",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4XEiTdpZ3nf-WgehOG-RqFFiWbZCgqK-CqGe2iaNyl9SoG8R1yImCkkNY3Tc2wQBe-vWclp5ojsfyuY5P8TrYaNKbc-Ymxozxhejdv_9Msp5nhsJmVLNDQTLZhX6KQaHXUuZ60S58_Rb5Zd5i6RtmbKIW2mefOsJ8qKZvcr4AvdTjQNKWueS5YJ8m1wEUoD2BPL0osqqiN8s7ZDbpOJYTttw="
+        }
+      ],
+      "tag": "资本市场",
+      "text": "谷歌与美国联邦贸易委员会（FTC）达成行政和解，同意支付10亿美元民事罚金，了结其在未经监护人同意下对K-12校园设备与13岁以下青少年部署Gemini生成式搜索的合规指控。和解协议要求谷歌向全美校园系统与个人账户提供搜索无AI模式开关，允许用户一键关闭AI概览并保留纯传统网页索引结果。",
+      "title": "谷歌就搜索合规付十亿罚单，上线退出AI通道",
+      "why": "创下生成式AI商业化以来监管机构最高单笔罚单，且在法律上打破了搜索强制AI化的逻辑。教育市场变现受挫之余，无AI退出权或成为多国监管防范模型滥采数据的标准化先例。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "21世纪经济报道",
+      "src": {
+        "label": "21世纪经济报道：马斯克警告AI债务危机（2026-12-15）",
+        "level": "媒体转述",
+        "url": "https://m.21jingji.com/article/20261215/herald/9ddf9cd619762e62fc895a1cebb296fc.html"
+      },
+      "text": "国际清算银行数据显示AI相关公司债券存量达3000亿美元，Nscale等算力转租商遭遇融资受阻，高利率与电力延宕正推高二级算力云利差倒挂风险。",
+      "title": "AI债务风险隐现，算力资产证券化承压"
+    },
+    {
+      "from": "彭博商业周刊",
+      "src": {
+        "label": "Bloomberg/cnBeta：OpenAI拓展出海广告代理（2026-12-15）",
+        "level": "媒体转述",
+        "url": "https://www.cnbeta.com.tw/articles/tech/1590844.htm"
+      },
+      "text": "面对API收入增速放缓与数据中心高额资本支出，OpenAI签约中资代理商拓展中国出海广告预算，试图在推迟至2027年的上市窗口前补充营运现金流。",
+      "title": "OpenAI拓出海广告代理，对冲硬件开支"
+    }
+  ],
+  "watch": [
+    {
+      "text": "美参议院银行委员会质询商务部长卢特尼克，聚焦算力芯片转运漏洞与涉规企业列入实体清单时滞。",
+      "when": "美东时间 12 月 17 日上午"
+    },
+    {
+      "text": "美参议院辩论《超算电网保护草案》，审议针对超100兆瓦大型数据中心每度电征收附加税条款。",
+      "when": "美东时间 12 月 21 日"
+    },
+    {
+      "text": "中国出海品牌 ChatGPT 广告首批季度投放迎来效果核算，检验高溢价意图导流的真实商业转化率。",
+      "when": "北京时间 12 月 24 日"
+    }
+  ],
+  "weekday": "周四"
+}
