@@ -103,3 +103,20 @@
   - `articles[].module` 锚定 [course_outline.md](course_outline.md)。
   - `articles[].related` 链接站内常设看板（高频：`markets#m-credit`/`m-second`/`m-primary`/`m-bubble`、`industry#sec-chips`/`sec-cloud`/`sec-china`/`sec-energy`/`sec-apps`/`sec-models`/`ind-eco`、`unicorns#u-roster`、`progress#pg-chain`/`pg-firms`/`pg-l3`、`practice#p-perm`/`p-templates`/`p-guide`、`board`、`domestic`、`newjobs`、`watch`）。
   - 网站先发的 `specials` 编入正刊时，可精简改编为 `深度` 或 `热点话题` 文章，并更新对应 `specials` 的 `issueLabel`。
+
+---
+
+## 4. 硬核证据、引文与防错红线（第08期专项审计固化）
+
+1. **证据分级跟随实际材料**：`企业披露` 必须指向 SEC/交易所官方申报原件或公司官方 IR/新闻室；若仅读到媒体转述，必须降级为 `媒体转述` 并署实际载体。`本刊推算` 须链接本刊站点或显式注明底稿/计算依据，不得裸挂第三方新闻链。
+2. **严禁伪造 URL 与跨机构复用**：
+   - 严禁把站内 `related[].view` / `specials` slug 拼接成 `economist.com` 等外部 URL。
+   - 严禁输出 `vertexaisearch.cloud.google.com`、Google/短链跳转或 `drive.google.com` 私有链接。
+   - 同一规范化 URL 不得在不同机构/标题或不同证据等级下重复使用（跨处复用须逐条确认落点正文能否支持对应断言）。
+3. **跨篇单一指标真相源（SSOT）与算术自洽**：同一核心指标（如名义/不变价 CapEx 基数、平减指数、并网转化率、单季 AI 收入、五厂现金流）在卷首语、封面故事、深度、公司观察、图表与表格中共用同一套未舍入输入；表内同比、差额与占比必须可复算，缺失值标明待补，不得默认为零。
+4. **截稿日纪律**：正文与 `sources[].label` 中的事件/文件日期不得晚于当期 `day` / `asOf`；晚于截稿日的更新不得倒填为截稿时依据。
+5. **单位换算与倍数表述**：`$B × 10 = 亿美元`（如 `$132.5B = 1,325 亿美元`）；MTBF 等工程时间单位须核对小时/分钟；倍率变化统一写「增至 N 倍（增幅 (N-1)×100%）」，避免歧义性的「上涨 N 倍」；杜绝常见错别字（如 `标椎` → `标准`）。
+6. **法律、监管与交易状态精确区分**：严禁将国会提案（如 `S.5889`、`H.Res.1691`）写为已生效法律；严禁将起诉书/指控写为已定罪或增补未起诉罪名；严禁将附条件/已终止协议写为已完成交割。
+7. **调查范围与财务口径边界**：引用问卷/调研须标明受访人群、样本量与期间，严禁跨群体外推或将自报当审计账目；严格区分 GAAP/Non-GAAP、单季/累计（如 9M）、营收/毛利/FCF 口径。
+8. **SEC / 监管文件原件核验**：引用 SEC EDGAR 须核对 CIK、申报号（accession）、表格类型（严禁将 `NT 10-Q`/`12b-25` 与正式 `10-Q` 混淆）及报告期；引用美联储会议纪要（`fomcminutes`）须注意其滞后议息会议约 3 周发布，不得与当周会议声明混淆。
+9. **图表与正文强一致**：标题/导语提及的图数（如「五张图」）必须等于实际 `figures` 数量；标题/图注承诺「折线」或「趋势线」的 SVG 图表必须包含真实 `<path>` 或 `<polyline>` 元素；外部 SVG blob 内的文字与数字须纳入发刊前复核。

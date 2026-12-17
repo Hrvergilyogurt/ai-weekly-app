@@ -1,7 +1,7 @@
 {
   "articles": [],
   "asOf": "2026年12月11日（美股为美东12月11日收盘）",
-  "contentAsset": "8683dbd219902b2ddb243b7710bbe743",
+  "contentAsset": "51acd83f115590fd7f2c5ea5471bed0c",
   "coverArt": {
     "url": "/_blob/9d9db5ca14206a6d64296d7c10d0c0cd",
     "file": "cover-n08.jpg",
@@ -16,11 +16,11 @@
   },
   "no": 8,
   "pdf": {
-    "id": "f0087a8f396dffe1b455fcf5a6b4a49b",
+    "id": "a327901ac9ffc6456e45f835197bb194",
     "name": "AI商业周刊-第08期-20261212.pdf",
-    "pages": 86,
-    "sizeBytes": 4753225,
-    "url": "/_blob/f0087a8f396dffe1b455fcf5a6b4a49b"
+    "pages": 84,
+    "sizeBytes": 5509663,
+    "url": "/_blob/a327901ac9ffc6456e45f835197bb194"
   },
   "theme": "算力基建名义开支受上游涨价与交付卡点双重推高，终端变现放缓与信用重定价正在撕开真实的账本缺口。"
 }

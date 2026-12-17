@@ -682,6 +682,382 @@ def _proofread_one_article(art: dict[str, Any], buzz_hits: list[str], is_short: 
     return art, "终校无改动"
 
 
+_REDIRECT_OR_SHORTENER_HOSTS: frozenset[str] = frozenset(
+    {
+        "vertexaisearch.cloud.google.com",
+        "bit.ly",
+        "tinyurl.com",
+        "t.co",
+        "goo.gl",
+        "ow.ly",
+        "buff.ly",
+        "rebrand.ly",
+        "is.gd",
+        "shorturl.at",
+        "rb.gy",
+        "lnkd.in",
+        "t.ly",
+    }
+)
+
+_SECONDARY_DISCLOSURE_DOMAINS: frozenset[str] = frozenset(
+    {
+        "sesamedisk.com",
+        "aktiencheck.de",
+        "zhitongcaijing.com",
+        "thetechbag.com",
+        "kalkine.com",
+        "semimedia.cc",
+        "i10x.ai",
+        "theravitshow.com",
+        "weissratings.com",
+        "reddit.com",
+        "medium.com",
+        "seekingalpha.com",
+        "investing.com",
+        "fool.com",
+        "stockanalysis.com",
+        "tikr.com",
+    }
+)
+
+_OWN_SITE_DOMAINS: frozenset[str] = frozenset({"hrvergilyogurt.github.io"})
+_WORKPAPER_HINT_TOKENS: tuple[str, ...] = ("底稿", "模型底稿", "测算底稿", "计算依据", "工作底稿")
+_FOMC_STATEMENT_TOKENS: tuple[str, ...] = ("声明", "statement", "决议", "议息决定", "rate decision", "press release")
+_CN_NUMERALS: dict[str, int] = {"一": 1, "二": 2, "两": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10}
+_FIG_COUNT_RE = re.compile(r"(?<![第每这那一二两三四五六七八九十])([一二两三四五六七八九十])[张幅]图")
+_RISE_MULTIPLE_RE = re.compile(r"上涨\s*\d+(?:\.\d+)?\s*倍")
+_DATE_ISO_RE = re.compile(r"(\d{4})-(\d{1,2})-(\d{1,2})")
+_DATE_CN_RE = re.compile(r"(\d{4})年(\d{1,2})月(\d{1,2})日")
+_TRAILING_PAREN_DATE_RE = re.compile(
+    r"[（(](?:(\d{4})-(\d{1,2})-(\d{1,2})|(\d{4})年(\d{1,2})月(\d{1,2})日)[）)]\s*$"
+)
+_BLOB_SVG_RE = re.compile(r"^/_blob/([A-Za-z0-9_-]+(?:\.svg)?)$")
+_FOMC_MINUTES_DATE_RE = re.compile(r"fomcminutes(\d{4})(\d{2})(\d{2})")
+
+
+def _host_matches(host: str, domain: str) -> bool:
+    h = (host or "").lower().strip(".")
+    d = domain.lower().strip(".")
+    return h == d or h.endswith("." + d)
+
+
+def _iter_issue_sources(content_doc: dict[str, Any]) -> list[tuple[str, dict[str, Any]]]:
+    if not isinstance(content_doc, dict):
+        return []
+    items: list[tuple[str, dict[str, Any]]] = []
+    front = content_doc.get("front")
+    if isinstance(front, dict):
+        front_figs = front.get("figures")
+        if isinstance(front_figs, list):
+            for i, fig in enumerate(front_figs):
+                if isinstance(fig, dict) and isinstance(fig.get("src"), dict):
+                    items.append((f"front.figures[{i}]", fig["src"]))
+    articles = content_doc.get("articles")
+    if isinstance(articles, list):
+        for art in articles:
+            if not isinstance(art, dict):
+                continue
+            art_id = str(art.get("id") or "unknown")
+            sources = art.get("sources")
+            if isinstance(sources, list):
+                for j, src in enumerate(sources):
+                    if isinstance(src, dict):
+                        items.append((f"`{art_id}`.sources[{j}]", src))
+    return items
+
+
+def _normalize_url_for_dedup(url: str) -> str:
+    u = normalize_url_https(url).strip()
+    try:
+        parsed = urlparse(u)
+    except ValueError:
+        return u.lower()
+    scheme = (parsed.scheme or "https").lower()
+    if scheme == "http":
+        scheme = "https"
+    netloc = (parsed.netloc or "").lower()
+    path = parsed.path or ""
+    if path.endswith("/") and path != "/":
+        path = path.rstrip("/")
+    query = f"?{parsed.query}" if parsed.query else ""
+    return f"{scheme}://{netloc}{path}{query}"
+
+
+def _parse_cutoff_day(content_doc: dict[str, Any]) -> dt.date | None:
+    if not isinstance(content_doc, dict):
+        return None
+    raw = str(content_doc.get("day") or "").strip()
+    if not raw:
+        return None
+    try:
+        return dt.date.fromisoformat(raw)
+    except ValueError:
+        return None
+
+
+def check_citation_integrity(content_doc: dict[str, Any]) -> list[str]:
+    """确定性引文完整性审计：检测跳转链、伪造 slug 外链、跨机构/跨等级复用、域名错配及监管文种冲突。"""
+    if not isinstance(content_doc, dict):
+        return []
+    warnings: list[str] = []
+    raw_articles = content_doc.get("articles")
+    articles = raw_articles if isinstance(raw_articles, list) else []
+    related_slugs: set[str] = set()
+    for art in articles:
+        if not isinstance(art, dict):
+            continue
+        raw_related = art.get("related")
+        if isinstance(raw_related, list):
+            for rel in raw_related:
+                if isinstance(rel, dict):
+                    v = str(rel.get("view") or "").strip().lower()
+                    if v:
+                        related_slugs.add(v)
+
+    cutoff_day = _parse_cutoff_day(content_doc)
+    url_usage: dict[str, dict[str, Any]] = {}
+
+    for loc, src in _iter_issue_sources(content_doc):
+        raw_url = str(src.get("url") or "").strip()
+        label = str(src.get("label") or "").strip()
+        level = str(src.get("level") or "").strip()
+        if not raw_url:
+            continue
+
+        try:
+            parsed = urlparse(normalize_url_https(raw_url))
+            host = (parsed.hostname or "").lower()
+        except ValueError:
+            warnings.append(f"{loc} URL 格式无效（无法解析）：`{raw_url}`")
+            continue
+        path = parsed.path or ""
+        path_low = path.lower()
+        label_low = label.lower()
+
+        if any(_host_matches(host, d) for d in _REDIRECT_OR_SHORTENER_HOSTS) or (
+            _host_matches(host, "google.com") and path_low.rstrip("/") == "/url"
+        ):
+            warnings.append(f"{loc} 使用了禁止的跳转/短链地址：`{raw_url}`")
+
+        if _host_matches(host, "drive.google.com"):
+            warnings.append(f"{loc} 使用了 `drive.google.com` 私有链接，不可作为公开外部来源：`{raw_url}`")
+
+        if level == "本刊推算" and host and not any(_host_matches(host, d) for d in _OWN_SITE_DOMAINS):
+            if not any(tok in label for tok in _WORKPAPER_HINT_TOKENS):
+                warnings.append(
+                    f"{loc} 标记为「本刊推算」却指向第三方外部域名 `{host}` 且未注明底稿/计算依据：`{raw_url}`"
+                )
+
+        if level == "企业披露" and host:
+            if any(_host_matches(host, d) for d in _SECONDARY_DISCLOSURE_DOMAINS) or (
+                _host_matches(host, "fortune.com") and path_low.startswith("/company/")
+            ):
+                warnings.append(
+                    f"{loc} 标记为「企业披露」但指向二次报道/聚合/论坛域名 `{host}`，请替换为官方一手原件或降级：`{raw_url}`"
+                )
+
+        if "fomcminutes" in path_low:
+            if any(tok in label_low for tok in _FOMC_STATEMENT_TOKENS):
+                warnings.append(f"{loc} 标签指向 FOMC 声明/决议，但链接为 `fomcminutes` 会议纪要：`{raw_url}`")
+            elif cutoff_day is not None:
+                m = _FOMC_MINUTES_DATE_RE.search(path_low)
+                if m:
+                    try:
+                        mtg_date = dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+                        delta = (cutoff_day - mtg_date).days
+                        if delta < 21:
+                            warnings.append(
+                                f"{loc} 链接 `fomcminutes`（会议日 {mtg_date.isoformat()}）距截稿日 {cutoff_day.isoformat()} 不足 21 天，疑似伪造/未发布纪要：`{raw_url}`"
+                            )
+                    except ValueError:
+                        pass
+
+        if _host_matches(host, "sec.gov"):
+            label_has_nt_token = bool(re.search(r"(?<![a-z0-9])(?:nt[\s-]?10[\s-]?q|12b-?25)(?![a-z0-9])", label_low))
+            label_has_nt_cn = any(tok in label for tok in ("延期申报", "延迟申报", "迟交通知", "迟交申报"))
+            label_is_nt = label_has_nt_token or label_has_nt_cn
+            label_is_10q = bool(re.search(r"(?<![a-z0-9])10[\s-]?q(?![a-z0-9])", label_low)) and not label_is_nt
+            path_is_nt = bool(re.search(r"(?:nt[\s_-]?10[\s_-]?q|12b-?25)", path_low))
+            path_is_10q = bool(re.search(r"10[\s_-]?q", path_low)) and not path_is_nt
+            if (label_is_nt and path_is_10q) or (label_is_10q and path_is_nt):
+                warnings.append(
+                    f"{loc} SEC 申报文种与链接路径不匹配（label=「{label}」，url=`{raw_url}`），请核验 NT 10-Q/12b-25 与正式 10-Q"
+                )
+
+        if _host_matches(host, "economist.com") and related_slugs:
+            segments = [seg for seg in path.split("/") if seg]
+            if segments:
+                last_seg = re.sub(r"\.(?:html?|php)$", "", segments[-1], flags=re.I).lower()
+                if last_seg in related_slugs:
+                    warnings.append(
+                        f"{loc} 疑似由站内 `related.view` slug `{last_seg}` 伪造的 `economist.com` 链接：`{raw_url}`"
+                    )
+
+        norm = _normalize_url_for_dedup(raw_url)
+        entry = url_usage.setdefault(norm, {"locs": [], "labels": set(), "levels": set()})
+        entry["locs"].append(loc)
+        if label:
+            entry["labels"].add(label)
+        if level:
+            entry["levels"].add(level)
+
+    for norm_url, info in url_usage.items():
+        if len(info["labels"]) >= 2 or len(info["levels"]) >= 2:
+            tiers_str = " / ".join(sorted(info["levels"])) or "无"
+            locs_str = ", ".join(info["locs"][:5]) + (" 等" if len(info["locs"]) > 5 else "")
+            warnings.append(
+                f"重复 URL 跨不同标题/等级复用（{len(info['locs'])} 处，{len(info['labels'])} 个不同标签，等级：{tiers_str}；位置：{locs_str}）：`{norm_url}`"
+            )
+
+    return warnings
+
+
+def _iter_block_texts(blk: dict[str, Any]) -> list[str]:
+    texts: list[str] = []
+    for k in ("text", "q", "a", "note", "cap", "by"):
+        v = blk.get(k)
+        if isinstance(v, str) and v:
+            texts.append(v)
+    items = blk.get("items")
+    if isinstance(items, list):
+        for it in items:
+            if isinstance(it, str) and it:
+                texts.append(it)
+            elif isinstance(it, dict):
+                for sk in ("name", "note", "text", "label"):
+                    sv = it.get(sk)
+                    if isinstance(sv, str) and sv:
+                        texts.append(sv)
+    head = blk.get("head")
+    if isinstance(head, list):
+        texts.extend(str(c) for c in head if isinstance(c, str) and c)
+    rows = blk.get("rows")
+    if isinstance(rows, list):
+        for row in rows:
+            if isinstance(row, list):
+                texts.extend(str(c) for c in row if isinstance(c, str) and c)
+    return texts
+
+
+def check_figure_and_text_hygiene(
+    content_doc: dict[str, Any],
+    repo_root: Path | str | None = None,
+) -> list[str]:
+    """确定性图表与文本卫生审计：图数一致性、高危错别字/倍数表述、折线 SVG 几何元素及超期来源日期。"""
+    if not isinstance(content_doc, dict):
+        return []
+    warnings: list[str] = []
+    root_path = Path(repo_root) if repo_root is not None else None
+    seen_hygiene: set[tuple[str, str, str]] = set()
+
+    def _scan_text(loc: str, text: str) -> None:
+        if not text:
+            return
+        if "标椎" in text:
+            key = (loc, "typo", "标椎")
+            if key not in seen_hygiene:
+                seen_hygiene.add(key)
+                warnings.append(f"{loc} 发现错别字「标椎」（应为「标准」）")
+        for m in _RISE_MULTIPLE_RE.finditer(text):
+            phrase = m.group(0)
+            key = (loc, "multiple", phrase)
+            if key not in seen_hygiene:
+                seen_hygiene.add(key)
+                warnings.append(f"{loc} 出现歧义倍数表述「{phrase}」，请核实应为「增至 N 倍」还是「增幅」")
+
+    front = content_doc.get("front")
+    if isinstance(front, dict):
+        if isinstance(front.get("title"), str):
+            _scan_text("front.title", front["title"])
+        front_paras = front.get("paras")
+        if isinstance(front_paras, list):
+            for i, p in enumerate(front_paras):
+                if isinstance(p, str):
+                    _scan_text(f"front.paras[{i}]", p)
+
+    raw_articles = content_doc.get("articles")
+    articles = raw_articles if isinstance(raw_articles, list) else []
+    for art in articles:
+        if not isinstance(art, dict):
+            continue
+        art_id = str(art.get("id") or "unknown")
+        title = str(art.get("title") or "")
+        deck = str(art.get("deck") or "")
+        raw_figures = art.get("figures")
+        figures = [f for f in raw_figures if isinstance(f, dict)] if isinstance(raw_figures, list) else []
+
+        for field_name, field_val in (("title", title), ("deck", deck)):
+            _scan_text(f"`{art_id}`.{field_name}", field_val)
+            for m in _FIG_COUNT_RE.finditer(field_val):
+                expected = _CN_NUMERALS.get(m.group(1))
+                if expected is not None and expected != len(figures):
+                    warnings.append(
+                        f"`{art_id}` {field_name} 提及「{m.group(0)}」（预期 {expected} 张），但实际 `figures` 为 {len(figures)} 张"
+                    )
+
+        raw_body = art.get("body")
+        if isinstance(raw_body, list):
+            for blk in raw_body:
+                if isinstance(blk, dict):
+                    for txt in _iter_block_texts(blk):
+                        _scan_text(f"`{art_id}`.body", txt)
+
+        if root_path is not None:
+            for fg in figures:
+                fg_title = str(fg.get("title") or "")
+                fg_cap = str(fg.get("caption") or "")
+                combined = f"{fg_title} {fg_cap}"
+                if "折线" in combined or "趋势线" in combined:
+                    fg_url = str(fg.get("url") or fg.get("src") or "").strip()
+                    bm = _BLOB_SVG_RE.fullmatch(fg_url)
+                    if bm:
+                        blob_name = bm.group(1)
+                        if not blob_name.endswith(".svg"):
+                            blob_name += ".svg"
+                        svg_file = root_path / "assets" / "blob" / blob_name
+                        if svg_file.exists():
+                            svg_text = svg_file.read_text("utf-8", errors="replace")
+                            if not re.search(r"<(?:path|polyline)\b", svg_text, re.I):
+                                warnings.append(
+                                    f"`{art_id}` 图表「{fg_title}」（`{blob_name}`）标题/图注提及折线或趋势线，但 SVG 缺少 `<path>`/`<polyline>` 元素"
+                                )
+
+    cutoff_day = _parse_cutoff_day(content_doc)
+    if cutoff_day is not None:
+        for loc, src in _iter_issue_sources(content_doc):
+            label = str(src.get("label") or "")
+            if not label:
+                continue
+            tm = _TRAILING_PAREN_DATE_RE.search(label)
+            if tm:
+                y, mo, da = (tm.group(1), tm.group(2), tm.group(3)) if tm.group(1) else (tm.group(4), tm.group(5), tm.group(6))
+                try:
+                    d_val = dt.date(int(y), int(mo), int(da))
+                except ValueError:
+                    d_val = None
+                if d_val is not None and d_val > cutoff_day:
+                    warnings.append(
+                        f"{loc} 来源日期 {d_val.isoformat()} 晚于当期截稿/发刊日 {cutoff_day.isoformat()}（label=「{label}」）"
+                    )
+            else:
+                for pat in (_DATE_ISO_RE, _DATE_CN_RE):
+                    for m in pat.finditer(label):
+                        prefix = label[: m.start()].rstrip()
+                        if prefix.endswith(("截至", "至", "到")):
+                            continue
+                        try:
+                            d_val = dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+                        except ValueError:
+                            continue
+                        if d_val > cutoff_day:
+                            warnings.append(
+                                f"{loc} 来源日期 {d_val.isoformat()} 晚于当期截稿/发刊日 {cutoff_day.isoformat()}（label=「{label}」）"
+                            )
+
+    return warnings
+
+
 def proofread_issue(
     content_doc: dict[str, Any],
     *,
@@ -784,6 +1160,14 @@ def proofread_issue(
             if aft and aft != "正文" and h_texts and not any(aft in h or h in aft for h in h_texts):
                 struct_warnings.append(f"`{art.get('id')}` 图表「{fg.get('title', '')}」锚点 `{aft}` 未命中正文小标题")
 
+    citation_warnings = check_citation_integrity(content_doc)
+    hygiene_warnings = check_figure_and_text_hygiene(content_doc, repo_root=ROOT)
+    if citation_warnings or hygiene_warnings:
+        print(
+            f"[proofread] 确定性审计预警：引文完整性 {len(citation_warnings)} 项，图表与文本卫生 {len(hygiene_warnings)} 项",
+            file=sys.stderr,
+        )
+
     pdf = content_doc.get("pdf") or {}
     report_lines.extend(
         [
@@ -797,11 +1181,17 @@ def proofread_issue(
             + (f"（{'、'.join(final_buzz_hits)}）" if final_buzz_hits else "（清零）"),
             f"- **内部标签清理**：自动清理 `view:` 残留 {leak_fixes} 处",
             f"- **结构与一致性预警**：{len(struct_warnings)} 项" + ("（无异常）" if not struct_warnings else ""),
+            f"- **引文与来源完整性预警**：{len(citation_warnings)} 项" + ("（无异常）" if not citation_warnings else ""),
+            f"- **图表与文本卫生预警**：{len(hygiene_warnings)} 项" + ("（无异常）" if not hygiene_warnings else ""),
             "",
         ]
     )
     if struct_warnings:
         report_lines.extend(["## 结构与一致性预警", *[f"- ⚠️ {w}" for w in struct_warnings], ""])
+    if citation_warnings:
+        report_lines.extend(["## 引文与来源完整性预警", *[f"- ⚠️ {w}" for w in citation_warnings], ""])
+    if hygiene_warnings:
+        report_lines.extend(["## 图表与文本卫生预警", *[f"- ⚠️ {w}" for w in hygiene_warnings], ""])
     report_lines.append("## 栏目篇目清单")
     for art in articles:
         report_lines.append(
@@ -916,7 +1306,7 @@ def _write_one_batch(
 {chart_section}{dchart_note}{batch_plan_note}
 
 【周刊规范摘录】
-{issue_spec[:1600]}
+{issue_spec}
 
 【完整课程提纲（请为每篇标注最贴合的 `module`）】
 {course_outline}
@@ -968,7 +1358,7 @@ def generate_issue(
 
     week_ctx, week_dcharts = _collect_week_context(d)
     course_outline = load_spec("course_outline")
-    issue_spec = load_spec("issue")[:3000]
+    issue_spec = load_spec("issue")
 
     editorial_plan = load_editorial_plan(d)
     plan_full_block = ""
