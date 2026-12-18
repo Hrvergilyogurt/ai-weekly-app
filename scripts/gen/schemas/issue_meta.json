@@ -40,6 +40,15 @@
         "pages": { "type": "integer", "minimum": 1 },
         "sizeBytes": { "type": "integer", "minimum": 1 }
       }
+    },
+    "errata": {
+      "type": "object",
+      "required": ["url"],
+      "properties": {
+        "label": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "url": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "updatedAt": { "type": "string", "minLength": 10, "maxLength": 40 }
+      }
     }
   }
 }
