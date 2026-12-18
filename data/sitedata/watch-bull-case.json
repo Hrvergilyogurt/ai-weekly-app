@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 17 日 10:36",
+  "asOf": "北京时间 2026 年 12 月 18 日 09:36",
   "groups": [
     {
       "id": "events",
@@ -146,6 +146,10 @@
       "group": "events",
       "history": [
         {
+          "date": "2026-12-16",
+          "text": "美东 12 月 16 日，纽约州总检察长向英伟达发出传票，就芯片合规与高管知情范围展开独立调查，为加州后第二起州级调查。诉讼机构关注其对部分大客户提供长达 364 天的延期付款条款及应收账款回款风险。当天英伟达收涨 3.4% 报 123.27 美元左右。"
+        },
+        {
           "date": "11 月 17 日",
           "text": "美东 11 月 17 日盘后公布截至 10 月 25 日的季度：收入 1158.4 亿美元，环比增 20%、同比增 103%，其中数据中心 1076 亿美元、同比增 110%（超大规模云厂商 601 亿美元，AI 云、工业与企业 475 亿美元）；四季度（含额外一周）收入指引 1300 亿美元 ±3%，不计中国数据中心算力收入（公司新闻稿、CFO 评论）。据路透引 LSEG 数据，市场预期三季度收入约 1091.1 亿美元、四季度约 1252.5 亿美元。应收账款 810 亿美元，周转天数由 60 天升至 64 天，公司称与 Rubin 出货节奏和给部分投资级客户的多季度账期有关；电话会上管理层没有提到客户推迟提货，把下一财年收入增长预期由约 70% 提高到约 75%（据电话会纪要）。另一面，担保最高敞口约 1180 亿美元（见「英伟达担保敞口」）。当天收跌 0.44%，报 155.46 美元，盘后涨约 4.5%（盘后读数，据路透）。"
         },
@@ -160,13 +164,23 @@
       ],
       "id": "nvda-q3",
       "latest": {
-        "date": "2026-12-16",
-        "text": "美东 12 月 16 日，纽约州总检察长向英伟达发出传票，就芯片合规与高管知情范围展开独立调查，为加州后第二起州级调查。诉讼机构关注其对部分大客户提供长达 364 天的延期付款条款及应收账款回款风险。当天英伟达收涨 3.4% 报 123.27 美元左右。"
+        "date": "2026-12-17",
+        "text": "美东 12 月 17 日，美商务部长卢特尼克出席参议院银行委员会听证，就芯片出口管制漏洞接受质询，强调英伟达早在 2025 年 6 月已对涉案客户执行内部禁售。华尔街定性听证会未出实质致命实锤，叠加 Anthropic 洽商 170 亿美元算力采购融资，空头回补推动英伟达单日收涨 11.90% 报 137.95 美元。出口与合规调查仍在持续。"
       },
       "name": "英伟达三季报",
       "pro": "数据中心收入与指引继续超预期",
       "question": "上游订单背后有没有付得起钱的客户",
       "sources": [
+        {
+          "label": "CNN: Wall Street rallies as Nvidia fears ease and confidence returns to AI trade（2026-12-17）",
+          "level": "媒体转述",
+          "url": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks"
+        },
+        {
+          "label": "The Guardian: Six takeaways from Howard Lutnick's Senate hearing on Nvidia AI chips（2026-12-17）",
+          "level": "媒体转述",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia"
+        },
         {
           "label": "Westfair Online：NY AG Letitia James opens probe into Nvidia（2026-12-16）",
           "level": "媒体转述",
@@ -204,7 +218,7 @@
         }
       ],
       "status": "mixed",
-      "statusLabel": "各有支撑：增长强劲监管调查增",
+      "statusLabel": "各有支撑：听证无实锤股价涨近12%",
       "when": "2026-11-17",
       "whenLabel": "美东 11 月 17 日收盘后已公布"
     },
@@ -772,6 +786,10 @@
       "group": "readings",
       "history": [
         {
+          "date": "2026-12-14",
+          "text": "美东 12 月 14 日，得州电网（ERCOT）依规向未通过审计的 18 个数据中心项目（合计 11.2 吉瓦）正式发出书面失格通知，丧失 Batch Zero 优先并网资格。同日披露的信息显示，得州监管层正审议新规则，拟在 12 月 17 日公用事业委员会公开会议上，将数十亿美元的输配电网扩建改造成本直接转嫁给特大电力用户，数据中心隐性资本开支面临抬升。"
+        },
+        {
           "date": "2026-12-10",
           "text": "ERCOT 美东12月10日向州公用事业委员会提交阿博特8月下令的大负荷审计报告：18个数据中心项目、合计约11.2吉瓦被取消资格（其中推进中的基荷项目12个约7.6吉瓦、研究中的负荷6个约3.6吉瓦），344个项目、约180吉瓦通过；常见问题是缺少场地控制、长周期设备订单无法证明、没有约束性终端客户协议、未缴电网升级保证金；ERCOT 未公布项目名单（据 investingLive）。报告本身不结束对75兆瓦以上新增大负荷通电的暂停，开发商12月14日前收到通知，州公用事业委员会12月17日开会讨论；约5吉瓦已完工的数据中心容量在等审计结果后获得通电批准（据 investingLive、Wisevoter）。得州审批规则因此清楚了一部分，但暂停何时解除仍未定；九个州州长或当选州长承诺暂停的统计不变，新州长的暂停令都还没有签署。"
         },
@@ -802,13 +820,23 @@
       ],
       "id": "dc-permits",
       "latest": {
-        "date": "2026-12-14",
-        "text": "美东 12 月 14 日，得州电网（ERCOT）依规向未通过审计的 18 个数据中心项目（合计 11.2 吉瓦）正式发出书面失格通知，丧失 Batch Zero 优先并网资格。同日披露的信息显示，得州监管层正审议新规则，拟在 12 月 17 日公用事业委员会公开会议上，将数十亿美元的输配电网扩建改造成本直接转嫁给特大电力用户，数据中心隐性资本开支面临抬升。"
+        "date": "2026-12-17",
+        "text": "美东 12 月 17 日得州公用事业委员会公开例会上，得州电网通报全州 429 处数据中心申报至 2032 年的毛电力需求达 184 吉瓦（相当于历史峰值两倍）。监管层直指大部分项目资金与订单存严重水分无法落地，同时加速推进 Project 58000 规则终案，拟改采 12CP 机制并对 75 兆瓦以上特大负荷设定 20 年最低容量账单，电网改造成本刚性转嫁。"
       },
       "name": "数据中心地方投票与州级审批",
       "pro": "限制性结果未获认证，或州级审批规则清晰可预期",
       "question": "闸门在州和地方：限制有多少真正落地",
       "sources": [
+        {
+          "label": "Foley & Lardner: Texas large loads: Batch Zero now governs transmission planning for new large loads（2026-12-16）",
+          "level": "第三方可核实",
+          "url": "https://www.foley.com/insights/publications/2026/12/texas-large-loads-batch-zero-transmission-planning/"
+        },
+        {
+          "label": "PUCT: Open Meeting Discussion on Large Load Interconnection and Batch Zero（2026-12-17）",
+          "level": "第三方可核实",
+          "url": "https://www.puc.texas.gov/agency/calendar/openmeetings/"
+        },
         {
           "label": "The Texas Tribune：Texas officials weigh shifting more power grid costs to data centers, large electrical users（2026-12-14）",
           "level": "第三方可核实",
@@ -846,7 +874,7 @@
         }
       ],
       "status": "con",
-      "statusLabel": "反方：失格通知送达且拟转嫁成本",
+      "statusLabel": "反方：得州指报装虚高加严保底费",
       "when": "",
       "whenLabel": "持续"
     },
@@ -854,6 +882,10 @@
       "con": "股价与信用利差同步恶化",
       "group": "readings",
       "history": [
+        {
+          "date": "2026-12-15",
+          "text": "产业链权益端分化：Anthropic 创历史新高、甲骨文受云基建拉动收涨逾 8%，英伟达则较 11 月中旬高点累计回调 21.7% 报 121.64 美元。信用端，圣路易斯联储 FRED 确认美银美林高收益债利差终值报 3.80%，较加息前走阔 25 个基点，仍低于 4.00% 警戒线，新云表外融资成本微升但通道未堵。"
+        },
         {
           "date": "2026-12-10 美股收盘",
           "text": "美东12月10日，11月 CPI 同比3.7%、核心同比2.9%（与预期一致）公布后，叠加美联储前一天加息和 AI 融资担忧，纳指收跌3.03%至23334.34点，标普500指数跌2.91%，道指跌3.13%；英伟达收报125.57美元，跌5.46%，报道归因于10-Q 披露可能因出口管制违规被罚款；AMD 跌6.94%，CoreWeave、Nebius 下跌（据 Vista Partners、Motley Fool）。信用一侧，FRED 高收益债利差12月9日为3.65%，比12月4日的3.55%扩大10个基点，仍低于4%。股价下跌与利差小幅扩大同时出现，但利差变动幅度有限，暂不改判；单日涨跌只作读数。"
@@ -893,13 +925,23 @@
       ],
       "id": "market",
       "latest": {
-        "date": "2026-12-15",
-        "text": "产业链权益端分化：Anthropic 创历史新高、甲骨文受云基建拉动收涨逾 8%，英伟达则较 11 月中旬高点累计回调 21.7% 报 121.64 美元。信用端，圣路易斯联储 FRED 确认美银美林高收益债利差终值报 3.80%，较加息前走阔 25 个基点，仍低于 4.00% 警戒线，新云表外融资成本微升但通道未堵。"
+        "date": "2026-12-17",
+        "text": "美东 12 月 17 日，国会听证未现致命证据引致大举平空，纳指大涨 4.14% 创 2022 年 11 月以来最大两日涨幅，标普 500 指数涨 3.19% 报 7,197 点；英伟达涨 11.9%、AMD 涨 11.60%。但债端紧缩未变，圣路易斯联储高收益债期权调整利差维持在 3.85% 防御高位，CCC 级达 13.74%，权益端反弹与债端收紧剪刀差仍在。"
       },
       "name": "市场定价：芯片与新云",
       "pro": "芯片与新云回升，信用利差同步收窄",
       "question": "市场是否同时为「许可」和「利率」定价",
       "sources": [
+        {
+          "label": "CNN: Wall Street rallies as Nvidia fears ease and confidence returns to AI trade（2026-12-17）",
+          "level": "媒体转述",
+          "url": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks"
+        },
+        {
+          "label": "The Motley Fool: Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings（2026-12-17）",
+          "level": "媒体转述",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
+        },
         {
           "label": "FRED：ICE BofA US High Yield Index Option-Adjusted Spread（2026-12-14）",
           "level": "第三方可核实",
@@ -937,7 +979,7 @@
         }
       ],
       "status": "mixed",
-      "statusLabel": "各有支撑：高收益利差3.80%，硬件走弱",
+      "statusLabel": "各有支撑：科技股报复反弹信用仍紧",
       "when": "",
       "whenLabel": "持续"
     },
@@ -1135,6 +1177,10 @@
       "group": "readings",
       "history": [
         {
+          "date": "12 月 1 日",
+          "text": "集邦咨询11月27日称，供应链自四季度初开始重估2027—2028年的产销计划，DRAM 采购动能略有放缓，原因包括美国中期选举结果可能影响数据中心建设节奏、英伟达对新云的融资政策可能调整，以及先进芯片的出口限制；基准情形下，常规 DRAM 合约价涨幅在2027年逐步收窄、下半年可能持平，2028年起下跌，供给端随新增产能和制程转进，2026—2028年位元供给保持较快增长。12月1日它预计四季度常规 DRAM 合约价环比上涨10%—15%，北美云厂商谈定多年期长约后追加订单，近一半采购量受长约价格上限约束。涨幅继续收窄是反方读数；报告没有说扩产提速。"
+        },
+        {
           "date": "9 月 30 日",
           "text": "TrendForce 预测四季度标准型 DRAM 合约价环比涨 10%—15%，低于三季度的 13%—18%；新增 DRAM 产能预计 2027 年下半年爬坡、2028 年大量释放；长鑫月产能据报道从约 32 万片增至 2027 年约 42 万片。下一次读数：TrendForce 11 月月报、美光 12 月财报。"
         },
@@ -1145,13 +1191,23 @@
       ],
       "id": "memory-cycle",
       "latest": {
-        "date": "12 月 1 日",
-        "text": "集邦咨询11月27日称，供应链自四季度初开始重估2027—2028年的产销计划，DRAM 采购动能略有放缓，原因包括美国中期选举结果可能影响数据中心建设节奏、英伟达对新云的融资政策可能调整，以及先进芯片的出口限制；基准情形下，常规 DRAM 合约价涨幅在2027年逐步收窄、下半年可能持平，2028年起下跌，供给端随新增产能和制程转进，2026—2028年位元供给保持较快增长。12月1日它预计四季度常规 DRAM 合约价环比上涨10%—15%，北美云厂商谈定多年期长约后追加订单，近一半采购量受长约价格上限约束。涨幅继续收窄是反方读数；报告没有说扩产提速。"
+        "date": "2026-12-17",
+        "text": "美东 12 月 17 日盘后，美光科技发布 2027 财年第一财季（截至 12 月 3 日）财报：单季营收 636.1 亿美元（同比增 366%），Non-GAAP 净利润 459.0 亿美元，Non-GAAP 毛利率达 87.0%；其中数据中心收入 208.9 亿美元，同比暴增 778%，反映 HBM 及高密度服务器 DRAM 涨价与短缺。董事会追加 360 亿美元股票回购授权。"
       },
       "name": "存储涨价与扩产",
       "pro": "合约价涨幅企稳，扩产按现有计划推进",
       "question": "存储短缺是结构性的，还是周期性的（陈龙 8 月第 4 项指标）",
       "sources": [
+        {
+          "label": "AlphaStreet: Micron Technology Q1 FY27 Earnings Conference Call Transcript（2026-12-17）",
+          "level": "第三方可核实",
+          "url": "https://news.alphastreet.com/micron-mu-q1-fy27-revenue-and-earnings-beat-estimates/"
+        },
+        {
+          "label": "StockTitan: Micron (MU) More Than Quadruples Its Quarterly Revenue From a Year Earlier（2026-12-17）",
+          "level": "企业披露",
+          "url": "https://www.stocktitan.net/articles/micron-q1-fiscal-2027-earnings-revenue-against-forecast"
+        },
         {
           "label": "TrendForce：2026 年四季度存储合约价预测（2026-09-30）",
           "level": "第三方估算",
@@ -1183,13 +1239,17 @@
           "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html"
         }
       ],
-      "status": "mixed",
-      "statusLabel": "各有支撑",
+      "status": "pro",
+      "statusLabel": "读数偏多：美光首季数据中心增近8倍",
       "when": "",
       "whenLabel": "持续"
     }
   ],
   "log": [
+    {
+      "at": "12 月 18 日 09:36",
+      "text": "美东时间 12 月 17 日，商务部长卢特尼克就对华出口管制出席参院听证，未现致命证据致空头踩踏回补，英伟达大涨 11.90%；美光一季报营收超预期达 636.1 亿美元，数据中心收入同比增近 8 倍印证先进存储短缺；得州监管层批 184 吉瓦数据中心申报水分过大，加速推行 12CP 与 20 年保底缴费刚性抬升并网成本。"
+    },
     {
       "at": "12 月 17 日 10:36",
       "text": "美东时间 12 月 16 日监测显示产业端与资本约束分化加剧：Anthropic 接收 TeraWulf 交付的 168 兆瓦机房，但其关联发债条款显示租户须分担 1.6875 个百分点利息；Nebius 因工程延期与 2027 年外部融资缺口被投行 Baird 下调评级，状态调至各有支撑；英伟达因超长账期及对华出口合规再遭纽约州传票调查。"
@@ -1338,5 +1398,5 @@
   "note": "每个交易日北京时间约 08:13（美股收盘后）和 16:13（亚洲收盘后）更新。本面板只呈现可检验的读数，不预测股价，不提供投资建议。本刊写作与编辑使用 Anthropic 的 Claude；Anthropic 相关节点只依据其公开文件和媒体报道。",
   "special": "bull-case-check",
   "title": "陈龙看多逻辑 · 关键节点监测",
-  "updatedAt": "2026-12-17T10:36:24+08:00"
+  "updatedAt": "2026-12-18T09:36:36+08:00"
 }
