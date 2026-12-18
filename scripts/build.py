@@ -163,6 +163,8 @@ def main():
     if missing: warn(f"有 {len(missing)} 个网站文件还没下载，App 里会显示不出来：{' '.join(missing)}")
     if OUT.exists(): shutil.rmtree(OUT)
     shutil.copytree(ASSETS / "icons", OUT / "icons")
+    if (ASSETS / "errata").exists():
+        shutil.copytree(ASSETS / "errata", OUT / "errata")
     shutil.copytree(ASSETS / "blob", OUT / "_blob")
     if pdf_names:
         (OUT / "pdf").mkdir(parents=True, exist_ok=True)
