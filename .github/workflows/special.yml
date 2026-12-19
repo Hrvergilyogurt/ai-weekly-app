@@ -102,6 +102,8 @@ jobs:
           body = [
               f"## 特别报道已发布，请主编过目",
               "",
+              "cc @Hrvergilyogurt",
+              "",
               f"- **标题**：{title}",
               f"- **日期**：{day}",
               f"- **文件**：`{p.as_posix()}`",
@@ -115,4 +117,4 @@ jobs:
           print(f'ISSUE_TITLE="特别报道已发布：{title}（{day}）"')
           PY
           source /tmp/special_issue_meta.env
-          gh issue create --title "$ISSUE_TITLE" --label special-report --body-file /tmp/special_issue_body.md
+          gh issue create --title "$ISSUE_TITLE" --label special-report --assignee Hrvergilyogurt --body-file /tmp/special_issue_body.md
