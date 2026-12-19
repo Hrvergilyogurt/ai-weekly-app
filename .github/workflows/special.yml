@@ -21,6 +21,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: ai-weekly-publish
@@ -35,6 +36,7 @@ jobs:
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
       GEMINI_PRO_MODEL: ${{ vars.GEMINI_PRO_MODEL || vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
       GEMINI_BASE_URL: ${{ vars.GEMINI_BASE_URL || '' }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -64,14 +66,55 @@ jobs:
           python3 -m scripts.gen.run "${ARGS[@]}"
 
       - name: Commit and push if changed
+        id: push
         run: |
           git config user.name "AI商业周刊 自动采编"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data assets/blob docs
           if git diff --cached --quiet; then
             echo "没有新变化，跳过提交"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+          NEW_SPEC=$(git diff --cached --name-only -- 'data/specials/*.json' | head -n 1)
+          echo "special_file=${NEW_SPEC}" >> "$GITHUB_OUTPUT"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
           git commit -m "自动更新（special）：新增特别报道"
           git pull --rebase origin main
           git push origin main
+
+      - name: Notify special report via GitHub Issue
+        if: steps.push.outputs.changed == 'true' && steps.push.outputs.special_file != ''
+        env:
+          SPECIAL_FILE: ${{ steps.push.outputs.special_file }}
+        run: |
+          gh label create special-report --color 1D76DB --description "周三特别报道自动发布提醒" --force || true
+          python3 - "$SPECIAL_FILE" <<'PY' > /tmp/special_issue_meta.env
+          import json, sys
+          from pathlib import Path
+          p = Path(sys.argv[1])
+          d = json.loads(p.read_text("utf-8"))
+          title = (d.get("title") or p.stem).replace('"', "'")
+          day = d.get("day") or d.get("date") or ""
+          deck = d.get("deck") or d.get("summary") or ""
+          mins = d.get("minutes") or ""
+          srcs = len(d.get("sources") or [])
+          body = [
+              f"## 特别报道已发布，请主编过目",
+              "",
+              "cc @Hrvergilyogurt",
+              "",
+              f"- **标题**：{title}",
+              f"- **日期**：{day}",
+              f"- **文件**：`{p.as_posix()}`",
+              f"- **阅读时长 / 来源**：约 {mins} 分钟 · {srcs} 个来源" if mins else f"- **来源数**：{srcs} 个",
+              f"- **线上阅读**：https://hrvergilyogurt.github.io/ai-weekly-app/",
+              "",
+          ]
+          if deck:
+              body += ["### 导语摘要", "", deck, ""]
+          Path("/tmp/special_issue_body.md").write_text("\n".join(body), encoding="utf-8")
+          print(f'ISSUE_TITLE="特别报道已发布：{title}（{day}）"')
+          PY
+          source /tmp/special_issue_meta.env
+          gh issue create --title "$ISSUE_TITLE" --label special-report --assignee Hrvergilyogurt --body-file /tmp/special_issue_body.md

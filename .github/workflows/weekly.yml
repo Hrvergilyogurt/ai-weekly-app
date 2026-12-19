@@ -37,6 +37,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write
 
 concurrency:
   group: ai-weekly-publish
@@ -156,6 +157,8 @@ jobs:
           {
             echo "## 审读确认后点击 Merge 即可发布到网站与 App"
             echo ""
+            echo "cc @Hrvergilyogurt"
+            echo ""
             echo "- **期号与日期**：第 ${NO} 期（${DAY}）"
             echo "- **A4 PDF 审读下载**：请在本 Run 页面顶部 Artifacts 下载，或合并后访问线上 PDF"
             echo "- **Run 日志与下载**：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
@@ -168,9 +171,10 @@ jobs:
           EXISTING=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
           if [ -n "$EXISTING" ]; then
             gh pr edit "$EXISTING" --title "审读发刊：AI商业周刊 第 ${NO} 期（${DAY}）" --body-file "$BODY_FILE"
+            gh pr comment "$EXISTING" --body "@Hrvergilyogurt 第 ${NO} 期审读 PR 已更新，请过目。"
             echo "已更新审读 PR #${EXISTING}"
           else
-            gh pr create --base main --head "$BRANCH" --title "审读发刊：AI商业周刊 第 ${NO} 期（${DAY}）" --body-file "$BODY_FILE"
+            gh pr create --base main --head "$BRANCH" --assignee Hrvergilyogurt --title "审读发刊：AI商业周刊 第 ${NO} 期（${DAY}）" --body-file "$BODY_FILE"
           fi
 
       - name: Commit and push directly (weekly / charts)
@@ -187,3 +191,34 @@ jobs:
           git commit -m "自动更新（${{ steps.pick.outputs.task }}）：简报至 ${LATEST}"
           git pull --rebase origin main
           git push origin main
+
+      - name: Notify Friday precharts checklist via GitHub Issue
+        if: steps.pick.outputs.task == 'precharts'
+        run: |
+          DAY="${{ steps.pick.outputs.day }}"
+          SAT_DAY=$(python3 -c 'import sys; from scripts.gen.common import issue_saturday, parse_day; print(issue_saturday(parse_day(sys.argv[1])).isoformat())' "${DAY}")
+          MD_FILE="data/plans/${SAT_DAY}.charts.md"
+          if [ ! -f "${MD_FILE}" ]; then
+            echo "未找到 ${MD_FILE}，跳过开 Issue"
+            exit 0
+          fi
+          gh label create precharts-review --color 5319E7 --description "周五预制图表验收清单提醒" --force || true
+          ISSUE_TITLE="周五预制图表已就绪（${SAT_DAY} 发刊）"
+          BODY_FILE="/tmp/precharts_issue_body.md"
+          {
+            echo "## 周五预制图表已完成，请主编抽检过目"
+            echo ""
+            echo "cc @Hrvergilyogurt"
+            echo ""
+            echo "- **目标发刊日**：${SAT_DAY}"
+            echo "- **Run 日志**：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo ""
+            cat "${MD_FILE}"
+          } > "${BODY_FILE}"
+          EXISTING_NUM=$(gh issue list --state open --label precharts-review --limit 50 --json number,title | SAT_DAY="${SAT_DAY}" python3 -c 'import json, os, sys; sat=os.environ["SAT_DAY"]; items=json.load(sys.stdin); print(next((str(i["number"]) for i in items if sat in (i.get("title") or "")), ""))')
+          if [ -z "${EXISTING_NUM}" ]; then
+            gh issue create --title "${ISSUE_TITLE}" --label precharts-review --assignee Hrvergilyogurt --body-file "${BODY_FILE}"
+          else
+            gh issue edit "${EXISTING_NUM}" --title "${ISSUE_TITLE}" --body-file "${BODY_FILE}"
+            gh issue comment "${EXISTING_NUM}" --body "@Hrvergilyogurt 已重新生成并更新 ${SAT_DAY} 预制图表验收清单。"
+          fi
