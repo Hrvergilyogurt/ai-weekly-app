@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 18 日 09:36",
+  "asOf": "北京时间 2026 年 12 月 20 日 01:16",
   "groups": [
     {
       "id": "events",
@@ -17,6 +17,10 @@
       "group": "events",
       "history": [
         {
+          "date": "2026-12-11",
+          "text": "美东 12 月 11 日盘后，纳斯达克公布纳斯达克 100 指数年度重组名单，CoreWeave 被剔除，调整将于 12 月 21 日生效，被动 ETF 将产生调仓卖压。产业端，公司同日宣布拟在佛州印第安敦工业旧址建设 192.5 兆瓦闭环风冷 AI 数据中心园区，资产扩张仍按节奏推进。利差与偿债表现仍待下一笔投资级贷款定价确认。"
+        },
+        {
           "date": "11 月 10 日",
           "text": "美东 11 月 10 日盘后公布：三季度收入 36.61 亿美元（上年同期 13.65 亿美元），净亏损 7.09 亿美元，净利息支出 8.46 亿美元，收入积压约 1325 亿美元；全年资本开支指引由 350 亿—390 亿美元改为 370 亿—390 亿美元，全年收入指引上调到 130 亿—133 亿美元（公司新闻稿）。电话会上管理层称，部分四季度交付提前到三季度，看不到 2027 年交付的重大风险；到 2027 年的已承诺资本开支超过 75% 对应投资级和企业客户；下一笔投资级 DDTL 预计按当前 SOFR 对应约 7%—7.5% 的收益率，尚未定价（据电话会纪要）。"
         },
@@ -27,13 +31,23 @@
       ],
       "id": "crwv-q3",
       "latest": {
-        "date": "2026-12-11",
-        "text": "美东 12 月 11 日盘后，纳斯达克公布纳斯达克 100 指数年度重组名单，CoreWeave 被剔除，调整将于 12 月 21 日生效，被动 ETF 将产生调仓卖压。产业端，公司同日宣布拟在佛州印第安敦工业旧址建设 192.5 兆瓦闭环风冷 AI 数据中心园区，资产扩张仍按节奏推进。利差与偿债表现仍待下一笔投资级贷款定价确认。"
+        "date": "2026-12-18",
+        "text": "美东 12 月 18 日，CoreWeave 单日续涨 7.56% 收报 55.51 美元。纳斯达克 100 指数剔除调整生效前夕出现空头平仓交易；资金端持续消化公司 12 月 14 日落地的 43 亿美元 Meta 关联信贷额度（隐含收益率 7.4%，低于三季度末 7.9% 的存量加权债务成本）。"
       },
       "name": "CoreWeave 三季报",
       "pro": "新签合同以投资级客户为主；新增融资利差收窄；交付按期",
       "question": "新云的增量还划算吗：新签合同、交付进度、新增融资成本",
       "sources": [
+        {
+          "label": "Unusual Whales：CoreWeave shares jump 7.8%, extending a one-month rebound to 16.3%（2026-12-18）",
+          "level": "第三方可核实",
+          "url": "https://unusualwhales.com/news/coreweave-stock-rises-financing-rebound-2026-12-18"
+        },
+        {
+          "label": "Cryptonews：CoreWeave stock closes 7.56% higher at $55.51（2026-12-19）",
+          "level": "媒体转述",
+          "url": "https://cryptonews.net/news/analytics/33924023/"
+        },
         {
           "label": "星岛日报：CoreWeave拟在佛州建AI數據中心（2026-12-11）",
           "level": "媒体转述",
@@ -61,7 +75,7 @@
         }
       ],
       "status": "pro",
-      "statusLabel": "读数偏多：建佛州机房，被剔除出纳指",
+      "statusLabel": "读数偏多：空头平仓获信贷支持",
       "when": "2026-11-10",
       "whenLabel": "11 月 10 日美股收盘后（北京时间 11 月 11 日早间），电话会美东 17:00"
     },
@@ -69,6 +83,10 @@
       "con": "融资条件收紧；客户集中度上升",
       "group": "events",
       "history": [
+        {
+          "date": "2026-12-16",
+          "text": "美东 12 月 16 日，投行 Baird 将 Nebius 评级下调至中性，目标价腰斩至 110 美元。Baird 指出新泽西 Vineland 园区交付推迟，且 2027 年 400 亿至 450 亿美元资本支出规划面临 60 亿至 110 亿美元外部融资敞口；受科技股反弹与 Meta 订单托底支撑，当天股价收涨 9.15% 报 93.40 美元。"
+        },
         {
           "date": "2026-12-12",
           "text": "北京时间 12 月 12 日，Nebius 宣布与 Meta 签署五年期、总额 30 亿美元的高性能算力供应协议，为 Meta 模型训练与推理提供基础设施支持。该单笔长约验证了超大规模云厂商对第三方算力的真实采购意愿，支撑管理层关于「增量产能均有买单客户」的陈述。美东 12 月 11 日股价受行业情绪影响收跌 6.58% 报 84.29 美元。"
@@ -88,13 +106,23 @@
       ],
       "id": "nbis-q3",
       "latest": {
-        "date": "2026-12-16",
-        "text": "美东 12 月 16 日，投行 Baird 将 Nebius 评级下调至中性，目标价腰斩至 110 美元。Baird 指出新泽西 Vineland 园区交付推迟，且 2027 年 400 亿至 450 亿美元资本支出规划面临 60 亿至 110 亿美元外部融资敞口；受科技股反弹与 Meta 订单托底支撑，当天股价收涨 9.15% 报 93.40 美元。"
+        "date": "2026-12-18",
+        "text": "美东 12 月 18 日，Nebius 收涨至 106.17 美元。公司同日宣布两项运营进展：一是与英国 Neos Networks 合作在纽波特园区为其 AI 云节点敷设多路 400 Gbps 光纤互联；二是将 CDW、TD SYNNEX 等企业 IT 分销商纳入销售网络以消化 HGX 算力集群。"
       },
       "name": "Nebius 三季报",
       "pro": "现货算力价格和利用率继续上行",
       "question": "现货算力的价格和利用率还在往上走吗",
       "sources": [
+        {
+          "label": "ET Datacenters：Neos Networks deploys optical connectivity for Nebius Newport facility（2026-12-18）",
+          "level": "媒体转述",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/cloud-colocation-connectivity/neos-networks-deploys-optical-connectivity-for-nebius-newport-facility/136826661?frmsrc=amp_news_comment&commentid=136826661"
+        },
+        {
+          "label": "StorageNewsletter：Nebius Expands Enterprise Access to its AI Cloud Through Global Partner Ecosystem（2026-12-18）",
+          "level": "媒体转述",
+          "url": "https://www.storagenewsletter.com/2026/12/18/nebius-expands-enterprise-access-to-its-ai-cloud-through-global-partner-ecosystem/"
+        },
         {
           "label": "TIKR：Baird Just Cut Its Nebius Target From $200 to $110（2026-12-16）",
           "level": "第三方估算",
@@ -137,7 +165,7 @@
         }
       ],
       "status": "mixed",
-      "statusLabel": "各有支撑：长约在手但遭降级",
+      "statusLabel": "各有支撑：拓渠道与欧洲光纤互联",
       "when": "2026-11-12",
       "whenLabel": "美东 11 月 12 日开盘前（北京时间 11 月 12 日晚），电话会美东 08:00"
     },
@@ -145,6 +173,10 @@
       "con": "新云或模型公司客户推迟提货；表外担保增加",
       "group": "events",
       "history": [
+        {
+          "date": "2026-12-17",
+          "text": "美东 12 月 17 日，美商务部长卢特尼克出席参议院银行委员会听证，就芯片出口管制漏洞接受质询，强调英伟达早在 2025 年 6 月已对涉案客户执行内部禁售。华尔街定性听证会未出实质致命实锤，叠加 Anthropic 洽商 170 亿美元算力采购融资，空头回补推动英伟达单日收涨 11.90% 报 137.95 美元。出口与合规调查仍在持续。"
+        },
         {
           "date": "2026-12-16",
           "text": "美东 12 月 16 日，纽约州总检察长向英伟达发出传票，就芯片合规与高管知情范围展开独立调查，为加州后第二起州级调查。诉讼机构关注其对部分大客户提供长达 364 天的延期付款条款及应收账款回款风险。当天英伟达收涨 3.4% 报 123.27 美元左右。"
@@ -164,13 +196,18 @@
       ],
       "id": "nvda-q3",
       "latest": {
-        "date": "2026-12-17",
-        "text": "美东 12 月 17 日，美商务部长卢特尼克出席参议院银行委员会听证，就芯片出口管制漏洞接受质询，强调英伟达早在 2025 年 6 月已对涉案客户执行内部禁售。华尔街定性听证会未出实质致命实锤，叠加 Anthropic 洽商 170 亿美元算力采购融资，空头回补推动英伟达单日收涨 11.90% 报 137.95 美元。出口与合规调查仍在持续。"
+        "date": "2026-12-18",
+        "text": "美东 12 月 18 日，英伟达收涨 2.50% 报 141.22 美元，三天自低位累计回弹超 19%。听证会未出即刻吊销许可的结论延续了空头平仓动能；但参议院银行委员会主席蒂姆·斯科特会后证实已致函要求商务部及英伟达限期交出涉案通信记录，并准备立法缩减审查豁免。"
       },
       "name": "英伟达三季报",
       "pro": "数据中心收入与指引继续超预期",
       "question": "上游订单背后有没有付得起钱的客户",
       "sources": [
+        {
+          "label": "TradingKey：Nvidia Stock Forecast After Lutnick Hearing: Can NVDA Clear $146.35?（2026-12-18）",
+          "level": "第三方可核实",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262353932-nvidia-stock-forecast-after-lutnick-hearing-nvda-146-35-channel-breakout-december-4-gap-december-18-2026-tradingkey"
+        },
         {
           "label": "CNN: Wall Street rallies as Nvidia fears ease and confidence returns to AI trade（2026-12-17）",
           "level": "媒体转述",
@@ -218,7 +255,7 @@
         }
       ],
       "status": "mixed",
-      "statusLabel": "各有支撑：听证无实锤股价涨近12%",
+      "statusLabel": "各有支撑：反弹延续但国会索要记录",
       "when": "2026-11-17",
       "whenLabel": "美东 11 月 17 日收盘后已公布"
     },
@@ -226,6 +263,10 @@
       "con": "募资额明显低于市场预期",
       "group": "events",
       "history": [
+        {
+          "date": "2026-12-16",
+          "text": "美东 12 月 16 日，TeraWulf 交付纽约 Lake Mariner 园区 168 兆瓦机房并起租，预计年化租金约 3.2 亿美元。同日 TeraWulf 定价发行 52.5 亿美元票据（票息 10.250%），Anthropic 按协议直接分担 1.6875 个百分点利息。另据彭博披露，Anthropic 洽商一笔 170 亿美元算力采购融资；二级市场股价收涨逾 3% 报 134 美元上方。"
+        },
         {
           "date": "2026-12-15",
           "text": "美东12月15日，首批3.03亿股限售股解禁首日收平稳过峰，收报约129美元，未见早期股东竞价抛售。同日澳洲麦格理科技确认，Anthropic整租其悉尼IC3 SuperWest数据中心（55兆瓦），租期15年，合同总额逾30亿澳元（约19亿美元）；全面投产后预计首年现金租金1.9亿澳元，分三期于2027年6月至2028财年末交付。"
@@ -285,13 +326,23 @@
       ],
       "id": "anth-ipo",
       "latest": {
-        "date": "2026-12-16",
-        "text": "美东 12 月 16 日，TeraWulf 交付纽约 Lake Mariner 园区 168 兆瓦机房并起租，预计年化租金约 3.2 亿美元。同日 TeraWulf 定价发行 52.5 亿美元票据（票息 10.250%），Anthropic 按协议直接分担 1.6875 个百分点利息。另据彭博披露，Anthropic 洽商一笔 170 亿美元算力采购融资；二级市场股价收涨逾 3% 报 134 美元上方。"
+        "date": "2026-12-18",
+        "text": "美东 12 月 18 日，受 12 月 21 日即将正式被纳入纳斯达克 100 指数的被动资金调仓驱动，Anthropic 单日大涨 12.78% 收报 155.07 美元，创上市以来收盘新高；全天换手率伴随四季度衍生品交割放大，暂时平抑了前日关联发债中分担利息的流动性成本争议。"
       },
       "name": "Anthropic 路演与定价",
       "pro": "价格区间与募资额符合预期",
       "question": "龙头的账本，资本市场按什么价格接受",
       "sources": [
+        {
+          "label": "CEO Economy：S&P 500 jumps 1.46% to 7,301.33 as Nasdaq and Dow rally to close out the week（2026-12-18）",
+          "level": "媒体转述",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+        },
+        {
+          "label": "The Motley Fool：Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300（2026-12-18）",
+          "level": "媒体转述",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/"
+        },
         {
           "label": "TeraWulf：Pricing of $5.25 Billion of Senior Secured Notes（2026-12-16）",
           "level": "企业披露",
@@ -369,7 +420,7 @@
         }
       ],
       "status": "pro",
-      "statusLabel": "正方：机房起租分担发债利息",
+      "statusLabel": "正方：纳入纳指100收创新高",
       "when": "2026-11-18",
       "whenLabel": "美东 11 月 18 日定价（公司公告），19 日挂牌"
     },
@@ -567,6 +618,10 @@
       "group": "readings",
       "history": [
         {
+          "date": "2026-12-16",
+          "text": "美东 12 月 16 日，Baird 下调 CoreWeave 目标价至 75 美元，指出近期贷款与增发覆盖了流动性需求，但单季 8.46 亿美元净利息对盈利侵蚀刚性。受空头回补催化，当天股价大涨 14.82% 报 47.35 美元；12 月 21 日纳斯达克 100 指数调仓卖压仍待过峰。"
+        },
+        {
           "date": "2026-12-15",
           "text": "继12月14日交割43亿美元投资级定期贷款（DDTL 4.5）后，12月15日市场披露确认，CoreWeave于12月9日完成的普通股及预受权证增发共募得权益净额约29.6亿美元。面对三季度7.09亿美元单季净亏损与庞大资产扩张，公司依赖「以长约抵押借债+股权增发」双轨抽血填补资本开支，股本稀释与母公司债务敞口同步扩大。"
         },
@@ -613,13 +668,23 @@
       ],
       "id": "crwv-credit",
       "latest": {
-        "date": "2026-12-16",
-        "text": "美东 12 月 16 日，Baird 下调 CoreWeave 目标价至 75 美元，指出近期贷款与增发覆盖了流动性需求，但单季 8.46 亿美元净利息对盈利侵蚀刚性。受空头回补催化，当天股价大涨 14.82% 报 47.35 美元；12 月 21 日纳斯达克 100 指数调仓卖压仍待过峰。"
+        "date": "2026-12-18",
+        "text": "美东 12 月 18 日，CoreWeave 收报 55.51 美元。市场持续消化其 12 月 14 日获得的 43 亿美元 Meta 关联信贷额度（隐含收益率 7.4%）。尽管特定优质资产展现了结构化融资能力，但单季 8.46 亿美元净利息支出对盈利的刚性侵蚀依然存在，信用端利差未见实质收窄。"
       },
       "name": "CoreWeave 债券与新增融资成本",
       "pro": "二级市场收益率回落到 15% 以下，新增融资利差收窄",
       "question": "存量便宜、增量变贵，这个判断还成立吗",
       "sources": [
+        {
+          "label": "Unusual Whales：CoreWeave shares jump 7.8%, extending a one-month rebound to 16.3%（2026-12-18）",
+          "level": "第三方可核实",
+          "url": "https://unusualwhales.com/news/coreweave-stock-rises-financing-rebound-2026-12-18"
+        },
+        {
+          "label": "Cryptonews：CoreWeave stock closes 7.56% higher at $55.51（2026-12-19）",
+          "level": "媒体转述",
+          "url": "https://cryptonews.net/news/analytics/33924023/"
+        },
         {
           "label": "Cryptonews：CoreWeave stock jumps 14.82% intraday（2026-12-16）",
           "level": "媒体转述",
@@ -677,7 +742,7 @@
         }
       ],
       "status": "con",
-      "statusLabel": "反方：利息吞噬利润做空回补",
+      "statusLabel": "反方：单笔信贷难掩利息侵蚀",
       "when": "",
       "whenLabel": "持续"
     },
@@ -1247,6 +1312,10 @@
   ],
   "log": [
     {
+      "at": "12 月 20 日 01:16",
+      "text": "美东时间12月18日，受纳指100成分股调整及四巫日调仓驱动，算力链权益端延续反弹。Anthropic大涨12.78%报155.07美元创收盘新高；CoreWeave续涨7.56%报55.51美元，市场消化其43亿美元Meta关联信贷；英伟达收涨2.50%报141.22美元，但参议院致函索取涉案通信记录；Nebius扩充企业分销网络并在英国接入400 Gbps光纤。高收益债信用利差维持紧绷，资产分化未见收敛。"
+    },
+    {
       "at": "12 月 18 日 09:36",
       "text": "美东时间 12 月 17 日，商务部长卢特尼克就对华出口管制出席参院听证，未现致命证据致空头踩踏回补，英伟达大涨 11.90%；美光一季报营收超预期达 636.1 亿美元，数据中心收入同比增近 8 倍印证先进存储短缺；得州监管层批 184 吉瓦数据中心申报水分过大，加速推行 12CP 与 20 年保底缴费刚性抬升并网成本。"
     },
@@ -1398,5 +1467,5 @@
   "note": "每个交易日北京时间约 08:13（美股收盘后）和 16:13（亚洲收盘后）更新。本面板只呈现可检验的读数，不预测股价，不提供投资建议。本刊写作与编辑使用 Anthropic 的 Claude；Anthropic 相关节点只依据其公开文件和媒体报道。",
   "special": "bull-case-check",
   "title": "陈龙看多逻辑 · 关键节点监测",
-  "updatedAt": "2026-12-18T09:36:36+08:00"
+  "updatedAt": "2026-12-20T01:16:39+08:00"
 }

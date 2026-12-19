@@ -1,0 +1,123 @@
+{
+  "asOf": "北京时间 12 月 20 日 01:12",
+  "date": "2026年12月19日",
+  "day": "2026-12-19",
+  "figure": {
+    "src": {
+      "label": "TradingKey：英伟达GPU租赁模式或难解新云信贷僵局（2026-12-19）",
+      "level": "媒体转述",
+      "url": "https://www.tradingkey.com/zh-hans/analysis/stocks/us-stock/262348126-nvidia-gpu-leasing-may-ease-neocloud-financing-tradingkey"
+    },
+    "text": "英国算力基础设施开发商Nscale因未能如期落实华尔街银团贷款，暂停施工的西弗吉尼亚州大型AI数据中心原定总投资额。",
+    "unit": "亿美元",
+    "value": "300 亿"
+  },
+  "generated": {
+    "at": "2026-12-19T17:12:48Z",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "items": [
+    {
+      "link": {
+        "label": "查看芯片与监管图谱",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "Stock Titan：美商务部实体清单新增47个AI算力转运实体（2026-12-18）",
+          "level": "第三方可核实",
+          "url": "https://www.stocktitan.net/articles/entity-list-47-additions-ai-chip-diversion-december-2026"
+        }
+      ],
+      "tag": "芯片与监管",
+      "text": "美国商务部工业与安全局（BIS）发布最终行政规则，将47家实体与个人追加列入出口管制实体清单（Entity List）。其中43家实体因涉及先进AI芯片、服务器或高性能算力的违规转运风险被施加制裁，所有涉美物项申请均依“推定拒绝”原则处理。制裁重点涵盖新加坡云服务商Novagate Cloud及其在巴西、法国、印尼、马来西亚与泰国的5国分支机构，此前涉案的Megaspeed追加了印尼实体，曾获英伟达入股的云服务商优必达（Ubitus）亦名列其中。",
+      "title": "美商务部实体清单增列47家实体，封堵海外算力转口与代工渠道",
+      "why": "美方技术长臂管辖正从终端查验延伸至代工制造与外包供应链。英伟达总顾问此前虽证实已将部分对象列入内部黑名单，但代工厂此前未强制同步导致漏洞，此次禁令意在穿透二级云厂商离岸算力租赁通路。"
+    },
+    {
+      "link": {
+        "label": "查看算力债务与信用指数",
+        "view": "dccredit"
+      },
+      "srcs": [
+        {
+          "label": "TradingKey：算力基建巨额融资受阻引发供应链连锁反应（2026-12-19）",
+          "level": "媒体转述",
+          "url": "https://www.tradingkey.com/zh-hans/analysis/stocks/us-stock/262348126-nvidia-gpu-leasing-may-ease-neocloud-financing-tradingkey"
+        }
+      ],
+      "tag": "数据中心",
+      "text": "英国算力基础设施开发商Nscale暂停了位于美国西弗吉尼亚州AI数据中心园区的土建工程。该项目原计划总投资300亿美元、占地2,250英亩，原定承接大模型开发商Anthropic签署的长达6年、总值约450亿美元的算力采购协议，英伟达兼具股东方与硬件供应商双重身份。停工主因在于Nscale未能按期向华尔街银团落实后续百亿美元级项目贷款，成为年内又一起重大算力基建融资搁浅案。",
+      "title": "Nscale西弗吉尼亚300亿美元智算中心停摆，信贷市场收紧杠杆敞口",
+      "why": "以长期算力采购协议为抵押、撬动杠杆债务融资采购硬件的重资产模式正面临重估。硬件3至4年的折旧迭代与数据中心长达15至20年的回收期形成期限错配，迫使放贷机构重新审视二线基建运营商的信用风险。"
+    },
+    {
+      "link": {
+        "label": "查看模型企业应用与数据",
+        "view": "data"
+      },
+      "srcs": [
+        {
+          "label": "OpenAI：2027企业AI展望与工作流迁移分析（2026-12-15）",
+          "level": "企业披露",
+          "url": "https://openai.com/index/enterprise-ai-in-2027/"
+        },
+        {
+          "label": "Superpower Daily：OpenAI企业报告揭示用量差距拉大至8.1倍（2026-12-16）",
+          "level": "第三方可核实",
+          "url": "https://superpowerdaily.com/posts/openai-finds-an-8-1-fold-ai-usage-gap-between-heavy-and-typical-business-customers"
+        }
+      ],
+      "tag": "模型公司",
+      "text": "OpenAI发布2026年下半年《企业级AI信号》基准报告。数据显示，以ChatGPT Work、Codex及Dots为代表的智能体产品在企业客户输出Token中的占比已达76%，较5月份的38%实现翻倍，而2025年同期仅为3%。同时，排名前10%的“前沿企业”与中位数“典型企业”之间，人均活跃输出Token差距由5月的4.9倍拉大至11月的8.1倍。审计案例显示，企业调用智能体协同能在两周内完成耗时数年的代码重构迁移。",
+      "title": "OpenAI企业报告：智能体占输出Token达76%，头部用量差距扩至8.1倍",
+      "why": "企业软件开发正从单次问答交互全面转向自主智能体循环，Token消费主力演变为机器间协作。但企业间对自动化工作流的消化能力呈现极化，数字化基础差异正在加速拉大企业间的组织效率断层。"
+    },
+    {
+      "link": {
+        "label": "查看中国科技与大模型观察",
+        "view": "domestic"
+      },
+      "srcs": [
+        {
+          "label": "新浪科技：火山引擎FORCE原动力大会披露商业化数据（2026-12-16）",
+          "level": "媒体转述",
+          "url": "https://k.sina.com.cn/article_5213469505_v136bf3b41020016waz.html?from=tech"
+        },
+        {
+          "label": "网易新闻：字节跳动发布视频生成模型并拆解算力构成（2026-12-16）",
+          "level": "媒体转述",
+          "url": "https://www.163.com/dy/article/LEFFU15M0519QIKK.html"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "在2026火山引擎FORCE原动力大会上，字节跳动发布新一代视频生成模型Seedance 2.6与世界模型Seed-World 1.0 Preview，并披露大模型商业化进展。截至2026年11月底，字节跳动大模型业务年度经常性收入（ARR）突破500亿元人民币，12月豆包大模型日均Token调用量突破400万亿。管理层指出，Seedance视频生成的Token消耗仅占公司推理Token总量的1.4%，主要采用低成本老旧芯片互联集群承载，高性能算力仍优先保障语言模型训练与迭代。",
+      "title": "字节跳动大模型ARR突破500亿元，披露视频生成算力仅占推理总量1.4%",
+      "why": "国内头部厂商的大模型商业化正在从单纯规模铺量转向兑现经营性现金流。视频生成任务依靠低成本存量芯片集群实现工程优化，打破了多模态视频模型将过度蚕食先进逻辑算力的行业固有预期。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "DIGITIMES",
+      "src": {
+        "label": "DIGITIMES：全球AI算力基础设施供应链专题（2026-12-18）",
+        "level": "第三方可核实",
+        "url": "https://www.digitimes.com/topic/ai_infra/"
+      },
+      "text": "梳理全球二级云服务商（Neoclouds）在面对英伟达高昂硬件资本开支与华尔街私募信贷趋紧下的流动性困局，剖析GPU抵押借贷与短周期折旧对运营商资产负债表的重压。",
+      "title": "二级云厂商资产负债表承压：算力抵押贷款遭遇重估"
+    }
+  ],
+  "watch": [
+    {
+      "text": "众议院此前以212票对216票否决程序性动议后，两党就芯片法案中强制出口GPU植入硬件级远程追踪与熔断机制条款闭门协商，关注最终法案文本及表决节奏。",
+      "when": "未来 3–7 天内"
+    },
+    {
+      "text": "百度文心智能体独立平台将正式停止运营并清理未迁移资产，关注国内主流厂商关停低回报边缘业务、收缩聚焦企业级高ARR业务的执行情况。",
+      "when": "2026年12月31日24时"
+    }
+  ],
+  "weekday": "周六"
+}

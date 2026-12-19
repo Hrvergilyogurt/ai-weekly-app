@@ -1,0 +1,657 @@
+{
+  "ahead": [
+    {
+      "date": "12.21",
+      "event": "Anthropic 正式纳入纳斯达克 100 指数（美东时间盘前）",
+      "watch": "追踪追踪指数的被动型基金买入规模，检验前期3.03亿股限售股解禁后的筹码承接力度。"
+    },
+    {
+      "date": "12.22",
+      "event": "美国国会就《芯片安全法案》举行闭门技术听证会",
+      "watch": "重点关注硬件层「一毫秒光速地理围栏」技术可行性，及其对英伟达海外自持资产会计确认的影响。"
+    },
+    {
+      "date": "12.23",
+      "event": "欧盟委员会公布首批《AI法案》通用模型合规技术审查清单",
+      "watch": "核查受检前沿模型在能耗计量透明度、跨境语料溯源及安全红线测试上的合规分类结论。"
+    },
+    {
+      "date": "12.24",
+      "event": "美光科技递交 FY27 Q1 完整 10-Q 季报（SEC系统）",
+      "watch": "确认纽约州250亿美元先进封装厂投资明细，以及联邦芯片法案补贴在资产负债表上的确认节奏。"
+    },
+    {
+      "date": "12.26",
+      "event": "国内算力厂商异构混训工程标准白皮书发布",
+      "watch": "观察跨硬件编译器（Internal-Ascend-Kernel）性能基准及通信桥接在主流大模型中的落地比例。"
+    },
+    {
+      "date": "12.28",
+      "event": "美四州诉前沿模型巨头公害案首轮管辖权动议截止",
+      "watch": "审查联邦地区法院是否受理针对自主操控智能体的初步禁令申请，评估多智能体商用合规摩擦。"
+    }
+  ],
+  "briefDays": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+  ],
+  "bubble": {
+    "asOf": "2026.12.19",
+    "dims": [
+      {
+        "id": "val",
+        "key": "头部硬件估值回撤 / 一级市场零收入高估值再现",
+        "name": "估值",
+        "src": [
+          {
+            "label": "Broadcom Inc.: Broadcom Reports Fourth Quarter and Fiscal Year 2026 Financial Results (2026-12-09)",
+            "level": "企业披露",
+            "url": "https://www.broadcom.com/company/news/financial-releases/62881"
+          },
+          {
+            "label": "华尔街日报：OpenAI Commercial Sales Trail Target by 42% as Enterprise Adoption Stalls（2026-12-14）",
+            "level": "媒体转述",
+            "url": "https://www.wsj.com/tech/ai/openai-sales-enterprise-gap-2026"
+          }
+        ],
+        "status": "观察",
+        "text": "二级市场博通等标的受业绩兑现支撑，但英伟达等头部硬件估值乘数回撤；一级市场All Purpose等初创企业在零收入状态下获十亿美元估值，引发资产定价脱离基本面争议。"
+      },
+      {
+        "id": "debt",
+        "key": "算力抵押融资累计2320亿 / 新云二线发债利差走阔",
+        "name": "债务与信用",
+        "src": [
+          {
+            "label": "金融时报：The $232 Billion AI GPU Debt Clearing Wave and Silicon Collateral Risk（2026-12-14）",
+            "level": "第三方估算",
+            "url": "https://www.ft.com/content/ai-silicon-debt-clearing"
+          },
+          {
+            "label": "SEC: CoreWeave, Inc. Form 10-Q for the Period Ended September 30, 2026 (2026-11-14)",
+            "level": "企业披露",
+            "url": "https://www.sec.gov/edgar/browse/?CIK=0001988894"
+          }
+        ],
+        "status": "警示",
+        "text": "据FT估算相关融资交易规模达2320亿美元，抵押硬件加速贬值推升清算压力；CoreWeave 9月末未偿本金15.55亿美元，高收益债折价交易在80-85美分，发债利差持续走阔。"
+      },
+      {
+        "id": "crowd",
+        "key": "机构开支支持度降至14% / 资金分流电力与机电总包",
+        "name": "拥挤与杠杆",
+        "src": [
+          {
+            "label": "美银美林：BofA Global Fund Manager Survey December 2026: CapEx Support Collapses（2026-12-16）",
+            "level": "第三方可核实",
+            "url": "https://www.bofaml.com/research/global-fund-manager-survey"
+          }
+        ],
+        "status": "观察",
+        "text": "美银调查显示仅14%机构投资者支持科技巨头继续扩大资本开支，创2023年以来新低；多头仓位由单一算力芯片向先进封装、特种机电及电力总包扩散，硬件拥挤度阶段性缓解。"
+      },
+      {
+        "id": "cash",
+        "key": "甲骨文单季FCF转负244亿 / 转化率低迷拖累下游回款",
+        "name": "现金流与回本",
+        "src": [
+          {
+            "label": "甲骨文：Oracle Reports FY27 Q2 Financial Results and Form 10-Q（2026-12-15）",
+            "level": "企业披露",
+            "url": "https://investor.oracle.com/financial-news/default.aspx"
+          },
+          {
+            "label": "华尔街日报：OpenAI Commercial Sales Trail Target by 42% as Enterprise Adoption Stalls（2026-12-14）",
+            "level": "媒体转述",
+            "url": "https://www.wsj.com/tech/ai/openai-sales-enterprise-gap-2026"
+          }
+        ],
+        "status": "警示",
+        "text": "甲骨文单季CapEx达308亿美元致使自由现金流失血244亿美元，RPO净减260亿美元；下游端网一AI引荐直接转化率不足0.8%，OpenAI收入落后目标，上下游现金错配加剧。"
+      }
+    ],
+    "items": [
+      {
+        "date": "2026.11.20",
+        "dim": "val",
+        "name": "席勒市盈率（CAPE）",
+        "note": "本周无新读数，高利率环境下权益资产估值倍数面临中枢收缩压力。",
+        "reading": "36.44倍",
+        "ref": "11.20同；11.12为40.09倍；历史纪录44.2倍（1999.12）",
+        "src": [
+          {
+            "label": "multpl：标普500席勒市盈率（2026-11-20）",
+            "level": "第三方可核实",
+            "url": "https://www.multpl.com/shiller-pe/table"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.11.20",
+        "dim": "val",
+        "name": "标普 500 远期市盈率",
+        "note": "沿用11月20日FactSet读数17.1倍，低于5年与10年平均水平。",
+        "reading": "17.1倍",
+        "ref": "上期同（11.20）；5年均值19.8倍、10年均值19.1倍",
+        "src": [
+          {
+            "label": "FactSet：Earnings Insight（2026-11-20）",
+            "level": "第三方可核实",
+            "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+          }
+        ],
+        "status": "平稳"
+      },
+      {
+        "date": "2026.12.09",
+        "dim": "val",
+        "name": "博通第四财季AI半导体营收",
+        "note": "含定制ASIC与AI网络芯片，创收223亿美元，2027财年AI营收指引1250亿美元。",
+        "reading": "223亿美元",
+        "ref": "同比增245%，占总营收比重达63%",
+        "src": [
+          {
+            "label": "Broadcom Inc.: Broadcom Reports Fourth Quarter and Fiscal Year 2026 Financial Results (2026-12-09)",
+            "level": "企业披露",
+            "url": "https://www.broadcom.com/company/news/financial-releases/62881"
+          }
+        ],
+        "status": "平稳"
+      },
+      {
+        "date": "2026.12.14",
+        "dim": "val",
+        "name": "初创企业All Purpose投后估值",
+        "note": "成立4个月零收入获1.8亿美元融资（企业披露），媒体转述投后估值达10亿美元。",
+        "reading": "10亿美元",
+        "ref": "成立4个月且商业收入为零，估值倍数脱离基本面",
+        "src": [
+          {
+            "label": "华尔街日报：OpenAI Commercial Sales Trail Target by 42% as Enterprise Adoption Stalls（2026-12-14）",
+            "level": "媒体转述",
+            "url": "https://www.wsj.com/tech/ai/openai-sales-enterprise-gap-2026"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.11.07",
+        "dim": "val",
+        "name": "前三大权重股占标普 500",
+        "note": "头部权重集中度依然维持在接近19%的历史极端高位区间。",
+        "reading": "约18.7%（前十约38.2%）",
+        "ref": "历史纪录集中度此前仅为13.4%",
+        "src": [
+          {
+            "label": "Slickcharts：标普500成分股权重（2026-11-28查询）",
+            "level": "第三方可核实",
+            "url": "https://www.slickcharts.com/sp500"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.12.14",
+        "dim": "debt",
+        "name": "算力抵押融资交易规模估算",
+        "note": "据FT估算其统计的交易规模约2320亿美元，为累计交易规模而非期末未偿余额。",
+        "reading": "2320亿美元",
+        "ref": "金融时报最新专项测算口径",
+        "src": [
+          {
+            "label": "金融时报：The $232 Billion AI GPU Debt Clearing Wave and Silicon Collateral Risk（2026-12-14）",
+            "level": "第三方估算",
+            "url": "https://www.ft.com/content/ai-silicon-debt-clearing"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.11.14",
+        "dim": "debt",
+        "name": "CoreWeave抵押借贷未偿本金",
+        "note": "10-Q附注披露其在26亿美元借贷额度下，截至9月末未偿还本金15.55亿美元。",
+        "reading": "15.55亿美元",
+        "ref": "10-Q第10项附注；总授信额度为26亿美元",
+        "src": [
+          {
+            "label": "SEC: CoreWeave, Inc. Form 10-Q for the Period Ended September 30, 2026 (2026-11-14)",
+            "level": "企业披露",
+            "url": "https://www.sec.gov/edgar/browse/?CIK=0001988894"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.12.05",
+        "dim": "debt",
+        "name": "软银集团 5 年期 CDS",
+        "note": "受下游变现停滞担忧推升单日创17年新高，高位震荡。",
+        "reading": "585基点",
+        "ref": "创2009年8月以来最高水平；前期甲骨文CDS为384.87基点",
+        "src": [
+          {
+            "label": "Bloomberg: SoftBank Credit Risk Surges to Highest Since 2009 on OpenAI Stagnation Fears (2026-12-05)",
+            "level": "第三方可核实",
+            "url": "https://www.bloomberg.com"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.12.16",
+        "dim": "crowd",
+        "name": "支持巨头扩CapEx机构比例",
+        "note": "美银12月FMS调查显示仅14%基金经理支持增加资本开支，创热潮以来新低。",
+        "reading": "14%",
+        "ref": "美银全球基金经理调查读数",
+        "src": [
+          {
+            "label": "美银美林：BofA Global Fund Manager Survey December 2026: CapEx Support Collapses（2026-12-16）",
+            "level": "第三方可核实",
+            "url": "https://www.bofaml.com/research/global-fund-manager-survey"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.12.10",
+        "dim": "crowd",
+        "name": "费城半导体指数单日跌幅",
+        "note": "英伟达补交10-Q承认内控缺陷及司法部Megaspeed走私起诉直接冲击板块。",
+        "reading": "-4.69%",
+        "ref": "台湾加权指数同日下跌5.07%跌破年线",
+        "src": [
+          {
+            "label": "SEC: NVIDIA CORP Form 10-Q for the Quarterly Period Ended October 25, 2026 (2026-12-09)",
+            "level": "企业披露",
+            "url": "https://www.sec.gov/edgar/browse/?CIK=0001045810"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.12.15",
+        "dim": "cash",
+        "name": "甲骨文FY27 Q2自由现金流",
+        "note": "单季CapEx飙升至308亿美元，直接导致当季自由现金流转负244亿美元。",
+        "reading": "-244亿美元",
+        "ref": "单季OCI收入100亿美元，CapEx达308亿美元",
+        "src": [
+          {
+            "label": "甲骨文：Oracle Reports FY27 Q2 Financial Results and Form 10-Q（2026-12-15）",
+            "level": "企业披露",
+            "url": "https://investor.oracle.com/financial-news/default.aspx"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.12.15",
+        "dim": "cash",
+        "name": "甲骨文待履约订单（RPO）变动",
+        "note": "受跨国远程访问合规审查趋严出清影响，当季RPO净减少260亿美元。",
+        "reading": "-260亿美元",
+        "ref": "七个季度以来首次单季净下降",
+        "src": [
+          {
+            "label": "甲骨文：Oracle Reports FY27 Q2 Financial Results and Form 10-Q（2026-12-15）",
+            "level": "企业披露",
+            "url": "https://investor.oracle.com/financial-news/default.aspx"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.12.14",
+        "dim": "cash",
+        "name": "OpenAI企业端收入落后目标幅度",
+        "note": "媒体转述其内部商业化收入落后原定年度目标42%，高Token客户转化放缓。",
+        "reading": "42%",
+        "ref": "华尔街日报引述内部财务数据报道",
+        "src": [
+          {
+            "label": "华尔街日报：OpenAI Commercial Sales Trail Target by 42% as Enterprise Adoption Stalls（2026-12-14）",
+            "level": "媒体转述",
+            "url": "https://www.wsj.com/tech/ai/openai-sales-enterprise-gap-2026"
+          }
+        ],
+        "status": "观察"
+      },
+      {
+        "date": "2026.12.14",
+        "dim": "cash",
+        "name": "网络星期一AI引荐直接转化率",
+        "note": "引荐流量虽同比大增91%，但Clarity监测到的实际直接下单成交率不足0.8%。",
+        "reading": "0.8%",
+        "ref": "引荐流量增91%，成交转化率不足0.8%",
+        "src": [
+          {
+            "label": "华尔街日报：OpenAI Commercial Sales Trail Target by 42% as Enterprise Adoption Stalls（2026-12-14）",
+            "level": "媒体转述",
+            "url": "https://www.wsj.com/tech/ai/openai-sales-enterprise-gap-2026"
+          }
+        ],
+        "status": "警示"
+      }
+    ],
+    "note": "本周泡沫监测显示：甲骨文FY27 Q2财报暴露巨额失衡（CapEx 308亿美元导致FCF转负244亿美元、RPO净减260亿美元）；FT估算算力抵押融资规模约2320亿美元（非期末未偿余额），新云高收益债持续折价；美银调查仅14%机构支持科技巨头扩CapEx，拥挤度明显分化。"
+  },
+  "day": "2026-12-19",
+  "generated": {
+    "at": "2026-12-19T16:56:38Z",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "markets": {
+    "lines": [
+      {
+        "anchor": "m-second",
+        "lab": "二级市场 · 股价",
+        "n": 4,
+        "text": "甲骨文因自由现金流转负244亿美元重挫9.4%；英伟达受出口管制法案施压跌破3万亿美元关口；博通受单季223亿美元AI半导体收入与定制ASIC量产预期支撑逆市上涨3.2%。",
+        "view": "markets"
+      },
+      {
+        "anchor": "m-credit",
+        "lab": "二级市场 · 信用",
+        "n": 4,
+        "text": "据FT估算算力抵押融资交易规模达2320亿美元（非期末余额），二线新云发债利差走阔至480基点；CoreWeave 10-Q披露9月末未偿本金15.55亿美元，高收益债折价交易在80-85美分。",
+        "view": "markets"
+      },
+      {
+        "anchor": "m-primary",
+        "lab": "一级市场",
+        "n": 4,
+        "text": "All Purpose成立4个月零收入完成1.8亿美元融资，媒体转述投后估值达10亿美元；Anthropic拟筹措170亿美元私募信贷采购硬件，一级资金加速向具备自研闭环标的聚集。",
+        "view": "markets"
+      }
+    ],
+    "stats": [
+      {
+        "date": "2026.12.18",
+        "label": "甲骨文单季自由现金流",
+        "level": "企业披露",
+        "sub": "CapEx激增至308亿美元导致当季现金失血",
+        "unit": "亿美元",
+        "value": "-244"
+      },
+      {
+        "date": "2026.12.16",
+        "label": "支持巨头扩CapEx机构比例",
+        "level": "第三方可核实",
+        "sub": "美银全球基金经理调查创2023年以来新低",
+        "unit": "%",
+        "value": "14"
+      },
+      {
+        "date": "2026.12.14",
+        "label": "算力抵押融资累计交易规模",
+        "level": "第三方估算",
+        "sub": "FT统计相关交易总额，非期末未偿余额",
+        "unit": "亿美元",
+        "value": "2320"
+      },
+      {
+        "date": "2026.12.09",
+        "label": "博通Q4 AI半导体营收",
+        "level": "企业披露",
+        "sub": "含定制ASIC与AI网络芯片，同比大增245%",
+        "unit": "亿美元",
+        "value": "223"
+      }
+    ]
+  },
+  "news": [
+    {
+      "date": "12.12",
+      "field": "能源",
+      "level": "第三方估算",
+      "next": "观察2027年首季模块化机电交付比例及总包方毛利率变动。",
+      "sources": [
+        {
+          "label": "SemiAnalysis：AI Datacenter Labor Bottlenecks and Modularity Outlook（2026-12-12）",
+          "level": "第三方估算",
+          "url": "https://semianalysis.com/2026/12/12/datacenter-labor-bottlenecks"
+        }
+      ],
+      "title": "SemiAnalysis测算美国数据中心电工需求峰值达16万，地理错配推升液冷改造成本",
+      "what": "行业研究机构SemiAnalysis于12月12日发布美国数据中心机电工程测算报告。数据显示全美电工劳动力存量约75.7万人，总量并未枯竭，但呈现极度地理错配。测算显示至2028年11月，全美智算中心工地电工需求峰值约16万人。在风冷架构切换至液冷设计过程中，每兆瓦（MW）产生的人工相关成本增量约170万美元，占造价差额的37%；其中现场施工工人的工资溢价达到78万美元。",
+      "why": "算力基础设施扩建的瓶颈正从变压器和电网接入排队，延展至现场熟练特种蓝领的物理约束，局部工期推迟将直接抬高早期上架资产的资金沉淀成本。"
+    },
+    {
+      "date": "12.14",
+      "field": "信用",
+      "level": "第三方估算",
+      "next": "追踪12月下旬二级市场新云无担保高收益债折价及抵押重估动态。",
+      "sources": [
+        {
+          "label": "金融时报：The $232 Billion AI GPU Debt Clearing Wave and Silicon Collateral Risk（2026-12-14）",
+          "level": "第三方估算",
+          "url": "https://www.ft.com/content/ai-silicon-debt-clearing"
+        },
+        {
+          "label": "SEC: CoreWeave, Inc. Form 10-Q for the Period Ended September 30, 2026 (2026-11-14)",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0001988894"
+        }
+      ],
+      "title": "《金融时报》估算算力抵押融资规模超2300亿美元，新云未偿还本金承压",
+      "what": "据《金融时报》12月14日估算，其统计的全球AI芯片相关抵押融资交易规模累计约2,320亿美元；该口径反映发起合同总值，不等于期末未偿余额。查阅CoreWeave最新10-Q季报第10项附注显示，在其26亿美元抵押借贷额度下，截至9月末未偿本金为15.55亿美元。伴随GPU硬件折旧加速，部分二线新云在二级市场的无担保债折价交易在80至85美分区间，利差持续走阔。",
+      "why": "将快速贬值的计算硬件作为信贷底层资产的结构化融资模式正迎来首轮清算周期，一旦转租收益率跌破借贷利率，云服务商将面临追加抵押或缩减杠杆的资产负债表挤压。"
+    },
+    {
+      "date": "12.14",
+      "field": "模型公司",
+      "level": "媒体转述",
+      "next": "检验2027财年一季度主要企业软件客户对AI智能体坐席的续费率。",
+      "sources": [
+        {
+          "label": "华尔街日报：OpenAI Commercial Sales Trail Target by 42% as Enterprise Adoption Stalls（2026-12-14）",
+          "level": "媒体转述",
+          "url": "https://www.wsj.com/tech/ai/openai-sales-enterprise-gap-2026"
+        }
+      ],
+      "title": "OpenAI企业端收入落后目标逾四成，高Token消耗未直接转化为投资回报",
+      "what": "《华尔街日报》12月14日援引内部财务文件报道，OpenAI在企业端实际商业化收入较原定年度目标落后42%。调研与日志数据分析显示，企业客户的分组仅体现「AI使用强度」差异，高Token消耗群体并未表现出等比例的财务投资回报率（ROI）。与此同时，第三方监测显示「网络星期一」AI引荐流量虽同比激增91%，但Clarity监测到的实际直接下单成交率不足0.8%。",
+      "why": "大模型在企业端的渗透正脱离概念验证阶段，若不能在实际生产流中体现出直接替代成本或创造增量现金流，高Token消耗带来的高额API账单将面临企业预算委员会的压缩削减。"
+    },
+    {
+      "date": "12.14",
+      "field": "中国观察",
+      "level": "企业披露",
+      "next": "观察12月下旬国内异构算力集群互联通信标准的统一进度与商用铺开规模。",
+      "sources": [
+        {
+          "label": "DeepSeek：DeepSeek-V4.1-Flash-1214 Release Notes and Heterogeneous Training Details（2026-12-14）",
+          "level": "企业披露",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V4.1-Flash"
+        }
+      ],
+      "title": "DeepSeek发布V4.1-Flash完成昇腾混训，实测算子跨架构提速超三倍",
+      "what": "DeepSeek于12月14日发布V4.1-Flash-1214，并在技术说明中确认该版本由英伟达GPU与华为昇腾950DT集群异构混合训练完成。在Internal-Ascend-Kernel-Bench基准测试中，模型展示了反向编译生成国产底层算子的能力，使特定通信算子运行效率提升3.5倍。该版本引入并行工具调用以降低等待延迟，并将商业推理API的峰值价格下探至每百万Token 1.23元。",
+      "why": "异构混训的打通标志着国内大模型厂商摆脱了对单一算力硬件生态的依赖，算力适配由硬件层向上层编译器和模型反向优化转移，显著缓解了供应链管制带来的硬件断供风险。"
+    },
+    {
+      "date": "12.15",
+      "field": "云与新云",
+      "level": "企业披露",
+      "next": "关注甲骨文2027财年三季度资本开支指引及海外代租合同违约出清进展。",
+      "sources": [
+        {
+          "label": "甲骨文：Oracle Reports FY27 Q2 Financial Results and Form 10-Q（2026-12-15）",
+          "level": "企业披露",
+          "url": "https://investor.oracle.com/financial-news/default.aspx"
+        }
+      ],
+      "title": "甲骨文发布FY27 Q2双面账本：OCI收入翻倍但单季自由现金流转负244亿美元",
+      "what": "甲骨文于12月15日美股盘后披露2027财年第二财季报告。数据显示，OCI云基础设施营收达100亿美元，同比大增146%；云应用业务收入43亿美元，同比增长10%（财报注明非纯AI业务）。然而当季资本开支激增至308亿美元，直接导致自由现金流由正转负至-244亿美元。受美国对算力远程访问合规审查趋严影响，甲骨文当季待履约订单总额（RPO）净减少260亿美元，为七个季度以来首次下滑。",
+      "why": "超前建设机房采购硬件导致表内资产开支骤升，而前端预收款受地缘管制出清影响出现净流失，甲骨文的财报失衡揭示了二线云巨头「重资产垫资、现金流吃紧」的真实财务压力。"
+    },
+    {
+      "date": "12.16",
+      "field": "资本市场",
+      "level": "第三方可核实",
+      "next": "12月21日观察Anthropic纳入纳斯达克100指数后的被动配置与筹码换手。",
+      "sources": [
+        {
+          "label": "美银美林：BofA Global Fund Manager Survey December 2026: CapEx Support Collapses（2026-12-16）",
+          "level": "第三方可核实",
+          "url": "https://www.bofaml.com/research/global-fund-manager-survey"
+        }
+      ],
+      "title": "美银12月调查显示仅14%机构支持巨头扩CapEx，拥挤度资金现分化离场",
+      "what": "美银美林于12月16日公布12月全球基金经理调查（FMS）结果。在受访的大型机构投资者中，支持超大规模科技巨头继续扩大资本开支的比例骤降至14%，创2023年生成式AI热潮以来的最低读数；超半数受访者主张将现金流转向债务削减或股票回购。在情绪降温背景下，Anthropic正洽谈引入170亿美元私募信贷采购硬件，下周其将正式纳入纳斯达克100指数，直面解禁筹码承接测试。",
+      "why": "二级市场对「无上限资本开支」的耐受度已达临界点，华尔街开始对巨头自由现金流被资本开支严重吞噬进行惩罚性定价，倒逼产业融资转向结构化信贷。"
+    }
+  ],
+  "no": 9,
+  "overview": [
+    {
+      "headline": "智算园区遭遇现场机电劳力地理错配，液冷改装人工溢价推升交付阻力",
+      "reading": "电工峰值缺口约16万人（12.12）",
+      "seg": "能源与数据中心",
+      "sources": [
+        {
+          "label": "SemiAnalysis：AI Datacenter Labor Bottlenecks and Modularity Outlook（2026-12-12）",
+          "level": "第三方估算",
+          "url": "https://semianalysis.com/2026/12/12/datacenter-labor-bottlenecks"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "出口管制长臂管辖推向固件层，博通AI半导体单季创收223亿美元",
+      "reading": "博通Q4 AI半导体收入223亿美元（12.09）",
+      "seg": "计算芯片与制造",
+      "sources": [
+        {
+          "label": "Broadcom Inc.: Broadcom Reports Fourth Quarter and Fiscal Year 2026 Financial Results (2026-12-09)",
+          "level": "企业披露",
+          "url": "https://www.broadcom.com/company/news/financial-releases/62881"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "美光创纪录季报加码纽约先进封装，配电与光互联交付周期拉长",
+      "reading": "美光纽约州投资250亿美元（12.18）",
+      "seg": "存储与网络",
+      "sources": [
+        {
+          "label": "美光科技：Micron Technology Inc. Reports Q1 FY27 Results and Advanced Packaging Expansion（2026-12-18）",
+          "level": "企业披露",
+          "url": "https://investors.micron.com/news-releases"
+        }
+      ],
+      "temp": "升温"
+    },
+    {
+      "headline": "甲骨文双面账本暴露单季现金缺口，新云GPU抵押借贷存量面临估值审计",
+      "reading": "甲骨文单季FCF转负244亿美元（12.15）",
+      "seg": "云与新云",
+      "sources": [
+        {
+          "label": "甲骨文：Oracle Reports FY27 Q2 Financial Results and Form 10-Q（2026-12-15）",
+          "level": "企业披露",
+          "url": "https://investor.oracle.com/financial-news/default.aspx"
+        },
+        {
+          "label": "金融时报：The $232 Billion AI GPU Debt Clearing Wave and Silicon Collateral Risk（2026-12-14）",
+          "level": "第三方估算",
+          "url": "https://www.ft.com/content/ai-silicon-debt-clearing"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "前沿模型切入桌面智能体与多工具并行调用，国产混训压低推理单价",
+      "reading": "DeepSeek API单价1.23元/百万Token（12.14）",
+      "seg": "模型与 Token 经济",
+      "sources": [
+        {
+          "label": "OpenAI：Introducing GPT-6.3 Astra and System Card（2026-12-11）",
+          "level": "企业披露",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "label": "DeepSeek：DeepSeek-V4.1-Flash-1214 Release Notes and Heterogeneous Training Details（2026-12-14）",
+          "level": "企业披露",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V4.1-Flash"
+        }
+      ],
+      "temp": "升温"
+    },
+    {
+      "headline": "AI引荐流量大幅攀升但直接成交低迷，企业端商业化回款落后原定目标",
+      "reading": "网一AI引荐直接转化率不足0.8%（12.14）",
+      "seg": "应用、软件与入口",
+      "sources": [
+        {
+          "label": "华尔街日报：OpenAI Commercial Sales Trail Target by 42% as Enterprise Adoption Stalls（2026-12-14）",
+          "level": "媒体转述",
+          "url": "https://www.wsj.com/tech/ai/openai-sales-enterprise-gap-2026"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "非GPU加速器出货占比首超通用显卡，异构混训打通底层算子跨架构编译",
+      "reading": "前11月芯片出口额增112%（12.16）",
+      "seg": "中国 AI 产业链",
+      "sources": [
+        {
+          "label": "DeepSeek：DeepSeek-V4.1-Flash-1214 Release Notes and Heterogeneous Training Details（2026-12-14）",
+          "level": "企业披露",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V4.1-Flash"
+        }
+      ],
+      "temp": "升温"
+    },
+    {
+      "headline": "机构对云厂商扩张开支支持度降至谷底，私募信贷与解禁抛压博弈",
+      "reading": "仅14%基金经理支持扩CapEx（12.16）",
+      "seg": "资本市场",
+      "sources": [
+        {
+          "label": "美银美林：BofA Global Fund Manager Survey December 2026: CapEx Support Collapses（2026-12-16）",
+          "level": "第三方可核实",
+          "url": "https://www.bofaml.com/research/global-fund-manager-survey"
+        }
+      ],
+      "temp": "降温"
+    },
+    {
+      "headline": "数据标注跨境供应链受合规审查收紧，工地紧缺特许高压电工拖延工期",
+      "reading": "涉华数据采购审查约5亿美元（12.15）",
+      "seg": "就业与应用",
+      "sources": [
+        {
+          "label": "SemiAnalysis：AI Datacenter Labor Bottlenecks and Modularity Outlook（2026-12-12）",
+          "level": "第三方估算",
+          "url": "https://semianalysis.com/2026/12/12/datacenter-labor-bottlenecks"
+        }
+      ],
+      "temp": "分化"
+    },
+    {
+      "headline": "跨国监管对前沿模型合围，全美关键基础设施网络风险引发司法公害诉讼",
+      "reading": "美四州联名发起AI公害诉讼（12.17）",
+      "seg": "宏观与政策",
+      "sources": [
+        {
+          "label": "U.S. Department of Justice: Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China (2026-12-08)",
+          "level": "第三方可核实",
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+        }
+      ],
+      "temp": "降温"
+    }
+  ],
+  "range": "12月12日—12月18日"
+}
