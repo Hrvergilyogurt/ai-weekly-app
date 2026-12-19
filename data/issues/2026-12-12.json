@@ -1,26 +1,31 @@
 {
   "articles": [],
   "asOf": "2026年12月11日（美股为美东12月11日收盘）",
-  "contentAsset": "51acd83f115590fd7f2c5ea5471bed0c",
+  "contentAsset": "674df4fe8de8e0f2fb261071ed76febd",
   "coverArt": {
-    "url": "/_blob/9d9db5ca14206a6d64296d7c10d0c0cd",
-    "file": "cover-n08.jpg",
     "alt": "虚胖的算力账本：通胀、卡点与信用断流——算力机柜、账本天平与裂缝冷却塔编辑插图",
-    "credit": "插图：AI商业周刊"
+    "credit": "插图：AI商业周刊",
+    "file": "cover-n08.jpg",
+    "url": "/_blob/9d9db5ca14206a6d64296d7c10d0c0cd"
   },
   "dateLabel": "2026年12月12日",
   "day": "2026-12-12",
+  "errata": {
+    "label": "更正与说明",
+    "updatedAt": "2026-12-18",
+    "url": "errata/2026-12-12.html"
+  },
   "generated": {
     "at": "2026-12-12T08:14:53Z",
     "by": "AI商业周刊（自动采编）"
   },
   "no": 8,
   "pdf": {
-    "id": "a327901ac9ffc6456e45f835197bb194",
+    "id": "ec1961b27bb2db854824285282a4cc17",
     "name": "AI商业周刊-第08期-20261212.pdf",
     "pages": 84,
-    "sizeBytes": 5509663,
-    "url": "/_blob/a327901ac9ffc6456e45f835197bb194"
+    "sizeBytes": 5509706,
+    "url": "/_blob/ec1961b27bb2db854824285282a4cc17"
   },
   "theme": "算力基建名义开支受上游涨价与交付卡点双重推高，终端变现放缓与信用重定价正在撕开真实的账本缺口。"
 }
