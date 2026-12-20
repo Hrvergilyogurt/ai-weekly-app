@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 20 日 01:15",
+  "asOf": "北京时间 2026 年 12 月 20 日 09:09",
   "groups": [
     {
       "id": "events",
@@ -1018,6 +1018,10 @@
       "group": "readings",
       "history": [
         {
+          "date": "2026-12-17",
+          "text": "美东时间 12 月 16 日至 17 日，罗德岛、肯塔基等四州总检察长在联邦法院联名起诉 Anthropic、OpenAI 等前沿 AI 机构。诉状援引「异常危险活动」、公共妨害等由，指控其在商业压力下放松安全标准，诉请法院颁布禁令强制推行第三方安全审计，并在确认安全前暂缓高风险模型训练与发布。同日 15 名两院议员致函问询其商业赞助推荐行为。监管博弈延伸至司法诉讼。"
+        },
+        {
           "date": "2026-11-16",
           "text": "美国商务部工业与安全局（BIS）11 月 16 日发布关于远程访问先进芯片的临时最终规则，联邦公报刊登之日生效：数据中心向总部在中国、澳门等 D:5 组国家的企业提供超过 1200 万「总 TPP」的算力须取得许可，向印尼、马来西亚、新加坡、泰国、巴西出口先进芯片须取得许可，最终用户总部在美国且按月报告的可豁免（规则文本）。规则针对的是受限国家企业获得算力的渠道，本次检索未见涉及本次发行条件或 Anthropic 收入的报道或公司表态。国防部「供应链风险」案的全院重审请求仍未见裁定。"
         },
@@ -1032,13 +1036,23 @@
       ],
       "id": "policy",
       "latest": {
-        "date": "2026-12-17",
-        "text": "美东时间 12 月 16 日至 17 日，罗德岛、肯塔基等四州总检察长在联邦法院联名起诉 Anthropic、OpenAI 等前沿 AI 机构。诉状援引「异常危险活动」、公共妨害等由，指控其在商业压力下放松安全标准，诉请法院颁布禁令强制推行第三方安全审计，并在确认安全前暂缓高风险模型训练与发布。同日 15 名两院议员致函问询其商业赞助推荐行为。监管博弈延伸至司法诉讼。"
+        "date": "2026-12-19",
+        "text": "四州诉讼案解密多份宣誓证词。前安全研究主管 Mrinank Sharma 指控，公司在 2025 年 5 月推出 Claude Opus 4 前约八天放宽了 ASL-3 安全标准，并剔除针对受国家支持黑客的防范要求；引述内部通讯称 CEO Dario Amodei 曾表示安全合规仅勉强达成。公司发言人驳斥指控，重申安全底线与支持立法评估立场。法院尚未对暂停高风险模型训练的初步禁令动议作出裁决。"
       },
       "name": "监管与诉讼",
       "pro": "国防部「供应链风险」认定的上诉进展有利，或没有新的禁令和管制",
       "question": "监管和诉讼会不会改变发行条件或收入？",
       "sources": [
+        {
+          "label": "The Daily Star：Former OpenAI and Anthropic researchers say safety was bent to keep pace with rivals（2026-12-19）",
+          "level": "媒体转述",
+          "url": "https://www.thedailystar.net/news/technology/news/former-openai-and-anthropic-researchers-say-safety-was-bent-keep-pace-rivals-4363361"
+        },
+        {
+          "label": "Business Insider：Former OpenAI and Anthropic Researchers Allege Safety Rules Were Weakened（2026-12-19）",
+          "level": "媒体转述",
+          "url": "https://www.businessinsider.com/amodei-altman-former-researcher-says-2026-12"
+        },
         {
           "label": "TechCrunch：Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive（2026-12-16）",
           "level": "媒体转述",
@@ -1071,12 +1085,16 @@
         }
       ],
       "status": "watching",
-      "statusLabel": "跟踪中：四州起诉前沿模型，诉请安全审查",
+      "statusLabel": "跟踪中：前主管宣誓证词指控内控降标",
       "when": "",
       "whenLabel": "持续"
     }
   ],
   "log": [
+    {
+      "at": "12 月 20 日 09:09",
+      "text": "美东时间 12 月 19 日，罗德岛等四州总检察长联名诉讼案解密法庭文件。前安全防范研究负责人 Mrinank Sharma 等人在宣誓证词中指控，公司在发布 Claude Opus 4 前夕放宽 ASL-3 安全标准，且内部通讯显示首席执行官 Dario Amodei 承认安全防线维系脆弱。Anthropic 发言人随后驳斥指控。鉴于初步禁令动议尚未裁决，本刊维持政策条目 watching 评级，持续跟踪司法审查实质影响。"
+    },
     {
       "at": "12 月 20 日 01:15",
       "text": "美东时间 12 月 18 日收盘，Anthropic 单日上涨 12.78% 至 155.07 美元，总市值以 2.07 万亿美元首次跨越 2 万亿美元关口。作为纳斯达克 100 指数调入生效前的最后一个交易日，被动指数基金在收盘竞价集中进场调仓，全天成交放量至 5.66 亿股（约 877 亿美元），测算 127 亿至 180 亿美元的被动配置买盘充分消化了首期解禁筹码。卖方覆盖机构中买入评级占比超九成，但现价已越过前期共识目标价均值中枢。"
@@ -1233,5 +1251,5 @@
   "note": "利益披露：本刊借助 Anthropic 开发的 AI 助手 Claude 检索资料、起草本文并维护本面板；涉及 Anthropic 的节点只依据其公开文件和媒体报道，不作褒贬。不构成投资建议。",
   "special": "anthropic-ipo",
   "title": "Anthropic 上市：关键节点监测",
-  "updatedAt": "2026-12-20T01:15:24+08:00"
+  "updatedAt": "2026-12-20T09:09:18+08:00"
 }

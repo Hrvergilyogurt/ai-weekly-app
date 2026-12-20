@@ -1,0 +1,169 @@
+{
+  "asOf": "北京时间 12 月 20 日 09:07",
+  "date": "2026年12月20日",
+  "day": "2026-12-20",
+  "figure": {
+    "src": {
+      "label": "i10x：Anthropic公布1亿美元生物学猜想验证资助细则（2026-12-18）",
+      "level": "第三方可核实",
+      "url": "https://i10x.ai/news/anthropic-claude-conjectures-100m-biology-grants-credits-overhead-rules"
+    },
+    "text": "Anthropic设立的1亿美元科学实证基金中，受资助课题基础包内强制包含的Claude算力额度占比（10万美元）。",
+    "unit": "%",
+    "value": "45.5"
+  },
+  "generated": {
+    "at": "2026-12-20T01:07:47Z",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "items": [
+    {
+      "link": {
+        "label": "查看全球算力基建布局",
+        "view": "data"
+      },
+      "srcs": [
+        {
+          "label": "The Korea Herald：现代汽车签署新万金10万亿韩元AI数据中心投资协议（2026-12-18）",
+          "level": "媒体转述",
+          "url": "https://www.koreaherald.com/article/10973818"
+        },
+        {
+          "label": "CleanTechnica：现代汽车集团签署新万金AI超算与专属光伏投资协议（2026-12-18）",
+          "level": "第三方可核实",
+          "url": "https://cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects/"
+        }
+      ],
+      "tag": "数据中心",
+      "text": "现代汽车集团在世宗政府综合大楼签署正式协议，将其位于全罗北道新万金围垦区的AI智算中心及绿电配套投资额由此前谅解备忘录的5.8万亿韩元追加72%至10万亿韩元（约合74亿美元），动工时间提前至2027年3月，投产运营提至2029年。园区规划分期部署5万张GPU算力，首期2万张获韩国国家增长基金2.2万亿韩元政策性融资；集团出资4.9万亿韩元，外部机构投资者承担5.1万亿韩元。新能源子公司RH1另投3,442亿韩元兴建200兆瓦专属光伏电站，直连全长8,900公里的跨国海缆登陆站。",
+      "title": "现代汽车追加投资至10万亿韩元，自建5万卡超算与200MW专属光伏",
+      "why": "车企以往主要租用公有云算力训练自动驾驶模型。现代汽车选择重资产自持光伏、超算与海缆闭环，表明规模主机厂正将具身智能与物理世界训练算力视同核心产线自建，以对冲算力租赁成本上涨与跨国管制风险。"
+    },
+    {
+      "link": {
+        "label": "查看算力债务与信用指数",
+        "view": "dccredit"
+      },
+      "srcs": [
+        {
+          "label": "ComputeLabs：Energy Transfer再度推迟专供甲骨文天然气管道投产日（2026-12-18）",
+          "level": "第三方可核实",
+          "url": "https://www.computelabs.ai/research/2026-12-18/energy-transfer-delayed-target-start-date-green-chile-pipeline-serving-oracle"
+        },
+        {
+          "label": "TIKR：FERC核准甲骨文木星计划燃气管道但商业运营延至2027年5月（2026-12-18）",
+          "level": "媒体转述",
+          "url": "https://www.tikr.com/es/blog/ferc-clears-the-gas-pipeline-for-oracles-project-jupiter-thats-one-fewer-delay-for-oracles-ai-build"
+        }
+      ],
+      "tag": "云与新云",
+      "text": "北美油气管网运营商Energy Transfer旗下Transwestern管线公司向美国联邦能源监管委员会（FERC）提交工程实施计划，专供甲骨文新墨西哥州超算园区（Project Jupiter，专供OpenAI算力）的17.8英里Green Chile天然气管道商业运营日期再度延后三个半月至2027年5月17日。这是该供能项目自最初设定的2026年8月以来的第二次正式延期。该园区估值1,650亿美元，计划采用Bloom Energy提供的2.45吉瓦天然气固体氧化物燃料电池进行表后完全离网自备发电，该装置目前仍待地方环保部门签发空气排放许可。",
+      "title": "甲骨文新墨西哥超算燃气管网再延期，2.45GW离网供电节点推至2027年中",
+      "why": "超算落地的硬约束正从GPU供给转向能源管道。甲骨文单季自由现金流已呈赤字，百亿美元级转租合同亟待交付变现，表后独立供能同样难逃跨州管道准入的物理与行政工期刚性，前期资金利息持续承压。"
+    },
+    {
+      "link": {
+        "label": "查看法律与监管图谱",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "Character.ai：破产法院正式核准向迪士尼与买方实体出售资产（2026-12-18）",
+          "level": "企业披露",
+          "url": "https://blog.character.ai/character-ai-receives-court-approval-for-sales-to-smirks-and-pangs-and-disney/"
+        },
+        {
+          "label": "Quartz：迪士尼获破产法院核准接盘Character.ai技术授权（2026-12-18）",
+          "level": "媒体转述",
+          "url": "https://qz.com/disney-character-ai-license-court-approval-bankruptcy-121826"
+        }
+      ],
+      "tag": "监管",
+      "text": "特拉华州破产法院法官Brendan Shannon签发裁决，正式核准华特迪士尼以2,000万美元获得破产重整企业Character.ai核心知识产权的非独占、永久使用权。法院驳回了30余州司法部长及无担保债权人针对侵权责任的主张，判定迪士尼无需承担该平台此前涉嫌侵害未成年人的连带赔偿责任。资产拆分中，投资实体Smirks and Pangs以超3,200万美元接盘C端平台并承诺清退18岁以下用户数据；迪士尼此前已吸纳其66名研发团队成员（占员工总数76.7%），三年预算约1.8亿美元。",
+      "title": "破产法院核准迪士尼2000万美元摘牌Character.ai技术授权，确立责任豁免",
+      "why": "曾估值10亿美元的情感陪聊独角兽因合规诉讼与推理成本倒挂实质瓦解。迪士尼利用破产法第363条“剥离负债购买资产”机制，以极低对价斩获模型底层算法，为传统版权巨头司法重整收割AI技术提供范例。"
+    },
+    {
+      "link": {
+        "label": "查看芯片与供应链走势",
+        "view": "industry"
+      },
+      "srcs": [
+        {
+          "label": "Tom's Hardware：英伟达拟在下代Vera Rubin转向全面租赁自持模式以应对走私审查（2026-12-18）",
+          "level": "第三方可核实",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin"
+        },
+        {
+          "label": "TIKR：英伟达拟切取海外区域云首个5美元/小时租金利差（2026-12-18）",
+          "level": "媒体转述",
+          "url": "https://www.tikr.com/blog/nvidia-reportedly-wants-the-first-5-an-hour-from-cloud-partners-gpus-thats-a-squeeze-on-coreweave-and-nebius"
+        }
+      ],
+      "tag": "芯片与监管",
+      "text": "面临美国国会关于高端GPU转口违规的严厉质询，英伟达向合作的新型云服务商（Neoclouds）下发穿透合规指令，强制要求云厂商对其下游转租客户执行二次尽调，已有部分GPU排期出现交付滞后。黄仁勋在提交国会的陈词中明确，已进入试产的下代Vera Rubin架构将推行“端到端全生命周期合规模式”——英伟达保留海外云服务器硬件所有权，改为按月出租算力并由遥测系统监控物理位置。拟议条款显示，英伟达拟优先切取每卡每小时约5美元的保底租金，剩余收益方归CoreWeave等运营商。",
+      "title": "英伟达收紧Neoclouds穿透核验，下代芯片拟推“自持租赁”切取固定租金",
+      "why": "以往云厂商通过发债抵押买断硬件赚取利差的商业模式面临颠覆。一旦上游厂商保留资产所有权并截留优先利润，二级算力运营商将沦为没有设备残值、缺乏质押担保物且承担审查成本的通道方，加剧其偿债压力。"
+    },
+    {
+      "link": {
+        "label": "查看模型商业化与前沿",
+        "view": "cases"
+      },
+      "srcs": [
+        {
+          "label": "The Next Web：Anthropic斥资1亿美元资助高校验证270项AI生物学推论（2026-12-18）",
+          "level": "媒体转述",
+          "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants"
+        },
+        {
+          "label": "i10x：Anthropic公布1亿美元生物学猜想验证资助细则（2026-12-18）",
+          "level": "第三方可核实",
+          "url": "https://i10x.ai/news/anthropic-claude-conjectures-100m-biology-grants-credits-overhead-rules"
+        }
+      ],
+      "tag": "模型公司",
+      "text": "Anthropic上线科学目录“Claude Conjectures”，公开发布由Claude智能体挖掘公共基因组数据库生成的270项分子生物学假说，涵盖未标定基因与潜在密码子机制，绝大部分尚未经湿实验检验。同时，Anthropic宣布设立最高1亿美元基金向全球实验室招标验证。每项入选课题基础资助为22万美元，包含12万美元现金与10万美元Claude API算力额度，算力占比达45.45%；高校间接管理费被限制在现金部分的16.7%以内，受资助方须在实验完成6个月内强制公开结果。",
+      "title": "Anthropic发布270项生物学假设，设立1亿美元实验基金悬赏真伪验证",
+      "why": "模型开发商正从基础接口提供方转向科研议题设定者。通过现金混编近半数算力额度的高杠杆资助架构，Anthropic以较低净现金支出撬动全球实体实验室验证其推论，为大模型向物理真实世界闭环积累珍贵实测数据。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "TIKR Research",
+      "src": {
+        "label": "TIKR：英伟达拟切取海外区域云首个5美元/小时租金利差（2026-12-18）",
+        "level": "媒体转述",
+        "url": "https://www.tikr.com/blog/nvidia-reportedly-wants-the-first-5-an-hour-from-cloud-partners-gpus-thats-a-squeeze-on-coreweave-and-nebius"
+      },
+      "text": "三季度CoreWeave利息支出升至经营利润4倍。英伟达拟在下代Vera Rubin中保留硬件所有权并优先截留每小时5美元保底分成，二级云厂商商业模式面临重估。",
+      "title": "从买断到承租：英伟达自持模式重构算力负债表"
+    },
+    {
+      "from": "The Guardian",
+      "src": {
+        "label": "The Guardian：Google顶级AI科学家辞职呼吁放缓研发节奏（2026-12-18）",
+        "level": "媒体转述",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+      },
+      "text": "DeepMind可解释性主管Neel Nanda辞职加盟评测机构METR。专访揭示推理模型向内部表征迁移致使思维链透明度下滑，安全监测边界正面临失效风险。",
+      "title": "DeepMind核心科学家辞任背后的“黑箱”隐忧"
+    }
+  ],
+  "watch": [
+    {
+      "text": "参议院常设调查小组（PSI）要求英伟达董事会就离岸算力转运漏洞提交书面答复的截止日，关注是否引发软件级强制远程锁机法规立法。",
+      "when": "2026年12月31日"
+    },
+    {
+      "text": "Character.ai破产资产清算最终交割日，关注未成年人数据与账号是否彻底关停，及迪士尼对66人研发团队的人事吸收进展。",
+      "when": "2026年12月31日"
+    },
+    {
+      "text": "英伟达联邦证券集体诉讼首席原告确认截止日，指控焦点涉及针对大客户提供364天超长付款账期以支撑出货量的未披露安排。",
+      "when": "2027年1月8日"
+    }
+  ],
+  "weekday": "周日"
+}
