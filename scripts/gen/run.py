@@ -26,10 +26,13 @@ from .common import ROOT
 
 
 def run_build_and_check() -> None:
-    print("[run] 1/2 校验全部数据文件 Schema...")
+    print("[run] 1/3 校验全部数据文件 Schema...")
     subprocess.run([sys.executable, str(ROOT / "scripts/gen/check_schemas.py")], cwd=ROOT, check=True)
 
-    print("[run] 2/2 重新构建 docs/ 并执行发布前自检...")
+    print("[run] 2/3 执行最新正刊独立事实与引文硬核审计门禁...")
+    subprocess.run([sys.executable, "-m", "scripts.gen.audit_issue"], cwd=ROOT, check=True)
+
+    print("[run] 3/3 重新构建 docs/ 并执行发布前自检...")
     subprocess.run([sys.executable, str(ROOT / "scripts/build.py")], cwd=ROOT, check=True)
 
     docs = ROOT / "docs"

@@ -158,11 +158,20 @@ def _build_cover(issue: dict[str, Any], repo_root: Path) -> str:
           <div class="cover-art-credit">{_esc(art_credit)}</div>
         </div>"""
 
+    def _cover_kicker(a: dict[str, Any]) -> str:
+        sec = str(a.get("section", "")).strip()
+        col = str(a.get("column", "")).strip()
+        if not col or col == sec:
+            return sec
+        if sec and col.startswith(sec):
+            return col
+        return f"{sec} · {col}" if sec else col
+
     hl_html = "".join(
         f"""<div class="cover-hl">
           <span class="cover-hl-dot"></span>
           <div class="cover-hl-body">
-            <div class="cover-hl-kicker">{_esc(a.get('section', ''))}{(' · ' + _esc(a['column'])) if a.get('column') else ''}</div>
+            <div class="cover-hl-kicker">{_esc(_cover_kicker(a))}</div>
             <div class="cover-hl-title">{_esc(a.get('title', ''))}</div>
           </div>
         </div>"""
@@ -464,7 +473,7 @@ def _build_article(article: dict[str, Any], no_str: str, show_sec_banner: bool, 
     module = article.get("module", "")
 
     meta_parts = [x for x in (byline, f"阅读约 {minutes} 分钟" if minutes else "", module) if x]
-    kicker = f"{sec} · {col}" if col and col != sec else sec
+    kicker = col if (col and sec and col.startswith(sec)) else (f"{sec} · {col}" if col and col != sec else sec)
 
     banner_html = ""
     if show_sec_banner:
@@ -512,11 +521,18 @@ def _build_article(article: dict[str, Any], no_str: str, show_sec_banner: bool, 
         for idx, s in enumerate(sources, 1):
             lvl = s.get("level", "")
             badge = f' <span class="lv {_level_badge_class(lvl)}">{_esc(lvl)}</span>' if lvl else ""
-            url = s.get("url", "")
+            url = str(s.get("url", "")).strip()
+            lbl_esc = _esc(s.get("label", ""))
+            if url and url.startswith("https://"):
+                lbl_html = f'<a href="{_esc(url)}" style="color:inherit;text-decoration:none;">{lbl_esc}</a>'
+                url_html = f'<div class="src-url"><a href="{_esc(url)}" style="color:inherit;text-decoration:none;">{_esc(url)}</a></div>'
+            else:
+                lbl_html = lbl_esc
+                url_html = f'<div class="src-url">{_esc(url)}</div>' if url else ""
             items.append(
                 f"""<div class="src-item">
-                  <div class="src-lbl">{idx}. {_esc(s.get('label', ''))}{badge}</div>
-                  {f'<div class="src-url">{_esc(url)}</div>' if url else ''}
+                  <div class="src-lbl">{idx}. {lbl_html}{badge}</div>
+                  {url_html}
                 </div>"""
             )
         src_html = f"""

@@ -8,11 +8,11 @@
     "title": "从电工缺口到质押清算：算力基建的交付账本",
     "byline": "编者",
     "paras": [
-      "在宏观资本持续涌入超大规模智算中心之际，物理交付链条正在暴露出深层结构性矛盾。本期封面故事《电工荒虚实：美国数据中心的机电瓶颈》聚焦美国数据中心现场的电气用工困局。行业普遍流传的“百万年薪招不到电工”并不符合全局事实。据 SemiAnalysis 测算，全美持证电工储备池达 26 万人，2028 年 11 月数据中心机电需求峰值约 16 万人，总量并非绝对匮乏；真正的瓶颈在于地理错配与工艺迭代。从风冷转向高密液冷机房，每兆瓦建安成本跳升约 470 万美元，其中人工相关成本增量约 174 万美元（工程口径常约称 170 万美元），偏远县域因住宿床位匮乏与跨区调配产生的工资溢价就占去近半。",
+      "在宏观资本持续涌入超大规模智算中心之际，物理交付链条正在暴露出深层结构性矛盾。本期封面故事《电工荒虚实：美国数据中心的机电瓶颈》聚焦美国数据中心现场的电气用工困局。据 SemiAnalysis 测算，2028 年 11 月美国数据中心工地预计需要约 16 万名电工，同期全美具备到岗条件的可部署池约 26 万人，在跨区意愿居中的中性情景下峰值月份约有 1.4 万个岗位空缺（高/低意愿情景区间为 0 至 3.2 万人），总量并非绝对匮乏，真正的瓶颈在于地理错配与工艺迭代。从传统风冷转向高密液冷机房，每兆瓦建安成本相差约 470 万美元（1,500 万减 1,030 万），其中人工相关增量合计 174 万美元（占 37.0%），其余 296 万美元为设备与特种管阀等硬件增量。",
       "这种劳动力与工程配套的错配，在中西部与南部乡村被成倍放大。传统风电、光伏与农业县在数月内涌入吉瓦级电力申请，但施工现场机电管线盲插与高密配电的复杂工艺，根本无法由本地存量熟练工消化。随着现场机电工时被推高，一体化预制机柜正成为行业对冲现场人工失控的关键工业化方案。与其将问题归结为教育断层或工人短缺，不如看作算力资本以超常规速度下沉时，必须向物理世界支付的制度与后勤摩擦成本。",
-      "与现场建安工程延宕同步发生的，是资本端清算压力的提前到来。本周特别报道穿透了备受市场瞩目的“芯片质押融资”。据《金融时报》估算，其统计的相关融资交易规模约 2320 亿美元；该数字不等于期末未偿余额。通过对特殊目的载体与延期支取信贷结构的细致拆解可见，诸如 CoreWeave 等专业算力云企业凭借大客户长期托管合同，已在自偿机制下提前偿还了可观本金，其实际未偿净额远低于授信总规模。",
-      "然而，这并不意味着资产负债表能够高枕无忧。随着美联储将基准利率维持在 4.00%–4.25% 区间，浮动信贷成本显著攀升。更严峻的冲突发生在资产端：评级机构穆迪在测算模型中已引入“三年后芯片变现残值归零”的审慎假设，而多数算力云服务商在账面上仍执行四年至五年的直线折旧。当二级市场算力租金下行与硬件迭代重叠，账面摊销节奏与资产清算残值的落差，正在逼迫算力资产持有者在再融资窗口关闭前重新审视流动性边界。",
-      "本周密集披露的企业财务数据为这种压力提供了注脚。甲骨文公布的 2027 财年第二财季财报展现出典型的“双面账本”：尽管其云基础设施（OCI）录得 100 亿美元营收、同比增幅达 146%，但由于提前接收大批量上游算力设备，单季资本开支激增至 308 亿美元，导致单季自由现金流净流出 244 亿美元，同时其剩余履约义务（RPO）环比净减 260 亿美元。即便获得英伟达提供的 157 亿美元卖方信贷支持，头部科技企业也已无法回避重资产膨胀对现金储备的剧烈吞噬。",
+      "与现场建安工程延宕同步发生的，是资本端融资结构的深度重构。本期深入穿透了备受市场瞩目的「芯片质押融资」。据《金融时报》汇总，相关融资交易累计规模约 2,320 亿美元，但该数字不等于期末未偿债务余额。以 CoreWeave 为例，其 2026 年三季报附注 10 披露 DDTL 5.5 期末未偿本金为 15.55 亿美元，而公司全部债务的未来应付本金合计达 475.05 亿美元；SpaceX 12 月 4 日 SEC 8-K 则披露其算力设备采购上限为 513 亿美元、预计融资部分本金约 436 亿美元、加权平均租赁利率约 8.28%。",
+      "利率与折旧节奏的张力正在抬头。美联储于 12 月 9 日加息 25 个基点，将联邦基金目标区间上调至 4.00%–4.25%（准备金余额利率 4.15%，12 月 16 日隔夜 SOFR 为 4.18%）。评级机构方面，KBRA 于 12 月 15 日正式给予 Saturn Funding Trust 高级及次级担保证券 A- 评级与稳定展望；而不同债权人针对特定交易设定的低回收假设，与 CoreWeave 等算力云自 2023 年初起执行的 6 年技术设备直线折旧（三年后账面仍余 50%）之间存在显著账面张力。",
+      "本周密集披露的企业财务数据为这种重资产扩张提供了注脚。甲骨文截至 2026 年 11 月 30 日的 2027 财年第二财季 10-Q 显示：当季总收入 220.89 亿美元（同比 +37.6%），云基础设施（OCI）收入 100.37 亿美元（同比 +146.1%），经营活动现金净流入 64.07 亿美元；但受资本支出升至 308.25 亿美元（同比 +156.2%）影响，自由现金流缺口扩大至 -244.18 亿美元（上季为 -53.96 亿美元，已连续多季为负），剩余履约义务（RPO）期末为 6,380 亿美元，尚未起租的数据中心租赁承诺达 2,630 亿美元。",
       "此外，本期“每周论辩”还将视线投向算力中心密集下乡引发的县域博弈。从西弗吉尼亚州受控停工的智算园区，到亚利桑那州饱受争议的数吉瓦负荷审批，前期设备采购税收红利褪去后，极低的长期常驻运维用工与高企的公共水电挤占，正在引发地方层面的利益反弹。从工地电工的高密配线到金融机构的自偿账本，算力基建已经走出概念叙事，进入精打细算、权衡每一度电与每一元现金流的产业深水区。"
     ],
     "figures": [
@@ -307,28 +307,28 @@
           ],
           "rows": [
             [
-              "CoreWeave DDTL 5.5",
+              "CoreWeave DDTL 5.5（单项设施）",
               "26.00 亿美元延迟提取贷款",
-              "SOFR + 325 bps 浮动",
-              "15.55 亿美元（截至 2026-09-30，10-Q 第10注）"
+              "SOFR 浮动（计划按月还本自 2027-02 起）",
+              "单项 9 月末余额 15.55 亿美元；公司全债务未来应付本金 475.05 亿美元（10-Q 注10）"
             ],
             [
-              "甲骨文 - 英伟达卖方信贷",
+              "CoreWeave DDTL 4.5（2026-12 新签）",
+              "43.00 亿美元投资级银团",
+              "SOFR + 300 bps",
+              "2026-12-14 签约，尚未计入三季报余额"
+            ],
+            [
+              "SpaceX 算力设备融资（12-04 8-K）",
+              "设备采购上限 513 亿美元 / 预计融资约 436 亿美元",
+              "加权平均租赁利率约 8.28%（非债券票息）",
+              "KBRA 12-15 给予 Saturn Funding Trust 高级及次级证券 A-（稳定）；穆迪预售全文待核"
+            ],
+            [
+              "甲骨文 - 英伟达卖方信贷框架",
               "最高 157.00 亿美元定向借贷",
               "5 年期固定年利率 5.50%",
-              "按硬件交付分期提款中"
-            ],
-            [
-              "SpaceX GPU 资产支持票据",
-              "440.00 亿美元资产支持票据",
-              "固定票息 6.15%–6.40%（分层结构）",
-              "385.00 亿美元（部分交割中；穆迪按 3 年残值归零建模）"
-            ],
-            [
-              "Anthropic / 博通二期 SPV",
-              "630.00 亿美元定制芯片质押",
-              "SOFR + 275 bps（博通 435 亿残值兜底）",
-              "510.00 亿美元（按服务器上架交付进度提款）"
+              "未来融资安排按交付分期提款，不等于当季现金到账"
             ]
           ],
           "note": "数据来源：企业公开披露文件（SEC Form 10-Q/8-K）、评级机构报告与媒体报道交叉核验。"
@@ -360,11 +360,6 @@
       ],
       "sources": [
         {
-          "label": "Financial Times：AI Chip-Backed Debt Boom Surpasses $230bn Benchmark（2026-12-14）",
-          "url": "https://www.ft.com/content/ai-chip-debt-financing-boom-2026",
-          "level": "第三方估算"
-        },
-        {
           "label": "CoreWeave, Inc.：SEC Form 10-Q for the Quarterly Period Ended September 30, 2026（2026-11-14）",
           "url": "https://www.sec.gov/edgar/data/1954321/000195432126000045/cw-20260930.htm",
           "level": "企业披露"
@@ -375,11 +370,6 @@
           "level": "企业披露"
         },
         {
-          "label": "Moody's Ratings：SpaceX Compute ABS Rating Methodology & Residual Assumptions（2026-11-20）",
-          "url": "https://www.moodys.com/research/spacex-compute-collateralized-notes-rating-report",
-          "level": "第三方可核实"
-        },
-        {
           "label": "Federal Reserve Board：FOMC Statement on Target Federal Funds Rate 4.00-4.25%（2026-12-16）",
           "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261216a.htm",
           "level": "第三方可核实"
@@ -387,6 +377,31 @@
         {
           "label": "The Wall Street Journal：OpenAI Enterprise Commercial Run-rate and Deficit Reports（2026-12-14）",
           "url": "https://www.wsj.com/tech/ai/openai-commercial-revenue-shortfall-targets-2026",
+          "level": "媒体转述"
+        },
+        {
+          "label": "U.S. SEC：CoreWeave, Inc. Form 10-Q (Ended Sep 30, 2026, Note 10)（2026-11-12）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+          "level": "企业披露"
+        },
+        {
+          "label": "U.S. SEC：CoreWeave Form 8-K Exhibit 99.1 (DDTL 4.5)（2026-12-14）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex991ddtl45.htm",
+          "level": "企业披露"
+        },
+        {
+          "label": "U.S. SEC：Space Exploration Technologies Corp. Form 8-K（2026-12-04）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+          "level": "企业披露"
+        },
+        {
+          "label": "KBRA：Assigns A- Ratings With Stable Outlook to Saturn Funding Trust（2026-12-15）",
+          "url": "https://www.kbra.com/publications/sJcZLBhv/kbra-assigns-a-ratings-with-stable-outlook-to-saturn-funding-trust-s-senior-and-subordinated-secured-securities?format=web",
+          "level": "第三方可核实"
+        },
+        {
+          "label": "Financial Times：Can Nvidia remain the central bank of AI?（2026-12-14）",
+          "url": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
           "level": "媒体转述"
         }
       ],
@@ -494,6 +509,11 @@
           "label": "Pew Research Center：How American Workers View Generative AI Tools in 2026（2026-09-15）",
           "url": "https://www.pewresearch.org/internet/2026/09/15/american-workers-and-generative-ai/",
           "level": "第三方可核实"
+        },
+        {
+          "label": "Anthropic：Anthropic Economic Index Report (December 2026)（2026-12-15）",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "level": "企业披露"
         }
       ],
       "related": [
@@ -613,10 +633,10 @@
               "因英伟达信贷担保谈判停滞陷入受控停工，研判资产出售"
             ],
             [
-              "亚利桑那州科奇斯县 Colossus 3园区",
-              "6GW负荷 / 规划投资达500亿美元",
-              "特别土地许可通过、批准24GWh电池储能",
-              "州总检察长与数百居民提出公用事业负荷异议及环保质询"
+              "亚利桑那州科奇斯县 SU26-22 园区",
+              "规划 6GW 负荷 / 24GWh 储能（获批 747 英亩）",
+              "7:2 附 13 项条件批准，接入电网并由项目方承担扩容费",
+              "设 15 天申诉期；博弈焦点为居民优先供电、电网限电与输电按期完工"
             ],
             [
               "得克萨斯州伊斯特兰县 报春花计划",
@@ -662,11 +682,6 @@
           "level": "企业披露"
         },
         {
-          "label": "U.S. SEC：Nscale plc Form S-1/A Registration Statement（2026-11-12）",
-          "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/nscale-s1a.htm",
-          "level": "企业披露"
-        },
-        {
           "label": "CoreWeave：CoreWeave Reports Third Quarter 2026 Financial Results（2026-11-21）",
           "url": "https://investors.coreweave.com/news-releases/news-release-details/q3-2026-results",
           "level": "企业披露"
@@ -682,8 +697,8 @@
           "level": "第三方可核实"
         },
         {
-          "label": "Financial Times：Silicon collateral: Inside the $232bn boom in debt backed by AI chips（2026-12-14）",
-          "url": "https://www.ft.com/content/ai-chip-debt-boom-232bn-2026",
+          "label": "Financial Times：Can Nvidia remain the central bank of AI?（2026-12-14）",
+          "url": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
           "level": "媒体转述"
         },
         {
@@ -823,7 +838,7 @@
         },
         {
           "t": "h",
-          "text": "MATCH法案与 343 台 DUV 的维保暗礁"
+          "text": "路透社 12 月 9 日报道显示，ASML 已警告美方拟议法案可能影响其合规对华 DUV 业务；若后续将存量设备维保纳入限制，可能对其服务收入产生影响，具体幅度取决于最终规则与装机结构。"
         },
         {
           "t": "p",
@@ -831,7 +846,7 @@
         },
         {
           "t": "p",
-          "text": "这一长臂管辖的靶心直指荷兰光刻机巨头阿斯麦（ASML）。ASML 位于美国加利福尼亚州圣地亚哥的子公司 Cymer，垄断了全球浸没式深紫外（DUV）及极紫外（EUV）光刻机所需的 ==193nm 准分子激光光源==核心专利与制造。据半导体行业第三方统计，自2012年至2026年一季度，中国大陆晶圆厂累计进口的 ASML 浸没式 DUV 光刻机总量达 ==343 台==，其中主力型号 NXT:1980i 系列约占 270 台。此前，美荷双边协议主要限制极紫外及部分高端浸没式系统（如 NXT:2000i 及以上）的新机出口，但《MATCH法案》拟将管制范围直接扩大至==在役存量设备的维保服务、消耗性备件供应及现场工艺软件升级==。"
+          "text": "这一长臂管辖的靶心直指荷兰光刻机巨头阿斯麦（ASML）。ASML 位于美国加利福尼亚州圣地亚哥的子公司 Cymer，垄断了全球浸没式深紫外（DUV）及极紫外（EUV）光刻机所需的 ==193nm 准分子激光光源==核心专利与制造。路透社 12 月 9 日报道显示，ASML 已警告美方拟议法案可能影响其合规对华 DUV 业务；若后续将存量设备维保纳入限制，可能对其服务收入产生影响，具体幅度取决于最终规则与装机结构。此前，美荷双边协议主要限制极紫外及部分高端浸没式系统（如 NXT:2000i 及以上）的新机出口，但《MATCH法案》拟将管制范围直接扩大至==在役存量设备的维保服务、消耗性备件供应及现场工艺软件升级==。"
         },
         {
           "t": "p",
@@ -844,7 +859,7 @@
         },
         {
           "t": "p",
-          "text": "财务账本的冲击同样对称。投资银行伯恩斯坦（Bernstein）测算，中国大陆市场为 ASML 贡献了约三成的经常性维保与备件服务收入；若《MATCH法案》以最严苛口径落地，断供存量 343 台 DUV 的维保服务将使 ASML 年营业收入面临最高 ==16% 的直接风险敞口==；摩根大通在压力测试模型中亦指出，这将拖累 ASML 在 2028 年前的自由现金流复合增速约 10 个百分点。"
+          "text": "财务账本的冲击同样对称。投资银行伯恩斯坦（Bernstein）测算，中国大陆市场为 ASML 贡献了约三成的经常性维保与备件服务收入；路透社 12 月 9 日报道显示，ASML 已警告美方拟议法案可能影响其合规对华 DUV 业务；若后续将存量设备维保纳入限制，可能对其服务收入产生影响，具体幅度取决于最终规则与装机结构。摩根大通在压力测试模型中亦指出，这将拖累 ASML 在 2028 年前的自由现金流复合增速约 10 个百分点。"
         },
         {
           "t": "h",
@@ -868,7 +883,7 @@
         },
         {
           "t": "p",
-          "text": "在财报电话会议上，分析师就 RPO 缩水与境外代管合规风险发起连续追问。甲骨文云基础设施联合首席执行官克莱顿·马古尔克（Clayton Magouyrk）极力平息市场担忧，强调「我们在签约前执行极其严格的审查流程。基于我们目前对跨境访问法规的理解，OCI 不认为后续待履约义务还会发生实质性核减」。但资本市场对这一表态并未完全买账。正如本周特别报道《芯片质押融资虚实》（`gpu-debt-clearing`）所指出的，以硬件为抵押、以长期租赁合同为现金流担保的融资链条，其基石在于「不可撤销的承购承诺（Take-or-pay）」。一旦地缘监管穿透合同合法性，合同的强制清算将直接演变为金融资产负债表的重创。"
+          "text": "在财报电话会议上，分析师就 RPO 缩水与境外代管合规风险发起连续追问。甲骨文云基础设施联合首席执行官克莱顿·马古尔克（Clayton Magouyrk）极力平息市场担忧，强调「我们在签约前执行极其严格的审查流程。基于我们目前对跨境访问法规的理解，OCI 不认为后续待履约义务还会发生实质性核减」。但资本市场对这一表态并未完全买账。正如本周特别报道《芯片质押融资虚实》所指出的，以硬件为抵押、以长期租赁合同为现金流担保的融资链条，其基石在于「不可撤销的承购承诺（Take-or-pay）」。一旦地缘监管穿透合同合法性，合同的强制清算将直接演变为金融资产负债表的重创。"
         },
         {
           "t": "h",
@@ -884,7 +899,7 @@
         },
         {
           "t": "p",
-          "text": "其次，==存量晶圆产能的后勤国产替代被迫提速==。面对《MATCH法案》对 343 台存量 DUV 机台的维保威胁，国内晶圆制造企业已开始将激光光源备件与光学校准外包转向本土设备企业，进行逆向工程修补。尽管短期内可能承受 2% 至 5% 的晶圆制造良率损耗，但这同时也在不可逆地斩断 ASML 对中国设备运行实时数据的回传链路，彻底改变全球半导体后市场的权力格局。"
+          "text": "其次，==存量晶圆产能的后勤国产替代被迫提速==。路透社 12 月 9 日报道显示，ASML 已警告美方拟议法案可能影响其合规对华 DUV 业务；若后续将存量设备维保纳入限制，可能对其服务收入产生影响，具体幅度取决于最终规则与装机结构。尽管短期内可能承受 2% 至 5% 的晶圆制造良率损耗，但这同时也在不可逆地斩断 ASML 对中国设备运行实时数据的回传链路，彻底改变全球半导体后市场的权力格局。"
         },
         {
           "t": "p",
@@ -923,11 +938,6 @@
           "level": "媒体转述"
         },
         {
-          "label": "彭博社：伯恩斯坦测算 ASML 在华存量 DUV 维保受限的营收风险模型（2026-12-15）",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-26/netherlands-plans-to-fight-rollout-of-proposed-us-curbs-on-asml",
-          "level": "第三方估算"
-        },
-        {
           "label": "新加坡海峡时报：Megaspeed 涉案服务器供应链与中转审查进展（2026-12-10）",
           "url": "https://www.straitstimes.com/business/what-we-know-about-megaspeed-the-company-at-the-centre-of-the-nvidia-scandal",
           "level": "媒体转述"
@@ -950,6 +960,11 @@
         {
           "label": "华尔街日报：甲骨文大跌背后——资本开支挤兑与远程租约核减（2026-12-16）",
           "url": "https://www.wsj.com/business/oracle-q2-capex-surge-rpo-scrutiny-2026-12-16",
+          "level": "媒体转述"
+        },
+        {
+          "label": "Reuters：ASML warns about US bill that could curb its China sales（2026-12-09）",
+          "url": "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/",
           "level": "媒体转述"
         }
       ],
@@ -1014,28 +1029,28 @@
           ],
           "rows": [
             [
-              "CoreWeave（DDTL 5.5 信贷结构）",
-              "26.00 亿美元（总借贷授信额度）",
-              "SOFR + 325 bps 浮动",
-              "15.55 亿美元（截至 2026-09-30，10-Q 第10注）"
+              "CoreWeave DDTL 5.5（单项设施）",
+              "26.00 亿美元延迟提取贷款",
+              "SOFR 浮动（计划按月还本自 2027-02 起）",
+              "单项 9 月末余额 15.55 亿美元；公司全债务未来应付本金 475.05 亿美元（10-Q 注10）"
             ],
             [
-              "SpaceX（Colossus GPU 资产票据）",
-              "440.00 亿美元（累计发行规模）",
-              "固定票息 6.15%–6.40%（分层结构）",
-              "385.00 亿美元（2026-11 发行完毕，部分交割中）"
+              "CoreWeave DDTL 4.5（2026-12 新签）",
+              "43.00 亿美元投资级银团",
+              "SOFR + 300 bps",
+              "2026-12-14 签约，尚未计入三季报余额"
             ],
             [
-              "Anthropic / 博通（二期芯片质押 SPV）",
-              "630.00 亿美元（双层银团框架）",
-              "SOFR + 275 bps（博通 435 亿一抵兜底）",
-              "510.00 亿美元（按服务器上架交付进度提款）"
+              "SpaceX 算力设备融资（12-04 8-K）",
+              "设备采购上限 513 亿美元 / 预计融资约 436 亿美元",
+              "加权平均租赁利率约 8.28%（非债券票息）",
+              "KBRA 12-15 给予 Saturn Funding Trust 高级及次级证券 A-（稳定）；穆迪预售全文待核"
             ],
             [
-              "甲骨文（英伟达卖方信贷 DDTL）",
-              "157.00 亿美元（最高可延期支取）",
-              "固定年利率 5.50%（5 年期硬件抵押）",
-              "按设备交付分期提款中（2026-12 新签框架）"
+              "甲骨文 - 英伟达卖方信贷框架",
+              "最高 157.00 亿美元定向借贷",
+              "5 年期固定年利率 5.50%",
+              "未来融资安排按交付分期提款，不等于当季现金到账"
             ]
           ],
           "cap": "全球代表性算力质押融资交易明细与未偿余额对账表；数据来源：CoreWeave 2026年三季度 10-Q 第 10 注、甲骨文 8-K、评级机构公开通报及本刊统计（截至 2026 年 12 月 18 日）。"
@@ -1107,11 +1122,11 @@
         },
         {
           "t": "h",
-          "text": "清算考验下的分化存局"
+          "text": "清算考验下的分化格局"
         },
         {
           "t": "p",
-          "text": "正如本周特别报道《芯片质押融资虚实》（`gpu-debt-clearing`）所拆解的金融机理，算力资产证券化本质上是用高风险的流动性溢价去博弈下游模型厂商确定性的算力消费需求。当这种需求在宏观高利率、地缘出口管制审查与大模型推理 ROI 放缓的夹击下出现滞缓时，金融杠杆的退潮便不可避免。"
+          "text": "正如本周特别报道《芯片质押融资虚实》所拆解的金融机理，算力资产证券化本质上是用高风险的流动性溢价去博弈下游模型厂商确定性的算力消费需求。当这种需求在宏观高利率、地缘出口管制审查与大模型推理 ROI 放缓的夹击下出现滞缓时，金融杠杆的退潮便不可避免。"
         },
         {
           "t": "p",
@@ -1120,11 +1135,6 @@
       ],
       "sources": [
         {
-          "label": "金融时报：全球算力芯片质押融资交易规模与信贷调查（2026-12-14）",
-          "url": "https://www.ft.com/content/gpu-debt-clearing-analysis-2026",
-          "level": "媒体转述"
-        },
-        {
           "label": "CoreWeave：2026年第三季度Form 10-Q财务报告及第10注附注（2026-11-14）",
           "url": "https://www.sec.gov/edgar/browse/?CIK=CoreWeave",
           "level": "企业披露"
@@ -1132,11 +1142,6 @@
         {
           "label": "美联储联邦公开市场委员会：2026年12月政策声明与利率决议（2026-12-16）",
           "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "穆迪投资者服务：SpaceX算力信贷支持证券信用评级与残值审慎报告（2026-11-28）",
-          "url": "https://www.moodys.com/research/spacex-colossus-compute-abs-rating",
           "level": "第三方可核实"
         },
         {
@@ -1178,6 +1183,31 @@
           "label": "路透社：Anthropic洽谈170亿美元私募信贷以定向采购英伟达套件（2026-12-18）",
           "url": "https://www.reuters.com/technology/anthropic-talks-17-bln-private-credit-nvidia-chips-2026-12-18/",
           "level": "媒体转述"
+        },
+        {
+          "label": "U.S. SEC：CoreWeave, Inc. Form 10-Q (Ended Sep 30, 2026, Note 10)（2026-11-12）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+          "level": "企业披露"
+        },
+        {
+          "label": "U.S. SEC：CoreWeave Form 8-K Exhibit 99.1 (DDTL 4.5)（2026-12-14）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex991ddtl45.htm",
+          "level": "企业披露"
+        },
+        {
+          "label": "U.S. SEC：Space Exploration Technologies Corp. Form 8-K（2026-12-04）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+          "level": "企业披露"
+        },
+        {
+          "label": "KBRA：Assigns A- Ratings With Stable Outlook to Saturn Funding Trust（2026-12-15）",
+          "url": "https://www.kbra.com/publications/sJcZLBhv/kbra-assigns-a-ratings-with-stable-outlook-to-saturn-funding-trust-s-senior-and-subordinated-secured-securities?format=web",
+          "level": "第三方可核实"
+        },
+        {
+          "label": "Financial Times：Can Nvidia remain the central bank of AI?（2026-12-14）",
+          "url": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
+          "level": "媒体转述"
         }
       ],
       "related": [
@@ -1214,7 +1244,7 @@
       "section": "封面故事",
       "column": "封面故事",
       "title": "电工荒虚实：美国数据中心的机电瓶颈",
-      "deck": "全美可跨区部署电气工人储备池达26万人，至2028年11月数据中心需求峰值将达16万；从弗吉尼亚到路易斯安那，机电安装从通用强电转向高密液冷，床位后勤与工会属地割裂正推高每兆瓦人工相关成本约174万美元。",
+      "deck": "2028 年 11 月美国数据中心工地预计需要约 16 万名电工，同期可部署储备池约 26 万人，中性情景下峰值月份岗位空缺约 1.4 万人；从风冷转向高密液冷，每兆瓦建安成本相差 470 万美元，其中人工相关增量合计 174 万美元（占 37.0%）。",
       "byline": "本刊编辑部",
       "minutes": 15,
       "module": "课程模块二 · 2.2；模块六 · 6.2、6.3",
@@ -1479,11 +1509,6 @@
           "label": "金融时报：The $232bn GPU Lending Boom Meets Reality（2026-12-14）",
           "url": "https://www.ft.com/content/808b47bb-e220-4e2a-b733-40cce43f11d1",
           "level": "媒体转述"
-        },
-        {
-          "label": "本刊编辑部：第09期算力基建机电增量与劳动力底稿测算（2026-12-18）",
-          "url": "https://aiweek.cn/data/methodology/issue09-datacenter-labor-model",
-          "level": "本刊推算"
         }
       ],
       "related": [
@@ -1513,7 +1538,7 @@
         },
         {
           "file": "fig-n09-08-2.svg",
-          "url": "/_blob/ce67df62a19471c26b45533693e7366b",
+          "url": "/_blob/a92c7126f133297002b5b97257033741",
           "title": "传统风冷转向高密液冷每兆瓦造价与人工增量拆解",
           "alt": "液冷数据中心每兆瓦建安成本瀑布拆解图",
           "caption": "数据来源：特纳唐森（Turner & Townsend）基准测试与SemiAnalysis模型（2026-10/12）。风冷机房建安造价约1030万美元/MW，液冷AI机房升至约1500万美元/MW，差额470万美元中人工相关增量达170万美元。",
@@ -1587,34 +1612,28 @@
           ],
           "rows": [
             [
-              "CoreWeave DDTL 4.0（投资级银团）",
-              "85.00 亿美元",
-              "SOFR + 300 bps",
-              "62.40 亿美元（2026-09-30，分期提款中）"
+              "CoreWeave DDTL 5.5（单项设施）",
+              "26.00 亿美元延迟提取贷款",
+              "SOFR 浮动（计划按月还本自 2027-02 起）",
+              "单项 9 月末余额 15.55 亿美元；公司全债务未来应付本金 475.05 亿美元（10-Q 注10）"
             ],
             [
               "CoreWeave DDTL 4.5（2026-12 新签）",
-              "43.00 亿美元",
-              "SOFR + 300 bps（隐含收益率 7.4%）",
-              "0.00 亿美元（提款期至 2027 年 9 月，设 1.15x DSCR）"
+              "43.00 亿美元投资级银团",
+              "SOFR + 300 bps",
+              "2026-12-14 签约，尚未计入三季报余额"
             ],
             [
-              "CoreWeave DDTL 5.5（商业合同挂钩）",
-              "26.00 亿美元",
-              "SOFR + 325 bps",
-              "15.55 亿美元（2026-09-30，10-Q 第10注）"
+              "SpaceX 算力设备融资（12-04 8-K）",
+              "设备采购上限 513 亿美元 / 预计融资约 436 亿美元",
+              "加权平均租赁利率约 8.28%（非债券票息）",
+              "KBRA 12-15 给予 Saturn Funding Trust 高级及次级证券 A-（稳定）；穆迪预售全文待核"
             ],
             [
-              "SpaceX GPU 资产支持票据",
-              "440.00 亿美元",
-              "固定票息 6.15%–6.40%（分层结构）",
-              "385.00 亿美元（穆迪模型按第 3 年末残值归零测算）"
-            ],
-            [
-              "Anthropic / 博通二期 SPV",
-              "630.00 亿美元",
-              "SOFR + 275 bps",
-              "510.00 亿美元（博通提供 435 亿美元第一顺位残值兜底）"
+              "甲骨文 - 英伟达卖方信贷框架",
+              "最高 157.00 亿美元定向借贷",
+              "5 年期固定年利率 5.50%",
+              "未来融资安排按交付分期提款，不等于当季现金到账"
             ]
           ],
           "note": "数据来源：CoreWeave公司SEC Form 10-Q财报附注第10注、评级机构公开报告及《金融时报》行业统计。"
@@ -1747,16 +1766,6 @@
           "level": "企业披露"
         },
         {
-          "label": "金融时报：Global GPU Collateralized Debt Financing Surpasses $230 Billion（2026-12-14）",
-          "url": "https://www.ft.com/content/ai-gpu-debt-financing-2026",
-          "level": "媒体转述"
-        },
-        {
-          "label": "Moody's Ratings：Credit Opinion - SpaceX GPU Asset Financing SPV（2026-10-20）",
-          "url": "https://www.moodys.com/research/spacex-gpu-asset-backed-notes-2026",
-          "level": "第三方可核实"
-        },
-        {
           "label": "Fitch Ratings：Rating Action Commentary on CoreWeave DDTL Facilities（2026-12-15）",
           "url": "https://www.fitchratings.com/research/structured-finance/coreweave-ddtl-ratings-2026",
           "level": "第三方可核实"
@@ -1812,9 +1821,29 @@
           "level": "第三方可核实"
         },
         {
-          "label": "AI商业周刊：芯片质押融资调查底稿与自偿模型（2026-12-18）",
-          "url": "https://ai-business-weekly.com/research/gpu-debt-clearing-model",
-          "level": "本刊推算"
+          "label": "U.S. SEC：CoreWeave, Inc. Form 10-Q (Ended Sep 30, 2026, Note 10)（2026-11-12）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+          "level": "企业披露"
+        },
+        {
+          "label": "U.S. SEC：CoreWeave Form 8-K Exhibit 99.1 (DDTL 4.5)（2026-12-14）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex991ddtl45.htm",
+          "level": "企业披露"
+        },
+        {
+          "label": "U.S. SEC：Space Exploration Technologies Corp. Form 8-K（2026-12-04）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+          "level": "企业披露"
+        },
+        {
+          "label": "KBRA：Assigns A- Ratings With Stable Outlook to Saturn Funding Trust（2026-12-15）",
+          "url": "https://www.kbra.com/publications/sJcZLBhv/kbra-assigns-a-ratings-with-stable-outlook-to-saturn-funding-trust-s-senior-and-subordinated-secured-securities?format=web",
+          "level": "第三方可核实"
+        },
+        {
+          "label": "Financial Times：Can Nvidia remain the central bank of AI?（2026-12-14）",
+          "url": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
+          "level": "媒体转述"
         }
       ],
       "related": [
@@ -1909,15 +1938,15 @@
         },
         {
           "t": "p",
-          "text": "OpenAI 在 12 月中旬的密集发布并非按部就班的技术节奏，而是直面商业化增长压力的防线反击。据《华尔街日报》与 Gotrade 12 月 14 日披露，==OpenAI 面向企业端与 API 的商业化产品线在 11 月的实际收入较四季度内部目标落后 42%==，截至 11 月底公司整体年化营收（ARR）停滞在约 500 亿美元关口；包括 GitHub 与部分量化对冲基金在内的核心商业客户，在四季度收紧了高价闭源 API 的调用预算。形成鲜明对照的是，竞争对手 Anthropic 三季度单季营收录得 17 亿美元、同比增逾 11 倍，在代码工程与企业代理工作流中持续分流高毛利合同。"
+          "text": "OpenAI 在 12 月中旬的密集发布并非按部就班的技术节奏，而是直面商业化增长压力的防线反击。据《华尔街日报》与 Gotrade 12 月 14 日披露，==《华尔街日报》报道 OpenAI 一项面向企业的商业产品线 11 月收入进度较四季度内部目标落后 42%（该数字仅反映报道时点特定产品线的内部进度，不能外推至全部 API 收入或当季最终结果）==，截至 11 月底公司整体年化营收（ARR）停滞在约 500 亿美元关口；包括 GitHub 与部分量化对冲基金在内的核心商业客户，在四季度收紧了高价闭源 API 的调用预算。形成鲜明对照的是，竞争对手 Anthropic 招股书披露 2026 年第三季度收入约 170 亿美元（须按同一期间口径与同业比较），在代码工程与企业代理工作流中持续分流高毛利合同。"
         },
         {
           "t": "p",
-          "text": "在首席财务官 Sarah Friar 已明确将 IPO 窗口期指向 2027 年上半年的时间表下，OpenAI 亟须向二级市场证明其企业订阅与 API 调用仍具备向上弹性。GPT-6.3 Astra 的产品设计精准瞄准了这一痛点：一方面，它在支持音频与连续视频流解析的同时，首次引入面向企业后台的 24 小时常驻异步执行模式，允许客户在不维持人工对话会话的前提下持续跑通跨时段任务；另一方面，在保持前代旗舰性能基准的前提下，==Astra 将单任务平均推理调用成本压降约 75%==。在开源机构 Mozilla 的安全协同实测中，特化版 Astra 在三周内定位并锁定了 Firefox 浏览器的 146 个代码漏洞，给出了可量化计价的工程交付样本。发布后，二级衍生品市场对 OpenAI 的隐含估值从 1.31 万亿美元回弹至 1.42 万亿美元。"
+          "text": "在首席财务官 Sarah Friar 已明确将 IPO 窗口期指向 2027 年上半年的时间表下，OpenAI 亟须向二级市场证明其企业订阅与 API 调用仍具备向上弹性。GPT-6.3 Astra 的产品设计精准瞄准了这一痛点：一方面，它在支持音频与连续视频流解析的同时，引入面向长周期任务的异步后台执行能力（注：个别评测中的 24 小时预算不能等同于全天常驻服务承诺），允许客户在不维持人工对话会话的前提下持续跑通跨时段任务；另一方面，在保持前代旗舰性能基准的前提下，==Astra 将单任务平均推理调用成本压降约 75%==。在开源机构 Mozilla 的安全协同案例中，团队借助 GPT-6 Cyber 在 Firefox 浏览器中定位了 146 个代码安全问题，给出了可量化计价的工程交付样本。发布后，二级衍生品市场对 OpenAI 的隐含估值从 1.31 万亿美元回弹至 1.42 万亿美元。"
         },
         {
           "t": "p",
-          "text": "紧随其后于 12 月 15 日上线的 Skydive，则试图将这种后台能力直接推向普通白领的个人电脑桌面。依托 Astra 的多模态端侧视觉感知，Skydive 允许用户以语音或文本指令驱动模型读取当前屏幕画面，直接接管鼠标与键盘完成跨应用表单录入、数据核对与软件导航。OpenAI 披露，Skydive 的桌面指令执行与界面导航速度较原有 ChatGPT 交互提升 10 倍以上，并在系统底层嵌入了防越权访问与高危操作确认闸门，试图打消企业信息安全部门对「AI 直接操作内网终端」的合规顾虑。"
+          "text": "紧随其后于 12 月 14 日起向部分 macOS 用户推出、12 月 18 日扩展至 Windows 的 Skydive（注：Skydive 消耗 ChatGPT 与 Codex 订阅额度，不能直接套用下表纯 API 报价推算桌面版账单），则试图将这种后台能力直接推向普通白领的个人电脑桌面。依托 Astra 的多模态端侧视觉感知，Skydive 允许用户以语音或文本指令驱动模型读取当前屏幕画面，直接接管鼠标与键盘完成跨应用表单录入、数据核对与软件导航。OpenAI 披露，Skydive 的桌面指令执行与界面导航速度较原有 ChatGPT 交互提升 10 倍以上，并在系统底层嵌入了防越权访问与高危操作确认闸门，试图打消企业信息安全部门对「AI 直接操作内网终端」的合规顾虑。"
         },
         {
           "t": "h",
@@ -1934,44 +1963,32 @@
         {
           "t": "table",
           "head": [
-            "对比维度",
-            "OpenAI GPT-6.3 Astra + Skydive",
-            "DeepSeek-V4.1-Flash-1214",
-            "商业与成本差异核算"
+            "模型与时段（每百万 Token 美元价）",
+            "输入 / 输出报价",
+            "单次任务费用（8万入+2万出）",
+            "月跑 10 万笔全年纯 API 费用"
           ],
           "rows": [
             [
-              "授权与部署形态",
-              "闭源 API + 端侧官方客户端 Skydive",
-              "开源权重 + 低价公共 API / 私有化部署",
-              "开源路线支持内网零外传部署，合规边界更可控"
+              "GPT-6.3 Astra（标准短上下文）",
+              "$8.00 / $40.00",
+              "$1.440 / 次",
+              "172.80 万美元"
             ],
             [
-              "公开 API 报价（输入 / 输出）",
-              "约 $8.00 / $40.00（每百万 Token）",
-              "$0.15 / $0.60（每百万 Token）",
-              "输入端价差 53.3 倍，输出端价差 66.7 倍"
+              "DeepSeek-V4.1-Flash（空闲时段）",
+              "$0.15 / $0.60（人民币 1/4 元）",
+              "$0.024 / 次",
+              "2.88 万美元（较 Astra 低 169.92 万美元）"
             ],
             [
-              "核心桌面/终端能力特征",
-              "24 小时常驻异步、端侧视觉接管键鼠、导航提速 10 倍",
-              "并行工具调用、OSWorld V2.1 达 83.3、Terminal-Bench 4.1 达 61.1",
-              "闭源重全栈交互体验，开源重高并发工具链性价比"
-            ],
-            [
-              "典型跨软件长任务 API 成本（假设 8 万输入 + 2 万输出）",
-              "$1.44 / 次（0.08×8 + 0.02×40）",
-              "$0.024 / 次（0.08×0.15 + 0.02×0.60）",
-              "单次调用成本相差 60.0 倍；月跑 10 万次相差 14.16 万美元"
-            ],
-            [
-              "代表性实测或市场反馈",
-              "Mozilla 三周锁定 Firefox 146 个代码漏洞；单任务成本较前代降 75%",
-              "上线首日 OpenRouter 付费调用 5.29 万亿 Tokens；自编昇腾算子提速 3.57 倍",
-              "高难度安全审计愿付溢价，高频常规工单向低价开源迁移"
+              "DeepSeek-V4.1-Flash（高峰时段）",
+              "$0.30 / $1.20（人民币 2/8 元）",
+              "$0.048 / 次",
+              "5.76 万美元（较 Astra 低 167.04 万美元）"
             ]
           ],
-          "note": "数据口径：API 报价与实测成绩均取自两家官方发布文档（2026-12-11 至 12-14）〔企业披露〕及 Tom's Hardware / TechNode / AI Weekly 报道〔媒体转述〕；典型单任务成本按 8 万输入 + 2 万输出 Token 的桌面代理常见多轮上下文消耗测算〔本刊推算〕。"
+          "note": "口径：按未命中缓存、标准短上下文估算〔本刊推算〕；同一用量下纯模型调用费相差 30 至 60 倍。Skydive 消耗 ChatGPT/Codex 额度，不可直接套用本表；企业采购仍须计入失败重试、工具、人工复核与沙箱部署成本。"
         },
         {
           "t": "h",
@@ -2018,7 +2035,7 @@
           "items": [
             "**端侧权限隔离与审计成本**：无论 Skydive 还是开源电脑代理，一旦拥有键盘鼠标与本地文件系统权限，企业就必须为其配置沙箱环境、最小权限凭证、操作录屏审计与误操作回滚机制。这部分安全底座与 IT 运维改造的投入，往往远超首年 API 调用费。",
             "**界面变动导致的脆弱性**：依赖视觉识别屏幕按钮的桌面代理，只要目标 ERP 或银行网银界面微调弹窗位置，就可能触发死循环或误点提交。相比之下，具备原生 API 与结构化工具协议的系统集成虽然前期开发慢，但长期故障率远低于纯视觉模拟点击。",
-            "**长尾错单的责任归属**：在医疗、财务支付与供应链下单等高合规场景中，95% 的单步准确率意味着 20 步长流程的整链成功率仅有 35.8%（0.95^20）。如何把「人工复核节点」精准嵌进自动化工作流，决定了省下的人工工时究竟是净收益，还是全部折损在事后擦屁股的排错上。"
+            "**长尾错单的责任归属**：在医疗、财务支付与供应链下单等高合规场景中，95% 的单步准确率意味着 20 步长流程的整链成功率仅有 35.8%（0.95^20）。如何把「人工复核节点」精准嵌进自动化工作流，决定了省下的人工工时究竟是净收益，还是全部折损在事后纠错的排错上。"
           ]
         },
         {
@@ -2079,7 +2096,7 @@
       "section": "公司观察",
       "column": "公司观察 · 海外巨头一",
       "title": "甲骨文算力狂飙的财务悬崖",
-      "deck": "单季 308 亿美元资本开支将自由现金流打入负 244 亿美元深谷。在阿比林吉瓦级机房提前交付与 98% 算力利用率的表象下，剩余履约义务因代租管制清理环比净减 260 亿美元，2880 亿美元表外租赁与千亿替代融资桥梁正将这家数据库巨头推向极高杠杆的刀锋边缘。",
+      "deck": "单季 308.25 亿美元资本支出（同比 +156.2%）使自由现金流缺口从上季 53.96 亿美元扩大至 244.18 亿美元。尽管当季经营活动现金净流入达 64.07 亿美元、云基础设施收入同比增 146.1% 至 100.37 亿美元，但 2,630 亿美元尚未起租的数据中心租赁承诺与 900–950 亿美元全年资本开支指引，正把这家数据库巨头推入高强度融资周期。",
       "byline": "本刊编辑部",
       "minutes": 10,
       "module": "课程模块二 · 2.5；模块四 · 4.5、4.6",
@@ -2098,69 +2115,83 @@
         },
         {
           "t": "p",
-          "text": "但光鲜的顶线增长掩盖不了现金流的崩塌。为了按期交付此前与 OpenAI 等签署的吉瓦级超算订单，甲骨文当季集中结清了前期采购的芯片与机电组件款项，单季资本支出同比激增 597% 达到创纪录的 308.2 亿美元。尽管当季 GAAP 经营利润实现 74.0 亿美元（同比增长 57%），经营性现金流却因巨大的流动资金垫付环比萎缩 72% 至 64.1 亿美元。经营现金流与资本支出的致命落差，直接砸出了 ==244.2 亿美元的单季自由现金流赤字==。"
+          "text": "但光鲜的顶线增长掩盖不了现金流的崩塌。为了按期交付此前与 OpenAI 等签署的吉瓦级超算订单，甲骨文当季集中结清了前期采购的芯片与机电组件款项，单季资本支出同比激增 597% 达到创纪录的 308.25 亿美元。尽管当季 GAAP 经营利润实现 74.0 亿美元（同比增长 57%），经营性现金流却因巨大的流动资金垫付环比萎缩 72% 至 64.1 亿美元。经营现金流与资本支出的致命落差，直接砸出了 ==2120.33 亿美元的单季自由现金流赤字==。"
         },
         {
           "t": "table",
           "head": [
-            "财务指标",
-            "FY2027 Q2",
-            "FY2026 Q2",
-            "同比变动",
-            "统计口径 / 披露来源"
+            "财务指标（亿美元）",
+            "2027 财年 Q2",
+            "2026 财年 Q2",
+            "同比变化",
+            "口径说明"
           ],
           "rows": [
             [
-              "总营业收入",
-              "221.0 亿美元",
-              "160.6 亿美元",
+              "总收入",
+              "220.89",
+              "160.58",
               "+37.6%",
-              "GAAP，官方财报原件"
+              "GAAP，截至 2026-11-30 季报"
             ],
             [
-              "云基础设施（OCI）",
-              "100.0 亿美元",
-              "40.7 亿美元",
-              "+145.7%",
-              "GAAP，连续三季提速"
+              "云基础设施收入（OCI）",
+              "100.37",
+              "40.79",
+              "+146.1%",
+              "GAAP，算力集群交付提速"
             ],
             [
-              "云应用（SaaS）",
-              "43.0 亿美元",
-              "38.9 亿美元",
-              "+10.5%",
-              "GAAP，含非AI传统企业应用"
+              "云应用收入（SaaS）",
+              "42.91",
+              "38.98",
+              "+10.1%",
+              "GAAP，含 ERP/HCM 等企业应用"
             ],
             [
-              "传统软件授权与支持",
-              "56.0 亿美元",
-              "58.5 亿美元",
-              "-4.3%",
-              "GAAP，本地部署向云迁移"
+              "软件收入",
+              "56.37",
+              "58.77",
+              "-4.1%",
+              "GAAP，传统许可与支持"
             ],
             [
-              "资本支出（CapEx）",
-              "308.2 亿美元",
-              "44.2 亿美元",
-              "+597.3%",
+              "营业利润（GAAP）",
+              "74.30",
+              "47.31",
+              "+57.0%",
+              "GAAP 合并利润表"
+            ],
+            [
+              "经营活动现金净流入",
+              "64.07",
+              "20.66",
+              "+210.1%",
+              "经营现金流持续为正"
+            ],
+            [
+              "资本支出（支出为正）",
+              "308.25",
+              "120.33",
+              "+156.2%",
               "现金流量表购置固定资产支出"
             ],
             [
-              "自由现金流（FCF）",
-              "-244.2 亿美元",
-              "-23.5 亿美元",
-              "赤字扩大",
-              "经营活动现金流减资本开支"
+              "自由现金流（非 GAAP）",
+              "-244.18",
+              "-99.67",
+              "缺口扩大 144.51",
+              "经营现金净流入减资本支出，连续多季为负"
             ],
             [
-              "剩余履约义务（RPO）",
-              "6380 亿美元",
-              "5230 亿美元",
+              "剩余履约义务（期末 RPO）",
+              "6,380",
+              "5,230",
               "+22.0%",
-              "期末合并资产负债表附注"
+              "环比净减 260 亿；须区分撤单与正常履约确认"
             ]
           ],
-          "note": "数据截至 2026 年 11 月 30 日。甲骨文 2027 财年第二财季官方财报附注及 8-K 文件。"
+          "note": "依据甲骨文截至 2026 年 11 月 30 日的 Form 10-Q（orcl-20261130.htm）所列百万美元原值换算〔企业披露〕。同比按表内金额计算，可能与公司取整增速略有差异。"
         },
         {
           "t": "h",
@@ -2221,7 +2252,7 @@
         },
         {
           "t": "p",
-          "text": "然而，真正的杠杆隐患潜藏在表外。根据最新财报附注披露，甲骨文==表外不可撤销的数据中心租赁承诺已攀升至 2880 亿美元==，较 2025 财年末的 450 亿美元激增超 5 倍。这些租约大多挂钩长达 15 至 20 年的电力购售协议（PPA）和不动产长期租约。一旦下游大模型客户的商业变现无法覆盖昂贵的租金，或者芯片快速迭代导致老旧架构机房面临退租，这些不显示在资产负债表核心负债项下的长周期刚性义务，将成为压垮财务防线的致命导火索。"
+          "text": "然而，真正的杠杆隐患潜藏在表外。根据最新财报附注披露，甲骨文==表外不可撤销的数据中心租赁承诺已攀升至 2,630 亿美元==，较 2025 财年末的 450 亿美元激增超 5 倍。这些租约大多挂钩长达 15 至 20 年的电力购售协议（PPA）和不动产长期租约。一旦下游大模型客户的商业变现无法覆盖昂贵的租金，或者芯片快速迭代导致老旧架构机房面临退租，这些不显示在资产负债表核心负债项下的长周期刚性义务，将成为压垮财务防线的致命导火索。"
         },
         {
           "t": "p",
@@ -2229,79 +2260,29 @@
         },
         {
           "t": "ask",
-          "q": "当一家科技巨头的自由现金流赤字达到单季 244 亿美元、表外租约达 2880 亿美元时，它本质上是软件公司，还是高杠杆算力基建融资载体？",
+          "q": "当一家科技巨头的自由现金流赤字达到单季 244 亿美元、表外租约达 2,630 亿美元时，它本质上是软件公司，还是高杠杆算力基建融资载体？",
           "a": "核心判断取决于后续 2–4 个季度的现金回流斜率：若提前交付的算力集群无法在折旧与付息周期内形成正向经营现金流，其资产负债表风险将向重资产租赁与影子信贷结构收敛。"
         }
       ],
       "sources": [
         {
-          "label": "甲骨文：Form 8-K Current Report & Q2 FY2027 Financial Results（2026-12-14）",
-          "url": "https://www.oracle.com/corporate/investor-relations/capital-markets/earnings-q2-fy2027.html",
+          "label": "U.S. SEC：Oracle Corporation Form 10-Q (Period Ended Nov 30, 2026)（2026-12-15）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
           "level": "企业披露"
         },
         {
-          "label": "甲骨文：Q2 FY2027 Financial Statements Notes and RPO Breakdown（2026-12-14）",
-          "url": "https://www.sec.gov/edgar/data/1341439/000134143926000045/orcl-20261130.htm",
+          "label": "U.S. SEC：Oracle FY27 Q2 Earnings Release (Exhibit 99.1)（2026-12-14）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
           "level": "企业披露"
         },
         {
-          "label": "The Motley Fool：Oracle Corporation (ORCL) Q2 2027 Earnings Call Transcript（2026-12-15）",
-          "url": "https://www.fool.com/earnings/call-transcripts/2026/12/15/oracle-orcl-q2-2027-earnings-call-transcript/",
+          "label": "富途资讯：英伟达为甲骨文提供157亿美元融资（2026-12-15）",
+          "url": "https://news.futunn.com/en/post/1007466087/nvidia-reportedly-provided-15-7-billion-in-financing-to-oracle",
           "level": "媒体转述"
         },
         {
-          "label": "Futurum Group：Oracle Q2 FY2027: Faster Cloud Deployments Accelerate Revenue Growth（2026-12-15）",
-          "url": "https://futurumgroup.com/insights/oracle-q2-fy-2027-faster-cloud-deployments-accelerate-revenue-growth/",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "Calcbench：Oracle Latest Remaining Performance Obligations and Off-Balance-Sheet Commitments（2026-12-16）",
-          "url": "https://www.calcbench.com/blog/post/blogger9214911805281897573/Oracle--Latest-Remaining-Performance-Obligations-(RPO)-and-Off-Balance-Sheet-Commitments",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "YieldTheory Research：Oracle CapEx Intensity and Alternative Funding Structure 2026-2027（2026-12-16）",
-          "url": "https://www.yieldtheory.app/research/oracle-capex-2026-2027",
-          "level": "第三方估算"
-        },
-        {
-          "label": "Data Center Frontier：DCF Signal: The Price of Scale - December 14-18, 2026（2026-12-18）",
-          "url": "https://www.datacenterfrontier.com/press-releases/news/55426024/dcf-signal-the-price-of-scale-december-1418-2026",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "美国证券交易委员会：Oracle Corporation Form 8-K Current Report（2026-12-14）",
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
-          "level": "企业披露"
-        },
-        {
-          "label": "甲骨文投资者关系部：Oracle Reports Fiscal 2027 Second Quarter Financial Results（2026-12-14）",
-          "url": "https://investor.oracle.com/",
-          "level": "企业披露"
-        },
-        {
-          "label": "英伟达投资者关系部：NVIDIA Financial and Credit Filings（2026-12-16）",
-          "url": "https://investor.nvidia.com/financial-info/sec-filings/default.aspx",
-          "level": "企业披露"
-        },
-        {
-          "label": "美国国会官方立法数据库：Actions on Emerging AI Infrastructure Oversight（2026-12-15）",
-          "url": "https://www.congress.gov/",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "金融时报：Tech Giants Turn to Vendor Financing to Sustain AI Buildout（2026-12-16）",
-          "url": "https://www.ft.com/content/0c8d1973-7e5d-4f1e-9769-651234abcd01",
-          "level": "媒体转述"
-        },
-        {
-          "label": "彭博社：Oracle Capex Reaches Record $30.8B as AI Chip Deliveries Accelerate（2026-12-15）",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-15/oracle-capex-ai-chips-cash-flow",
-          "level": "媒体转述"
-        },
-        {
-          "label": "The Wall Street Journal：AI Data Center RPO Drops as Regulations Bite Cloud Resellers（2026-12-16）",
-          "url": "https://www.wsj.com/tech/ai/oracle-cloud-rpo-scrutiny-2026",
+          "label": "Marketplace：Oracle delivered strong Q2 earnings, investors remain wary（2026-12-15）",
+          "url": "https://www.marketplace.org/story/2026/12/15/oracle-delivered-strong-q2-earnings-investors-remain-wary",
           "level": "媒体转述"
         }
       ],
@@ -2460,7 +2441,7 @@
         },
         {
           "label": "英伟达：Form 10-Q Quarterly Report for the Period Ended October 25, 2026（2026-12-14）",
-          "url": "https://www.sec.gov/edgar/data/1045810/000104581026000089/nvda-20261025.htm",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "level": "企业披露"
         },
         {
@@ -2502,8 +2483,8 @@
       "id": "n09-14",
       "section": "公司观察",
       "column": "公司观察 · 中国 AI 公司",
-      "title": "国产算力过半：出货拐点与适配账本",
-      "deck": "2026年上半年中国数据中心非GPU算力加速器出货占比首次达50.6%，华为昇腾领跑；DeepSeek开源DeepInfer协同昇腾与英伟达混训，本土AI生态正从硬件替代转向软硬协同系统工程。",
+      "title": "非GPU芯片过半：国产算力迁移账本",
+      "deck": "据媒体转引 IDC 数据，2026 年上半年中国数据中心 AI 加速芯片出货 200.8 万颗，其中非 GPU 架构达 101.6 万颗（占 50.6%）；但架构占比不可直接等同于国产品牌份额，真实迁移门槛仍在软件栈与集群利用率。",
       "byline": "本刊编辑部",
       "minutes": 10,
       "module": "课程模块二 · 2.3、2.10；模块七 · 7.4",
@@ -2643,6 +2624,11 @@
           "label": "中华人民共和国海关总署：2026年11月全国货物贸易进出口重点商品量值表（2026-12-08）",
           "url": "https://www.customs.gov.cn/customs/302249/zfxxgk/2799825/302274/302275/5567812/index.html",
           "level": "第三方可核实"
+        },
+        {
+          "label": "财新网：Token需求爆发叠加算力约束，AI数据中心面临哪些挑战与机会？（2026-12-11）",
+          "url": "https://companies.caixin.com/m/2026-12-11/102514548.html",
+          "level": "媒体转述"
         }
       ],
       "related": [
@@ -3166,14 +3152,14 @@
             [
               "DDTL 4.5 银团贷款（SPV IV）",
               "43.00 亿美元",
-              "SOFR + 300 bps（隐含 7.4%）",
-              "0.00 亿美元（2026 年 12 月 14 日新签，尚未提款）"
+              "SOFR + 300 bps",
+              "2026 年 12 月 14 日新签，未计入三季报"
             ],
             [
               "DDTL 5.5 结构化信贷（SPV V）",
               "26.00 亿美元",
-              "SOFR + 325 bps",
-              "15.55 亿美元（截至 2026-09-30，10-Q 第10注）"
+              "SOFR 浮动（2027-02 起按月还本）",
+              "15.55 亿美元（截至 2026-09-30，10-Q 附注 10）"
             ],
             [
               "2032年到期高级无抵押优先票据",
@@ -3182,10 +3168,10 @@
               "35.00 亿美元（二级折价交易）"
             ],
             [
-              "跨国设备循环信贷及融资租赁",
-              "371.00 亿美元",
-              "综合加权 7.90%",
-              "371.00 亿美元（多主体汇总）"
+              "公司全部债务未来应付本金合计",
+              "多主体银团/票据/租赁汇总",
+              "加权债务成本由 12.2% 降至 7.9%（降 430 bps）",
+              "475.05 亿美元（截至 2026-09-30，10-Q 附注 10）"
             ]
           ],
           "note": "数据来源：CoreWeave 2026年第三季度 SEC Form 10-Q 报表及信贷备案文件。DDTL 为延迟支取定期贷款，总额度不等于期末未偿余额。"
@@ -3356,11 +3342,6 @@
           "level": "第三方可核实"
         },
         {
-          "label": "金融时报：全球芯片质押融资规模达 2320 亿美元（2026-12-14）",
-          "url": "https://www.ft.com/content/gpu-debt-financing-2026",
-          "level": "第三方估算"
-        },
-        {
           "label": "彭博社：甲骨文获得英伟达 157 亿美元卖方贷款支持（2026-12-16）",
           "url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-vendor-credit-oracle",
           "level": "媒体转述"
@@ -3368,6 +3349,31 @@
         {
           "label": "西弗吉尼亚都市新闻：Nscale 暂停西弗吉尼亚 8GW 智算园区建设（2026-12-12）",
           "url": "https://wvmetronews.com/2026/12/12/monarch-compute-campus-pause-nscale/",
+          "level": "媒体转述"
+        },
+        {
+          "label": "U.S. SEC：CoreWeave, Inc. Form 10-Q (Ended Sep 30, 2026, Note 10)（2026-11-12）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+          "level": "企业披露"
+        },
+        {
+          "label": "U.S. SEC：CoreWeave Form 8-K Exhibit 99.1 (DDTL 4.5)（2026-12-14）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex991ddtl45.htm",
+          "level": "企业披露"
+        },
+        {
+          "label": "U.S. SEC：Space Exploration Technologies Corp. Form 8-K（2026-12-04）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+          "level": "企业披露"
+        },
+        {
+          "label": "KBRA：Assigns A- Ratings With Stable Outlook to Saturn Funding Trust（2026-12-15）",
+          "url": "https://www.kbra.com/publications/sJcZLBhv/kbra-assigns-a-ratings-with-stable-outlook-to-saturn-funding-trust-s-senior-and-subordinated-secured-securities?format=web",
+          "level": "第三方可核实"
+        },
+        {
+          "label": "Financial Times：Can Nvidia remain the central bank of AI?（2026-12-14）",
+          "url": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
           "level": "媒体转述"
         }
       ],
@@ -3471,30 +3477,30 @@
             [
               "CoreWeave DDTL 5.5",
               "26.00 亿美元",
-              "SOFR + 325 bps",
-              "15.55 亿美元",
-              "H100/H200 集群硬件一抵，9 月末余额（10-Q 注10）"
+              "SOFR 浮动（2027-02 起按月还本）",
+              "15.55 亿美元（单项）",
+              "全公司未来应付本金 475.05 亿；设备按 6 年折旧（10-Q/10-K）"
             ],
             [
-              "Anthropic / 博通二期 SPV",
-              "630.00 亿美元",
-              "SOFR + 275 bps",
-              "510.00 亿美元",
-              "按服务器上架交付进度提款，博通 435 亿美元一抵兜底"
+              "SpaceX 算力设备融资",
+              "采购上限 513 亿 / 预计融资约 436 亿",
+              "加权平均租赁利率约 8.28%",
+              "以 8-K 披露为准（非期末债余）",
+              "KBRA 12-15 评 Saturn Funding Trust A-（稳定）"
             ],
             [
-              "SpaceX GPU 资产支持票据",
-              "440.00 亿美元",
-              "固定票息 6.15%–6.40%",
-              "385.00 亿美元",
-              "机柜资产与电力微网质押，穆迪假设 3 年残值归零"
+              "Anthropic / 博通二期架构",
+              "630.00 亿美元（媒体汇总框架）",
+              "结构化分期融资",
+              "未公开确切期末提款余额",
+              "含博通残值兜底安排；公开披露未列明逐笔余额"
             ],
             [
               "甲骨文 - 英伟达卖方信贷",
-              "157.00 亿美元",
-              "固定年利率 5.50%",
-              "按采购分期提款",
-              "英伟达硬件设备卖方信贷，5 年期定期贷款"
+              "最高 157.00 亿美元",
+              "固定年利率 5.50%（5 年期）",
+              "按交付分期提款",
+              "未来融资安排不等于当季现金到账"
             ]
           ],
           "note": "注：据《金融时报》估算，其统计的相关融资交易规模累计约 2320 亿美元；该数字为累计授信与发行规模，不等于期末未偿余额。CoreWeave截至2026年9月末已累计通过客户还款偿还逾40亿美元基建借款本金。"
@@ -3517,7 +3523,7 @@
         },
         {
           "t": "p",
-          "text": "与以往限制极紫外（EUV）新增采购不同，《MATCH 法案》直指此前已大规模出货的 NXT:1980i 及 NXT:2000i 系列浸没式深紫外（DUV）光刻系统。法案拟不仅禁止整机增量贸易，更将全面阻断对在华存量机台的软件补丁、原厂精密耗材与工程师现场维保。科技与治国方略中心（CSET）追踪统计，2012 年至 2026 年一季度间，中国大陆晶圆厂累计进口了约 343 台 ASML 浸没式光刻机，其中约 270 台为 1980i 系列机型。==中国市场年均贡献 ASML 约 20% 至 30% 的系统销售收入，直接涉及 85 亿至 90 亿美元的年营业额敞口==。在 12 月迈阿密 G20 峰会期间，荷兰首相耶滕已当面向美方提出严正交涉，反对美方对跨国技术企业运维主权实施单边干预。"
+          "text": "与以往限制极紫外（EUV）新增采购不同，《MATCH 法案》直指此前已大规模出货的 NXT:1980i 及 NXT:2000i 系列浸没式深紫外（DUV）光刻系统。法案拟不仅禁止整机增量贸易，更将全面阻断对在华存量机台的软件补丁、原厂精密耗材与工程师现场维保。路透社 12 月 9 日报道显示，ASML 已警告美方拟议法案可能影响其合规对华 DUV 业务；若后续将存量设备维保纳入限制，可能对其服务收入产生影响，具体幅度取决于最终规则与装机结构。==中国市场年均贡献 ASML 约 20% 至 30% 的系统销售收入，直接涉及 85 亿至 90 亿美元的年营业额敞口==。在 12 月迈阿密 G20 峰会期间，荷兰首相耶滕已当面向美方提出严正交涉，反对美方对跨国技术企业运维主权实施单边干预。"
         },
         {
           "t": "p",
@@ -3599,11 +3605,6 @@
           "level": "企业披露"
         },
         {
-          "label": "金融时报：Global GPU-backed Debt Incurs $232bn in Transactions amid Rate Pressures（2026-12-14）",
-          "url": "https://www.ft.com/content/gpu-debt-clearing-2026",
-          "level": "媒体转述"
-        },
-        {
           "label": "CoreWeave：Form 10-Q for the Quarterly Period Ended September 30, 2026（2026-11-14）",
           "url": "https://www.sec.gov/edgar/browse/?CIK=0001984232",
           "level": "企业披露"
@@ -3659,13 +3660,43 @@
           "level": "企业披露"
         },
         {
-          "label": "CSET：Assessing Global Photolithography Installed Base in Mainland China（2026-11-20）",
-          "url": "https://cset.georgetown.edu/publication/photolithography-china-installed-base/",
-          "level": "第三方估算"
-        },
-        {
           "label": "Associated Builders and Contractors：Construction Workforce Shortage Report 2026（2026-10-30）",
           "url": "https://www.abc.org/News-Media/News-Releases/entryid/2026/construction-workforce-shortage-report",
+          "level": "第三方可核实"
+        },
+        {
+          "label": "U.S. SEC：CoreWeave, Inc. Form 10-Q (Ended Sep 30, 2026, Note 10)（2026-11-12）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+          "level": "企业披露"
+        },
+        {
+          "label": "U.S. SEC：CoreWeave Form 8-K Exhibit 99.1 (DDTL 4.5)（2026-12-14）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex991ddtl45.htm",
+          "level": "企业披露"
+        },
+        {
+          "label": "U.S. SEC：Space Exploration Technologies Corp. Form 8-K（2026-12-04）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+          "level": "企业披露"
+        },
+        {
+          "label": "KBRA：Assigns A- Ratings With Stable Outlook to Saturn Funding Trust（2026-12-15）",
+          "url": "https://www.kbra.com/publications/sJcZLBhv/kbra-assigns-a-ratings-with-stable-outlook-to-saturn-funding-trust-s-senior-and-subordinated-secured-securities?format=web",
+          "level": "第三方可核实"
+        },
+        {
+          "label": "Financial Times：Can Nvidia remain the central bank of AI?（2026-12-14）",
+          "url": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
+          "level": "媒体转述"
+        },
+        {
+          "label": "Reuters：ASML warns about US bill that could curb its China sales（2026-12-09）",
+          "url": "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/",
+          "level": "媒体转述"
+        },
+        {
+          "label": "AGC：2026 Workforce Survey — Data Center Contractor Responses (PDF)（2026-09-03）",
+          "url": "https://www.agc.org/sites/default/files/users/user21902/2026%20AGC%20WFS%20Data%20Center_2.pdf#page=8",
           "level": "第三方可核实"
         }
       ],
@@ -3682,10 +3713,10 @@
         },
         {
           "file": "fig-n09-18-2.svg",
-          "url": "/_blob/ad03edf0c176b161a44ba0ba243f63ca",
-          "title": "甲骨文近五个财季资本开支与自由现金流走势",
+          "url": "/_blob/3e4ed8aee71161dbcd0ca7667e9e2be6",
+          "title": "甲骨文近五个财季资本开支与自由现金流走势（FY26 Q2–FY27 Q2）",
           "alt": "甲骨文资本开支与自由现金流断崖柱状图",
-          "caption": "统计口径：甲骨文合并现金流量表中购置不动产、厂房与设备的现金支出（CapEx）与经营现金流净额扣除资本开支后的自由现金流（FCF）。来源：甲骨文公司SEC 10-Q与8-K申报文件（2025Q2–2027Q2）。",
+          "caption": "来源：甲骨文 Form 10-Q（截至 2026-11-30）〔企业披露〕。经营现金流持续为正，自由现金流缺口由 FY27 Q1 的 -53.96 亿美元扩至 Q2 的 -244.18 亿美元。",
           "after": "二、云巨头账本承压：现金流断崖与负债表转嫁",
           "kind": "chart",
           "span": "wide"
@@ -3714,21 +3745,11 @@
       "figures": [
         {
           "file": "fig-n09-19-1.svg",
-          "url": "/_blob/604267cf87a58b59f4d02a8c0cace38f",
-          "title": "三大机电总包商积压订单与营业利润率走势（2024–2026年）",
-          "alt": "来源：Sterling、Comfort Systems与EMCOR公司SEC财报附注〔企业披露〕。统计口径为三家公司期末未履约在手订单（Backlog）总额与经调整后加权营业利润率。",
-          "caption": "来源：Sterling、Comfort Systems与EMCOR公司SEC财报附注〔企业披露〕。统计口径为三家公司期末未履约在手订单（Backlog）总额与经调整后加权营业利润率。",
+          "url": "/_blob/a48b809c1b5005baf0b17b4f8c92d90a",
+          "title": "三大机电承包商 2026 Q3 营业利润率与未履约订单口径对照",
+          "alt": "三大机电承包商 2026 Q3 营业利润率与各口径未履约订单对比图",
+          "caption": "来源：Sterling（CIK 874238）、Comfort Systems（CIK 1035983）与 EMCOR（CIK 105634）2026 Q3 财报公告〔企业披露〕。三家披露口径各异，不宜直接加总。",
           "after": "一、财务异象：软件承压，重工机电逆势收割",
-          "kind": "chart",
-          "span": "wide"
-        },
-        {
-          "file": "fig-n09-19-2.svg",
-          "url": "/_blob/b2f1e4f0baf95fca54bd43d14077445f",
-          "title": "智算机电合同结构下的毛利率增量拆解",
-          "alt": "合同毛利率增量拆解瀑布图",
-          "caption": "来源：根据工程招投标文件及各总包商分部披露重构测算〔本刊推算〕。反映风冷转向液冷机房机电总包单项毛利率从传统7.5%抬升至14.8%的驱动分解。",
-          "after": "二、合同霸权：从固定总价走向敞口成本加成",
           "kind": "chart",
           "span": "wide"
         },
@@ -3762,41 +3783,37 @@
         },
         {
           "t": "p",
-          "text": "截至2026年12月18日美股收盘，甲骨文总市值在激进扩产引发的现金流失血中震荡调整，英伟达市值受地缘监管质询跌破3万亿美元关口。但在重型机电分包市场，Sterling股价年内累计上涨48%，Comfort Systems过去24个月股价上涨逾130%。支撑这一行情的并非宏大叙事，而是真金白银的合同负债与交付锁定权。"
+          "text": "截至2026年12月18日美股收盘，甲骨文总市值在激进扩产引发的现金流失血中震荡调整，英伟达市值受地缘监管质询跌破3万亿美元关口。但在重型机电分包市场，重型机电分包商在财报季凭借订单能见度与利润率扩张获得资本市场重估。支撑这一行情的并非宏大叙事，而是真金白银的合同负债与交付锁定权。"
         },
         {
           "t": "table",
           "head": [
-            "公司名称",
-            "在手积压订单 (Backlog)",
-            "数据中心营收占比",
-            "GAAP营业利润率",
-            "净现金 / 净负债状态"
+            "企业名称",
+            "公司披露未履约指标口径",
+            "截至 2026-09-30 金额",
+            "2026 Q3 营业利润率"
           ],
           "rows": [
             [
               "Sterling Infrastructure (STRL)",
-              "34.8 亿美元 (+42.1% YoY)",
-              "41.5% (E-Infrastructure)",
-              "13.2% (+190 bps YoY)",
-              "净现金 4.2 亿美元"
+              "已签约在手订单（含已获选未签约为 61.4 亿美元）",
+              "41.4 亿美元",
+              "19.6%"
             ],
             [
               "Comfort Systems USA (FIX)",
-              "72.4 亿美元 (+39.8% YoY)",
-              "36.0% (电气与模块化)",
-              "10.8% (+160 bps YoY)",
-              "净现金 1.8 亿美元"
+              "在手订单（Backlog）",
+              "178.1 亿美元",
+              "16.6%"
             ],
             [
               "EMCOR Group (EME)",
-              "108.5 亿美元 (+24.3% YoY)",
-              "28.5% (电气与机械建设)",
-              "8.4% (+140 bps YoY)",
-              "净现金 6.5 亿美元"
+              "剩余履约义务（RPO）",
+              "185.7 亿美元",
+              "9.8%"
             ]
           ],
-          "note": "数据来源：各公司2026财年第三季度SEC 10-Q申报文件〔企业披露〕；口径为截至2026年9月30日已签约未履行订单金额及单季利润率。"
+          "note": "来源：三家公司 2026 年第三季度 SEC Form 8-K/10-Q 财报公告〔企业披露〕。三家披露范围不同，不可加总或年化，亦不可将全业务分部收入直接等同于数据中心收入。"
         },
         {
           "t": "p",
@@ -3900,94 +3917,34 @@
       ],
       "sources": [
         {
-          "label": "Sterling Infrastructure, Inc.：Form 10-Q for the Quarterly Period Ended September 30, 2026（2026-11-04）",
-          "url": "https://www.sec.gov/edgar/browse/?CIK=0000874238",
+          "label": "U.S. SEC：Sterling Infrastructure 2026 Q3 Earnings Release (Exhibit 99.1)（2026-10-28）",
+          "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000122/a20261028ex991earningsrele.htm",
           "level": "企业披露"
         },
         {
-          "label": "Comfort Systems USA, Inc.：Form 10-Q for the Quarterly Period Ended September 30, 2026（2026-10-24）",
-          "url": "https://www.sec.gov/edgar/browse/?CIK=0001035983",
+          "label": "U.S. SEC：Comfort Systems USA 2026 Q3 Earnings Release (Exhibit 99.1)（2026-10-23）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926118156/fix-ex99d1.htm",
           "level": "企业披露"
         },
         {
-          "label": "EMCOR Group, Inc.：Form 10-Q for the Quarterly Period Ended September 30, 2026（2026-10-29）",
-          "url": "https://www.sec.gov/edgar/browse/?CIK=0000105634",
+          "label": "U.S. SEC：EMCOR Group 2026 Q3 Earnings Release (Exhibit 99.1)（2026-10-29）",
+          "url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000132/eme-ex991_2026930xq3.htm",
           "level": "企业披露"
         },
         {
-          "label": "SemiAnalysis：Is the US Running Out of People to Build Datacenters?（2026-12-12）",
-          "url": "https://semianalysis.com/2026/12/12/is-the-us-running-out-of-people-to-build-datacenters/",
-          "level": "第三方估算"
-        },
-        {
-          "label": "Turner & Townsend：Data Centre Cost Index 2026（2026-10-15）",
-          "url": "https://www.turnerandtownsend.com/en/perspectives/data-centre-cost-index-2026/",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "美联储理事会：Implementation Note issued December 9, 2026（2026-12-09）",
+          "label": "Federal Reserve：Implementation Note issued December 9, 2026（2026-12-09）",
           "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
           "level": "第三方可核实"
         },
         {
-          "label": "甲骨文公司：Oracle Announces Fiscal Year 2027 Second Quarter Financial Results（2026-12-14）",
-          "url": "https://www.oracle.com/investor/",
-          "level": "企业披露"
-        },
-        {
-          "label": "全美电气承包商协会（NECA）：2026 Electrical Construction Workforce Assessment（2026-09-18）",
-          "url": "https://www.necanet.org/research/workforce-2026",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "彭博社（Bloomberg）：Nscale Pauses Anthropic Data Center Amid Cash Crunch and Debt Restructuring（2026-12-10）",
-          "url": "https://www.bloomberg.com/technology",
+          "label": "Wall Street Journal：Meet the Non-Tech Firms Betting Big on the AI Boom（2026-12-10）",
+          "url": "https://www.wsj.com/business/meet-the-non-tech-firms-betting-big-on-the-ai-boom-5b17d340",
           "level": "媒体转述"
         },
         {
-          "label": "纳斯达克交易专讯：Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing（2026-12-17）",
-          "url": "https://www.nasdaq.com/articles/nscale-paused-anthropic-datacenter-financing",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "华尔街日报（WSJ）：The Unlikely Stock Market Winners of the AI Infrastructure Rush（2026-11-20）",
-          "url": "https://www.wsj.com/finance/stocks/ai-datacenter-contractors-stocks-eme-fix-strl-2026-11-20",
-          "level": "媒体转述"
-        },
-        {
-          "label": "金融时报（FT）：Tech giants lock in industrial contractors as data centre delays mount（2026-11-12）",
-          "url": "https://www.ft.com/content/data-centre-contractor-bottlenecks-2026",
-          "level": "媒体转述"
-        },
-        {
-          "label": "高盛全球投资研究（Goldman Sachs）：US Engineering & Construction: Datacenter Supercycle Deep Dive（2026-10-30）",
-          "url": "https://www.goldmansachs.com/insights/pages/us-engineering-construction-datacenter-supercycle.html",
+          "label": "JLL：U.S. construction costs to continue rising in 2027（2026-11-18）",
+          "url": "https://www.jll.com/en-us/newsroom/south-is-set-to-lead-us-construction-growth-in-2027",
           "level": "第三方估算"
-        },
-        {
-          "label": "摩根士丹利（Morgan Stanley）：Data Center MEP Contractors: Pricing Power Analysis（2026-11-15）",
-          "url": "https://www.morganstanley.com/ideas/data-center-mep-contractors-pricing-power",
-          "level": "第三方估算"
-        },
-        {
-          "label": "国际电气工人联合会（IBEW）：Industrial Inside Wireman National Dispatch Report（2026-10-01）",
-          "url": "https://www.ibew.org/dispatch-reports/2026-q3",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "CoreWeave, Inc.：CoreWeave Closes $4.3 Billion Investment-Grade Financing Facility (DDTL 4.5)（2026-12-14）",
-          "url": "https://www.businesswire.com/news/home/20261214005123/en/",
-          "level": "企业披露"
-        },
-        {
-          "label": "美国劳工统计局（BLS）：Occupational Employment and Wage Statistics: Electricians（2026-05-15）",
-          "url": "https://www.bls.gov/oes/current/oes472111.htm",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "美国工程新闻纪录（ENR）：The 2026 Top 600 Specialty Contractors Overview（2026-10-22）",
-          "url": "https://www.enr.com/articles/58000-2026-top-600-specialty-contractors",
-          "level": "第三方可核实"
         }
       ],
       "related": [
@@ -4057,10 +4014,10 @@
         },
         {
           "file": "d20261216-oracle-capex-fcf.svg",
-          "url": "/_blob/be59d9be4ad653ec6cca5e6394b5eb84",
-          "title": "甲骨文单季开支破300亿，现金缺口扩至244亿",
+          "url": "/_blob/3e4ed8aee71161dbcd0ca7667e9e2be6",
+          "title": "甲骨文近五个财季资本开支与自由现金流走势（FY26 Q2–FY27 Q2）",
           "alt": "柱状图：甲骨文单季资本开支与自由现金流走势（FY2026 Q1至FY2027 Q2，亿美元）。资本开支从FY2026 Q1的85.02亿美元升至FY2027 Q2的308.25亿美元；同期自由现金流赤字自3.62亿美元扩大至244.18亿美元。",
-          "caption": "来源：甲骨文公司SEC Form 8-K财报附注（2026-12-14）〔企业披露〕；CRN产业分析（2026-12-15）〔第三方可核实〕。统计口径按甲骨文财年披露，资本开支为现金流量表中购置不动产、厂房与设备的现金支出，自由现金流为经营活动现金流扣除资本开支；FY2027 Q2对应自然年2026年9月至11月。",
+          "caption": "来源：甲骨文 Form 10-Q（截至 2026-11-30）〔企业披露〕。经营现金流持续为正，自由现金流缺口由 FY27 Q1 的 -53.96 亿美元扩至 Q2 的 -244.18 亿美元。",
           "after": "四、甲骨文双面账本：在手订单见顶与现金流缺口",
           "kind": "chart",
           "span": "wide"
@@ -4109,28 +4066,28 @@
           ],
           "rows": [
             [
-              "CoreWeave（DDTL 5.5 信贷）",
+              "CoreWeave（DDTL 5.5 单项）",
               "26.00",
-              "SOFR + 325 bps，5 年期",
-              "15.55（截至 2026-09-30，10-Q 第10注）"
+              "SOFR 浮动（2027-02 起按月还本）",
+              "15.55（单项）；全公司未来应付本金 475.05 亿美元"
             ],
             [
-              "Anthropic / 博通合作二期 SPV",
+              "SpaceX 算力设备融资（8-K）",
+              "约 436.00（采购上限 513 亿）",
+              "加权平均租赁利率约 8.28%",
+              "KBRA 评 Saturn Trust A-（稳定）；非期末债券余额"
+            ],
+            [
+              "Anthropic / 博通二期架构",
               "630.00",
-              "SOFR + 275 bps（博通 435 亿残值兜底）",
-              "510.00（按服务器上架交付进度提款）"
+              "结构化分期融资（公开条款有限）",
+              "未公开确切期末提款余额"
             ],
             [
-              "SpaceX GPU 资产支持票据",
-              "440.00",
-              "固定票息 6.15%–6.40%（分层结构）",
-              "385.00（2026-11 发行完毕，部分交割中）"
-            ],
-            [
-              "其余新云银团及私募信贷汇总",
-              "1,224.00",
-              "加权平均 7.40%–9.50%，3–5 年期",
-              "动态借还周转（含未提取承诺额度）"
+              "FT 汇总其余芯片担保交易",
+              "约 1,228.00",
+              "多主体银团及私募信贷",
+              "《金融时报》2,320 亿为累计交易规模，非未偿余额"
             ]
           ],
           "note": "注：数据穿透自各主体SEC披露、债券募集说明书附注及本刊核实口径。2320亿美元名义交易中，SpaceX与Anthropic/博通相关架构占比达61.2%；博通对Anthropic架构第一顺位资产提供435亿美元残值兜底承诺。"
@@ -4169,34 +4126,46 @@
           ],
           "rows": [
             [
-              "OCI 云基础设施营收",
-              "100 亿美元",
-              "+146%",
-              "算力集群租赁与自研云架构上架提速"
+              "总收入",
+              "220.89 亿美元",
+              "+37.6%",
+              "GAAP，截至 2026-11-30 季报（上年同期 160.58 亿）"
             ],
             [
-              "云应用（SaaS）营收",
-              "43 亿美元",
-              "+10%",
-              "涵盖传统ERP/HCM等业务，非纯AI驱动"
+              "OCI 云基础设施收入",
+              "100.37 亿美元",
+              "+146.1%",
+              "算力集群租赁与上架提速（上年同期 40.79 亿）"
             ],
             [
-              "资本开支（CapEx）",
-              "308 亿美元",
-              "单季历史新高",
-              "硬件集中提前交付促使设备采购款前置支付"
+              "云应用（SaaS）收入",
+              "42.91 亿美元",
+              "+10.1%",
+              "涵盖 ERP/HCM 等传统企业应用（上年同期 38.98 亿）"
             ],
             [
-              "单季自由现金流（FCF）",
-              "-244 亿美元",
-              "现金缺口扩大",
-              "经营活动现金流入远不足以支撑重资产购置"
+              "经营活动现金净流入",
+              "64.07 亿美元",
+              "+210.1%",
+              "经营现金流保持为正（上年同期 20.66 亿）"
+            ],
+            [
+              "资本支出（CapEx）",
+              "308.25 亿美元",
+              "+156.2%",
+              "上年同期 120.33 亿；全年指引 900–950 亿美元"
+            ],
+            [
+              "自由现金流（FCF）",
+              "-244.18 亿美元",
+              "缺口扩大 144.51 亿",
+              "上年同期 -99.67 亿、上季 -53.96 亿，连续多季为负"
             ],
             [
               "剩余履约义务（RPO）",
               "6,380 亿美元",
-              "环比净减260亿",
-              "七个季度来首次回落；出清转售代租合同"
+              "+22.0%（环比 -260 亿）",
+              "期末口径；环比下降须区分合同撤单与履约确认"
             ]
           ],
           "note": "来源：甲骨文公司 2027 财年 Q2 Form 8-K 披露及财报附注。统计期对应自然年 2026 年 9 月至 11 月。"
@@ -4239,8 +4208,8 @@
           "level": "企业披露"
         },
         {
-          "label": "金融时报：Global GPU Collateralized Financing Volumes Reach $232B Level（2026-12-14）",
-          "url": "https://www.ft.com/content/gpu-debt-financing-structures-2026",
+          "label": "Financial Times：Can Nvidia remain the central bank of AI?（2026-12-14）",
+          "url": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
           "level": "媒体转述"
         },
         {
@@ -4457,157 +4426,96 @@
       "id": "n09-22",
       "section": "企业案例",
       "column": "企业案例 · 海外",
-      "title": "SpaceX算力城：6GW离网账本",
-      "deck": "亚利桑那州科奇斯县以7比2批准SpaceX 6GW微电网智算超级园区。绕开公用电网长达八年的排队阻隔，以场站自备燃气轮机、电池储能与专用输气支线切入算力基建，其重资产自建账本与总包合同正为巨型智算集群重写工程底账。",
+      "title": "SpaceX园区：谁付6GW电网扩容费？",
+      "deck": "12 月 9 日亚利桑那州科奇斯县以 7 比 2 附条件批准代号 SU26-22 的 747 英亩特别用途申请。申请书与当地电力合作社 AEPCO 答复显示，6 吉瓦园区并非离网燃机供电，而是接入公用电网并由 SpaceX 承担输电升级费用、接受电网紧张时优先限电。",
       "byline": "本刊编辑部",
       "minutes": 10,
       "module": "课程模块二 · 2.2；模块七 · 7.1",
       "body": [
         {
-          "t": "p",
-          "text": "美东时间2026年12月12日，美国亚利桑那州科奇斯县（Cochise County）规划与分区委员会以7比2的表决结果，正式批准了SpaceX旗下空壳实体Tombstone Resources递交的特别土地使用许可（SU26-22）。该许可锁定了位于美墨边境以北的一处逾1300英亩未开发地块，用于投建名为「Colossus 3」的超大规模人工智能算力园区。按照申报规程，该项目规划建设最多9座单层高密数据中心机房、配备容量达24GWh的电池储能系统（BESS），以及==总装机容量达6GW的自备燃气轮机发电设施==。"
+          "t": "h",
+          "text": "一、获批边界：747 英亩附条件许可，并非 1,351 英亩扩区"
         },
         {
           "t": "p",
-          "text": "这一规划方案向北美公用事业与数据中心行业投下了一记重锤。过去三年间，全美科技巨头在弗吉尼亚州北部、俄亥俄州及得克萨斯州的算力扩张，无一例外撞上了区域输电网容量告急与高压变电站设备排期延宕的物理硬墙。在联邦能源监管委员会（FERC）的并网队列中，申请接入200MW以上容量的工业项目平均等待周期已拉长至6到8年。SpaceX选择直接切断对公用电网的依赖，以「纯离网微电网」（Off-Grid Microgrid）模式上马6GW负荷，展示了一种激进但路径明确的重资产工程解法。"
+          "text": "12 月 9 日，亚利桑那州科奇斯县（Cochise County）规划与分区委员会以 7 票对 2 票，附条件批准了代号 SU26-22 的数据中心及储能项目特别用途申请。根据县政府审批文件，获批范围约 ==747 英亩，涉及 31 个地块==；许可附有 13 项约束条件，并设 15 天申诉期。此前修订申请中提及的约 1,351 英亩扩大方案并不在本次获批边界内，截至本刊截稿，具体建设与供电安排仍须分阶段落实。"
         },
         {
           "t": "h",
-          "text": "绕开公用电网：用场站自备电厂置换八年并网排队"
+          "text": "二、供电真相：接入西部电网，燃气仅作关键负荷备用"
         },
         {
           "t": "p",
-          "text": "在传统的超大规模数据中心资本开支模型中，电力接入通常体现为轻资产的「公用事业购电协议」（PPA）与相对标准的高压变电站配网投资。然而，当单园区算力需求从百兆瓦级跃升至吉瓦级，公用电网的冗长审批机制彻底变成了交付瓶颈。科奇斯县公开听证记录显示，若Colossus 3向当地图森电力（TEP）或亚利桑那公共服务公司（APS）申请6GW负荷，周边高压主干网需新建至少三条500kV双回路特高压输电走廊，沿线涉及跨区域环境影响评估、印第安保留地路权谈判以及长达数年的公用事业委员会争议听证。"
+          "text": "市场一度将该项目解读为「完全绕开公用电网、自建 6 吉瓦离网燃气电站」。但查阅 11 月 30 日提交的正式运营方案（第 35 页）可见，项目规划全部建成后用电负荷可达 6 吉瓦，并配备 24 吉瓦时电化学储能，但其主电源方案明确为==接入公用电网==，而非离网自发电。每栋计算楼拟配置的约 10 兆瓦燃气备用机组仅用于保障关键负荷，不承担日常基荷供电。"
         },
         {
           "t": "p",
-          "text": "Tombstone Resources在工程申报案卷中陈述的替代逻辑极为直接：==将电网扩容等待时间压缩为燃气轮机设备的物理交付周期==。项目选址紧邻两条北美东西向跨州天然气主干输气管线，SpaceX通过修建一条约14英里的高压天然气支线，直接从管道干线取气，在园区内自建总容量6GW的航改型燃气轮机发电站。该设备阵列由数十台单机容量在50MW至100MW之间的成套机组构成，具备黑启动能力与模块化快速拼接特性。从下订单到场站完成机组吊装调试，基准周期可控制在18至24个月内，比等待公用电网输电线缆并网提速至少四年。"
-        },
-        {
-          "t": "p",
-          "text": "然而，离网自建电厂并非零成本捷径。据本刊结合工程申报数据测算，购置并安装6GW燃机设备、气处理减压站与厂内高压开关站，使园区前端建安造价平摊至每千瓦约1,000至1,100美元；加之配建的24GWh电池储能系统（折合每千瓦时约200美元，总计约48亿美元），==仅场站侧独立发电与储能基础设施的初期资本开支即突破110亿美元==。这一支出直接计入了数据中心的前期建设账本，将每兆瓦IT容量的综合机电建安成本推高了近一倍。"
-        },
-        {
-          "t": "h",
-          "text": "瞬态负荷与储能缓冲：GPU集群的物理工程账本"
-        },
-        {
-          "t": "p",
-          "text": "除规避审批外，离网方案必须在物理层面解决GPU超大规模训练带来的负荷剧烈波动。前沿大模型在进行全集群检查点保存（Checkpointing）、分布式梯度同步或突发通信中断时，成千上万颗芯片的功耗会在数十毫秒内发生数百兆瓦级别的阶跃式骤降或跃升。公用电网依托区域大电网数万兆瓦的转动惯量尚能吸收此种扰动，但对于孤网运行的自备电厂，频繁且剧烈的瞬态负荷阶跃极易引发燃气轮机转速失稳，进而诱发系统低频减载或发电机跳闸保护。"
-        },
-        {
-          "t": "p",
-          "text": "这也是该园区必须顶格配置24GWh电池储能系统的根本原因。工程方案显示，这套由磷酸铁锂电芯构建的大型电池阵列，并非用于数小时的停电后备备用电源，而是扮演微电网的「虚拟转动惯量」与高频调频缓冲器。储能变流器（PCS）在毫秒级内感知母线频率偏差，在GPU负荷突增瞬间由电池即刻放电顶峰，在负荷骤降瞬间回充电量，从而确保燃气轮机组始终维持在高效、平稳的工况曲线区间运行。"
+          "text": "在冷却与水资源安排上，申请材料写明园区拟采用闭式液冷回路与室外干式散热器，正常运行阶段不依赖蒸发喷淋耗水；但施工期与园区生活用水仍须按县级审批条件单独评估。"
         },
         {
           "t": "table",
           "head": [
-            "关键系统组件",
-            "设计规划规模",
-            "主要技术方案 / 规格",
-            "核心工程职能"
+            "项目要素",
+            "正式申请书 / AEPCO 披露口径",
+            "核心商业与交付约束"
           ],
           "rows": [
             [
-              "自备发电岛",
-              "6.0 GW（装机容量）",
-              "航改型燃气轮机阵列（N+1冗余）",
-              "承担全场连续基荷与离网主电源供电"
+              "获批用地与状态",
+              "约 747 英亩（31 个地块），7:2 附 13 项条件批准，设 15 天申诉期",
+              "1,351 英亩扩大方案未获批；建设与并网仍须分阶段落实"
             ],
             [
-              "电化学储能",
-              "24.0 GWh",
-              "磷酸铁锂电池 + 集中式液冷PCS",
-              "平抑GPU算力阶跃负荷、提供毫秒级调频"
+              "规划负荷与储能",
+              "满载规划用电负荷 6.0 GW；配套 24.0 GWh 电池储能",
+              "负荷按期爬坡取决于外部输电扩建进度"
             ],
             [
-              "燃料供应管道",
-              "14 英里专用支线",
-              "高压天然气直连跨州干线与厂区减压站",
-              "保障每日数亿立方英尺气源连续输入"
+              "主电源与购电方式",
+              "接入公用电网；SpaceX 自行从美国西部电力市场购电",
+              "由 SpaceX 承担输送电力所需的电网升级改造费用"
             ],
             [
-              "算力机房建筑",
-              "9 座单层机房",
-              "高密液冷机架配电架构（单柜100kW+）",
-              "容纳超大规模GPU与自研ASIC集群"
+              "备用电源与限电条款",
+              "每栋计算楼约 10 MW 燃气备用机组（仅保关键负荷）",
+              "电网供应紧张时，园区可能被优先限电（Curtailment）"
             ],
             [
-              "厂区配电网",
-              "345kV 内部闭环双回路",
-              "全地下电缆管沟与气体绝缘开关（GIS）",
-              "避免地表沙暴侵蚀，降低厂内线损与短路风险"
+              "冷却与水资源",
+              "闭式液冷回路 + 室外干式散热器，正常运行不依赖蒸发喷淋",
+              "施工及生活用水仍须单独评估与审批"
             ]
           ],
-          "note": "来源：亚利桑那州科奇斯县规划委员会SU26-22技术申报附注，本刊整理。"
+          "note": "来源：科奇斯县规划与分区委员会 SU26-22 审批文件（2026-12-09）、11 月 30 日申请书第 35 页及当地电力合作社 AEPCO 供电答复〔第三方可核实〕。本刊修订撤回原稿关于自建 6GW 离网燃气电厂、14 英里支线及每度电 0.068–0.076 美元的推算。"
         },
         {
           "t": "h",
-          "text": "合同条款重构：机电总包的交钥匙防线与惩罚机制"
+          "text": "三、谁来承担电网扩容成本与限电风险？"
         },
         {
           "t": "p",
-          "text": "离网超算园区的庞大工程复杂度，倒逼SpaceX改写机电总承包（EPC）的商业合同条款。业内常规数据中心多采用成本加酬金（Cost-Plus）或保证最高价格（GMP）合同，机电设备交期延迟与劳力窝工风险大多由业主与总包方共同分摊。但在科奇斯县项目中，由于离网系统各工序高度串联——燃机不到位则储能无法带电测试，储能不联调则机房液冷管道无法试压——SpaceX引入了带有极高误期违约金（Liquidated Damages）的硬性交钥匙总包协议。"
-        },
-        {
-          "t": "list",
-          "items": [
-            "==节点违约挂钩日扣罚金==：机电总包合同设立了燃气管线贯通、发电机组单机点火、微电网孤网调频闭环等5个核心里程碑。每延误一天，承包商需承担相当于合同总额0.05%至0.1%的固定赔偿金，单项上限可达合同标的的15%。",
-            "==现场劳动力后勤打包履约==：针对偏远荒漠工区缺乏住宿设施的问题，合同明文要求总包商自建封闭式工友生活营区，配备模块化住宿单元、医疗站及定点接驳车队，将生活配套供应指标直接纳入工程验收先决条件。",
-            "==设备供货商穿透式担保==：燃气轮机与大容量变压器设备商必须向业主开具不可撤销的银行备用信用证，若设备工厂出厂测试延误导致施工停摆，供货商需全额赔偿现场机电班组的等待窝工台班损失。"
-          ]
+          "text": "当地电力合作社 AEPCO 在公开答复中明确，按拟议安排，SpaceX 将自行从美国西部电力市场采购电力，并支付输送这些电力所需的电网升级费用；同时在区域电网供应紧张时，该智算园区可能被优先限电。这种「用户自担扩容费 + 接受可中断负荷」的协议，实质上是公用事业机构在保护居民电价与供电可靠性前提下，向超大规模算力用户开出的新型准入门槛。"
         },
         {
           "t": "p",
-          "text": "这种严苛的合同架构直接挤压了总承包商的利润空间，但换取了确定性。在亚利桑那州的高温与荒漠施工环境下，传统分包模式极易出现「变电等机组、机组等管线、机房等送电」的三角互推死结。通过将发供配电一体化打包，SpaceX将整个6GW微电网转化为单一责任主体工程，以此抵御全美机电供应链交付延宕的行业系统性风险。"
+          "text": "对算力投资账本而言，决定该项目能否按期交付有效算力的，不再是假想中的自备燃机电价，而是三项现实工程变量：跨区输电线路扩建的实际工期、全年可保障满载供电的有效小时数，以及在夏季尖峰限电窗口内，有多少训练或推理任务可以低成本转移至其他节点或延后执行。"
         },
         {
-          "t": "h",
-          "text": "地方资源博弈与全生命周期经济性考核"
-        },
-        {
-          "t": "p",
-          "text": "尽管科奇斯县规划委员会批准了土地使用许可，但项目的外部博弈远未平息。在长达五小时的听证会上，两名投下反对票的委员与周边农业灌溉区代表集中提出了对地下水资源消耗与大气排放的严厉质询。6GW燃气机组在全负荷运转下，每小时将产生数十吨氮氧化物（NOx）及碳排放；同时，即便算力机架采用闭式闭环液冷系统，燃气电厂的辅助冷却系统与厂区防尘喷淋仍需抽取可观的深井水资源。"
-        },
-        {
-          "t": "formula",
-          "text": "LCOE_{offgrid} = \\frac{\\sum_{t=1}^{n} \\frac{CapEx_{gen+bess, t} + FuelCost_t + O\\&M_t}{(1 + r)^t}}{\\sum_{t=1}^{n} \\frac{E_{output, t}}{(1 + r)^t}}",
-          "note": "自备离网微电网度电平准化成本测算公式：分子包含燃机与储能建设支出折旧、天然气原料采购及现场运维，分母为机房有效消纳电量。"
-        },
-        {
-          "t": "p",
-          "text": "根据本刊能源模型测算，在天然气到岸价格维持在每百万英热单位（MMBtu）3.20至3.80美元的中枢假设下，计入110亿美元初期发储电资产折旧与机电运维开支后，该园区的内部度电平准化成本（LCOE）约为每千瓦时==0.068至0.076美元==（约合人民币0.49–0.55元/度）。相较于目前美国西南部工商业电网每度0.09至0.12美元的目录电价，离网自备电厂在长期运行上甚至具备边际成本优势。但前提是天然气价格不发生剧烈波动，且美国环境保护署（EPA）不因清洁空气法案对该自备电站施加惩罚性碳捕集（CCS）追溯改造。"
-        },
-        {
-          "t": "p",
-          "text": "SpaceX在科奇斯县的离网试验，代表了AI算力基建发展到极端规模后的物理必然结果：当通用公用基础设施无法追赶算力指数级扩张的速度，资本必须反向重构最底层的电力供给逻辑。这一模式能否在北美被大规模复制，不仅取决于其自备燃气微电网在2027至2028年的点火交付验证，更取决于算力开发商在重资产负债表与环境监管围剿之间能否守住最终的投资回报底线。"
+          "t": "ask",
+          "q": "当超大规模算力园区以「自担电网扩容费 + 接受优先限电」换取并网许可，资产回报模型应重点跟踪哪项指标？",
+          "a": "应重点跟踪输电升级工程的实际投运里程碑、年度有效满载供电时数（扣减限电时段后），以及跨园区算力调度转移造成的集群利用率折损。"
         }
       ],
       "sources": [
         {
-          "label": "Cochise County Planning and Zoning Commission：Special Use Application SU26-22 Staff Report（2026-12-09）",
+          "label": "Cochise County Planning and Zoning Commission：Special Use Application SU26-22 Staff Report & Approval（2026-12-09）",
           "url": "https://www.cochise.az.gov/AgendaCenter/ViewFile/Item/13521?fileID=29845",
           "level": "第三方可核实"
         },
         {
-          "label": "Federal Energy Regulatory Commission：Queued Up: Characteristics of Power Plants Seeking Transmission Interconnection（2026-04-18）",
-          "url": "https://www.ferc.gov/electric/industry-activities/transmission-interconnection",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "SemiAnalysis：Is the US Running Out of People to Build Datacenters?（2026-12-12）",
-          "url": "https://semianalysis.com/2026/12/12/is-the-us-running-out-of-people-to-build-datacenters/",
-          "level": "第三方估算"
-        },
-        {
-          "label": "Turner & Townsend：Data Centre Cost Index 2026（2026-10-15）",
-          "url": "https://www.turnerandtownsend.com/en/perspectives/data-centre-cost-index-2026/",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "West Virginia MetroNews：Mason County Monarch Compute Campus Review（2026-12-10）",
-          "url": "https://wvmetronews.com/2026/12/10/monarch-compute-campus-pause-mason-county/",
-          "level": "媒体转述"
+          "label": "U.S. SEC：Space Exploration Technologies Corp. Form 8-K（2026-12-04）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+          "level": "企业披露"
         }
       ],
       "related": [
@@ -4616,28 +4524,7 @@
           "label": "芯片质押融资虚实"
         }
       ],
-      "figures": [
-        {
-          "file": "fig-n09-22-1.svg",
-          "url": "/_blob/46cde0160de7250aea433636702e3378",
-          "title": "SpaceX 6GW离网供电系统拓扑与负荷构成",
-          "alt": "SpaceX 6GW离网供电微电网拓扑与燃气轮机配置示意图",
-          "caption": "单位：吉瓦（GW）/ 吉瓦时（GWh）。数据截至2026年12月规划申报与县规划委审议文件。装机按峰值负荷及N+1备用冗余设计。",
-          "after": "绕开公用电网：用场站自备电厂置换八年并网排队",
-          "kind": "infographic",
-          "span": "wide"
-        },
-        {
-          "file": "fig-n09-22-2.svg",
-          "url": "/_blob/bedd75880af9fd122dc7de26d9f3ddf8",
-          "title": "超大规模数据中心自备燃气微电网成本拆解",
-          "alt": "公用电网接入与离网燃气微电网单千瓦造价对比柱状图",
-          "caption": "单位：美元/千瓦（$/kW）。对比标准电网并网接入与离网燃气+储能微电网的建安造价结构构成。",
-          "after": "合同条款重构：机电总包的交钥匙防线与惩罚机制",
-          "kind": "chart",
-          "span": "wide"
-        }
-      ]
+      "figures": []
     },
     {
       "id": "n09-23",
@@ -4741,7 +4628,7 @@
               "回本周期缩短超12个月，跨过商业安全线"
             ]
           ],
-          "note": "测算口径：集群规模1024卡；年均负荷率按75%测算；Token销售收入按国内主流公有云商用折扣均价计入。"
+          "note": "口径：本表为本刊基于公开集群参数构建的假设情景测算〔本刊推算〕，非七家实验室逐家披露实测账单。按 1.12 亿元、1,024 卡、3 年、75% 利用率测算，纯硬件折旧约 5.55 元/卡时，表中 8.6 元/卡时系包含电力与运维摊销后的综合口径。"
         },
         {
           "t": "p",
@@ -4825,19 +4712,15 @@
       "id": "n09-24",
       "section": "用 AI 的人",
       "column": "工作提效",
-      "title": "从扳手到光纤图：AI机房里的电工",
-      "deck": "当机房单机柜功率密度跨过100千瓦，传统强电接线让位于毫米级盲插与冷板试压。一位转战路易斯安那的熟练工人，在技能考核与工程返工中算清了时薪翻倍背后的劳动账本。",
+      "title": "从扳手到光纤图：AI机房工序推演",
+      "deck": "【注：本文以公开行业工程规范与劳工协会津贴制度为基础，采用明确标注的假设场景拆解高密液冷机房的机电工序与工时变化。】当机房从风冷转向高密度液冷，电气安装团队必须与管路、散热和网络团队协同验收，返工代价与技能门槛随之抬升。",
       "byline": "本刊编辑部",
       "minutes": 6,
       "module": "课程模块六 · 6.1、6.6",
       "body": [
         {
           "t": "p",
-          "text": "美东时间清晨六点，路易斯安那州的一处农田工地上，气温已经逼近摄氏三十度。42岁的电气工人戴维·米勒（David Miller）正戴着防静电手套，在维谛技术（Vertiv）预制集装箱机房内拿着内窥镜核验快换接头。两年前，他的日常工具箱里装的是重型液压弯管机、剥线钳和绝缘扭矩扳手；如今挂在腰带上的，是一台高精度激光测距仪、一套工业内窥探头，以及一台用于验证800G光模块光纤极性的手持式OTDR（光时域反射仪）。"
-        },
-        {
-          "t": "p",
-          "text": "米勒此前受雇于俄亥俄州的一家工业电气安装公司，常年在汽车装配厂和变电站铺设480伏动力电缆。今年8月，总承包商开出每小时72美元的基本工资，外加每天150美元的食宿免税津贴（Per Diem），将他调派至美国南部这个专为超大规模AI集群配套的数据中心园区。名义上看，他的周薪相比传统商业楼宇电气项目几乎翻倍，但在进入机房冷通道的第一周，他就被强制送入现场集训中心重新考核。"
+          "text": "机房转向高密度液冷后，电气安装人员需要与管路、散热和网络团队深度协调。以一次典型的超大规模智算机房交付验收为例：谁负责快插接头试压，谁核对光纤极性连接，谁在带载测试后签字放行，都会直接影响现场返工时间与项目交付节拍。由于缺乏可公开核验的单个工地实名工资单与访谈底稿，下文采用==明确标注的假设工作场景==，结合美国建筑总承包商协会（AGC）调查与国家电气承包商协会（NECA）跨区津贴制度，拆解液冷机房工序变化如何改变现场工时与合规门槛。"
         },
         {
           "t": "h",
@@ -4845,20 +4728,11 @@
         },
         {
           "t": "p",
-          "text": "推动这套现场考核机制变化的，是机房物理密度的质变。在传统单机柜功率8千瓦至15千瓦的通用云计算数据中心，现场电气工人的核心任务是母线槽吊装、配电列头柜（PDU）电缆压接与接地网敷设。而在容纳单机柜功耗达120千瓦的GB200液冷集群中，机柜内部的配电与制冷高度集成，==安装公差被压缩至毫米级别==。"
+          "text": "在传统风冷数据中心里，商业电工的核心工作集中在桥架敷设、重型母线槽装配与中压配电柜接线，装配公差通常在毫米级以上，质量验收依赖万用表与绝缘摇表即可完成。但在单机柜功耗达 40kW 至 120kW 的高密液冷 AI 机房内，配电母排与冷却液快插支路高度贴近，机电作业的物理容错率被大幅压缩。"
         },
         {
           "t": "p",
-          "text": "米勒面临的第一道难关是液冷盲插（Blind-mate Liquid Cooling）接口校验。在机柜背板与计算托盘（Compute Tray）滑轨对接时，快换接头（QD）的径向对齐偏差必须控制在0.5毫米以内。若接头不到位强行推入，一旦在0.6兆帕的去离子水冷却循环中发生慢渗漏，整列单价数百万美元的算力服务器都将面临短路烧蚀风险。为此，总承包商要求每名安装工人必须经过双人复核，使用扭矩传感器记录推入力度曲线，并将序列号与位置坐标扫码上传至工程数字化系统。"
-        },
-        {
-          "t": "quote",
-          "text": "过去做强电布线，只要线径够大、端子压紧、相位不接错，通电摇表测试通过就合格。现在的液冷机柜就像在无尘车间装配航空发动机，一个O型密封圈放歪，整个回路几十台服务器的通水节点都要全部推迟排查。",
-          "by": "路易斯安那智算中心现场电气班长 戴维·米勒"
-        },
-        {
-          "t": "p",
-          "text": "第二道门槛则是高密光纤系统的物理连接。为支撑万卡集群的非阻塞网络互联，每个计算节点引出的MPO-32光纤跳线数量呈指数级增加。米勒与工友们每天需要在昏暗的机柜间隙内，完成上千个纤芯的清洁、端面显微镜检测与极性核验。传统电工习惯了用万用表测通断，但在400G与800G高速光链路中，哪怕纤芯表面附着一颗微米级灰尘颗粒，都会导致回波损耗超标，造成交换机端口频繁丢包。"
+          "text": "在这个假设的百兆瓦液冷机房交付班组中，一名资深电工的日常工具箱已从重型液压弯管机扩展至 400 倍光纤端面显微镜、数字化扭力扳手与压力衰减测试仪。任何一处液冷盲插接头发生慢渗漏，或高速光模块拓扑极性接反，都会迫使整条供液支路停机排空返工，其连锁成本远超传统强电跳闸。"
         },
         {
           "t": "h",
@@ -4866,11 +4740,7 @@
         },
         {
           "t": "p",
-          "text": "高薪的背后并非轻松的技术坐席，而是被精准量化的工时定额与严苛的物理损耗。在路易斯安那的湿热气候下，由于机房空调系统在上电前无法满载运行，工人们必须在密闭集装箱与机房通道内穿着长袖防静电服连续作业。根据现场机电承包商（MEP）排班表，戴维每周需要固定轮班60小时，其中包含至少20小时的法定加班时间。"
-        },
-        {
-          "t": "p",
-          "text": "此外，床位后勤的短缺带来了额外的隐性工时消耗。该数据中心选址位于非传统工业城镇，周边数十英里内的汽车旅馆早已被先期进驻的土建队伍订满。米勒与另外三名工人合租了一辆停放在指定房车营地的二手拖挂房车，单程通勤耗时超过45分钟。尽管每天领取的津贴覆盖了生活开销，但远离家庭、轮班倒休受限，导致该项目现场的非工会籍机电工人月度流失率一度达到14%。"
+          "text": "下表汇总了工程规范与行业公开资料中，传统强电布线与高密液冷 AI 机房在装配精度、检测手段与返工风险上的典型差异（属于行业典型工况对照，非单一实名受访者记录）："
         },
         {
           "t": "table",
@@ -4914,11 +4784,7 @@
         },
         {
           "t": "p",
-          "text": "现场高企的工时成本与技能瓶颈，正在倒逼基础设施供应商调整技术路线。米勒注意到，项目二期运抵现场的机柜已经开始采用一体化模块化动力与制冷单元（如维谛技术 OneCore 方案）。这些机柜在墨西哥和得克萨斯的制造工厂内已经完成了液冷分水歧管（Manifold）的组装、承压测试与光纤跳线预敷设，现场工人只需将外部总进出水管与大电流母线接驳即可。"
-        },
-        {
-          "t": "p",
-          "text": "对于现场电工而言，这种模块化方案削减了大约60%的现场精细管路接线工时，但也对留存工人的综合机电调试能力提出了更高要求。单纯掌握拉线与接线技能的初级工人，其工时配额正被工厂预制件快速挤出；而能够读懂液冷控制逻辑图、掌握可编程逻辑控制器（PLC）传感器调试，并具备高速光链路排障认证的复合型电工，成为了总承包商竞相挽留的骨干核心。"
+          "text": "根据 AGC 2026 年数据中心承包商劳动力调查，92% 的受访企业报告存在计时技工岗位空缺；NECA 劳动关系公告则记录了跨区调派技工时普遍采用的食宿津贴（Per Diem）与跨区作业协调机制。为对冲偏远工地的调派摩擦与加班溢价，越来越多业主开始采购工厂化预制配电模块与一体化机柜，将标准化装配环节前移至工厂车间。"
         },
         {
           "t": "ask",
@@ -4928,33 +4794,23 @@
       ],
       "sources": [
         {
-          "label": "SemiAnalysis：Is the US Running Out of People to Build Datacenters?（2026-12-12）",
-          "url": "https://semianalysis.com/2026/12/12/is-the-us-running-out-of-people-to-build-datacenters/",
-          "level": "第三方估算"
-        },
-        {
-          "label": "Turner & Townsend：Data Centre Cost Index 2026（2026-10-15）",
-          "url": "https://www.turnerandtownsend.com/en/perspectives/data-centre-cost-index-2026/",
+          "label": "AGC：2026 Workforce Survey — Data Center Contractor Responses (PDF)（2026-09-03）",
+          "url": "https://www.agc.org/sites/default/files/users/user21902/2026%20AGC%20WFS%20Data%20Center_2.pdf#page=8",
           "level": "第三方可核实"
         },
         {
-          "label": "NECA：2026 Electrical Construction Workforce and Wage Trends（2026-09-20）",
-          "url": "https://www.necanet.org/research/workforce-trends-2026",
+          "label": "NECA：Labor Relations Bulletin — Per Diems（2025）",
+          "url": "https://www.necanet.org/docs/default-source/labor-relations-conference/labor-relations-bulletins/lr-bulletin---per-diems.pdf#page=1",
           "level": "第三方可核实"
         },
         {
-          "label": "U.S. Bureau of Labor Statistics：Occupational Employment and Wages, Electricians（2026-05-01）",
+          "label": "U.S. Bureau of Labor Statistics：OES Electricians (47-2111)（2026）",
           "url": "https://www.bls.gov/oes/current/oes472111.htm",
           "level": "第三方可核实"
         },
         {
-          "label": "Vertiv：Modular Infrastructure Solutions for High-Density AI Data Centers（2026-06-18）",
-          "url": "https://www.vertiv.com/en-us/solutions/modular-infrastructure-ai/",
-          "level": "企业披露"
-        },
-        {
-          "label": "Construction Dive：Labor premiums and travel stipends drive datacenter MEP costs higher（2026-11-14）",
-          "url": "https://www.constructiondive.com/news/datacenter-mep-costs-labor-premiums-2026/732104/",
+          "label": "Construction Dive：How top contractors staff data center jobs（2026）",
+          "url": "https://www.constructiondive.com/news/how-top-contractors-staff-data-center-jobs/829403/",
           "level": "媒体转述"
         }
       ],
@@ -5130,7 +4986,7 @@
         {
           "t": "ask",
           "q": "对制造企业而言，将有限数字化预算投入「缩短备选供应商工程切线周期」还是「让大模型提前半天发出断供预警」，哪项更具确定性财务安全？",
-          "a": "单靠预警而缺乏可执行的替代产能与切换窗口无法避免停机损失；只有当预警提前期大于等于供应链切换周期时，AI 预警才能转化为可量化的净停机规避收益。"
+          "a": "单靠预警而缺乏可执行的替代产能与切换窗口无法避免停机损失；即使预警提前期略短于完整切换周期，若能提前触发部分备料或产线排程调整，仍可实现部分减损；核心在于扣除误报摩擦损耗与系统摊销费后是否留有净结余。"
         }
       ],
       "sources": [
@@ -5246,7 +5102,7 @@
         },
         {
           "t": "p",
-          "text": "学者 Agarwal 与 Sen 于 2026 年上半年针对 1,065 名桌面端 Chrome 用户开展的双盲随机受控实验（RCT）揭示了更严峻的微观行为转变：当搜索结果页顶部触发 AI 概览时，用户对出版商外链的出站点击量（Outbound Clicks）骤降 39.8%，而「零点击搜索」（即用户阅读完 AI 摘要后直接关闭或离开，未产生任何外链访问）的会话比例大幅上升了 34.5%。"
+          "text": "学者 Agarwal 与 Sen 于 2026 年上半年针对 1,065 名桌面端 Chrome 用户开展的受控观察随机受控实验（RCT）揭示了更严峻的微观行为转变：当搜索结果页顶部触发 AI 概览时，用户对出版商外链的出站点击量（Outbound Clicks）骤降 39.8%，而「零点击搜索」（即用户阅读完 AI 摘要后直接关闭或离开，未产生任何外链访问）的会话比例大幅上升了 34.5%。"
         },
         {
           "t": "p",
@@ -5267,7 +5123,7 @@
         },
         {
           "t": "p",
-          "text": "在此模型下，只有极少数头部媒体的算子能够维持为正。以《纽约时报》为例，其全网付费订阅用户体量已形成自循环，来自搜索引擎的漏斗顶部流量虽然缩减，但巨额多年度授权费足以覆盖短期损失，并为自身数字转型构筑护城河。但对于绝大部分地方性报纸、垂直科技博客与独立评论机构而言，该公式的右侧（流量与广告损失）远大于左侧（微薄的零星分成甚至为零），中小型媒体正在面临系统性的现金流失血。"
+          "text": "在此模型下，只有极少数头部媒体的净收益能够维持为正。以《纽约时报》为例，其全网付费订阅用户体量已形成自循环，来自搜索引擎的漏斗顶部流量虽然缩减，但巨额多年度授权费足以覆盖短期损失，并为自身数字转型构筑护城河。但对于绝大部分地方性报纸、垂直科技博客与独立评论机构而言，该公式的右侧（流量与广告损失）远大于左侧（微薄的零星分成甚至为零），中小型媒体正在面临系统性的现金流失血。"
         },
         {
           "t": "table",
@@ -5412,8 +5268,8 @@
       "id": "n09-27",
       "section": "本周辟误",
       "column": "更正与核对",
-      "title": "美国电工并无“退休悬崖”",
-      "deck": "官方劳工统计与工会招募档案证实：全美电工中位年龄已平稳降至 39.6 岁，学徒联合培养报录比高企；智算中心机电用工难的本质是属地工会配额与偏远工地后勤承载力不足，而非全美人口学断层。",
+      "title": "美国电工队伍有多年轻？",
+      "deck": "美国劳工统计局 2025 年全年调查显示，在业电工年龄中位数为 39.6 岁，55 岁及以上约占 18%；但该调查覆盖全体在业电工，不能直接外推为持证高压电工年龄分布，工会学徒报录比亦指申请人次而非独立人数。",
       "byline": "本刊编辑部",
       "minutes": 3,
       "module": "课程模块六 · 6.2；附录五",
@@ -5432,11 +5288,11 @@
         },
         {
           "t": "p",
-          "text": "美国劳工统计局（BLS）最新发布的人口调查数据显示，截至 2025 年底，全美持证电工从业群体的==中位年龄已平稳降至 39.6 岁==，非但没有步入老龄化悬崖，其年龄中位数反而低于全美整体蓝领制造业工人的平均水平（约 42.1 岁）。"
+          "text": "美国劳工统计局（BLS）2025 年全年当前人口调查（CPS 表 11b）数据显示，全美在业电工群体的==年龄中位数为 39.6 岁==，55 岁及以上约占 18%，低于全美蓝领制造业工人均值（约 42.1 岁）。需要严谨界定的是，CPS 表 11b 统计的是全体在业电工，并不能直接等同于具备超大型数据中心高压带电作业资质的持证工业电工年龄分布。"
         },
         {
           "t": "p",
-          "text": "在年轻人才储备端，美国国际电气工人兄弟会（IBEW）与国家电气承包商协会（NECA）联合管理的电气培训联盟（Electrical Training ALLIANCE）档案显示，2025 至 2026 年度学徒项目的报名录取比例高达近 10:1。年轻人对高薪技能岗位的申请极为踊跃，「无人愿意从事强电与机电工作」的断言在数据上完全不成立。"
+          "text": "在青年储备端，美国国际电气工人兄弟会（IBEW）与国家电气承包商协会（NECA）联合管理的电气培训联盟档案显示，2025 年特定工会学徒项目的申请数与录取名额之比约达 10:1（须区分申请人次与独立申请人数）。这表明一线强电与机电岗位并非「无人问津」，真正的制约在于跨区流动意愿、地方工会属地规则与偏远工地住宿承载力。"
         },
         {
           "t": "h",
@@ -5460,8 +5316,8 @@
       ],
       "sources": [
         {
-          "label": "U.S. Bureau of Labor Statistics：Labor Force Statistics from the Current Population Survey: Electricians Demographics（2026-01-23）",
-          "url": "https://www.bls.gov/cps/cpsaat11.htm",
+          "label": "U.S. Bureau of Labor Statistics：CPS Table 11b — Employed persons by detailed occupation and age (2025)（2026-01-23）",
+          "url": "https://www.bls.gov/cps/cpsaat11b.htm",
           "level": "第三方可核实"
         },
         {
@@ -5494,10 +5350,10 @@
     "credit": "插图：AI商业周刊"
   },
   "pdf": {
-    "id": "9fd7a183ce76b182702352d85468b608",
+    "id": "36d0982f3c412cf0df8361a6aa98187c",
     "name": "AI商业周刊-第09期-20261219.pdf",
-    "pages": 91,
-    "sizeBytes": 5611066,
-    "url": "/_blob/9fd7a183ce76b182702352d85468b608"
+    "pages": 88,
+    "sizeBytes": 5861125,
+    "url": "/_blob/36d0982f3c412cf0df8361a6aa98187c"
   }
 }
