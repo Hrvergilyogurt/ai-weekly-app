@@ -1373,6 +1373,8 @@ def generate_issue(
         print(f"[issue] 已加载周一选题会框架：data/plans/{editorial_plan.get('issueDay', day_iso)}.json（status={editorial_plan.get('status', 'draft')}）")
 
     print(f"[issue] 开始策划《AI商业周刊》第 {no:02d} 期（{date_label}，27 篇标准版式）...")
+    from .research_support import desk_support
+    plan_full_block += desk_support("issue", plan_full_block or week_ctx[:16000])
     plan_research = research_with_search(
         f"""今天是 {date_label}（{day_iso}）。请结合本周（截至 {friday.isoformat()}）AI 商业与产业链最重要事件，为《AI商业周刊》第 {no:02d} 期做整期选题策划与核心事实核查。
 

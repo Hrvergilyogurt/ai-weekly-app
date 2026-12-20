@@ -886,6 +886,8 @@ def generate_plan(
         return existing
 
     signals_text, inputs_summary = _collect_monday_signals(meeting_day, sat)
+    from .research_support import desk_support
+    signals_text += desk_support("plan", feedback + "\n" + signals_text)
     # 完整读取课程提纲（严禁切片截断）
     course_outline = load_spec("course_outline")
     plan_spec = load_spec("plan")

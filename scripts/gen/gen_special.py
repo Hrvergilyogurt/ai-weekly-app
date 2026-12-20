@@ -106,6 +106,8 @@ def generate_special(
     if plan_notes:
         plan_context_lines.append(f"- 主编备注（高优先级）：{plan_notes}")
     plan_context_block = ("\n\n【本周选题会参考】\n" + "\n".join(plan_context_lines)) if plan_context_lines else ""
+    from .research_support import desk_support
+    plan_context_block += desk_support("special", topic or active_planned or plan_theme)
 
     if topic:
         research_prompt = f"""当前日期 {date_cn}（{day_iso}）。请围绕专题《{topic}》做一次深度产业与财经调研，供《AI商业周刊》撰写「特别报道 · 网站先发」长文（约 3000–5000 字）。
