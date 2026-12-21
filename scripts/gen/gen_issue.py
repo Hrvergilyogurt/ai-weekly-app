@@ -91,10 +91,10 @@ ARTICLE_BATCHES: list[tuple[str, list[tuple[str, str]]]] = [
         ],
     ),
     (
-        "公司观察三、四（2 篇各 2000–2600 字，各配 1 张图）",
+        "公司观察三 + AI算力产业链投资观察（公司观察 2000–2600 字；投资观察 3000–4000 字六模块）",
         [
-            ("公司观察", "公司观察 · 软件/云或芯片"),
             ("公司观察", "公司观察 · 中国 AI 公司"),
+            ("AI算力产业链投资观察", "产业与资本 · 投资观察"),
         ],
     ),
     (
@@ -155,6 +155,7 @@ SECTION_TARGETS: dict[str, dict[str, int]] = {
     "封面故事": {"min_chars": 5800, "target_chars": 7200, "min_blocks": 30, "max_blocks": 45, "charts": 4, "sources": 22},
     "深度": {"min_chars": 3800, "target_chars": 5000, "min_blocks": 22, "max_blocks": 34, "charts": 3, "sources": 16},
     "公司观察": {"min_chars": 1700, "target_chars": 2300, "min_blocks": 13, "max_blocks": 22, "charts": 1, "sources": 7},
+    "AI算力产业链投资观察": {"min_chars": 2800, "target_chars": 3600, "min_blocks": 16, "max_blocks": 26, "charts": 2, "sources": 10},
     "本周独角兽": {"min_chars": 2600, "target_chars": 3400, "min_blocks": 18, "max_blocks": 28, "charts": 2, "sources": 6},
     "人物": {"min_chars": 3400, "target_chars": 4400, "min_blocks": 20, "max_blocks": 30, "charts": 2, "sources": 12},
     "行业分析": {"min_chars": 3800, "target_chars": 4800, "min_blocks": 22, "max_blocks": 34, "charts": 3, "sources": 16},
@@ -1273,6 +1274,16 @@ def _write_one_batch(
             "③ **资本市场与投融资**（IPO、大额融资、并购、财报与信用市场异动）；"
             "④ **监管与政策治理**（出口管制、立法听证、反垄断、版权诉讼与公共政策）。"
             "每条严标证据等级与一手来源；已在本期封面故事、深度或公司观察单独立篇的重头事件仅作 1–2 句精炼索引，确保全刊信息无死角、不重复展开。"
+        )
+
+    if any(s == "AI算力产业链投资观察" for s, _ in sec_pairs):
+        dchart_note += (
+            "\n【「AI算力产业链投资观察」栏目专属体例（试运行固定栏目，3,000–4,000 字）】"
+            "非行情播报或股票推荐，严守事实/预测/定价分离与五级证据阶梯（规划→送样认证→正式订单→实际出货验收→收入毛利现金流，绝不跨阶外推），按六大模块组织："
+            "01 本周结论（3–5 项实质变化及研究含义）；02 Capex 追踪（实际支出/指引/投运/融资回款，不加总不可比口径）；"
+            "03 光互连验证（800G/1.6T 订单、出货、良率、价格与瓶颈，CPO/NPO/LPO 仅有实质证据才展开）；"
+            "04 业绩与定价（美/A/港股实质变化公司的盈利、估值、相对表现与成交集中度并列，明示有效收盘日）；"
+            "05 判断修订（按维持/增强/削弱/修订标明跨周假设状态与反证）；06 下期验证（未来 1–4 周关键验证节点与带唯一 ID 的追踪表）。"
         )
 
     batch_plan_note = ""
