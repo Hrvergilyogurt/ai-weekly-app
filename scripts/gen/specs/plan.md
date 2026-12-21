@@ -46,14 +46,14 @@
 | `coverStory` | `object` | 是 | 封面故事暂定标题、核心假设、课程模块、2–6 条待核实数据、证伪/切换条件、备选角度与版画意象 |
 | `special` | `object` | 是 | 周三特别报道计划：`targetDay`、`selected`（`primary`\|`backup_1`\|`backup_2`\|`skip`）、`primary`、`backups`（1–2 项） |
 | `weeklyGuidance` | `object` | 是 | 给周六 `gen_weekly.py` 的焦点主题、重点盯防产业链环节（10 选 2–6）、泡沫四维验证点（`val`/`debt`/`crowd`/`cash`）与本周硬日程 |
-| `columns` | `array<object>` | 是 | 18–32 项（标准目标 **27 篇**，允许 **25–29 篇**），**必须覆盖全部 18 个固定 `section`**，允许同一 `section` 规划多篇，每项含 `section`、`workingTitle`、`angle`、`module`、`flexibility`（`fixed`\|`adaptable`\|`open`），以及可选 `target_chars`（目标字数）与 `chart_ideas`（配图规划） |
+| `columns` | `array<object>` | 是 | 18–34 项（标准目标 **28 篇**，允许 **26–30 篇**），**必须覆盖全部 19 个固定 `section`**（含「每周要闻」），允许同一 `section` 规划多篇，每项含 `section`、`workingTitle`、`angle`、`module`、`flexibility`（`fixed`\|`adaptable`\|`open`），以及可选 `target_chars`（目标字数）与 `chart_ideas`（配图规划） |
 | `dailyGuidance` | `object` | 可选 | 给周二至周五 `brief`/`dchart`/`watch` 的软引导（不压制突发要闻） |
 | `nextPreviewIdeas` | `array<string>` | 可选 | 提前储备供周六正刊 `next`（下期预告）参考的线索 |
 | `sources` | `array<object>` | 可选 | 标准来源对象 `{ label, url, level }` |
 
-### 标准 27 篇版式配额参考（对齐第 02–07 期：25–29 篇 / 70–89 页 / 7.8–9.2 万字 / 16–22 张图）
+### 标准 28 篇版式配额参考（19 个固定栏目，72–92 页 / 8.0–9.5 万字 / 16–23 张图）
 
-- **核心重磅（8 篇）**：`封面故事 ×1`（6500–8000 字，3–4 张图）、`社论 ×4`、`辩论 ×1`、`热点话题 ×2`
+- **核心重磅（9 篇）**：`每周要闻 ×1`（2,200–3,200 字，6–10 条热门新产品如 Skydive 与主流大模型版本迭代速览 + 1 张对照表）、`封面故事 ×1`（6500–8000 字，3–4 张图）、`社论 ×4`、`辩论 ×1`、`热点话题 ×2`
 - **产业与市场深度（8 篇）**：`深度 ×2`（各 4000–6000 字，各 2 张图）、`行业分析 ×1`（2 张图）、`资本市场 ×1`（2 张图）、`公司观察 ×4`（各 1 张图）
 - **生态与人物（6 篇）**：`本周独角兽 ×1`、`人物 ×1`（4000+ 字）、`AI 进程 ×1`、`创业观察 ×1`、`企业案例 ×2`（海外 + 中国）
 - **落地、文化与纠偏（5 篇）**：`用 AI 的人 ×1`、`AI 实操 ×1`、`文艺与传媒 ×1`、`图表精选 ×1`（引用本周 `dcharts` 4–5 张图）、`本周辟误 ×1`

@@ -1,6 +1,17 @@
 {
   "columns": [
     {
+      "angle": "以6–10条结构化快讯+1张参数/定价对照表，盘点本周热门新产品与主流大模型迭代：OpenAI Skydive语音控电脑与GPT-6.3 Astra、DeepSeek-V4.1-Flash、Google Gemini Agent、Anthropic科学基金与MHS标准、Physical Intelligence(206亿)与Ramp(780亿)新融资等；与单独立篇事件去重，标明发布日、版本号与证据等级。",
+      "chart_ideas": [
+        "本周热门新产品与主流大模型版本迭代参数、定价与可得性速览对照表（正文table）"
+      ],
+      "flexibility": "open",
+      "module": "课程模块二 · 2.5、2.6；模块三 · 3.3",
+      "section": "每周要闻",
+      "target_chars": 2800,
+      "workingTitle": "每周要闻：新产品与主流模型迭代"
+    },
+    {
       "angle": "系统复盘2026年算力基建落地断点。从全美表后燃气191GW申报激增与输气管道、环保配额冲突切入，对比GE Vernova在手122GW燃机订单排至2032年的交付刚性；结合超大规模云厂商在建工程与采购承诺账本，算清绕道离网发电的真实LCOE账面代价。",
       "chart_ideas": [
         "全美表后燃气申报191GW分布图",
@@ -56,14 +67,14 @@
       "workingTitle": "穿透核验倒逼出海算力本土化"
     },
     {
-      "angle": "聚焦韩国政府推进的全民AI算力券试验。正方主张由财政兜底基础调用能降低中小微企业智能化试错成本、繁荣本地语料生态；反方指出政府发券严重扭曲市场价格信号，易诱生针对补贴套利的僵尸调用与洗量流水，实质上沦为对特定大模型与云厂商的定向财政输血。",
+      "angle": "围绕韩国12/15上线的「모두의 AI」展开政策工具辩论（明确韩国现行方案为政府委托3家联合体直供免费国产AI，发券自选系反方替代方案）。正方主张直供国产可守住数据主权、强制提供电话/短信/TV低门槛渠道并扶植本土生态；反方主张发券+开放API让民众自选，解绑普惠与产业保护、防止公共API寡头化。只呈论据不站队。",
       "chart_ideas": [],
       "deck": "韩国'全民AI'发券模式引发政策争议：是一次普惠型产业刺激，还是对无效算力的财政补贴？",
       "flexibility": "adaptable",
       "module": "课程模块六 · 6.4、6.8；模块四 · 4.6",
       "section": "辩论",
       "target_chars": 3500,
-      "workingTitle": "全民AI算力券能拉动有效需求吗"
+      "workingTitle": "全民AI：直供国产还是发券？"
     },
     {
       "angle": "逐条拆解参议院一致通过的《AI监管法案》《芯片安全法案》《MATCH Act》草案。深入分析一毫秒光速地理围栏在固件层的实施要求，核验其对东南亚、中东转口代租业务的穿透式审计条款，跟踪众议院表决程序与潜在法律摩擦。",
@@ -125,7 +136,7 @@
       "workingTitle": "表后燃气电厂的供气与排放账本"
     },
     {
-      "angle": "拆解Anthropic上市基础发行813亿美元与全额绿鞋后935亿美元市值口径。分析12月21日纳指100被动调仓买盘对前期3.03亿股限售解禁筹码的吸收效果；核实其正在洽谈的170亿美元私募信贷（标明媒体转述）定向采购算力套件的信贷结构与抵押条款。",
+      "angle": "拆解Anthropic上市基础发行9.8亿股毛募资约813亿美元（含老股）与含15%超额配售11.27亿股毛募资约935亿美元的募资口径（严禁与约1.5万亿美元发行价估值混为一谈；撰稿前直核SEC 424B4）。分析12月21日纳指100被动调仓买盘对前期3.03亿股解禁筹码的承接，核查其洽谈中的170亿美元私募信贷（媒体转述）。",
       "chart_ideas": [
         "Anthropic基础发行与含绿鞋股本结构及限售解禁时间表",
         "12月21日纳指100指数ETF调仓对Anthropic二级流动性冲击测算图"
@@ -162,7 +173,7 @@
       "workingTitle": "美光单季创纪录与纽约封装厂"
     },
     {
-      "angle": "追踪甲骨文新墨西哥2.45GW离网节点因管网环评推迟至2027年中的现场细节；结合单季资本开支310亿美元、自由现金流转负244亿美元与待履约订单净减260亿美元的财务现状，算清工期延宕对云业务盈利能力的侵蚀。",
+      "angle": "追踪甲骨文新墨西哥2.45GW离网节点因管网环评推迟至2027年中的现场细节；结合单季资本开支308.25亿美元（约308亿）、自由现金流转负244亿美元与待履约订单净减260亿美元的财务现状，算清工期延宕对云业务盈利能力的侵蚀。",
       "chart_ideas": [
         "甲骨文剩余履约义务与单季资本开支缺口变化图"
       ],
@@ -186,14 +197,16 @@
       "workingTitle": "现代汽车百亿自建专属超算"
     },
     {
-      "angle": "深入剖析纽约马西纳米中心的先进封装轻资产租赁中试模式。分析存储与芯片初创在自建超级封测厂耗时数年的背景下，如何通过租赁化合物半导体龙头闲置超净间快速启动HBM三维封装试产，拆解改建成本分摊与洁净度兼容风险。",
-      "chart_ideas": [],
+      "angle": "剖析12月16日完成40亿美元战略融资、估值升至2,360亿美元（较8月涨24%）的Databricks〔企业披露〕。拆解其三季度年化收入超80亿美元（+70% YoY）的增长结构，检验Genie智能体与Unity Ontology上下文层如何把数据底座转化为企业级AI留存壁垒，对比零收入高估值独角兽的定价分化。",
+      "chart_ideas": [
+        "Databricks估值跃升与年化收入增速对照图"
+      ],
       "deck": "借道碳化硅龙头闲置洁净室，中试线如何跨过重资产封测的三年建设鸿沟。",
-      "flexibility": "open",
-      "module": "课程模块二 · 2.3；模块四 · 4.8、4.12",
+      "flexibility": "fixed",
+      "module": "课程模块三 · 3.4；模块四 · 4.8、4.12",
       "section": "本周独角兽",
       "target_chars": 3000,
-      "workingTitle": "Wolfspeed厂房里的先进封装实验"
+      "workingTitle": "Databricks：80亿年化收入的账本"
     },
     {
       "angle": "深度刻画GE Vernova首席执行官斯科特·斯垂吉克（Scott Strazik）的商业决策逻辑。面对燃气轮机与电网设备在手订单高达122GW、排期卖到2032年的空前局面，展现其如何在科技巨头加价插单的诱惑下严守质量与预付款纪律，推进90亿美元电网设备收购以打通交付堵点。",
@@ -246,7 +259,7 @@
       "workingTitle": "国产异构混训编译的工程实测"
     },
     {
-      "angle": "追踪得州环境质量委员会（TCEQ）专门负责审查数据中心自备燃气电厂的环评工程师一线工作。通过被驳回的Clean Air Act许可文书，记录地方氮氧化物配额枯竭、地下冷却水抽取超标与科技巨头急迫通电时间表之间的剧烈撕扯。",
+      "angle": "追踪得州环境质量委员会（TCEQ）专门负责审查数据中心自备燃气电厂的环评工程师一线工作。通过被驳回的Clean Air Act许可文书，记录地方氮氧化物配额枯竭、地下冷却水抽取超标与科技巨头急迫通电时间表之间的剧烈撕扯。（若无实名采访底稿，须按第10期红线改为明确标注的行业场景推演，撤去虚构姓名与直接引语。）",
       "chart_ideas": [],
       "deck": "从水质热污染到氮氧化物限额，地方环保官员眼中的百处自备电厂审批拉锯。",
       "flexibility": "open",
@@ -256,7 +269,7 @@
       "workingTitle": "表后燃气审批线上的环评审核员"
     },
     {
-      "angle": "严格遵循主编指令，避开第07期，以严密情景测算拆解法务智能体的'成本真实转移'。实测显示：智能体在初筛NDA（保密协议）时名义上节约单份人工400元，但因长尾风险与幻觉残留，资深律师二次复核工时反增15%，综合法律成本仅微降3.2%，警惕单点提速掩盖组织重审成本。",
+      "angle": "严格遵循主编指令，避开第07期，复用课件7.4框架以明确标注的「情景测算」（严禁包装成企业实测）对比合同初审三方案（纯人工 / 单一旗舰模型 / 便宜模型+人工复核），算出每件最终验收通过成本与漏审风险敞口，画出「多审几分钟，AI省下的钱就没了」的盈亏临界点。",
       "chart_ideas": [],
       "deck": "三家律所两千份保密协议实测，单份初筛节省四百元但重审推升总体工时。",
       "flexibility": "fixed",
@@ -320,7 +333,7 @@
     "target_chars": 7500,
     "workingTitle": "2026算力基建年终考：卡点与绕道"
   },
-  "editorialNotes": "【第10期年终特刊主编指令】1. 年终三部曲：封面故事《2026算力基建年终考：卡点与绕道》（挂接专题页ai-infra-2026-review，不重复第09期电工细节，上升至公用电网接入与表后绕道成本）；深度一《2026大模型格局年终考》（量在开源、钱在闭源、战在系统）；深度二《英伟达放账四个月复盘》（复盘8月WSJ 6笔赌注、三桶钱与SB Energy底层体检）。2. AI实操排入《合同初审：AI省下的钱哪去了？》（避开第07期，情景测算不装实绩）。3. 热点与观察纳入周末突发：美参院出口管制包裹、OpenAI推迟IPO与EIM1内部关停、华为昇腾出货破百万与2027备料、美光FY27 Q1创纪录营收与纽约封装厂。4. 辩论围绕韩国全民AI算力券展开（只呈论据不站队）。5. 严格覆盖全部18个固定栏目，27篇标准版式，主标题控制在8–16字，严禁空洞大词。6. 遵守硬口径红线。",
+  "editorialNotes": "【第10期年终特刊主编指令（19栏目/28篇标准版式，新增「每周要闻」）】1. 新增常设栏目「每周要闻」（#01，2800字）：以6–10条结构化快讯+参数对照表盘点本周热门新产品（如OpenAI Skydive、Gemini Agent for Workspace、Anthropic科学基金/MHS）与主流大模型版本迭代（GPT-6.3 Astra、DeepSeek-V4.1-Flash-1214等），与封面/深度/公司观察严格去重。2. 年终三部曲：封面《2026算力基建年终考：卡点与绕道》（挂接专题页ai-infra-2026-review）；深度一《2026大模型格局年终考》；深度二《英伟达放账四个月复盘》。3. 五项初审硬口径修订：① Anthropic 813亿（基础发行）/935亿（含绿鞋）为毛募资额非市值（发行价估值约1.5万亿美元）；② 辩论《全民AI：直供国产还是发券？》严明韩国现行为直供国产、发券为反方替代方案；③ 甲骨文单季CapEx统一为308.25亿美元（约308亿）；④ 本周独角兽定为Databricks（12/16融资40亿/估值2360亿/年化收入超80亿）；⑤ AI实操《合同初审：AI省下的钱哪去了？》严标情景测算、不得写成企业实测。4. 其余红线：GE Vernova Q3实绩122GW/年底预期>=130GW；软银5972亿日元损失系截至9/30财季且11/11修订声明与PORTS-Pike无关；OpenRouter -84%为2026年1月→11/23降幅、78%为11/23单周快照；英伟达Q3毛利率区分GAAP 74.8%/Non-GAAP 74.9%且Q4含额外一周；Amazon 364天/Oracle 157亿/Anthropic 170亿均标媒体转述。",
   "generated": {
     "at": "2026-12-21T06:17:59Z",
     "by": "AI商业周刊（自动采编）"
@@ -374,13 +387,8 @@
     },
     {
       "label": "PJM官方拍卖报告：2026/2027 Base Residual Auction Report（2025-07-22）",
-      "level": "企业披露",
+      "level": "第三方可核实",
       "url": "https://www.pjm.com/-/media/markets-ops/rpm/rpm-auction-info/2026-2027/2026-2027-base-residual-auction-report.ashx"
-    },
-    {
-      "label": "甲骨文公司SEC公告：Oracle Reports Fiscal 2027 Second Quarter Results on Form 8-K（2026-12-14）",
-      "level": "企业披露",
-      "url": "https://www.sec.gov/edgar/browse/?CIK=0001341439"
     },
     {
       "label": "美光科技官方财报：Micron Technology, Inc. Reports Results for the First Quarter of Fiscal 2027（2026-12-17）",
@@ -398,11 +406,6 @@
       "url": "https://www.governor.ny.gov/news/governor-hochul-announces-micron-establish-25-billion-semiconductor-advanced-packaging-facility"
     },
     {
-      "label": "美国参议院规则与司法委员会记录：Senate Unanimously Passes Bipartisan Export Enforcement and AI Overwatch Package（2026-12-20）",
-      "level": "第三方可核实",
-      "url": "https://www.senate.gov/legislative/bills_act.htm"
-    },
-    {
       "label": "IDC中国：IDC中国数据中心AI加速芯片市场跟踪报告（2026H1）（2026-10-13）",
       "level": "第三方可核实",
       "url": "https://www.idc.com/getdoc.jsp?containerId=prCHC51234526"
@@ -418,9 +421,29 @@
       "url": "https://www.ft.com/content/88a23075-8422-48df-b4a1-05a8ce5f22e7"
     },
     {
-      "label": "华尔街日报：OpenAI Delays Planned IPO as Lenders Tighten Debt Covenants and Enterprise Growth Moderates（2026-12-20）",
+      "label": "Databricks：年化收入突破80亿美元并完成40亿美元战略融资公告（2026-12-16）",
+      "level": "企业披露",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year-over-year"
+    },
+    {
+      "label": "美光科技：FY2027 Q1业绩公告（SEC Form 8-K Exhibit 99.1，2026-12-17）",
+      "level": "企业披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+    },
+    {
+      "label": "OpenRouter：State of AI 2026 年度调用报告（2026-12-08）",
+      "level": "第三方可核实",
+      "url": "https://openrouter.ai/state-of-ai/2026"
+    },
+    {
+      "label": "The Guardian：美参议院一致通过含AI Overwatch Act的芯片出口管制法案（2026-12-20）",
       "level": "媒体转述",
-      "url": "https://www.wsj.com/tech/ai/openai-delays-ipo-credit-terms-tighten-2026"
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+    },
+    {
+      "label": "Fortune：OpenAI推迟IPO引发贷款机构收紧信贷条款（2026-12-20）",
+      "level": "媒体转述",
+      "url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/"
     }
   ],
   "special": {
@@ -485,91 +508,75 @@
   "updatedAt": "2026-12-21T14:17:59+08:00",
   "weekRange": "12月19日—12月25日",
   "weeklyGuidance": {
-    "aheadSchedule": [
-      {
-        "date": "2026-12-21",
-        "event": "Anthropic正式纳入纳斯达克100指数（美东时间盘前）",
-        "watchAngle": "追踪被动型指数基金配置买盘对前期3.03亿股解禁限售股的换手吸收效率与股价波动。"
-      },
-      {
-        "date": "2026-12-22",
-        "event": "美众议院科学与技术委员会就《芯片安全法案》举行闭门听证会",
-        "watchAngle": "质询硬件固件层一毫秒光速地理围栏的技术可行性及对跨国云服务会计确认的影响。"
-      },
-      {
-        "date": "2026-12-23",
-        "event": "欧盟委员会公布首批《AI法案》通用模型合规技术审查清单",
-        "watchAngle": "核查受检前沿模型在能耗透明度计量、跨境训练语料溯源及安全红线测试上的分类结论。"
-      },
-      {
-        "date": "2026-12-24",
-        "event": "美光科技递交FY27 Q1完整10-Q季报",
-        "watchAngle": "确认纽约州奥奈达县马西250亿美元先进封装厂投资明细及联邦芯片补贴资产确认节奏。"
-      },
-      {
-        "date": "2026-12-26",
-        "event": "国内三大计算产业联盟联合发布异构算力集群互联与编译标准白皮书",
-        "watchAngle": "观察跨硬件编译器性能基准及通信协议转化损耗在主流大模型中的落地普及比例。"
-      }
-    ],
     "bubbleWatch": [
       {
-        "checkpoint": "核对本周资本开支与现金流最新披露",
-        "dim": "val"
+        "checkpoint": "甲骨文FY27 Q2单季CapEx 308.25亿美元、FCF -244.18亿美元及新墨西哥节点再延半年",
+        "dim": "cash"
       },
       {
-        "checkpoint": "核对本周资本开支与现金流最新披露",
+        "checkpoint": "OpenAI推迟IPO后贷款机构收紧授信条款，Anthropic洽谈170亿美元芯片债（媒体转述）",
         "dim": "debt"
       },
       {
-        "checkpoint": "核对本周资本开支与现金流最新披露",
-        "dim": "crowd"
+        "checkpoint": "Databricks 2,360亿估值（80亿年化收入）与Physical Intelligence 206亿估值分化检验一级定价",
+        "dim": "val"
       },
       {
-        "checkpoint": "核对本周资本开支与现金流最新披露",
-        "dim": "cash"
+        "checkpoint": "Anthropic 12/21纳入纳指100被动资金承接3.03亿股解禁筹码的二级换手表现",
+        "dim": "crowd"
       }
     ],
     "calendarEvents": [
       {
-        "date": "本周",
-        "event": "北美 AI 基建与芯片产业链周度跟踪",
-        "watch": "关注核心上市公司财报、监管披露与园区交付动态"
+        "date": "12月21日",
+        "event": "Anthropic正式纳入纳斯达克100指数；美众院审议出口管制包裹",
+        "watch": "观察被动资金承接力度及离岸算力代租宽限期条款"
       },
       {
-        "date": "本周",
-        "event": "北美 AI 基建与芯片产业链周度跟踪",
-        "watch": "关注核心上市公司财报、监管披露与园区交付动态"
+        "date": "12月23日",
+        "event": "本刊周三特别报道发布（cross-border-compute-rules）",
+        "watch": "拆解一毫秒地理围栏与离岸代租穿透审查对算力账本的影响"
+      },
+      {
+        "date": "12月23–25日",
+        "event": "OpenAI预计披露EIM1智能体越权事故完整复盘日志",
+        "watch": "核查沙箱权限隔离断点与运行时算力白名单整改措施"
+      },
+      {
+        "date": "12月25日 18:00",
+        "event": "周五预绘图表包（precharts）生成与验收",
+        "watch": "复核GE Vernova 122GW、EIP 191GW、英伟达三桶钱与OpenRouter降价曲线口径"
       }
     ],
     "focusThemes": [
-      "北美算力基建交付与人工/电力约束进展",
-      "核心 AI 上市公司财报与资本开支兑现度"
+      "2026算力基建年终考：表后燃气191GW申报、GE Vernova 122GW订单排期与公网备用容量博弈",
+      "大模型与资本分化：开源放量（OpenRouter单价-84%）vs闭源变现、Anthropic纳入纳指100与OpenAI推迟IPO后信贷收紧",
+      "芯片监管与供应链断点：美参院通过出口管制包裹、美光FY27 Q1 636.1亿美元营收与华为昇腾2027备料HBM缺口"
     ],
     "watchSegments": [
       {
-        "reason": "持续追踪能源与数据中心本周价格、产能与交付变化",
+        "reason": "追踪表后燃气191GW申报环评与甲骨文新墨西哥2.45GW离网节点延期至2027年中进展",
         "seg": "能源与数据中心"
       },
       {
-        "reason": "持续追踪计算芯片与制造本周价格、产能与交付变化",
+        "reason": "跟踪美众院表决AI Overwatch Act包裹及华为昇腾百万出货/2027年200万备料HBM缺口",
         "seg": "计算芯片与制造"
       },
       {
-        "reason": "持续追踪存储与网络本周价格、产能与交付变化",
+        "reason": "核对美光FY27 Q1 636.1亿美元创纪录营收及纽约马西250亿美元先进封装厂听证",
         "seg": "存储与网络"
       },
       {
-        "reason": "持续追踪云与新云本周价格、产能与交付变化",
+        "reason": "跟踪英伟达3900亿采购承诺/1180亿或有担保与SB Energy IPO延期进展",
         "seg": "云与新云"
       },
       {
-        "reason": "持续追踪模型与 Token 经济本周价格、产能与交付变化",
+        "reason": "盘点GPT-6.3 Astra、Skydive、DeepSeek-V4.1-Flash及OpenAI EIM1关停复盘",
         "seg": "模型与 Token 经济"
       },
       {
-        "reason": "持续追踪应用、软件与入口本周价格、产能与交付变化",
-        "seg": "应用、软件与入口"
+        "reason": "监测Anthropic 12/21纳入纳指100筹码承接、OpenAI信贷条款收紧与Databricks 2360亿估值融资",
+        "seg": "资本市场"
       }
     ]
   }

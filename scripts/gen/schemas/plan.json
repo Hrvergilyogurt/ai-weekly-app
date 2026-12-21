@@ -286,8 +286,8 @@
     "columns": {
       "type": "array",
       "minItems": 18,
-      "maxItems": 32,
-      "description": "周六正刊 18 个固定栏目的分栏选题框架（对齐 27 篇标准版式，允许 25–29 篇及同一 section 多篇规划，供 gen_issue.py 按批次或逐篇注入）",
+      "maxItems": 34,
+      "description": "周六正刊 19 个固定栏目的分栏选题框架（对齐 28 篇标准版式，含每周要闻，允许 26–30 篇及同一 section 多篇规划，供 gen_issue.py 按批次或逐篇注入）",
       "items": {
         "type": "object",
         "required": ["section", "workingTitle", "angle", "module", "flexibility"],
@@ -295,7 +295,7 @@
           "section": {
             "type": "string",
             "enum": [
-              "封面故事", "社论", "辩论", "热点话题",
+              "每周要闻", "封面故事", "社论", "辩论", "热点话题",
               "深度", "行业分析", "资本市场", "公司观察",
               "本周独角兽", "人物", "AI 进程", "创业观察", "企业案例",
               "用 AI 的人", "AI 实操", "文艺与传媒", "图表精选", "本周辟误"

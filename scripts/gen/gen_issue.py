@@ -44,9 +44,13 @@ from .render.svg_sanitize import sanitize_svg
 from .render.svgchart import render as render_svg_chart
 
 
-# 27 篇标准周刊版式（对齐第 02–07 期：70–89 页、7.5–9 万字、18–24 张内嵌 SVG 图表）
-# 拆分为 16 个高聚焦写作批次，支持 4 线程并发 + 逐批独立联网深搜，避免打包压缩。
+# 28 篇标准周刊版式（19 个固定栏目，含「每周要闻」：72–92 页、7.8–9.5 万字、18–25 张内嵌 SVG 图表）
+# 拆分为 17 个高聚焦写作批次，支持 4 线程并发 + 逐批独立联网深搜，避免打包压缩。
 ARTICLE_BATCHES: list[tuple[str, list[tuple[str, str]]]] = [
+    (
+        "每周要闻（1 篇 2400–3200 字，6–10 条热门新产品与主流大模型版本迭代速览 + 1 张对照表）",
+        [("每周要闻", "每周要闻")],
+    ),
     (
         "社论（4 篇短锐评论，每篇 1200–1600 字）",
         [
@@ -144,6 +148,7 @@ ARTICLE_BATCHES: list[tuple[str, list[tuple[str, str]]]] = [
 
 # 每个栏目的篇幅、块数与配图硬目标（供 Prompt 注入与校对门禁使用）
 SECTION_TARGETS: dict[str, dict[str, int]] = {
+    "每周要闻": {"min_chars": 2000, "target_chars": 2800, "min_blocks": 14, "max_blocks": 26, "charts": 1, "sources": 10},
     "社论": {"min_chars": 1100, "target_chars": 1400, "min_blocks": 7, "max_blocks": 12, "charts": 1, "sources": 6},
     "辩论": {"min_chars": 2800, "target_chars": 3600, "min_blocks": 16, "max_blocks": 26, "charts": 2, "sources": 10},
     "热点话题": {"min_chars": 2600, "target_chars": 3800, "min_blocks": 15, "max_blocks": 28, "charts": 2, "sources": 12},
@@ -1258,6 +1263,13 @@ def _write_one_batch(
         dchart_note = "\n本周已生成的每日图表（请在「图表精选」文章的 `figures` 中直接引用其中 4–5 张的 `url`，并围绕它们写深度解读）：\n" + json.dumps(
             [{"day": c.get("day"), "title": c.get("title"), "url": c.get("url"), "caption": c.get("caption")} for c in week_dcharts],
             ensure_ascii=False,
+        )
+    if any(s == "每周要闻" for s, _ in sec_pairs):
+        dchart_note += (
+            "\n【「每周要闻」栏目专属体例】以 6–10 条结构化快讯（`h` 小标题 + 紧凑事实段落，并附 1 张关键产品/模型版本参数与定价对照 `table`）"
+            "系统盘点本周热门新产品发布（如语音/桌面智能体、工作流插件等）、主流大模型版本迭代（OpenAI / Anthropic / Google / DeepSeek / 通义 / 字节等）、"
+            "重要开源协议与关键融资/政策速递。每条须标明发布日期、版本号/核心参数、定价或可得性与证据等级；"
+            "已在本期封面故事、深度、热点话题或公司观察单独立篇的事件仅作 1–2 句索引，避免重复展开。"
         )
 
     batch_plan_note = ""

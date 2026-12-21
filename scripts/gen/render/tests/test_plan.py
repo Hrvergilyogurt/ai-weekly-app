@@ -511,7 +511,7 @@ class TestDownstreamIntegrationAndFallback(unittest.TestCase):
                 mock.patch.object(gen_issue, "generate_json", side_effect=_fake_gen_json),
             ):
                 doc = gen_issue.generate_issue("2026-12-19", dry_run=True, skip_pdf=True)
-                self.assertEqual(len(doc["articles"]), 18)
+                self.assertEqual(len(doc["articles"]), len(gen_plan.FIXED_SECTIONS_19))
                 # 1 front prompt + 4 batch prompts
                 self.assertEqual(len(captured_json_prompts), 5)
                 # Front prompt has editorialNotes & nextPreviewIdeas

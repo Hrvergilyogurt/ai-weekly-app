@@ -40,15 +40,16 @@ from .common import (
 from .gemini import format_sources_for_prompt, generate_json, research_with_search
 
 
-# 与 gen_issue.py ARTICLE_BATCHES 精确一致的 18 个固定栏目（按 4 个批次分组）
+# 与 gen_issue.py ARTICLE_BATCHES 精确一致的 19 个固定栏目（按 4 个批次分组，含「每周要闻」）
 BATCH_SECTIONS: list[tuple[int, str, list[str]]] = [
-    (1, "核心重磅", ["封面故事", "社论", "辩论", "热点话题"]),
+    (1, "核心重磅", ["每周要闻", "封面故事", "社论", "辩论", "热点话题"]),
     (2, "产业与市场深度", ["深度", "行业分析", "资本市场", "公司观察"]),
     (3, "生态与人物", ["本周独角兽", "人物", "AI 进程", "创业观察", "企业案例"]),
     (4, "落地、文化与纠偏", ["用 AI 的人", "AI 实操", "文艺与传媒", "图表精选", "本周辟误"]),
 ]
 
-FIXED_SECTIONS_18: list[str] = [s for _, _, secs in BATCH_SECTIONS for s in secs]
+FIXED_SECTIONS_19: list[str] = [s for _, _, secs in BATCH_SECTIONS for s in secs]
+FIXED_SECTIONS_18: list[str] = FIXED_SECTIONS_19  # 向后兼容旧测试引用
 SECTION_BATCH_MAP: dict[str, int] = {s: idx for idx, _, secs in BATCH_SECTIONS for s in secs}
 
 SEGMENTS_10: list[str] = [
@@ -66,8 +67,9 @@ SEGMENTS_10: list[str] = [
 
 ANTI_DUP_COVER_SECTIONS = {"深度", "热点话题", "行业分析"}
 
-# 对齐往期（第 02–07 期）27 篇标准版式配额（允许 25–29 篇 / 7.8–9.2 万字 / 16–22 张图）
+# 28 篇标准版式配额（19 个固定栏目，含每周要闻；允许 26–30 篇 / 8.0–9.5 万字 / 16–23 张图）
 STANDARD_SECTION_QUOTAS: list[tuple[str, int, str]] = [
+    ("每周要闻", 1, "约2200–3200字，6–10条热门新产品（如Skydive等）与主流大模型版本迭代速览，含1张参数对照表"),
     ("封面故事", 1, "6500–8000字，3–4张图"),
     ("社论", 4, "各约1200–1800字"),
     ("辩论", 1, "约3000–4000字"),
@@ -291,9 +293,9 @@ def _validate_plan_doc(doc: dict[str, Any]) -> list[str]:
     cols = doc.get("columns")
     if isinstance(cols, list):
         present = {c.get("section") for c in cols if isinstance(c, dict)}
-        missing = [s for s in FIXED_SECTIONS_18 if s not in present]
+        missing = [s for s in FIXED_SECTIONS_19 if s not in present]
         if missing:
-            errs.append(f"columns 缺少固定栏目（须覆盖全部 18 个）: {', '.join(missing)}")
+            errs.append(f"columns 缺少固定栏目（须覆盖全部 19 个）: {', '.join(missing)}")
 
         cover_titles: set[str] = set()
         cover_story = doc.get("coverStory")
@@ -922,9 +924,9 @@ def generate_plan(
 - generated: {{"at": "{iso_utc()}", "by": "{GENERATOR_BY}"}}
 
 【硬性规则】
-1. `columns` 必须覆盖全部 18 个固定栏目，并按 **27 篇标准版式**（允许 25–29 篇，整期目标 7.8–9.2 万字 / 16–22 张内嵌图表）规划多篇条目：
+1. `columns` 必须覆盖全部 19 个固定栏目（含「每周要闻」），并按 **28 篇标准版式**（允许 26–30 篇，整期目标 8.0–9.5 万字 / 16–23 张内嵌图表）规划多篇条目：
    {QUOTA_GUIDE_TEXT}
-   每条 `columns[]` 元素**必须包含英文键名**：`section`（精确匹配上述 18 个栏目名之一）、`workingTitle`、`angle`、`module`、`flexibility`（**必须用英文三选一**：`"fixed"` / `"adaptable"` / `"open"`，严禁写中文「固定」），并填写 `target_chars`（整数目标字数）与 `chart_ideas`（计划配图说明数组；无需配图的短评可为空数组 `[]`，封面故事 3–4 张、深度各 2 张、公司观察各 1 张、行业分析 2 张、资本市场 2 张、图表精选 4–5 张）。
+   每条 `columns[]` 元素**必须包含英文键名**：`section`（精确匹配上述 19 个栏目名之一）、`workingTitle`、`angle`、`module`、`flexibility`（**必须用英文三选一**：`"fixed"` / `"adaptable"` / `"open"`，严禁写中文「固定」），并填写 `target_chars`（整数目标字数）与 `chart_ideas`（计划配图说明数组；无需配图的短评可为空数组 `[]`，每周要闻 0–1 张、封面故事 3–4 张、深度各 2 张、公司观察各 1 张、行业分析 2 张、资本市场 2 张、图表精选 4–5 张）。
 2. **全刊严禁撞题**：`columns` 中所有文章的 `workingTitle` 必须互不重复，且所有非封面栏目的 `workingTitle` 与 `angle` 必须与「封面故事」及 `coverStory.workingTitle` 有清晰区分。
 3. `special.primary` 与 `special.backups`（1–2 项）的 `suggestedSlug` 必须是英文小写字母+数字+连字符（3–40 字符），且不得与近期已发布特别报道重复；`tracker` 只能填既有 `watch-*` 面板 ID（{json.dumps(inputs_summary.get('activeWatchers', []), ensure_ascii=False)}）或空字符串 `""`。
 4. `weeklyGuidance.watchSegments[].seg` 必须从 10 个固定产业链环节精确选取：{json.dumps(SEGMENTS_10, ensure_ascii=False)}。
