@@ -1418,8 +1418,407 @@ def _render_infographic(spec: dict[str, Any]) -> str:
 
 
 # ---------------------------------------------------------------------------
+# Editorial Infographic Renderers (Visual Capitalist × FT/Economist style)
+# ---------------------------------------------------------------------------
+
+def _render_relay(spec: dict[str, Any]) -> str:
+    """产业链卡点接力图（3–5 节点横向阶梯卡 + 上下游方向轴 + 底部关键读数条）。"""
+    pal = _pal()
+    W = 1200
+    stages = spec.get("stages") or spec.get("nodes") or spec.get("items") or []
+    if not stages:
+        raise ValueError("relay infographic requires non-empty 'stages'")
+    stages = [s for s in stages if isinstance(s, dict)][:5]
+    if not stages:
+        raise ValueError("relay infographic 'stages' has no valid dicts")
+
+    title = str(spec.get("title") or spec.get("unit") or "").strip()
+    subtitle = str(spec.get("subtitle") or "").strip()
+    left_dir = str(spec.get("left_label") or "上游供给与器件").strip()
+    right_dir = str(spec.get("right_label") or "下游交付与验收").strip()
+    callout = str(spec.get("callout") or "").strip()
+    note = spec.get("note")
+    alt = str(spec.get("alt") or title or "产业链卡点接力信息图")
+
+    els: list[str] = []
+    y = 42.0
+    if title:
+        els.append(_text(PAD_X, y, title[:48], size=26, fill=pal["text"], weight=700))
+        y += 30.0
+    if subtitle:
+        els.append(_text(PAD_X, y, subtitle[:76], size=16, fill=pal["sub"]))
+        y += 28.0
+    else:
+        y += 8.0
+
+    # Direction axis
+    els.append(_text(PAD_X, y, left_dir, size=14, fill=pal["accent"], weight=700))
+    els.append(_text(W - PAD_X - 16.0, y, right_dir, size=14, fill=pal["alert"], anchor="end", weight=700))
+    axis_y = y + 8.0
+    els.append(_line(PAD_X, axis_y, W - PAD_X - 12.0, axis_y, pal["accent"], 1.8))
+    els.append(f'<polygon points="{W - PAD_X - 12:.1f},{axis_y - 5:.1f} {W - PAD_X:.1f},{axis_y:.1f} {W - PAD_X - 12:.1f},{axis_y + 5:.1f}" fill="{pal["accent"]}"></polygon>')
+
+    # Cards
+    n = len(stages)
+    gap = 20.0
+    card_w = (W - 2 * PAD_X - gap * (n - 1)) / n
+    card_y = axis_y + 20.0
+    card_h = 248.0
+    tones = ["accent", "ink", "light", "alert", "sub"]
+
+    for i, st in enumerate(stages):
+        cx = PAD_X + i * (card_w + gap)
+        tone = resolve_color(st.get("color"), tones[i % len(tones)])
+        num = str(st.get("num") or f"{i + 1:02d}")
+        name = str(st.get("name") or st.get("label") or f"环节 {i + 1}")
+        tag = str(st.get("tag") or "").strip()
+        metric = str(st.get("metric") or st.get("value") or "")
+        detail = str(st.get("detail") or st.get("sub") or "")
+
+        els.append(f'<rect x="{cx:.1f}" y="{card_y:.1f}" width="{card_w:.1f}" height="{card_h:.1f}" rx="8" fill="#ffffff" stroke="{pal["grid"]}" stroke-width="1.4"></rect>')
+        els.append(f'<rect x="{cx:.1f}" y="{card_y:.1f}" width="{card_w:.1f}" height="40" rx="8" fill="{tone}"></rect>')
+        els.append(f'<rect x="{cx:.1f}" y="{card_y + 28:.1f}" width="{card_w:.1f}" height="12" fill="{tone}"></rect>')
+        els.append(_text(cx + 14.0, card_y + 27.0, f"{num} · {name[:12]}", size=16, fill="#ffffff", weight=700))
+
+        inner_y = card_y + 62.0
+        if tag:
+            tw = min(card_w - 28.0, max(76.0, text_width(tag, 13) + 20.0))
+            els.append(f'<rect x="{cx + 14:.1f}" y="{inner_y - 16:.1f}" width="{tw:.1f}" height="24" rx="4" fill="{pal["bg"]}" stroke="{tone}" stroke-width="1.1"></rect>')
+            els.append(_text(cx + 14.0 + tw / 2.0, inner_y + 1.0, tag[:10], size=13, fill=tone, anchor="middle", weight=700))
+            inner_y += 38.0
+        else:
+            inner_y += 12.0
+
+        els.append(_text(cx + 14.0, inner_y + 14.0, metric[:14], size=28, fill=pal["text"], weight=700))
+        els.append(_line(cx + 14.0, inner_y + 30.0, cx + card_w - 14.0, inner_y + 30.0, pal["grid"], 1.0))
+
+        d_lines = wrap_text(detail, card_w - 28.0, 14)[:3]
+        dy = inner_y + 54.0
+        for dl in d_lines:
+            els.append(_text(cx + 14.0, dy, dl, size=14, fill=pal["sub"]))
+            dy += 22.0
+
+        if i < n - 1:
+            ax = cx + card_w + 4.0
+            ay = card_y + card_h / 2.0
+            els.append(f'<polygon points="{ax:.1f},{ay - 8:.1f} {ax + gap - 8:.1f},{ay:.1f} {ax:.1f},{ay + 8:.1f}" fill="{pal["muted"]}"></polygon>')
+
+    bottom_y = card_y + card_h + 18.0
+    if callout:
+        els.append(f'<rect x="{PAD_X:.1f}" y="{bottom_y:.1f}" width="{W - 2 * PAD_X:.1f}" height="44" rx="6" fill="#ffffff" stroke="{pal["accent"]}" stroke-width="1.3"></rect>')
+        els.append(_rect(PAD_X, bottom_y, 6.0, 44.0, pal["accent"]))
+        els.append(_text(PAD_X + 18.0, bottom_y + 28.0, callout[:78], size=15, fill=pal["accent"], weight=700))
+        bottom_y += 58.0
+
+    foot_els, H = _render_footer(note, bottom_y + 10.0, W)
+    return _wrap_svg(W, H, alt, els + foot_els)
+
+
+def _render_prop_blocks(spec: dict[str, Any]) -> str:
+    """面积比例块图（左一大块 + 右列 2–3 块，支持 dashed=True 虚线框标识或有/表外项）。"""
+    pal = _pal()
+    W = 1200
+    primary = spec.get("primary") or {}
+    secondary = spec.get("secondary") or spec.get("items") or []
+    if not isinstance(primary, dict) or not primary.get("value"):
+        raise ValueError("prop_blocks requires 'primary' dict with 'value'")
+    secondary = [b for b in secondary if isinstance(b, dict)][:3]
+    if not secondary:
+        raise ValueError("prop_blocks requires non-empty 'secondary' list")
+
+    title = str(spec.get("title") or spec.get("unit") or "").strip()
+    subtitle = str(spec.get("subtitle") or "").strip()
+    note = spec.get("note")
+    alt = str(spec.get("alt") or title or "面积比例块信息图")
+
+    els: list[str] = []
+    y = 42.0
+    if title:
+        els.append(_text(PAD_X, y, title[:48], size=26, fill=pal["text"], weight=700))
+        y += 30.0
+    if subtitle:
+        els.append(_text(PAD_X, y, subtitle[:78], size=16, fill=pal["sub"]))
+        y += 28.0
+    else:
+        y += 10.0
+
+    top_y = y + 6.0
+    total_h = 310.0
+    left_w = 560.0
+    gap = 20.0
+    right_x = PAD_X + left_w + gap
+    right_w = W - PAD_X - right_x
+
+    # Left primary block
+    p_tone = resolve_color(primary.get("color"), "accent")
+    els.append(f'<rect x="{PAD_X:.1f}" y="{top_y:.1f}" width="{left_w:.1f}" height="{total_h:.1f}" rx="8" fill="{p_tone}"></rect>')
+    els.append(_text(PAD_X + 24.0, top_y + 38.0, str(primary.get("label") or "")[:36], size=16, fill="#e2e8f0", weight=600))
+    els.append(_text(PAD_X + 24.0, top_y + 96.0, str(primary.get("value") or "")[:18], size=46, fill="#ffffff", weight=700))
+    if primary.get("sub"):
+        els.append(_text(PAD_X + 24.0, top_y + 132.0, str(primary["sub"])[:40], size=17, fill="#f1f5f9"))
+    bullets = [str(b) for b in (primary.get("bullets") or []) if str(b).strip()][:3]
+    if bullets:
+        by = top_y + 162.0
+        els.append(f'<rect x="{PAD_X + 24:.1f}" y="{by - 12:.1f}" width="{left_w - 48:.1f}" height="{len(bullets) * 28 + 18:.1f}" rx="6" fill="#ffffff" fill-opacity="0.12"></rect>')
+        for b in bullets:
+            els.append(_text(PAD_X + 38.0, by + 12.0, f"• {b[:38]}", size=15, fill="#ffffff"))
+            by += 28.0
+    if primary.get("footer"):
+        els.append(_text(PAD_X + 24.0, top_y + total_h - 22.0, str(primary["footer"])[:42], size=14, fill=pal["callout"], weight=700))
+
+    # Right column: top block (full right_w) + bottom 1 or 2 blocks side by side
+    top_sec = secondary[0]
+    rest_sec = secondary[1:]
+    top_h = 148.0 if rest_sec else total_h
+    t_tone = resolve_color(top_sec.get("color"), "alert")
+    is_dashed = bool(top_sec.get("dashed"))
+    dash_attr = ' stroke-dasharray="8 5"' if is_dashed else ""
+    fill_bg = "#ffffff" if is_dashed else t_tone
+    txt_main = t_tone if is_dashed else "#ffffff"
+    txt_sub = pal["sub"] if is_dashed else "#f1f5f9"
+
+    els.append(f'<rect x="{right_x:.1f}" y="{top_y:.1f}" width="{right_w:.1f}" height="{top_h:.1f}" rx="8" fill="{fill_bg}" stroke="{t_tone}" stroke-width="2"{dash_attr}></rect>')
+    els.append(_text(right_x + 20.0, top_y + 32.0, str(top_sec.get("label") or "")[:36], size=15, fill=txt_main, weight=700))
+    els.append(_text(right_x + 20.0, top_y + 82.0, str(top_sec.get("value") or "")[:16], size=36, fill=txt_main, weight=700))
+    if top_sec.get("sub"):
+        els.append(_text(right_x + 20.0, top_y + 112.0, str(top_sec["sub"])[:42], size=14, fill=txt_sub))
+    if top_sec.get("footer"):
+        els.append(_text(right_x + 20.0, top_y + top_h - 14.0, str(top_sec["footer"])[:44], size=13, fill=pal["muted_text"] if is_dashed else "#e2e8f0"))
+
+    if rest_sec:
+        bot_y = top_y + top_h + 16.0
+        bot_h = total_h - top_h - 16.0
+        m = len(rest_sec)
+        bw = (right_w - 16.0 * (m - 1)) / m
+        for idx, b in enumerate(rest_sec):
+            bx = right_x + idx * (bw + 16.0)
+            btone = resolve_color(b.get("color"), "ink" if idx == 0 else "accent")
+            outlined = bool(b.get("outlined"))
+            bfill = "#ffffff" if outlined else btone
+            btxt = btone if outlined else "#ffffff"
+            bsub = pal["sub"] if outlined else "#e2e8f0"
+            els.append(f'<rect x="{bx:.1f}" y="{bot_y:.1f}" width="{bw:.1f}" height="{bot_h:.1f}" rx="8" fill="{bfill}" stroke="{btone}" stroke-width="1.8"></rect>')
+            els.append(_text(bx + 16.0, bot_y + 30.0, str(b.get("label") or "")[:20], size=14, fill=pal["muted_text"] if outlined else "#e2e8f0", weight=600))
+            els.append(_text(bx + 16.0, bot_y + 76.0, str(b.get("value") or "")[:14], size=32, fill=btxt, weight=700))
+            if b.get("sub"):
+                els.append(_text(bx + 16.0, bot_y + 106.0, str(b["sub"])[:22], size=14, fill=bsub))
+            if b.get("footer"):
+                els.append(_text(bx + 16.0, bot_y + bot_h - 14.0, str(b["footer"])[:22], size=13, fill=pal["muted_text"] if outlined else "#cbd5e1"))
+
+    foot_els, H = _render_footer(note, top_y + total_h + 24.0, W)
+    return _wrap_svg(W, H, alt, els + foot_els)
+
+
+def _render_split_mirror(spec: dict[str, Any]) -> str:
+    """量价镜像对比（上下 100% 镜像条）+ 可选底部多因子归因堆叠条。"""
+    pal = _pal()
+    W = 1200
+    rows = spec.get("rows") or []
+    if len(rows) < 2:
+        raise ValueError("split_mirror requires at least 2 'rows'")
+
+    title = str(spec.get("title") or spec.get("unit") or "").strip()
+    subtitle = str(spec.get("subtitle") or "").strip()
+    section1 = str(spec.get("section1_title") or "① 份额结构对照").strip()
+    highlight_note = str(spec.get("highlight_note") or "").strip()
+    attribution = spec.get("attribution") or {}
+    note = spec.get("note")
+    alt = str(spec.get("alt") or title or "量价镜像对比信息图")
+
+    els: list[str] = []
+    y = 42.0
+    if title:
+        els.append(_text(PAD_X, y, title[:48], size=26, fill=pal["text"], weight=700))
+        y += 30.0
+    if subtitle:
+        els.append(_text(PAD_X, y, subtitle[:78], size=16, fill=pal["sub"]))
+        y += 30.0
+    else:
+        y += 10.0
+
+    els.append(_text(PAD_X, y + 6.0, section1, size=16, fill=pal["text"], weight=700))
+    y += 24.0
+
+    label_w = 148.0
+    bar_x = PAD_X + label_w
+    bar_w = W - PAD_X - bar_x
+    bar_h = 46.0
+    for idx, r in enumerate(rows[:3]):
+        if not isinstance(r, dict):
+            continue
+        rlabel = str(r.get("label") or f"维度 {idx + 1}")
+        lpct = max(1.0, min(99.0, float(r.get("left_pct", 50))))
+        rpct = 100.0 - lpct
+        lw = bar_w * (lpct / 100.0)
+        rw = bar_w - lw - 3.0
+        l_color = resolve_color(r.get("left_color"), "ink")
+        r_color = resolve_color(r.get("right_color"), "accent")
+        l_txt = str(r.get("left_label") or f"{lpct:.0f}%")
+        r_txt = str(r.get("right_label") or f"{rpct:.0f}%")
+
+        els.append(_text(PAD_X, y + 29.0, rlabel[:10], size=16, fill=pal["sub"], weight=700))
+        els.append(_rect(bar_x, y, lw, bar_h, l_color))
+        els.append(_rect(bar_x + lw + 3.0, y, max(2.0, rw), bar_h, r_color))
+        if lw >= 90:
+            els.append(_text(bar_x + lw / 2.0, y + 29.0, l_txt[:24], size=16, fill="#ffffff", anchor="middle", weight=700))
+        if rw >= 90:
+            els.append(_text(bar_x + lw + 3.0 + rw / 2.0, y + 29.0, r_txt[:28], size=16, fill="#ffffff", anchor="middle", weight=700))
+        y += bar_h + 18.0
+
+    if highlight_note:
+        els.append(_text(bar_x, y + 4.0, highlight_note[:76], size=14, fill=pal["muted_text"]))
+        y += 26.0
+
+    # Optional bottom attribution bar
+    attr_items = attribution.get("items") if isinstance(attribution, dict) else None
+    if isinstance(attr_items, list) and attr_items:
+        els.append(_line(PAD_X, y + 4.0, W - PAD_X, y + 4.0, pal["grid"], 1.2))
+        y += 32.0
+        atitle = str(attribution.get("title") or "② 变动归因拆解")
+        asub = str(attribution.get("period") or "")
+        els.append(_text(PAD_X, y, atitle[:56], size=16, fill=pal["text"], weight=700))
+        if asub:
+            els.append(_text(W - PAD_X, y, asub[:28], size=14, fill=pal["muted_text"], anchor="end"))
+        y += 18.0
+
+        total_v = sum(max(0.01, float(it.get("value", 0))) for it in attr_items if isinstance(it, dict))
+        ax = PAD_X
+        aw_total = W - 2 * PAD_X
+        ah = 44.0
+        tones = ["accent", "ink", "light", "muted", "alert"]
+        callout_x = None
+        callout_text = str(attribution.get("callout") or "").strip()
+
+        for i, it in enumerate(attr_items):
+            if not isinstance(it, dict):
+                continue
+            v = max(0.01, float(it.get("value", 0)))
+            seg_w = max(8.0, aw_total * (v / total_v) - 2.0)
+            tone = resolve_color(it.get("color"), tones[i % len(tones)])
+            els.append(_rect(ax, y, seg_w, ah, tone))
+            seg_lbl = str(it.get("label") or "")
+            if seg_w >= 110 and seg_lbl:
+                els.append(_text(ax + seg_w / 2.0, y + 28.0, seg_lbl[:16], size=15, fill="#ffffff", anchor="middle", weight=700))
+            if it.get("highlight"):
+                callout_x = ax + seg_w / 2.0
+            ax += seg_w + 2.0
+        y += ah + 14.0
+        if callout_text:
+            if callout_x is not None:
+                els.append(_line(callout_x, y - 14.0, callout_x, y + 6.0, pal["alert"], 1.8))
+            els.append(_text(W - PAD_X, y + 22.0, callout_text[:72], size=15, fill=pal["alert"], anchor="end", weight=700))
+            y += 34.0
+
+    foot_els, H = _render_footer(note, y + 14.0, W)
+    return _wrap_svg(W, H, alt, els + foot_els)
+
+
+def _render_funnel_split(spec: dict[str, Any]) -> str:
+    """左总量比例拆解（堆叠条 + 2×2 卡片）+ 右三级折损漏斗。"""
+    pal = _pal()
+    W = 1200
+    left_parts = spec.get("left_parts") or []
+    right_stages = spec.get("right_stages") or []
+    if not left_parts or not right_stages:
+        raise ValueError("funnel_split requires non-empty 'left_parts' and 'right_stages'")
+
+    title = str(spec.get("title") or spec.get("unit") or "").strip()
+    subtitle = str(spec.get("subtitle") or "").strip()
+    left_title = str(spec.get("left_title") or "总量结构拆解").strip()
+    right_title = str(spec.get("right_title") or "三级转化漏斗").strip()
+    note = spec.get("note")
+    alt = str(spec.get("alt") or title or "比例转化漏斗信息图")
+
+    els: list[str] = []
+    y = 42.0
+    if title:
+        els.append(_text(PAD_X, y, title[:48], size=26, fill=pal["text"], weight=700))
+        y += 30.0
+    if subtitle:
+        els.append(_text(PAD_X, y, subtitle[:78], size=16, fill=pal["sub"]))
+        y += 30.0
+    else:
+        y += 10.0
+
+    top_y = y + 8.0
+    left_w = 550.0
+    div_x = PAD_X + left_w + 26.0
+    right_x = div_x + 26.0
+    right_w = W - PAD_X - right_x
+
+    # Left: stacked bar + 2x2 metric cards
+    els.append(_text(PAD_X, top_y, left_title[:32], size=16, fill=pal["accent"], weight=700))
+    bar_y = top_y + 16.0
+    bar_h = 50.0
+    total_v = sum(max(0.01, float(it.get("value", 0))) for it in left_parts if isinstance(it, dict))
+    tones = ["accent", "ink", "light", "muted"]
+    bx = PAD_X
+    for i, pt in enumerate(left_parts[:4]):
+        v = max(0.01, float(pt.get("value", 0)))
+        sw = max(14.0, left_w * (v / total_v) - 2.0)
+        tone = resolve_color(pt.get("color"), tones[i % len(tones)])
+        els.append(_rect(bx, bar_y, sw, bar_h, tone))
+        if sw >= 42:
+            txt_c = pal["text"] if tone == pal["muted"] else "#ffffff"
+            els.append(_text(bx + sw / 2.0, bar_y + 31.0, str(pt.get("short") or pt.get("display") or ""), size=15, fill=txt_c, anchor="middle", weight=700))
+        bx += sw + 2.0
+
+    # 2x2 cards
+    cy0 = bar_y + bar_h + 22.0
+    cw = (left_w - 16.0) / 2.0
+    ch = 84.0
+    for i, pt in enumerate(left_parts[:4]):
+        col = i % 2
+        row = i // 2
+        cx = PAD_X + col * (cw + 16.0)
+        cy = cy0 + row * (ch + 16.0)
+        tone = resolve_color(pt.get("color"), tones[i % len(tones)])
+        els.append(f'<rect x="{cx:.1f}" y="{cy:.1f}" width="{cw:.1f}" height="{ch:.1f}" rx="6" fill="#ffffff" stroke="{pal["grid"]}" stroke-width="1.2"></rect>')
+        els.append(_rect(cx, cy, 6.0, ch, tone))
+        els.append(_text(cx + 18.0, cy + 28.0, str(pt.get("label") or "")[:16], size=14, fill=pal["muted_text"]))
+        els.append(_text(cx + 18.0, cy + 64.0, str(pt.get("display") or "")[:12], size=26, fill=tone if tone != pal["muted"] else pal["sub"], weight=700))
+        if pt.get("pct"):
+            els.append(_text(cx + cw - 14.0, cy + 64.0, str(pt["pct"])[:12], size=15, fill=pal["sub"], anchor="end"))
+
+    left_bottom = cy0 + 2 * ch + 16.0
+    els.append(f'<line x1="{div_x:.1f}" y1="{top_y - 10:.1f}" x2="{div_x:.1f}" y2="{left_bottom:.1f}" stroke="{pal["grid"]}" stroke-dasharray="5 5" stroke-width="1.2"></line>')
+
+    # Right: funnel stages
+    els.append(_text(right_x, top_y, right_title[:32], size=16, fill=pal["alert"], weight=700))
+    fy = top_y + 18.0
+    stage_tones = ["muted", "ink", "alert", "accent"]
+    n_st = len(right_stages[:4])
+    for i, st in enumerate(right_stages[:4]):
+        frac = 1.0 - i * (0.48 / max(1, n_st - 1))
+        fw = right_w * frac
+        fx = right_x + (right_w - fw) / 2.0
+        fh = 62.0
+        tone = resolve_color(st.get("color"), stage_tones[i % len(stage_tones)])
+        txt_c = pal["text"] if tone == pal["muted"] else "#ffffff"
+        sub_c = pal["sub"] if tone == pal["muted"] else "#f1f5f9"
+        els.append(f'<rect x="{fx:.1f}" y="{fy:.1f}" width="{fw:.1f}" height="{fh:.1f}" rx="6" fill="{tone}"></rect>')
+        els.append(_text(fx + 16.0, fy + 24.0, str(st.get("label") or "")[:18], size=14, fill=sub_c))
+        els.append(_text(fx + 16.0, fy + 50.0, str(st.get("display") or "")[:14], size=22, fill=txt_c, weight=700))
+        if st.get("pct"):
+            els.append(_text(fx + fw - 16.0, fy + 40.0, str(st["pct"])[:12], size=18, fill=txt_c, anchor="end", weight=700))
+        if i < n_st - 1 and st.get("drop_note"):
+            els.append(_text(right_x + right_w / 2.0, fy + fh + 21.0, str(st["drop_note"])[:28], size=14, fill=pal["alert"] if i == n_st - 2 else pal["sub"], anchor="middle", weight=600))
+        fy += fh + (30.0 if i < n_st - 1 else 0.0)
+
+    foot_els, H = _render_footer(note, max(left_bottom, fy) + 24.0, W)
+    return _wrap_svg(W, H, alt, els + foot_els)
+
+
+# ---------------------------------------------------------------------------
 # Public API
 # ---------------------------------------------------------------------------
+
+INFOGRAPHIC_DEFAULT_FT_WARM = {
+    "relay", "bottleneck_relay",
+    "prop_blocks", "balance_blocks",
+    "split_mirror", "volume_vs_spend",
+    "funnel_split", "capacity_funnel",
+}
 
 RENDERERS = {
     "hbar": _render_hbar,
@@ -1436,6 +1835,14 @@ RENDERERS = {
     "donut": _render_donut,
     "infographic": _render_infographic,
     "compare_cards": _render_infographic,
+    "relay": _render_relay,
+    "bottleneck_relay": _render_relay,
+    "prop_blocks": _render_prop_blocks,
+    "balance_blocks": _render_prop_blocks,
+    "split_mirror": _render_split_mirror,
+    "volume_vs_spend": _render_split_mirror,
+    "funnel_split": _render_funnel_split,
+    "capacity_funnel": _render_funnel_split,
 }
 
 
@@ -1446,7 +1853,8 @@ def render(spec: dict[str, Any]) -> str:
     ctype = spec.get("type")
     if ctype not in RENDERERS:
         raise ValueError(f"Unsupported chart type: {ctype!r} (supported: {', '.join(RENDERERS)})")
-    theme_name = str(spec.get("theme") or "house").strip().lower()
+    default_theme = "ft_warm" if ctype in INFOGRAPHIC_DEFAULT_FT_WARM else "house"
+    theme_name = str(spec.get("theme") or default_theme).strip().lower()
     prev_pal = getattr(_THEME_TLS, "pal", None)
     _THEME_TLS.pal = THEMES.get(theme_name, PALETTE)
     try:
