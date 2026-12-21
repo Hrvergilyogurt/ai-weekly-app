@@ -1,6 +1,6 @@
 {
-  "asOf": "2026年12月14日",
-  "report": "数据周报 2026-12-14",
+  "asOf": "2026年12月21日",
+  "report": "数据周报 2026-12-21",
   "rows": [
     {
       "company": "Anthropic",
@@ -328,40 +328,50 @@
       "item": "OpenAI 三季度收入",
       "period": "2026 Q3（环比约 +49.3%）",
       "report": "数据周报 2026-12-14",
-      "source_url": "https://www.investing.com/news/economy-news/openai-revenue-stalls-at-50b-run-rate-wsj-reports-5041235",
+      "source_url": "https://www.investing.com/news/company-news/openai-raises-just-11bn-of-30bn-target-as-ai-investor-appetite-cools--wsj-4989165",
       "unit": "亿美元",
       "value": 100
     },
     {
       "company": "OpenAI",
       "evidence": "媒体转述",
-      "item": "OpenAI 三季度经调整营业亏损",
-      "period": "2026 Q3（二季度 −101 亿，The Information）",
-      "report": "数据周报 2026-11-15",
-      "source_url": "https://www.pymnts.com/earnings/2026/openai-revenue-hits-10-billion-as-losses-mount/",
+      "item": "OpenAI 2026 年度现金消耗（Cash Burn）最新预测",
+      "period": "2026 全年（较 2 月初估的 250 亿美元上调 80%）",
+      "report": "数据周报 2026-12-21",
+      "source_url": "https://www.theinformation.com",
       "unit": "亿美元",
-      "value": -109
+      "value": 450
     },
     {
       "company": "OpenAI",
-      "evidence": "媒体转述（WSJ）",
-      "item": "OpenAI 年化收入（ARR）",
-      "period": "截至 2026-11-30",
-      "report": "数据周报 2026-12-14",
-      "source_url": "https://www.investing.com/news/economy-news/openai-revenue-stalls-at-50b-run-rate-wsj-reports-5041235",
+      "evidence": "媒体转述",
+      "item": "OpenAI 2027 年度现金消耗（Cash Burn）内部预测",
+      "period": "2027 财年预测",
+      "report": "数据周报 2026-12-21",
+      "source_url": "https://www.reuters.com",
       "unit": "亿美元",
-      "value": 500
+      "value": 400
     },
     {
       "company": "OpenAI",
-      "evidence": "媒体转述（FT/WSJ 援引内部预测）",
-      "item": "OpenAI 2026 年现金消耗预测",
-      "period": "2026 年度预测",
-      "report": "数据周报 2026-12-14",
-      "source_url": "https://www.investing.com/news/economy-news/openai-burn-rate-surges-ft-reports-5038",
+      "evidence": "媒体转述",
+      "item": "OpenAI 2027 年度营业收入目标",
+      "period": "2027 财年预测",
+      "report": "数据周报 2026-12-21",
+      "source_url": "https://www.reuters.com",
       "unit": "亿美元",
-      "value": 140
+      "value": 1050
+    },
+    {
+      "company": "Anthropic",
+      "evidence": "企业披露",
+      "item": "Claude Conjectures 科学研究资助金上限",
+      "period": "2026-12-17 发布",
+      "report": "数据周报 2026-12-21",
+      "source_url": "https://www.anthropic.com/research",
+      "unit": "亿美元",
+      "value": 1
     }
   ],
-  "updatedAt": "2026-12-14T11:42:43Z"
+  "updatedAt": "2026-12-21T03:15:53Z"
 }

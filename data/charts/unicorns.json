@@ -1,6 +1,6 @@
 {
-  "asOf": "2026年12月14日",
-  "report": "数据周报 2026-12-14",
+  "asOf": "2026年12月21日",
+  "report": "数据周报 2026-12-21",
   "rows": [
     {
       "amount_yi": 1.08,
@@ -171,16 +171,16 @@
       "amount_yi": 1.5,
       "country": "美国",
       "date": "2026-10-29",
-      "evidence": "企业披露",
+      "evidence": "媒体转述",
       "lead": "红杉",
       "name": "Serval",
       "report": "数据周报 2026-11-01",
       "round": "C 轮",
-      "source_url": "https://www.businesswire.com/news/home/20261029005600/en/Serval-Raises-150M-Series-C-at-3B-Valuation-Led-by-Sequoia",
+      "source_url": "https://www.forbes.com/sites/rashishrivastava/2026/10/29/sequoia-bets-on-this-3-billion-startups-plan-to-automate-the-office/",
       "status": "名录动态",
-      "valuation_basis": "投后",
+      "valuation_basis": "未说明投前/投后；补全原摘要截断记录",
       "valuation_yi": 30,
-      "what": "企业服务管理与工作流自动化 AI 平台"
+      "what": "企业 IT 与流程自动化 AI 智能体"
     },
     {
       "amount_yi": 5.5,
@@ -363,20 +363,50 @@
       "what": "国防自主飞行软件"
     },
     {
-      "amount_yi": 50,
+      "amount_yi": 15,
       "country": "美国",
-      "date": "2026-11-06",
+      "date": "2026-12-16",
       "evidence": "媒体转述",
-      "lead": "Accel",
-      "name": "Thinking Machines Lab",
-      "report": "数据周报 2026-11-09",
-      "round": "新一轮",
-      "source_url": "https://letsdatascience.com/news/thinking-machines-lab-reportedly-nears-5-billion-round-at-40-fcc",
+      "lead": "Avenir、Lux Capital",
+      "name": "Physical Intelligence",
+      "report": "数据周报 2026-12-21",
+      "round": "未披露轮次",
+      "source_url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
       "status": "名录动态",
-      "valuation_basis": "未说明投前/投后；据报接近敲定",
-      "valuation_yi": 400,
-      "what": "前 OpenAI 核心团队创立的通用大模型实验室"
+      "valuation_basis": "206 亿美元投后估值（媒体援引知情人士），累计融资约 35 亿美元",
+      "valuation_yi": 206,
+      "what": "具身智能通用机器人基础模型与 π1 系统开发"
+    },
+    {
+      "amount_yi": 40,
+      "country": "美国",
+      "date": "2026-12-16",
+      "evidence": "企业披露",
+      "lead": "TPG、Clearlake、JPMorgan Asset Management、T. Rowe Price",
+      "name": "Databricks",
+      "report": "数据周报 2026-12-21",
+      "round": "战略融资",
+      "source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year-over-year",
+      "status": "名录动态",
+      "valuation_basis": "2,360 亿美元，较 8 月估值上升 24%；三季度年化收入超 80 亿美元",
+      "valuation_yi": 2360,
+      "what": "企业数据智能平台、Genie 智能体与 Unity Ontology 上下文层"
+    },
+    {
+      "amount_yi": 30,
+      "country": "美国",
+      "date": "2026-12-16",
+      "evidence": "企业披露",
+      "lead": "Coatue、Thrive Capital、Founders Fund、TPG",
+      "name": "Ramp",
+      "report": "数据周报 2026-12-21",
+      "round": "股权融资",
+      "source_url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html",
+      "status": "名录动态",
+      "valuation_basis": "780 亿美元；预计年底年化营收超 25 亿美元，年化交易额超 3,500 亿美元且自由现金流为正",
+      "valuation_yi": 780,
+      "what": "企业支出自动化平台与财务 AI 智能体工作流"
     }
   ],
-  "updatedAt": "2026-12-14T11:48:14Z"
+  "updatedAt": "2026-12-21T03:23:03Z"
 }
