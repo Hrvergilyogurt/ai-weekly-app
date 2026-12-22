@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 21 日 09:23",
+  "asOf": "北京时间 2026 年 12 月 22 日 11:25",
   "groups": [
     {
       "id": "events",
@@ -476,6 +476,10 @@
       "group": "readings",
       "history": [
         {
+          "date": "2026-12-12",
+          "text": "针对西弗吉尼亚Monarch园区310亿美元一期融资停滞，彭博社等披露Nscale已冻结大部分招聘、推迟支付部分供应商账单，并正式叫停以16.5亿美元收购Anyscale的计划。其经修订S-1文件显示，Anthropic服务协议总值最高达44.6亿美元，约定严格分批交付时间表，若逾期未交付指定批次，客户有权单方终止该批次且不承担违约责任。投机级新云经营性现金流与流动性缓冲承压。"
+        },
+        {
           "date": "2026-12-11",
           "text": "据英国《金融时报》与TNW（12月11日）报道，Nscale董事会正讨论将西弗吉尼亚Monarch算力园区出售作为「最后手段」；若错失2027年2月项目融资截止期，客户Anthropic有权直接解约。Nscale美东12月10日晚紧急发布声明反驳，坚称出售传闻不实且园区绝不出售，当前仅为配合融资阶段性放缓施工（WV MetroNews转述）。该事件印证投机级借款人项目融资阻力加剧。"
         },
@@ -494,13 +498,23 @@
       ],
       "id": "edge-credit",
       "latest": {
-        "date": "2026-12-12",
-        "text": "针对西弗吉尼亚Monarch园区310亿美元一期融资停滞，彭博社等披露Nscale已冻结大部分招聘、推迟支付部分供应商账单，并正式叫停以16.5亿美元收购Anyscale的计划。其经修订S-1文件显示，Anthropic服务协议总值最高达44.6亿美元，约定严格分批交付时间表，若逾期未交付指定批次，客户有权单方终止该批次且不承担违约责任。投机级新云经营性现金流与流动性缓冲承压。"
+        "date": "2026-12-21",
+        "text": "FT与路透社12月21日披露，Nscale西弗吉尼亚梅森县460MW旗舰园区在建算力中心12月初因强风导致部分钢结构框架坍塌，砸损起重机与叉车，所幸无人员伤亡。该事故发生于12月9日因资金短缺宣布停工前夕。招股书显示该园区承接Anthropic约44.6亿美元服务协议（占总储备约40%），逾期未能交付则客户有权单方解约且不承担违约金，实物损毁令其流动性缺口与履约风险共振。"
       },
       "name": "边缘借款人信用：新云、甲骨文、软银",
       "pro": "CDS 或债券收益率继续创纪录，或新增融资受阻、只能以更高成本完成",
       "question": "最依赖借债的借款人，融资成本还在上升吗？",
       "sources": [
+        {
+          "label": "AF.net：Nscale 460MW US site collapses days before work halt（2026-12-21）",
+          "level": "媒体转述",
+          "url": "https://af.net/realtime/nscales-460mw-us-site-collapses-days-before-work-halt/"
+        },
+        {
+          "label": "Times of India：UK data centre developer Nscale suffered structural collapse at site behind Anthropic deal（2026-12-21）",
+          "level": "媒体转述",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/uks-biggest-data-centre-developer-nscale-whom-microsoft-told-no-for-expansion-over-delays-suffered-a-partial-structural-collapse-at-site-behind-anthropics-45-billion-deal/articleshow/136924517.cms"
+        },
         {
           "label": "Taipei Times：Nscale pauses work on Anthropic site amid funding lags（2026-12-12）",
           "level": "媒体转述",
@@ -543,7 +557,7 @@
         }
       ],
       "status": "pro",
-      "statusLabel": "偏向正方：Nscale收缩运营",
+      "statusLabel": "偏向正方：Nscale钢架坍塌",
       "when": "",
       "whenLabel": "持续"
     },
@@ -1085,6 +1099,10 @@
   ],
   "log": [
     {
+      "at": "12 月 22 日 11:25",
+      "text": "北京时间 12 月 21 日至 22 日监测期内，新增 2 项确核进展：1）边缘算力云方面，FT 披露 Nscale 西弗吉尼亚在建园区 12 月初遭遇强风致钢结构局部坍塌并砸损机械，加剧 Anthropic 44.6 亿美元订单逾期风险；2）长端利率方面，受美联储鹰派点阵图消化影响，10 年期美债收益率收报 5.02%，两周来首次突破 5.0% 警戒线，状态转为正方。"
+    },
+    {
       "at": "12 月 21 日 09:23",
       "text": "周末休市期间，面板对全部17项监测指标进行逐一复核。15项因无监管公告或未到议息节点维持原判，2项高频指标录得最新终值：12月19日Silicon Data新云H100租价报3.18美元/小时，微跌0.01美元但仍守在3.0美元反方线上；美东12月18日10年期美债收益率终值收于4.98%，紧贴5.0%警戒线窄幅震荡。"
     },
@@ -1200,5 +1218,5 @@
   "note": "每个交易日北京时间约 08:13（美股收盘后）和 16:13（亚洲收盘后）更新，12 月 11 日以后随任务改为每周一更新。本面板只呈现可检验的读数，不预测股价，不提供投资建议。利益披露：本刊借助 Anthropic 开发的 AI 助手 Claude 检索资料、起草本文并维护本面板；面板涉及 Anthropic 的投资方、供应商和客户（英伟达、微软、谷歌、亚马逊等）以及竞争对手 OpenAI，只依据公开文件和媒体报道。",
   "special": "ai-capex-worries",
   "title": "关键节点监测：AI 基建的五种担忧",
-  "updatedAt": "2026-12-21T09:23:54+08:00"
+  "updatedAt": "2026-12-22T11:25:46+08:00"
 }
