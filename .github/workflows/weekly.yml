@@ -1,9 +1,11 @@
-name: Weekly Content (周纵览 / 周五制图 / 周刊PDF / 数据周报)
+name: Weekly Content (周纵览 / 周五制图 / 独角兽与课件同步 / 周刊PDF / 数据周报)
 
 on:
   schedule:
     # 北京时间每周五 18:00（UTC 10:00）：提前绘制并校验周六正刊全套 SVG 图表包
     - cron: "0 10 * * 5"
+    # 北京时间每周六 08:00（UTC 00:00）：更新 AI 独角兽名录（JSON + Excel）并同步课件提纲
+    - cron: "0 0 * * 6"
     # 北京时间每周六 08:25（UTC 00:25）：一周行业纵览
     - cron: "25 0 * * 6"
     # 北京时间每周六 09:45（UTC 01:45）：完整周刊 + 封面 + PDF（先发审读 PR）
@@ -18,6 +20,7 @@ on:
         default: weekly
         options:
           - precharts
+          - unicorns
           - weekly
           - issue
           - charts
@@ -71,6 +74,8 @@ jobs:
             TASK="${{ inputs.task }}"
           elif [ "${{ github.event.schedule }}" = "0 10 * * 5" ]; then
             TASK="precharts"
+          elif [ "${{ github.event.schedule }}" = "0 0 * * 6" ]; then
+            TASK="unicorns"
           elif [ "${{ github.event.schedule }}" = "25 0 * * 6" ]; then
             TASK="weekly"
           elif [ "${{ github.event.schedule }}" = "45 1 * * 6" ]; then
@@ -88,7 +93,7 @@ jobs:
           echo "day=$TARGET_DAY" >> "$GITHUB_OUTPUT"
 
       - name: Install Python dependencies
-        run: pip install --quiet jsonschema
+        run: pip install --quiet jsonschema openpyxl
 
       - name: Install CJK fonts for PDF rendering
         if: steps.pick.outputs.task == 'issue'
@@ -177,12 +182,12 @@ jobs:
             gh pr create --base main --head "$BRANCH" --assignee Hrvergilyogurt --title "审读发刊：AI商业周刊 第 ${NO} 期（${DAY}）" --body-file "$BODY_FILE"
           fi
 
-      - name: Commit and push directly (weekly / charts)
+      - name: Commit and push directly (weekly / charts / unicorns / precharts)
         if: steps.pick.outputs.task != 'issue'
         run: |
           git config user.name "AI商业周刊 自动采编"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data assets/blob docs
+          git add -A data assets/blob docs scripts/gen/specs/course_outline.md
           if git diff --cached --quiet; then
             echo "没有新变化，跳过提交"
             exit 0

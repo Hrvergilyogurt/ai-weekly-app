@@ -49,7 +49,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="AI商业周刊 内容生成与构建入口")
     ap.add_argument(
         "task",
-        choices=["brief", "dchart", "watch", "daily", "weekly", "issue", "charts", "precharts", "special", "plan", "build-check"],
+        choices=["brief", "dchart", "watch", "daily", "weekly", "issue", "charts", "precharts", "unicorns", "special", "plan", "build-check"],
     )
     ap.add_argument("--day", help="目标日期 YYYY-MM-DD（默认北京时间今日）")
     ap.add_argument("--force", action="store_true", help="覆盖当日已有文件")
@@ -57,6 +57,8 @@ def main() -> None:
     ap.add_argument("--skip-build", action="store_true", help="生成后不自动执行 build-check")
     ap.add_argument("--skip-pdf", action="store_true", help="周刊任务跳过 PDF 打印")
     ap.add_argument("--only", help="watch/charts 任务仅运行单个文件")
+    ap.add_argument("--apply-patch", help="unicorns 任务：从本地 JSON 补丁文件应用已核实的更新")
+    ap.add_argument("--sync-course-only", action="store_true", help="unicorns 任务：仅同步课件提纲")
     ap.add_argument("--topic", help="special 任务指定题目")
     ap.add_argument("--slug", help="special 任务指定 slug")
     ap.add_argument("--mode", choices=["plan", "revise", "approve", "lock", "sync"], default="plan", help="plan 任务执行模式")
@@ -106,6 +108,14 @@ def main() -> None:
         from .gen_precharts import generate_precharts
         generate_precharts(args.day, force=args.force, dry_run=args.dry_run)
         return
+    elif args.task == "unicorns":
+        from .gen_unicorns import generate_unicorns
+        generate_unicorns(
+            args.day,
+            patch_file=args.apply_patch,
+            sync_course_only=args.sync_course_only,
+            dry_run=args.dry_run,
+        )
     elif args.task == "special":
         from .gen_special import generate_special
         generate_special(args.topic, slug=args.slug, day_str=args.day, force=args.force, dry_run=args.dry_run)

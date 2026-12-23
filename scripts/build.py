@@ -84,6 +84,8 @@ def referenced_blobs(html, feed):
     ids = set(re.findall(r"/_blob/([A-Za-z0-9_-]{4,120})", text))
     for d in feed.get("issues", []):
         if isinstance(d["data"].get("contentAsset"), str): ids.add(d["data"]["contentAsset"])
+    for d in feed.get("sitedata", []):
+        if isinstance(d["data"].get("rosterAsset"), str): ids.add(d["data"]["rosterAsset"])
     return ids
 
 
