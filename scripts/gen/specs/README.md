@@ -13,7 +13,7 @@
 | `issue` | `data/issues/YYYY-MM-DD.json` + `assets/blob/<md5>.json` | 6 (+6 blobs) | 每周六 1 次，09:50—10:02（含封面 SVG + PDF） | [issue.md](issue.md) |
 | `specials` | `data/specials/<slug>.json` | 21 | 事件驱动 / 不定期，网站先发长文 | [specials.md](specials.md) |
 | `charts` | `data/charts/<table_id>.json` | 5 | 每周一 1 次，07:55（5 张固定数据表） | [charts.md](charts.md) |
-| 课程提纲 | `reference/course_outline/AI赋能产业跃迁-课程提纲-20261224.docx` | 1 | 锚定 `issue` / `specials` 的 `module` 字段 | [course_outline.md](course_outline.md) |
+| 课程提纲 | `reference/course_outline/AI赋能产业跃迁-课程提纲-20261224-引文修订版.docx` | 1 | 锚定 `issue` / `specials` 的 `module` 字段 | [course_outline.md](course_outline.md) |
 
 ---
 
