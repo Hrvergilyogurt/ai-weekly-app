@@ -1,8 +1,8 @@
 {
-  "asOf": "2026年12月7日",
+  "asOf": "2026年12月25日",
   "cards": {
     "_page": {
-      "asOf": "2026年12月7日"
+      "asOf": "2026年12月25日"
     }
   },
   "indicators": [
@@ -31,13 +31,18 @@
       "value": "首发时最好成绩：47.6% 的交付物被评为不差于专家（44 个职业）"
     },
     {
-      "date": "2026",
+      "date": "2026.12",
       "name": "中美模型差距",
+      "note": "12 月独立评测呈结构分化：金融（差 2.79 pp）、法律（差 3.86 pp）与纯推理接近追平；长程智能体（LiveBench 2.0 差 30+ 分）与科研物理（FrontierPhysics 35.2% vs. 2%–10%）差距仍大；Meta Muse Glimmer 1.5 反超 40B 以下开源榜首。AA v5.1.1 与旧版 v5.0 不可直接纵向对比",
       "region": "全球",
       "ring": "pg-l1",
-      "src": "epochGeo",
+      "src": {
+        "label": "Artificial Analysis v5.1.1（2026-12-23）与 Vals AI / Epoch AI（2026-12）",
+        "level": "第三方可核实",
+        "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
+      },
       "trend": "→",
-      "value": "2023 年以来，中国模型平均落后美国前沿约 7 个月"
+      "value": "AA v5.1.1 美闭源榜首 65 分 vs. 中国已开源最高 43 分（未开源最高 44 分）；Epoch ECI 12-21 重拟合落差约 6–9 个月"
     },
     {
       "date": "2026",
@@ -651,5 +656,5 @@
       "url": "https://www.news.cn/fortune/20260703/d497530d69704890b4c234af224185b8/c.html"
     }
   },
-  "updatedAt": "2026-12-06T23:56:37Z"
+  "updatedAt": "2026-12-25T08:00:00+08:00"
 }

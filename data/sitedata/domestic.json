@@ -1,6 +1,10 @@
 {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-25",
   "changelog": [
+    {
+      "date": "2026-12-25",
+      "text": "更新大模型横向评测数据库：切换至 Artificial Analysis 智能指数 v5.1.1（12-23 上线上下文压缩）并注明与 v5.0 不可跨版直连；补录 Vals AI 专业任务、LiveBench 2.0、Epoch ECI 12-21 重拟合、Meta Muse Glimmer 1.5 反超 40B 以下开源榜首及 DeepRSI v1.1 过拟合审计；严格区分已公开权重与“预告开源但仅 API”模型。"
+    },
     {
       "date": "2026-12-23",
       "text": "更新 11—12 月核心进展：补录美国 BIS 11/16 第三国代工新规与 S. 6088 法案通过、上市国产 GPU 三季报盈利分层与解禁/囤货进展、国产模型推理普及与训练断层、中国大模型 OpenRouter 量价背离与 2027 上市排队动态。"
@@ -11,6 +15,26 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-24",
+      "segment": "llm",
+      "src": {
+        "label": "Artificial Analysis：Intelligence Index v5.1.1 与 DeepRSI v1.1（2026-12-23/24）",
+        "level": "第三方可核实",
+        "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
+      },
+      "text": "Artificial Analysis Intelligence Index v5.1.1（12-23 引入 mini-swe-agent 3.1.0 上下文压缩）与 DeepRSI v1.1（12-24）发布：美闭源 Claude Opus 5.6 (max) 65 分居首，中国已发布权重模型 Kimi K3.1 Pro 43 分（商限）、DeepSeek V4.1 Flash 1214 40 分（MIT），权重尚未上传的 Kimi K3.2 Flash 44 分、MiniMax-M4 43 分；DeepRSI v1.1 48 小时测试中中国模型公开-私有过拟合差值达 10.0%–19.2%（vs. GPT-6.3 Astra 2.9%）。"
+    },
+    {
+      "date": "2026-12-17",
+      "segment": "llm",
+      "src": {
+        "label": "Vals AI：中国大模型专业任务横向评测（2026-12-17）",
+        "level": "第三方可核实",
+        "url": "https://www.vals.ai/content/chinese-ai-models-professional-tasks"
+      },
+      "text": "Vals AI（12-17）与 Epoch AI（12-22）独立评测显示，中美模型在金融（差 2.79 pp）、法律（差 3.86 pp）接近追平，但在端到端编程（差 8.79 pp）与长程智能体（LiveBench 2.0 差 30+ 分）仍存显著代差；40B 以下开源档位 Meta Muse Glimmer 1.5（30B，ECI 156.3 / AA 31）反超阿里 Qwen4-35B-A3B（ECI 151 / AA 24）。"
+    },
     {
       "date": "2026-12-21",
       "segment": "ai-chips",
@@ -1123,50 +1147,50 @@
       "verdict": "主流开源模型已能首日适配国产芯片推理，但训练侧与开发者规模仍明显落后于 CUDA。"
     },
     {
-      "benchmark": "Google、Anthropic、OpenAI 的闭源模型占据 Artificial Analysis 智能指数 v5 前五。",
-      "bottleneck": "前沿训练算力（高端 GPU 获取受限）与闭源前沿差距；商业化收入远低于调用量份额。",
+      "benchmark": "Google、Anthropic、OpenAI 与 Meta 闭源模型占据 Artificial Analysis 智能指数 v5.1.1（2026-12-23）前十（榜首 Claude Opus 5.6 为 65 分）；40B 以下开源榜首亦于 12 月 18 日易主 Meta Muse Glimmer 1.5（ECI 156.3）。",
+      "bottleneck": "长程自主智能体（LiveBench 2.0 差 30+ 分）与科研级推理（FrontierPhysics 2%–10% vs. 美 35.2%，DeepRSI 过拟合差值 10%–19.2%）仍有显著代差；前沿训练算力受限；部分高分新模型“预告开源”尚未上传权重；高冗余推理削弱部分模型单任务成本优势。",
       "chain": "软件与模型",
       "id": "llm",
       "indicators": [
         {
-          "date": "2026-04",
-          "name": "中美头部模型差距（LMArena，2026 年 4 月）",
+          "date": "2026-12",
+          "name": "Artificial Analysis 智能指数 v5.1.1（2026-12-24 抓取，与 v5.0 不可直连）",
           "src": {
-            "label": "Implicator 解读斯坦福 AI Index 2026：美国领先中国 2.7%（2026-04-13）",
+            "label": "Artificial Analysis：Intelligence Index v5.1.1 实时榜（2026-12-23）",
             "level": "第三方可核实",
-            "url": "https://www.implicator.ai/stanfords-2026-ai-index-puts-us-lead-over-china-at-2-7-as-deepseek-v4-stalls/"
+            "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
           },
-          "value": "39 Elo 分（约 2.7%）；14 个月前约 5 分"
+          "value": "美闭源包揽前十（Claude Opus 5.6 65 分）；中国未开源权重 Kimi K3.2 Flash 44 分、MiniMax-M4 43 分；已发布权重 Kimi K3.1 Pro 43 分（商限）、DeepSeek V4.1 Flash 1214 40 分（MIT）"
         },
         {
-          "date": "2025-12",
-          "name": "中国模型落后美国前沿的时间（Epoch 能力指数）",
+          "date": "2026-12",
+          "name": "中美前沿时间差（Epoch ECI 2026-12-21 重拟合）",
           "src": {
-            "label": "Epoch AI：自 2023 年以来中国模型平均落后美国前沿 7 个月（2026-01-02）",
+            "label": "Epoch AI：40B 以下开源差距与 12-21 ECI 重拟合（2026-12-22）",
             "level": "第三方可核实",
-            "url": "https://epoch.ai/data-insights/us-vs-china-eci"
+            "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
           },
-          "value": "2023 年以来平均约 7 个月（最短 4 个月、最长 14 个月）"
+          "value": "已入库中国最高 Kimi K3.1 Pro（ECI 161）与 Qwen4-Max（160）较美 12 月闭源前沿（175–177）落差 14–16 分，按 17.2 分/年折算约 6–9 个月（MiniMax-M4 与 DeepSeek 1214 待入库）"
         },
         {
-          "date": "2026-11",
-          "name": "Artificial Analysis 智能指数 v5（2026-11-04 抓取）",
+          "date": "2026-12",
+          "name": "分领域中美差距与单任务成本（Vals AI / LiveBench 2.0，2026-12）",
           "src": {
-            "label": "Artificial Analysis：模型排行榜（2026-11-04 访问）",
+            "label": "Vals AI：中国大模型专业任务横向评测（2026-12-17）",
             "level": "第三方可核实",
-            "url": "https://artificialanalysis.ai/models"
+            "url": "https://www.vals.ai/content/chinese-ai-models-professional-tasks"
           },
-          "value": "总榜前五均为美国闭源模型（榜首 60 分）；开源权重前三均为中国模型（最高 33 分）"
+          "value": "金融（差 2.79 pp）、法律（差 3.86 pp）与纯推理（92.2 vs. 92.1）接近追平；端到端编程（差 8.79 pp）与长程智能体（差 30+ 分）差距仍大；DeepSeek 1214 单任务成本 0.161–1.17 美元居帕累托前沿"
         },
         {
-          "date": "2026-03",
-          "name": "中国日均 Token 调用量",
+          "date": "2026-12",
+          "name": "40B 以下开源与超长程科研智能体（Epoch / AA DeepRSI v1.1，2026-12）",
           "src": {
-            "label": "新华网：我国日均词元调用量超 140 万亿（2026-03-24）",
+            "label": "Artificial Analysis × Hillclimb：DeepRSI v1.1（2026-12-24）",
             "level": "第三方可核实",
-            "url": "https://www.news.cn/tech/20260324/050774b26bc54f429fce2d21e284949a/c.html"
+            "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1"
           },
-          "value": "超过 140 万亿（2024 年初约 1000 亿）"
+          "value": "Meta Muse Glimmer 1.5（30B，ECI 156.3 / AA 31）反超 Qwen4-35B-A3B（ECI 151 / AA 24）；DeepRSI v1.1（48 小时）中国模型过拟合差值 10.0%–19.2%（vs. GPT-6.3 Astra 2.9%）"
         },
         {
           "date": "2026-12",
@@ -1182,12 +1206,12 @@
       "name": "大模型",
       "nextCheck": [
         {
-          "date": "2027-02",
-          "what": "DeepSeek 传闻科创板递表进展与月之暗面拆红筹后港股聆讯进度"
+          "date": "2027-01",
+          "what": "核验 MiniMax-M4 与 Kimi K3.2 Flash 权重实际上传与开源协议，及 Epoch AI 补录中国 12 月新模型后的 ECI 滞后重算"
         },
         {
-          "date": "2027-04",
-          "what": "智谱（2513.HK）与 MiniMax（0100.HK）2026 年报毛利率与亏损收窄幅度"
+          "date": "2027-02",
+          "what": "DeepSeek 传闻科创板递表与月之暗面港股进展，及智谱/MiniMax 2026 年报毛利率与亏损收窄幅度"
         }
       ],
       "players": [
@@ -1207,7 +1231,7 @@
       },
       "stage": "基本自主",
       "trend": "flat",
-      "verdict": "开源权重模型居全球前列且路由层用量领先，但均价远低于美国闭源模型，港股已上市两小龙高增长伴随高亏损，2027 年将迎 DeepSeek 与月之暗面上市定价大考。"
+      "verdict": "已发布开放权重模型在单文档分析与单位任务性价比具竞争力（Kimi K3.1 Pro 居 GDP.pdf 全球第 1，DeepSeek V4.1 Flash 1214 居 LiveBench 2.0 开源第 1），但 AA v5.1.1 较美国闭源榜首仍差 22–25 分、40B 以下开源领先被 Meta 反超，且商业化变现仍落后于调用量份额。"
     },
     {
       "benchmark": "美国超大规模云厂商在单季资本开支和单集群规模上仍明显领先（本期未取得可比数字）。",

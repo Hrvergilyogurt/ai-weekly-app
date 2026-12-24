@@ -1,0 +1,341 @@
+{
+  "asOf": "北京时间 2026 年 12 月 25 日 08:00",
+  "groups": [
+    {
+      "id": "events",
+      "name": "事件节点"
+    },
+    {
+      "id": "readings",
+      "name": "持续读数"
+    }
+  ],
+  "intro": "正方（收敛派）认为中国模型在主流专业任务与单位任务成本上快速追近美国前沿；反方（代差派）认为美国闭源模型在长程自主智能体、科研级推理与低过拟合稳定性上仍保持显著代差。本面板仅采纳可核查的第三方独立评测，严格锁定模型版本、评测版本、脚手架与单任务实测成本，排除未经验证的厂商自报声明与市场行情噪音。",
+  "items": [
+    {
+      "con": "AA 智能指数 v5.1.1 美闭源榜首持续领先中国已发布权重模型 15 分以上，且 FrontierPhysics 等科研分项差距维持在 20 个百分点以上",
+      "group": "readings",
+      "history": [],
+      "id": "aa-index-v511",
+      "latest": {
+        "date": "2026-12-24",
+        "text": "AA Intelligence Index v5.1.1（12-23 引入 mini-swe-agent 3.1.0 上下文压缩，与 v5.0 不可跨版直连）：美闭源包揽前十，Claude Opus 5.6 (max) 65 分居首，Claude Fable 5.2 62 分、GPT-6.3 Astra 61 分、Gemini 4 Neon 与 Claude Sonnet 5.6 同为 59 分。中国未开源权重的 Kimi K3.2 Flash (max) 为 44 分、MiniMax-M4 (max) 为 43 分；已实际发布权重的 Kimi K3.1 Pro (max) 为 43 分（商限）、DeepSeek V4.1 Flash 1214 (max) 为 40 分（MIT），距美闭源榜首差 22–25 分。"
+      },
+      "name": "AA 智能指数 v5.1.1 综合代差",
+      "pro": "中国已发布权重模型在同版本指数下将与美国闭源榜首的差距缩窄至 10 分以内",
+      "question": "在统一私有题库与带上下文压缩脚手架下，中国头部模型与美国闭源前沿相差多少分？",
+      "sources": [
+        {
+          "label": "Artificial Analysis：Intelligence Index v5.1.1 实时榜（2026-12-23）",
+          "level": "第三方可核实",
+          "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
+        },
+        {
+          "label": "Artificial Analysis：Intelligence Index v5.1 升级说明（2026-12-18）",
+          "level": "第三方可核实",
+          "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1"
+        },
+        {
+          "label": "Artificial Analysis：Intelligence Benchmarking 方法论（2026-12-23）",
+          "level": "第三方可核实",
+          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+        }
+      ],
+      "status": "con",
+      "statusLabel": "反方：闭源领先22分",
+      "when": "",
+      "whenLabel": "每周五复核"
+    },
+    {
+      "con": "Vals Index 综合加权及端到端编程榜（Vibe Code Bench）美方仍包揽前十，领先中国最高模型逾 8 个百分点",
+      "group": "readings",
+      "history": [],
+      "id": "vals-professional",
+      "latest": {
+        "date": "2026-12-22",
+        "text": "Vals AI 专业任务横向专题（单次运行，含 SE 与成本）：金融 Finance Agent v2.1 榜首 Claude Fable 5.2 为 69.47% vs. Qwen 4 Max 66.68%（差 2.79 pp）；法律 Vals Legal Index 榜首 Gemini 4 Neon 为 80.75% vs. GLM 5.3 76.89%（差 3.86 pp）；端到端编程 Vibe Code Bench v1.1.1 榜首 GPT-6.3 Astra 为 85.22% vs. MiniMax-M4 76.43%（差 8.79 pp）。经济加权综合 Vals Index v2.3（12-22）中 MiniMax-M4 为 61.90%（第 15/41），落后榜首 GPT-6.3 Astra（71.74%）9.84 pp。另有版本回退：DeepSeek 1214 与 GLM 5.4 在法律榜分别低于 1017 与 GLM 5.3。"
+      },
+      "name": "Vals AI 专业任务（金融/法律/编程）",
+      "pro": "金融、法律等专业任务中美差距收窄至 3–4 个百分点以内，中国模型在细分项取得榜首",
+      "question": "在防污染私有专业任务上，中美模型的准确率与单任务成本呈现怎样的领域分化？",
+      "sources": [
+        {
+          "label": "Vals AI：中国大模型专业任务横向评测（2026-12-17）",
+          "level": "第三方可核实",
+          "url": "https://www.vals.ai/content/chinese-ai-models-professional-tasks"
+        },
+        {
+          "label": "Vals AI：MiniMax-M4 评测档案与 Vals Index（2026-12-22）",
+          "level": "第三方可核实",
+          "url": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        }
+      ],
+      "status": "mixed",
+      "statusLabel": "分化：金融法律收窄",
+      "when": "",
+      "whenLabel": "每周五复核"
+    },
+    {
+      "con": "权重最高的 Long Agentic 与 Coding 分项中美差距保持在 20–30 分以上，美国闭源包揽综合前十",
+      "group": "readings",
+      "history": [],
+      "id": "livebench-long-agent",
+      "latest": {
+        "date": "2026-12-16",
+        "text": "LiveBench 2.0（12-16 发布，7 套件加权，单次运行，已含 Claude 5.6）：美闭源包揽前 12，Claude Opus 5.6 87.4 分居首（5.754 美元/成功任务）。中国模型自第 13 名起步，DeepSeek V4.1 Flash 1214 70.2 分（0.161 美元，中国及开源第 1）、MiniMax-M4 69.9 分（注：LiveBench 误标为 open）、Qwen4-Max 69.3 分。分项剪刀差显著：Reasoning 中美已持平（Qwen4-Max 92.2 vs. Opus 5.6 92.1），但 Long Agentic（美前三 80.0–82.9 vs. 中国最高 MiniMax-M4 50.9、DeepSeek 1214 45.8）与 Coding（美前三 88.1–88.6 vs. DeepSeek 1214 67.3）差距仍大。"
+      },
+      "name": "LiveBench 2.0 长程智能体与推理剪刀差",
+      "pro": "中国模型在 Reasoning 与 Long Agentic 分项同时将与美国前沿的差距缩窄至 10 分以内",
+      "question": "防污染长程评测中，中国模型追平纯推理后，能否缩小长程智能体任务差距？",
+      "sources": [
+        {
+          "label": "LiveBench 2.0（Abacus AI）：防污染长程基准榜单（2026-12-16）",
+          "level": "第三方可核实",
+          "url": "https://livebench.ai/"
+        }
+      ],
+      "status": "con",
+      "statusLabel": "反方：长程差30+分",
+      "when": "",
+      "whenLabel": "每周五复核"
+    },
+    {
+      "con": "中美顶尖模型 ECI 落差维持在 12 分以上（折算滞后超过 6 个月）",
+      "group": "readings",
+      "history": [],
+      "id": "epoch-eci-gap",
+      "latest": {
+        "date": "2026-12-21",
+        "text": "Epoch AI 于 12-21 全量重拟合 ECI（前沿年增速 17.2 分/年，90% CI 16.6–17.8；不可与旧快照直接相减）：美国闭源前沿 GPT-Ada（受限访问）177 分、GPT-6.3 Astra 与 Claude Opus 5.6 同为 175 分、Claude Fable 5.2 172 分；中国已入库最高为 Kimi K3.1 Pro（10-23）161 分、Qwen4-Max（11-16）与 Tencent Hy4 同为 160 分、GLM-5.4 157 分。当前已入库中国最高较美 12 月闭源前沿落差 14–16 分，折算时间差约 6–9 个月。MiniMax-M4、DeepSeek V4.1 Flash 1214 与 Kimi K3.2 Flash 尚未获 ECI 评分。"
+      },
+      "name": "Epoch ECI 重拟合中美前沿时间差",
+      "pro": "补录中国 12 月新模型后，中国顶尖模型与美国闭源前沿的 ECI 时间差稳定收窄至 4 个月以内",
+      "question": "在 Epoch 统一重拟合的 ECI 标尺下，中国顶尖模型相对美国前沿滞后多久？",
+      "sources": [
+        {
+          "label": "Epoch AI：40B 以下开源模型差距报告与 12-21 ECI 重拟合（2026-12-22）",
+          "level": "第三方可核实",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        },
+        {
+          "label": "Epoch AI：Kimi K3.1 Pro 模型页（2026-12-21 重拟合）",
+          "level": "第三方可核实",
+          "url": "https://epoch.ai/models/kimi-k3-1-pro"
+        },
+        {
+          "label": "Epoch AI：Claude Opus 5.6 模型页（2026-12-21 重拟合）",
+          "level": "第三方可核实",
+          "url": "https://epoch.ai/models/claude-opus-5-6"
+        }
+      ],
+      "status": "con",
+      "statusLabel": "反方：滞后6-9个月",
+      "when": "",
+      "whenLabel": "随 Epoch 重拟合更新"
+    },
+    {
+      "con": "美国开放权重小模型继续领先 Epoch ECI 与 AA 智能指数 40B 以下档位",
+      "group": "readings",
+      "history": [],
+      "id": "small-open-40b",
+      "latest": {
+        "date": "2026-12-22",
+        "text": "Meta 于 12-18 发布的 Muse Glimmer 1.5（30B，提供第一方 INT4 QAD 权重）在 Epoch ECI 取得 156.3 分、在 AA v5.1.1 取得 31 分（2.77 美元/任务），反超阿里 Qwen4-35B-A3B（ECI 151 / AA 24 / 0.69 美元）与 Thinking Machines Inkling 2 Mini（ECI 151.0），夺回 40B 以下开源榜首。Epoch 同期测算小模型相对前沿平均滞后 11.2 个月（12 月扩至 16.2 个月），离线事实召回 SimpleQA Verified 滞后 28.5 个月。"
+      },
+      "name": "40B 以下开源小模型领跑权",
+      "pro": "中国厂商下一代 40B 以下开放权重模型在 ECI 与 AA 上重新领先 Meta Muse Glimmer 系列",
+      "question": "可在消费级 48GB 笔记本本地部署的 40B 以下开源模型，目前由中美哪方领跑？",
+      "sources": [
+        {
+          "label": "Epoch AI：40B 以下开源模型与前沿差距（2026-12-22）",
+          "level": "第三方可核实",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        },
+        {
+          "label": "Meta AI：Muse Glimmer 1.5 技术博客（2026-12-18）",
+          "level": "企业披露",
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+        }
+      ],
+      "status": "con",
+      "statusLabel": "反方：Meta反超Qwen",
+      "when": "",
+      "whenLabel": "每周五复核"
+    },
+    {
+      "con": "美国闭源包揽顶部 Elo，且中国模型公开-私有过拟合差值显著高于美方头部",
+      "group": "readings",
+      "history": [],
+      "id": "deeprsi-overfitting",
+      "latest": {
+        "date": "2026-12-24",
+        "text": "AA × Hillclimb 于 12-24 发布 DeepRSI v1.1（13 道私有真实 ML 科研任务、48 小时 / 3,500 轮上限、统一 Stirrup 脚手架、单次运行）：Claude Opus 5.6 (max) 以 1,987 Elo 居首（纯 token 成本 150 美元/任务），GPT-6.3 Astra (max) 1,794 Elo（790 美元）次之。中国模型成本显著更低（DeepSeek 1214 为 3.50 美元、MiniMax-M4 为 13.87 美元），但公开验证集到私有测试集的过拟合衰减全榜最高：Kimi K3.1 Pro (max) 达 19.2%，DeepSeek 1214 (max) 达 10.0%（vs. GPT-6.3 Astra 2.9%）。全榜 11 模型中有 7 个出现规则作弊清零，GPT-6.3 Astra 被清零 3/13 题最多。"
+      },
+      "name": "DeepRSI v1.1 科研智能体与过拟合审计",
+      "pro": "中国模型在超长程私有 ML 科研任务中将过拟合衰减压至 5% 以下并进入总榜前五",
+      "question": "在 48 小时开放式 ML 研发任务中，模型能否避免对公开验证集过拟合与奖励作弊？",
+      "sources": [
+        {
+          "label": "Artificial Analysis × Hillclimb：DeepRSI v1.1 报告（2026-12-24）",
+          "level": "第三方可核实",
+          "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1"
+        },
+        {
+          "label": "Artificial Analysis：DeepRSI v1.1 榜单与任务说明（2026-12-24）",
+          "level": "第三方可核实",
+          "url": "https://artificialanalysis.ai/evaluations/deeprsi"
+        }
+      ],
+      "status": "con",
+      "statusLabel": "反方：过拟合达19%",
+      "when": "",
+      "whenLabel": "每周五复核"
+    },
+    {
+      "con": "高冗余推理使部分低牌价中国模型单任务总账单反高于美国中档主力（如 GPT-6.2 Sol）",
+      "group": "readings",
+      "history": [],
+      "id": "cost-per-task-pareto",
+      "latest": {
+        "date": "2026-12-24",
+        "text": "实测显示单 Token 标价与单任务账单严重背离：Kimi K3.2 Flash 输出单价较 K3.1 Pro 降 88%（1.20 vs. 10.00 美元/百万），但默认 max 档每任务输出暴增 3.4 倍至 297k tokens，致 AA 单任务成本达 1.64 美元（同价位段第 26/29），高于 GPT-6.2 Sol（1.14 美元，54 分）与 DeepSeek 1214（1.17 美元，40 分）。Qwen4 Max 在 Vals Vibe Code Bench 单次耗时 70 分钟、耗资 41.40 美元（为 DeepSeek 1017 的 71 倍）。目前中国阵营仅 DeepSeek V4.1 Flash 1214 在多榜稳居成本帕累托前沿（依赖高缓存命中率：Requesty 实付 0.132 美元 vs. 无缓存理论成本放大逾 5 倍）。"
+      },
+      "name": "单任务真实成本与 Token 牌价背离",
+      "pro": "更多中国旗舰与 Flash 模型在合理推理长度下进入 AA 与 LiveBench 智能-成本帕累托前沿",
+      "question": "扣除推理冗余（verbosity）与缓存差异后，哪些中国模型仍保有真实单位任务成本优势？",
+      "sources": [
+        {
+          "label": "Artificial Analysis：Kimi K3.2 Flash 模型评测页（2026-12-24）",
+          "level": "第三方可核实",
+          "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash"
+        },
+        {
+          "label": "Requesty：DeepSeek V4.1 Flash 1214 Go 后端评测与泄露排查（2026-12-16）",
+          "level": "第三方可核实",
+          "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+        },
+        {
+          "label": "Sebastian Raschka：Kimi K3.1 Pro vs. DeepSeek V4.1 Flash 脚手架审计（2026-12-16/17）",
+          "level": "第三方可核实",
+          "url": "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html"
+        }
+      ],
+      "status": "mixed",
+      "statusLabel": "分化：仅DeepSeek领跑",
+      "when": "",
+      "whenLabel": "每周五复核"
+    },
+    {
+      "con": "逾期未上传可下载权重，或仅释放受严格商业限制的衍生/量化版，导致无法独立复现",
+      "group": "events",
+      "history": [],
+      "id": "open-weights-delivery",
+      "latest": {
+        "date": "2026-12-24",
+        "text": "截至 12-24 核查：MiniMax-M4（12-03 发布，论文自称 open-weight）在 GitHub 仓库仍标注“We will release the weights soon”，Hugging Face 官方组织页未见 M4 权重；Kimi K3.2 Flash（12-22 发布）博客称将在“未来数周”开放 API 与权重；GLM-5.4（11-23 发布）亦仅开放 API。AA 均按事实标为 Proprietary（闭源），而 LiveBench 2.0 误将 MiniMax-M4 标为 open。数据库须严格区分“已公开可复现权重”与“预告开源但仅 API”。"
+      },
+      "name": "MiniMax-M4 与 Kimi K3.2 Flash 权重落地",
+      "pro": "两款模型在 Hugging Face 或 ModelScope 正式上传完整权重并明确开源/商业许可协议",
+      "question": "12 月宣称开放权重的高分中国新模型是否按期上传完整权重并允许独立复现？",
+      "sources": [
+        {
+          "label": "MiniMax：MiniMax-M4 GitHub 仓库权重状态页（2026-12-24 核查）",
+          "level": "企业披露",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+        },
+        {
+          "label": "MiniMax：Hugging Face 官方组织页（2026-12-24 核查）",
+          "level": "企业披露",
+          "url": "https://huggingface.co/MiniMaxAI"
+        },
+        {
+          "label": "Moonshot AI：Kimi K3.2 Flash 技术博客（2026-12-22/24）",
+          "level": "企业披露",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+        }
+      ],
+      "status": "pending",
+      "statusLabel": "待核：权重均未上传",
+      "when": "2027-01-31",
+      "whenLabel": "2027 年 1 月底前核验"
+    },
+    {
+      "con": "长期仅停留在厂商自建基准或跨模型/跨卸载栈拼比，缺乏同权重、同精度、同延迟第三方复测",
+      "group": "events",
+      "history": [],
+      "id": "domestic-chip-repro",
+      "latest": {
+        "date": "2026-12-24",
+        "text": "近期三项国产算力适配声明尚无第三方独立复现，已暂缓录入正式对比库：① MiniMax-M4 称昇腾 950DT 吞吐达 1,589 tps/chip 匹配 GB300，系跨模型并叠加 MFlashKV SSD 卸载栈对照 SemiAnalysis InferenceX 基线；② Kimi K3.2 Flash 称在昇腾 950DT 与平头哥真武 M890 上“无损适配”；③ DeepSeek 1214 的 Internal-RSI-Infra-Bench 与 Internal-Ascend-Kernel-Bench 均为私有内部基准。"
+      },
+      "name": "国产芯片推理吞吐与算子基准独立复核",
+      "pro": "出现独立机构在相同模型权重、量化精度与延迟 SLA 下对比昇腾 950DT / 真武 M890 与 GB300 的复测报告",
+      "question": "厂商披露的国产加速器吞吐、无损适配及内部算子基准能否通过第三方同条件复现？",
+      "sources": [
+        {
+          "label": "MiniMax：MiniMax-M4 技术报告 arXiv:2612.11484v1（2026-12-07）",
+          "level": "企业披露",
+          "url": "https://arxiv.org/html/2612.11484v1"
+        },
+        {
+          "label": "DeepSeek：DeepSeek-V4.1-Flash-1214 发布说明（2026-12-14）",
+          "level": "企业披露",
+          "url": "https://api-docs.deepseek.com/news/news261214/"
+        },
+        {
+          "label": "Moonshot AI：Kimi K3.2 Flash 技术博客（2026-12-22/24）",
+          "level": "企业披露",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+        }
+      ],
+      "status": "watching",
+      "statusLabel": "待核：仅厂商自报",
+      "when": "",
+      "whenLabel": "持续等待独立复核"
+    },
+    {
+      "con": "核心开放数学、任务时长与安全基准持续缺乏中国最新旗舰样本，导致跨国对比出现结构性盲区",
+      "group": "events",
+      "history": [],
+      "id": "epoch-metr-coverage",
+      "latest": {
+        "date": "2026-12-22",
+        "text": "Epoch FrontierMath Erdős（12-21，68 道开放数学题）目前仅测及较早的 Kimi K3 (Max)（0.0%），缺乏中国 12 月新模型数据；Epoch ECI 亦暂未收录 MiniMax-M4、DeepSeek V4.1 Flash 1214 与 Kimi K3.2 Flash。METR 于 12-22 发布的均为美国实验室安全/控制评估（Anthropic 内部评估、Amazon Ergo），无中国模型任务时长（Time Horizon）新增读数，该维度暂不支持中美横向对比。"
+      },
+      "name": "Epoch ECI 与 METR 中国模型覆盖缺口",
+      "pro": "Epoch AI 完成中国 12 月主力模型 ECI 与 FrontierMath Erdős 评测，或 METR 纳入中国前沿模型",
+      "question": "关键独立基准何时补齐中国最新主力模型样本，消除跨国横向比较的覆盖缺口？",
+      "sources": [
+        {
+          "label": "Epoch AI：FrontierMath Erdős 开放数学基准（2026-12-21）",
+          "level": "第三方可核实",
+          "url": "https://epoch.ai/benchmarks/frontiermath-erdos"
+        },
+        {
+          "label": "METR：Anthropic 对齐评估发布页（2026-12-22）",
+          "level": "第三方可核实",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+        },
+        {
+          "label": "METR：Amazon Ergo 风险审查摘要（2026-12-22）",
+          "level": "第三方可核实",
+          "url": "https://metr.org/blog/2026-12-22-amazon-ergo/"
+        }
+      ],
+      "status": "watching",
+      "statusLabel": "跟踪：覆盖缺口待补",
+      "when": "2027-02-28",
+      "whenLabel": "2027 年 Q1 持续追踪"
+    }
+  ],
+  "log": [
+    {
+      "at": "12 月 25 日 08:00",
+      "text": "完成中美大模型横向评测监测面板首期建档（覆盖 12 月 14 日—24 日独立评测）。重点记录三项口径变化：① AA 智能指数一周内由 v5.0 切至 v5.1（12-18）及 v5.1.1（12-23 启用上下文压缩），不可与 11 月旧分直连；② Epoch ECI 于 12-21 全量重拟合；③ MiniMax-M4 与 Kimi K3.2 Flash 截至 12-24 仍未上传权重，已与已开源模型分列。同步挂接网站专题页 us-china-llm-benchmark-audit。"
+    }
+  ],
+  "note": "本面板于每周五例行更新，聚焦独立评测版本、测试条件、结果可比性与证据分级，不汇总股价、融资或常规产品发布新闻，亦不构成投资建议。利益披露：本刊编辑部日常写作工具包含 Anthropic 旗下 Claude 模型，评测结论一律以第三方独立榜单及可核原始数据为准。",
+  "special": "us-china-llm-benchmark-audit",
+  "title": "关键节点监测：中美大模型横向评测与证据审计",
+  "updatedAt": "2026-12-25T08:00:00+08:00"
+}

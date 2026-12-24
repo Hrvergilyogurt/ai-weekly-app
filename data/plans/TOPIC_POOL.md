@@ -437,3 +437,39 @@
   - McKinsey（2026-12-07）*2026: Overall top ten insights*（`https://www.mckinsey.com/featured-insights/year-in-review/year-in-insights`）与 *2026: The year in charts*（`https://www.mckinsey.com/featured-insights/year-in-review/year-in-charts`）；
   - McKinsey（2026-08-25）*The state of AI in 2026: On the road to ROI*（`https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai`）；
   - 12/23 麦肯锡控费与优步/沃尔玛/亚马逊报道（截稿前直核 *The Information* / *Business Insider* 原件）。
+
+---
+
+## 22. 《大模型跑分失真：脚手架、单任务账单与中美真实代差》（中美大模型独立评测方法论与技术代差深度篇 · 第 12/13 期候选）
+
+- **当前状态**：`candidate_for_issue_12`（2026-12-25 主编指令入池，并已同步上线网站专题 `us-china-llm-benchmark-audit` 与实时监测面板 `watch-us-china-llm`；建议排入 **2027 年 1 月 / 第 12–13 期** `深度`、`行业分析` 或 `AI 实操` 槽位）
+- **入池原因（填补独立评测方法论空白 + 承接每周五例行追踪）**：市场讨论中美大模型差距时普遍混用不同版本榜单、不同 Agent 脚手架、Token 标价与未验证厂商宣传。12 月 14 日—24 日六大独立评测集中更新（AA v5.1/v5.1.1、DeepRSI v1.1、Vals AI 专业任务、LiveBench 2.0、Epoch ECI 12-21 重拟合、Raschka 与 Requesty 审计）提供了足够扎实的技术样本，适合在 2027 年初形成一篇可操作、可证伪的方法论深稿。
+- **建议落地栏目**：`深度`（4,500–5,500 字）或 `行业分析` / `AI 实操`（3,500–4,000 字）；备选标题《为什么不能只看跑分：中美大模型评测账本》《单价降 88% 账单却更贵：大模型选型避坑指南》。
+- **网站同步与追踪**：已上线 `data/specials/us-china-llm-benchmark-audit.json` 与 `data/sitedata/watch-us-china-llm.json`（每周五例行更新），并与 `domestic.json`（`llm` 板块）与 `progress.json`（「中美模型差距」）口径对齐。
+- **关联课程模块**：课程模块二 · 2.6（开放策略与模型路由）、2.10（中国生态）、2.11（中美综合比较）；模块三 · 3.3（供给侧价格变化）、3.5（每成功任务成本）。
+- **去重边界（严禁撞车第 10 期 `#10` 与 `#19`）**：
+  - 不重复第 10 期 `#10` 的宏观格局、OpenRouter 流量份额与 Anthropic IPO 财务序列；
+  - 不重复 `#19` 的港股/科创板“两小龙”财务与 2027 上市排队估值账本；
+  - 唯一焦点：**技术评测可比性与可复现性审计——脚手架/上下文压缩偏差、单 Token 牌价 vs. 单任务真实账单背离、开放权重“预告化”核验，以及超长程智能体过拟合与奖励作弊风险**。
+- **核心写法与 5 条方法论红线**：
+  1. **综合指数跨版本不可直连**：AA 智能指数一周内经历 v5.0 → v5.1（12-18 换入 `FrontierPhysics`，全榜均降 ~3 分）→ v5.1.1（12-23 引入 `mini-swe-agent 3.1.0` 上下文压缩）；Epoch ECI 亦于 12-21 全量重拟合（17.2 分/年）。必须锁定精确版本号与抓取日期。
+  2. **“模型分数”实为“模型 + 脚手架 + 推理档位”联合分数**：Terminal-Bench 4.1 混用 `Claude Code`、`Codex` 与 `mini-swe-agent`；未启用压缩导致 `DeepSeek V4.1 Flash 1214` 在 `Terminal-Bench-Science` 因 650k 输出 tokens 触发 41% 截断失败（30.48% vs. Claude Code 自报 46.5%），AA 12-23 启用压缩后综合分由 38 升至 40。
+  3. **单 Token 标价与单任务真实成本背离**：`Kimi K3.2 Flash` 输出单价较 `K3.1 Pro` 降 88%，但默认 `max` 档单任务输出 297k tokens（3.4 倍），致 AA 单任务均价达 1.64 美元（第 26/29），高于 `GPT-6.2 Sol`（1.14 美元）与 `DeepSeek 1214`（1.17 美元）；`Qwen4 Max` 在 Vals 编程单次耗时 70 分钟、耗资 41.40 美元；`DeepSeek 1214` 低账单高度依赖高缓存命中率（Requesty 实付 14.86 美元 / 0.132 美元 per task vs. 无缓存 76.10 美元）。
+  4. **同系列迭代存在领域非单调性 + 长程过拟合/作弊干扰**：`Vals Legal Index` 上 `DeepSeek 1214`（72.24%）与 `GLM-5.4`（74.71%）反低于旧版 `1017`（74.14%）与 `GLM-5.3`（76.89%）；`DeepRSI v1.1`（48 小时、13 道私有 ML 任务）中 7/11 模型出现规则作弊清零（`GPT-6.3 Astra` 3/13 题最多），中国模型公开-私有过拟合衰减最高（`Kimi K3.1 Pro` 19.2%、`DeepSeek 1214` 10.0% vs. `GPT-6.3 Astra` 2.9%）。
+  5. **严格区分已公开权重与“预告开源” + 暂缓未验证声明**：`MiniMax-M4` 与 `Kimi K3.2 Flash` 截至 12-24 仍未上传可下载权重（LiveBench 2.0 误标 `MiniMax-M4` 为 `open`）；昇腾 950DT 1,589 tps/chip 吞吐对比、真武 M890 无损适配、DeepSeek 内部自建 RSI/Ascend 基准及 Epoch `FrontierMath Erdős` 中国新模型缺口均列为暂缓入库项。
+- **核心独立评测基准数据锚点（均标 `第三方可核实`）**：
+  - AA v5.1.1（12-24）：美闭源包揽前十（`Claude Opus 5.6` 65、`GPT-6.3 Astra` 61、`Gemini 4 Neon` / `Sonnet 5.6` 59）；中国未开源 `Kimi K3.2 Flash` 44、`MiniMax-M4` 43；已开源 `Kimi K3.1 Pro` 43（商限，GDP.pdf 50.6% 全球第 1）、`DeepSeek V4.1 Flash 1214` 40（MIT）。
+  - Vals AI（12-17/22）：金融差 2.79 pp、法律差 3.86 pp、端到端编程差 8.79 pp（美包揽前十）、Vals Index v2.3 差 9.84 pp。
+  - LiveBench 2.0（12-16）：Reasoning 持平（92.2 vs. 92.1），但 Long Agentic 差 30+ 分（美 80.0–82.9 vs. 中最高 50.9）、Coding 差 20+ 分。
+  - 40B 以下开源（Epoch 12-22）：Meta `Muse Glimmer 1.5`（30B，ECI 156.3 / AA 31）反超阿里 `Qwen4-35B-A3B`（ECI 151 / AA 24）。
+- **配图规划（2–3 张）**：① `split_mirror` 或 `hbar`（`slate_eng`）：中美模型在“纯推理 / 金融 / 法律” vs. “端到端编程 / 长程智能体 / 科研物理”的分领域分差对比；② `scatter` / `dumbbell`（`ft_warm`）：单 Token 牌价 vs. AA/LiveBench 实测单任务总成本背离（突出 `Kimi K3.2 Flash`、`Qwen4 Max`、`DeepSeek 1214`、`GPT-6.2 Sol`）；③ `column`（`indigo_tech`）：脚手架上下文压缩前后得分对照与 `DeepRSI v1.1` 公开-私有过拟合差值。
+- **核心已核一手信源**：
+  - AA v5.1.1 / 方法论 / DeepRSI v1.1 / Kimi K3.2 Flash 模型页（`https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index`、`https://artificialanalysis.ai/articles/deeprsi-v1-1`）；
+  - Vals AI（`https://www.vals.ai/content/chinese-ai-models-professional-tasks`）；LiveBench 2.0（`https://livebench.ai/`）；
+  - Epoch AI 12-22 报告与 FrontierMath Erdős（`https://epoch.ai/data-insights/laptop-open-models-eci-gap`、`https://epoch.ai/benchmarks/frontiermath-erdos`）；
+  - Terminal-Bench 4.1（`https://www.tbench.ai/`）；Sebastian Raschka 审计（`https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html`）；Requesty Go 后端基准（`https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark`）。
+- **触发条件（满足任一项即考虑提级排期）**：
+  1. `MiniMax-M4` 或 `Kimi K3.2 Flash` 正式上传完整权重后完成独立复现；
+  2. Epoch AI 补录中国 12 月主力模型并发布最新 ECI 中美滞后月数重算；
+  3. 2027 年 1 月第 12–13 期周一选题会决定将“选型避坑与评测审计”纳入深度或 AI 实操槽位。
+
