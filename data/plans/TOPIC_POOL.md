@@ -473,3 +473,24 @@
   2. Epoch AI 补录中国 12 月主力模型并发布最新 ECI 中美滞后月数重算；
   3. 2027 年 1 月第 12–13 期周一选题会决定将“选型避坑与评测审计”纳入深度或 AI 实操槽位。
 
+---
+
+## 23. 《AI算力产业链投资观察》（长期周度定量追踪专栏与在线交互看板 · 第 10 期起常规联动）
+
+- **当前状态**：`active_weekly_column`（试运行固定栏目，第 10 期 2026-12-26 起连载；同步上线网站监测面板 `watch-compute-supply`、专题升级 `ai-compute-inflection` 及在线交互看板）
+- **架构与单一事实源（SSOT）**：
+  - **定量引擎与快照库**：`compute-tracker/`（零依赖 Python 3.12，`data/snapshots/YYYY-MM-DD.json` 不可变周度快照，8/8 回归测试）
+  - **在线交互看板（GitHub Pages）**：`https://hrvergilyogurt.github.io/ai-weekly-app/compute-tracker/`（含 4 张内联 SVG 图表、情景压力滑块与 20 项指标筛选）
+  - **网站联动**：`data/sitedata/watch-compute-supply.json`（已纳入 `WEEKLY_MANAGED_WATCHES`，防日更脚本覆盖）与 `data/specials/ai-compute-inflection.json`（挂接新面板并增补第 8 节 `H01—H08` 滚动追踪表）
+  - **杂志联动**：`scripts/gen/gen_issue.py` 在生成「AI算力产业链投资观察」栏目时自动读取 `watch-compute-supply.json`，注入跨期假设 `H01—H08` 与关键催化摘要
+  - **云端归档**：Google Drive 文件夹 `AI算力产业链投资观察`（`1FkkC_gTafbR0LmSB86_FJzTEkaa906vE`）与 4 标签 Google Sheets 滚动指标底表（`1I0vBPwx3-nCk60aCSYpJvDyKQRFUnMzquHCmCX3J5r0`）
+- **双周回补基线（2026-12-11 → 2026-12-25）**：
+  - 景气象限维持「路径 A 主导：电力/载板交付瓶颈致项目后移（高景气延续但节奏错配）」；路径 A 强度 `80.0%`（核心 5 项，3 触发 / 2 预警；`L4_01` 升至 `32%` 逼近 `35%` 阈值），路径 B 强度 `46.2%`（核心 13 项，2 触发 / 8 预警）。
+  - 新增 2 项独立 `Validation` 指标（`L4_04` 台股四龙头月营收、`L4_05` 光互连/800VDC 阶段验证），不稀释原路径 A/B 分母。
+  - 建立跨期假设 `H01—H08`（覆盖 CapEx 防重、信用分层与标普降英伟达 AA-、电力/PUCT/Nscale、光互连阶梯、DRAM/HBM、台股载板代工、国产芯片/BIS/S.6088、企业 Token ROI）。
+- **硬口径红线**：
+  1. 严格执行五级证据阶梯（`规划 → 送样认证 → 正式订单 → 实际出货验收 → 收入毛利现金流`），禁止跨阶外推。
+  2. 表外承诺冻结基准（2026Q3 五家 `$3,199.85B`）不与单家最新财季（Oracle FY27 Q2 `$263.0B`）混加。
+  3. IDC 中国 2026H1 芯片份额（英伟达 `34%`、前五国产合计约 `47%`、其余未归属约 `19%`）严禁将 `100% − 34% = 66%` 简写为国产合计。
+  4. 合规边界：仅追踪基本面、瓶颈、信用利差与可证伪条件，不提供个股目标价或买卖建议。
+- **运行节奏**：每周日 20:00（UTC+8）执行周更（每月 10—12 日窗补录台股月度营收），周六正刊直接复用最新 SSOT 读数。

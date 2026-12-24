@@ -1,0 +1,6 @@
+﻿year,accelerator_demand_m_units,binding_bottleneck_key,binding_bottleneck_cn,effective_ceiling_m_units,supply_demand_ratio,cap_euv_lithography,cap_advanced_logic_wafer,cap_hbm_memory_wafer,cap_advanced_packaging_cowos,cap_substrate_and_materials
+2024,7.5,advanced_packaging_cowos,④ 先进封装 (CoWoS及外溢),7.6,1.013,11.5,10.2,8.8,7.6,10.8
+2025,11.8,advanced_packaging_cowos,④ 先进封装 (CoWoS及外溢),12.2,1.034,16.0,14.8,12.6,12.2,14.5
+2026,15.8,hbm_memory_wafer,③ 存储晶圆与HBM,15.6,0.987,21.5,19.8,15.6,16.5,17.4
+2027,23.0,substrate_and_materials,⑤ IC载板与核心材料 (ABF/T-glass),21.2,0.922,27.5,27.8,22.8,25.0,21.2
+2028,26.8,substrate_and_materials,⑤ IC载板与核心材料 (ABF/T-glass),26.5,0.989,32.5,35.5,29.8,31.2,26.5

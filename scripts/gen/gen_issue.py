@@ -1289,6 +1289,31 @@ def _write_one_batch(
             "04 业绩与定价（美/A/港股实质变化公司的盈利、估值、相对表现与成交集中度并列，明示有效收盘日）；"
             "05 判断修订（按维持/增强/削弱/修订标明跨周假设状态与反证）；06 下期验证（未来 1–4 周关键验证节点与带唯一 ID 的追踪表）。"
         )
+        watch_path = DATA_DIR / "sitedata" / "watch-compute-supply.json"
+        if watch_path.exists():
+            try:
+                wdoc = json.loads(watch_path.read_text("utf-8"))
+                compact_items = [
+                    {
+                        "id": it.get("id"),
+                        "name": it.get("name"),
+                        "status": it.get("statusLabel"),
+                        "when": it.get("whenLabel") or it.get("when"),
+                        "date": (it.get("latest") or {}).get("date"),
+                        "latest": str((it.get("latest") or {}).get("text", ""))[:180],
+                    }
+                    for it in (wdoc.get("items") or [])[:12]
+                ]
+                latest_log = ((wdoc.get("log") or [{}])[0] or {}).get("text", "")
+                dchart_note += (
+                    "\n【每周算力追踪单一事实源（截至 "
+                    + str(wdoc.get("asOf", ""))
+                    + "，请严格承接跨期假设 ID 与状态变化，勿照搬内部文件名）】\n"
+                    + (f"最新周更摘要：{latest_log}\n" if latest_log else "")
+                    + json.dumps(compact_items, ensure_ascii=False)
+                )
+            except Exception as exc:
+                print(f"[issue] 警告：读取算力监测面板失败，已跳过注入（{exc}）", file=sys.stderr)
 
     batch_plan_note = ""
     if editorial_plan is not None:

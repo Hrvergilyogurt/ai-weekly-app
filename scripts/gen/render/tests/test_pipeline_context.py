@@ -194,8 +194,8 @@ class TestCollectWeekContextSpecials(unittest.TestCase):
         doc = json.loads(p.read_text("utf-8"))
         self.assertEqual(validate_against_schema("specials", doc), [])
         self.assertEqual(check_sources(doc.get("sources") or []), [])
-        self.assertEqual(doc.get("asOf"), "2026年12月12日")
-        self.assertEqual(doc.get("tracker"), "watch-ai-capex")
+        self.assertEqual(doc.get("asOf"), "2026年12月25日")
+        self.assertEqual(doc.get("tracker"), "watch-compute-supply")
 
         for blk in doc["body"]:
             if isinstance(blk, dict) and blk.get("t") == "p":

@@ -1,0 +1,4 @@
+﻿scenario,scenario_cn,2027_nominal_capex_bn,2027_nominal_yoy_pct,2027_real_vol_yoy_pct,2027_vs_consensus_pct,2028_nominal_capex_bn,2027_binding_bottleneck,2027_supply_demand_ratio,2027_energized_gw,2027_paid_effective_gw,path_a_intensity_pct,path_b_intensity_pct,regime_verdict
+base,基准情景（交付后移与温和放缓）,1159.1,34.0,26.8,-17.2,1298.2,⑤ IC载板与核心材料 (ABF/T-glass),0.922,71.0,54.0,80.0,46.2,路径A主导：电力/载板交付瓶颈致项目后移（高景气延续但节奏错配）
+path_a,路径A强化（电力/载板严重卡点→被动后移）,1107.2,28.0,18.2,-20.9,1306.5,⑤ IC载板与核心材料 (ABF/T-glass),0.842,66.4,51.8,90.0,46.2,路径A主导：电力/载板交付瓶颈致项目后移（高景气延续但节奏错配）
+path_b,路径B强化（ROI/信用挤压→主动砍单）,934.2,8.0,8.1,-33.3,822.1,⑤ IC载板与核心材料 (ABF/T-glass),1.092,69.8,46.1,80.0,61.5,双路径共振：交付瓶颈与信用/ROI挤压并行（高波动防御）

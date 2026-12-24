@@ -1,0 +1,533 @@
+{
+  "metadata": {
+    "as_of_date": "2026-12-11",
+    "version": "1.0.0",
+    "primary_sources": [
+      "AI赋能产业跃迁-课程提纲-20261211.docx (企业披露/官方统计/机构预测汇总)",
+      "External public filings & research cross-check (TrendForce, SEMI, SIA/WSTS, IEA, CBRE, Epoch AI)"
+    ],
+    "methodology_rules": [
+      "价量分离：名义CapEx需经硬件BOM平减指数折算为实际物理算力增速",
+      "异口径不混加：现金购建PP&E、融资租赁与表外承诺分层列示",
+      "GW口径对齐：区分规划GW、在建GW、已上电装机GW与芯片IT负载GW(约2.5x系数)",
+      "双拐点分离：区分路径A(电力/交付瓶颈导致后移)与路径B(回报/融资审视导致主动削减)"
+    ]
+  },
+  "years": [2024, 2025, 2026, 2027, 2028],
+  "hyperscaler_capex_usd_bn": {
+    "four_hyperscalers_nominal": {
+      "Amazon": {
+        "basis": "现金资本开支",
+        "evidence": "企业披露(2026年7月由200B上调，归因含内存涨价)",
+        "values": {"2024": 83.0, "2025": 130.0, "2026": 220.0, "2027": 275.0, "2028": 310.0}
+      },
+      "Alphabet": {
+        "basis": "资本开支指引(2026为195-205B中值)",
+        "evidence": "企业披露(2026年10月重申不变)",
+        "values": {"2024": 52.5, "2025": 95.0, "2026": 200.0, "2027": 255.0, "2028": 285.0}
+      },
+      "Microsoft": {
+        "basis": "日历年含融资租赁(2026由190B两次下调至约170B)",
+        "evidence": "企业披露(部分改经营租赁及第三方交付推迟)",
+        "values": {"2024": 75.0, "2025": 115.0, "2026": 170.0, "2027": 220.0, "2028": 250.0}
+      },
+      "Meta": {
+        "basis": "含融资租赁本金支付(2026为135-145B中值)",
+        "evidence": "企业披露(2026年4月上调主因零部件涨价)",
+        "values": {"2024": 39.2, "2025": 78.0, "2026": 140.0, "2027": 180.0, "2028": 200.0}
+      }
+    },
+    "extended_ai_infra_pool_usd_bn": {
+      "description": "含Oracle、SpaceX及主要新云(CoreWeave/Nebius等)在内的广义北美AI基建资本开支量级",
+      "evidence": "机构预测与本模型推算(对照摩根士丹利7家口径861B/1390B/1590B、FactSet 2027E 1400B)",
+      "base_nominal": {"2024": 275.0, "2025": 485.0, "2026": 865.0, "2027": 1160.0, "2028": 1310.0},
+      "sellside_consensus_2027": 1400.0,
+      "sellside_consensus_2028": 1540.0
+    },
+    "off_balance_sheet_commitments_2026q3_usd_bn": {
+      "as_of": "2026-09-30 (Oracle 2026-08-31)",
+      "evidence": "独立算术重建(10-Q/10-K附注名义额，未折现)",
+      "companies": {
+        "Alphabet": {"uncommenced_leases": 130.50, "purchase_and_construction": 924.40, "total": 1054.90, "prior_total": 408.00},
+        "Microsoft": {"uncommenced_leases": 364.60, "purchase_and_construction": 228.63, "total": 593.23, "prior_total": 338.70},
+        "Amazon": {"uncommenced_leases": 164.92, "purchase_and_construction": 254.40, "total": 419.32, "prior_total": 210.12},
+        "Meta": {"uncommenced_leases": 355.73, "purchase_and_construction": 454.52, "total": 810.25, "prior_total": 420.55},
+        "Oracle": {"uncommenced_leases": 288.00, "purchase_and_construction": 34.15, "total": 322.15, "prior_total": 273.31}
+      }
+    }
+  },
+  "bom_deflator": {
+    "description": "AI服务器整机柜及配套设施综合价格平减指数(2024=100)，用于剔除存储、载板与机柜涨价",
+    "weights": {
+      "accelerator_silicon": 0.44,
+      "memory_hbm_ddr_ssd": 0.23,
+      "networking_optical": 0.11,
+      "pcb_substrate_materials": 0.07,
+      "rack_cooling_power_facility": 0.15
+    },
+    "component_price_index": {
+      "accelerator_silicon": {"2024": 100.0, "2025": 108.0, "2026": 120.0, "2027": 126.0, "2028": 124.0},
+      "memory_hbm_ddr_ssd": {"2024": 100.0, "2025": 112.0, "2026": 168.0, "2027": 182.0, "2028": 152.0},
+      "networking_optical": {"2024": 100.0, "2025": 98.0, "2026": 102.0, "2027": 96.0, "2028": 88.0},
+      "pcb_substrate_materials": {"2024": 100.0, "2025": 106.0, "2026": 128.0, "2027": 146.0, "2028": 142.0},
+      "rack_cooling_power_facility": {"2024": 100.0, "2025": 105.0, "2026": 116.0, "2027": 122.0, "2028": 124.0}
+    }
+  },
+  "series_bottleneck_supply": {
+    "description": "串联供应链六大环节产能与等效高端AI加速芯片年可交付上限(百万颗等效加速卡)",
+    "links": {
+      "euv_lithography": {
+        "name_cn": "① EUV光刻设备与光学",
+        "key_players": "ASML (独供), Zeiss (光学独供)",
+        "raw_metric": "低NA EUV年产能(台)",
+        "raw_values": {"2024": 44, "2025": 52, "2026": 65, "2027": 84.5, "2028": 106},
+        "equiv_accelerator_m_units": {"2024": 11.5, "2025": 16.0, "2026": 21.5, "2027": 27.5, "2028": 32.5},
+        "lead_time_note": "2027年计划扩产+30%；ASML称2027-2028年供给仍难完全满足需求",
+        "evidence": "企业披露与模型折算"
+      },
+      "advanced_logic_wafer": {
+        "name_cn": "② 先进逻辑晶圆代工",
+        "key_players": "台积电 (N4/N3/N2主导)",
+        "raw_metric": "台积电AI专用先进节点等效产能指数(2024=100)",
+        "raw_values": {"2024": 100, "2025": 155, "2026": 220, "2027": 310, "2028": 395},
+        "equiv_accelerator_m_units": {"2024": 10.2, "2025": 14.8, "2026": 19.8, "2027": 27.8, "2028": 35.5},
+        "lead_time_note": "5nm转3nm+台南扩建+N2年产能2027翻倍以上；刻蚀/沉积设备交期约12个月",
+        "evidence": "管理层表述与模型折算"
+      },
+      "hbm_memory_wafer": {
+        "name_cn": "③ 存储晶圆与HBM",
+        "key_players": "SK海力士(50%), 三星(33%), 美光(18%)",
+        "raw_metric": "HBM占三大厂DRAM投片比例(%)",
+        "raw_values": {"2024": 11.5, "2025": 18.0, "2026": 22.0, "2027": 30.0, "2028": 35.0},
+        "equiv_accelerator_m_units": {"2024": 8.8, "2025": 12.6, "2026": 15.6, "2027": 22.8, "2028": 29.8},
+        "lead_time_note": "2026当期最硬约束；SEMI预测300mm存储产能2026年410万片/月→2027年420万片/月",
+        "evidence": "企业披露/SEMI/第三方估算"
+      },
+      "advanced_packaging_cowos": {
+        "name_cn": "④ 先进封装 (CoWoS及外溢)",
+        "key_players": "台积电为主，日月光/安靠/格芯中介层补充",
+        "raw_metric": "月产能(千片/月)",
+        "raw_values": {"2024": 35, "2025": 75, "2026": 135, "2027": 200, "2028": 240},
+        "equiv_accelerator_m_units": {"2024": 7.6, "2025": 12.2, "2026": 16.5, "2027": 25.0, "2028": 31.2},
+        "lead_time_note": "2022-2027年CAGR>80%；台积电10月口径已由限制增长转为后段略有短缺",
+        "evidence": "管理层表述/媒体转述分析师"
+      },
+      "substrate_and_materials": {
+        "name_cn": "⑤ IC载板与核心材料 (ABF/T-glass)",
+        "key_players": "揖斐电/欣兴/景硕；味之素(ABF)、日东纺(T-glass)",
+        "raw_metric": "AI高端载板与材料供给指数(2024=100)",
+        "raw_values": {"2024": 100, "2025": 138, "2026": 172, "2027": 205, "2028": 245},
+        "equiv_accelerator_m_units": {"2024": 10.8, "2025": 14.5, "2026": 17.4, "2027": 21.2, "2028": 26.5},
+        "lead_time_note": "2027-2028年最可能成为第一卡点；欣兴预警2027关键材料缺口20%，揖斐电新产能2028Q1/2029释放",
+        "evidence": "管理层表述/企业披露"
+      }
+    },
+    "accelerator_demand_m_units_base": {
+      "description": "全球云端高端AI加速芯片基准需求(百万颗，含GPU与定制ASIC)",
+      "evidence": "对照彭博行业研究(2026约15M)、DIGITIMES(2027E 25.95M)与SemiAnalysis下修口径",
+      "total": {"2024": 7.5, "2025": 11.8, "2026": 15.8, "2027": 23.0, "2028": 26.8},
+      "asic_share": {"2024": 0.24, "2025": 0.27, "2026": 0.30, "2027": 0.44, "2028": 0.48}
+    }
+  },
+  "power_delivery_funnel_gw": {
+    "description": "全球AI数据中心电力容量漏斗(GW，含服务器、冷却与网络，约为芯片IT功率的2.5倍)",
+    "evidence": "Epoch AI(2025末31GW)、CBRE北美(2026H1空置率1.4%)、Sightline/SemiAnalysis延期口径与模型推算",
+    "planned_cumulative_gw": {"2024": 22.0, "2025": 42.0, "2026": 74.0, "2027": 118.0, "2028": 162.0},
+    "under_construction_cumulative_gw": {"2024": 19.5, "2025": 36.0, "2026": 59.0, "2027": 91.0, "2028": 124.0},
+    "energized_base_gw": {"2024": 18.0, "2025": 31.0, "2026": 48.0, "2027": 71.0, "2028": 98.0},
+    "chip_power_ratio": 0.40,
+    "paid_utilization_base": {"2024": 0.78, "2025": 0.80, "2026": 0.79, "2027": 0.76, "2028": 0.74},
+    "equipment_lead_times_weeks": {
+      "power_transformer": 128,
+      "gsu_transformer": 144,
+      "switchgear": 44
+    }
+  },
+  "inflection_indicators": [
+    {
+      "id": "L1_01",
+      "dimension": "L1 终端需求与价格",
+      "name": "头部模型商 收入/算力费用比",
+      "lead_lag": "领先 (3-6M)",
+      "path_mapping": "Path_B",
+      "current_reading": "Anthropic 2026Q2 2.08 → Q3 1.72 (首次下降)",
+      "current_value": 1.72,
+      "warn_threshold": 1.80,
+      "confirm_threshold": 1.50,
+      "direction": "lower_is_worse",
+      "status": "warning",
+      "evidence": "S-1/A企业披露，课程计算",
+      "invalidation_rule": "若2026Q4回升至>1.90或连续两季稳步高于1.80，则解除盈利恶化预警"
+    },
+    {
+      "id": "L1_02",
+      "dimension": "L1 终端需求与价格",
+      "name": "企业端Token用量增速与单价弹性",
+      "lead_lag": "领先 (3-6M)",
+      "path_mapping": "Path_B",
+      "current_reading": "Ramp 11月中四周用量+27.2%、支出+12.0%、单价-11.2%",
+      "current_value": 12.0,
+      "warn_threshold": 5.0,
+      "confirm_threshold": 0.0,
+      "direction": "lower_is_worse",
+      "status": "normal",
+      "evidence": "Ramp第三方统计(2026-11-30)",
+      "invalidation_rule": "若连续两月出现单价下跌且企业总支出环比转负，则确认杰文斯效应失效"
+    },
+    {
+      "id": "L1_03",
+      "dimension": "L1 终端需求与价格",
+      "name": "全链条AI收入对回报门槛覆盖度",
+      "lead_lag": "领先 (6-12M)",
+      "path_mapping": "Path_B",
+      "current_reading": "2026年化应用收入约2,760B vs 2028终端门槛1.5-2.0T (覆盖约16%)",
+      "current_value": 0.16,
+      "warn_threshold": 0.20,
+      "confirm_threshold": 0.12,
+      "direction": "lower_is_worse",
+      "status": "warning",
+      "evidence": "阿波罗/高盛口径对照(2026-11)",
+      "invalidation_rule": "若2027H1年化AI应用独立付费收入突破5,000亿美元，则显著缓释回报焦虑"
+    },
+    {
+      "id": "L2_01",
+      "dimension": "L2 云厂现金与表外杠杆",
+      "name": "五大云厂 CFO − CapEx 自由现金流缺口",
+      "lead_lag": "同步/领先 (3M)",
+      "path_mapping": "Path_B",
+      "current_reading": "2026前三季CapEx(556.9B)首超CFO(542.9B)，FCF约-14B，回购降83%",
+      "current_value": -14.0,
+      "warn_threshold": 0.0,
+      "confirm_threshold": -50.0,
+      "direction": "lower_is_worse",
+      "status": "warning",
+      "evidence": "路透统计/10-Q企业披露",
+      "invalidation_rule": "若2026Q4-2027Q1合并FCF重回正值且无需依赖新增发债，则降级现金流压力"
+    },
+    {
+      "id": "L2_02",
+      "dimension": "L2 云厂现金与表外杠杆",
+      "name": "五大云厂表外承诺半年增速与久期错配",
+      "lead_lag": "领先 (6-12M)",
+      "path_mapping": "Path_B",
+      "current_reading": "独立重建约3.20万亿美元(半年+94%)；Meta遭标普下调展望至负面",
+      "current_value": 94.0,
+      "warn_threshold": 50.0,
+      "confirm_threshold": 100.0,
+      "direction": "higher_is_worse",
+      "status": "warning",
+      "evidence": "10-Q/10-K独立重建与标普评级(2026-10-30)",
+      "invalidation_rule": "若客户RPO 12个月确认率同步提升且无第二家超大厂评级展望转负"
+    },
+    {
+      "id": "L2_03",
+      "dimension": "L2 云厂现金与表外杠杆",
+      "name": "2027E CapEx指引相对卖方一致预期偏离度",
+      "lead_lag": "领先 (3-6M)",
+      "path_mapping": "Path_B",
+      "current_reading": "大厂尚未下调；卖方一致预期+58%(1.4T)，本模型基准+34%(偏离-17%)",
+      "current_value": -17.0,
+      "warn_threshold": -15.0,
+      "confirm_threshold": -25.0,
+      "direction": "lower_is_worse",
+      "status": "warning",
+      "evidence": "FactSet一致预期与模型推算",
+      "invalidation_rule": "若大厂2026Q4财报给出2027指引同比>+45%，则证伪预期落空假设"
+    },
+    {
+      "id": "L3_01",
+      "dimension": "L3 融资与信用利差",
+      "name": "新云(Neocloud)无担保债收益率与利差",
+      "lead_lag": "领先 (3-6M)",
+      "path_mapping": "Path_B",
+      "current_reading": "CoreWeave无担保债收益率约15%-17.5%，近3月利差走阔557bp",
+      "current_value": 557,
+      "warn_threshold": 300,
+      "confirm_threshold": 500,
+      "direction": "higher_is_worse",
+      "status": "triggered",
+      "evidence": "路透110只AI债统计(2026-12-02)",
+      "invalidation_rule": "若新云无担保债利差回落至<250bp且无需大厂担保即可平价再融资"
+    },
+    {
+      "id": "L3_02",
+      "dimension": "L3 融资与信用利差",
+      "name": "投资级合同背书DDTL实际定价与放款",
+      "lead_lag": "同步验证 (1-3M)",
+      "path_mapping": "Path_B",
+      "current_reading": "CoreWeave DDTL 4.5定价SOFR+300bp(约7%-7.5%)，43亿美元顺利落地",
+      "current_value": 7.25,
+      "warn_threshold": 8.0,
+      "confirm_threshold": 9.5,
+      "direction": "higher_is_worse",
+      "status": "normal",
+      "evidence": "CoreWeave公告(2026-12-07)",
+      "invalidation_rule": "若后续投资级合同背书DDTL成本突破8.5%或募资缩水，则确认融资链断裂"
+    },
+    {
+      "id": "L3_03",
+      "dimension": "L3 融资与信用利差",
+      "name": "5年期单A级数据中心ABS利差与发行量",
+      "lead_lag": "领先 (3-6M)",
+      "path_mapping": "Path_B",
+      "current_reading": "利差由Q1 195bp升至257bp；8-10月发行量同比-20.2%",
+      "current_value": 257,
+      "warn_threshold": 240,
+      "confirm_threshold": 300,
+      "direction": "higher_is_worse",
+      "status": "warning",
+      "evidence": "CREFC/巴克莱统计(2026-10)",
+      "invalidation_rule": "若Q4 ABS发行量同比转正且利差收窄至<210bp"
+    },
+    {
+      "id": "L3_04",
+      "dimension": "L3 融资与信用利差",
+      "name": "无风险利率(10Y美债)与信用向非AI扩散",
+      "lead_lag": "宏观领先",
+      "path_mapping": "Path_B",
+      "current_reading": "10Y美债5.08%(12月3日)；高收益整体利差3.48%未扩散，压力集中于AI边际借款人",
+      "current_value": 5.08,
+      "warn_threshold": 4.80,
+      "confirm_threshold": 5.25,
+      "direction": "higher_is_worse",
+      "status": "warning",
+      "evidence": "官方统计与第三方利差(2026-12)",
+      "invalidation_rule": "若10Y美债回落至<4.5%且联储暂停加息，则显著缓解资本成本挤压"
+    },
+    {
+      "id": "L4_01",
+      "dimension": "L4 实物交付与订单动能",
+      "name": "数据中心交付延期与地方审批受阻率",
+      "lead_lag": "领先 (3-9M)",
+      "path_mapping": "Path_A",
+      "current_reading": "IREN/Nebius/微软第三方容量推迟至2027；美中期选举46/47项地方投票限制DC",
+      "current_value": 30.0,
+      "warn_threshold": 20.0,
+      "confirm_threshold": 35.0,
+      "direction": "higher_is_worse",
+      "status": "triggered",
+      "evidence": "企业季报披露/Ballotpedia(2026-11)",
+      "invalidation_rule": "若2027H1延迟项目如期通电且无新一轮推迟，则路径A后移压力见顶"
+    },
+    {
+      "id": "L4_02",
+      "dimension": "L4 实物交付与订单动能",
+      "name": "电气长交期设备(变压器)交期",
+      "lead_lag": "领先 (6-12M)",
+      "path_mapping": "Path_A",
+      "current_reading": "电力变压器128周、升压变压器144周、开关设备44周",
+      "current_value": 128,
+      "warn_threshold": 100,
+      "confirm_threshold": 130,
+      "direction": "higher_is_worse",
+      "status": "triggered",
+      "evidence": "Wood Mackenzie统计",
+      "invalidation_rule": "若变压器平均交期缩短至<90周，则电力设备瓶颈显著缓释"
+    },
+    {
+      "id": "L4_03",
+      "dimension": "L4 实物交付与订单动能",
+      "name": "PCB订单/出货增速差与AI服务器积压订单",
+      "lead_lag": "同步 (0-3M)",
+      "path_mapping": "Path_A",
+      "current_reading": "PCB订单+56.1% vs 出货+13.3%(高层板交期16-20周)；戴尔AI积压1323亿美元",
+      "current_value": 42.8,
+      "warn_threshold": 25.0,
+      "confirm_threshold": 40.0,
+      "direction": "higher_is_worse",
+      "status": "triggered",
+      "evidence": "全球电子协会(11月18日)/戴尔财报",
+      "invalidation_rule": "若订单增速跌破出货增速(差值转负)，则由供给紧缺切换为需求见顶信号"
+    },
+    {
+      "id": "L5_01",
+      "dimension": "L5 上游瓶颈与价格弹性",
+      "name": "常规DRAM合约价环比与HBM议价权",
+      "lead_lag": "领先 (3-6M)",
+      "path_mapping": "Path_B",
+      "current_reading": "2026Q1一般DRAM +93-98%、Q2服务器DRAM +53-58%；TrendForce看空情景2027Q4转跌",
+      "current_value": 55.5,
+      "warn_threshold": 10.0,
+      "confirm_threshold": 0.0,
+      "direction": "lower_is_worse",
+      "status": "normal",
+      "evidence": "TrendForce调查与预测(2026-11-27)",
+      "invalidation_rule": "若常规DRAM合约价早于2027H2转跌，将削弱存储厂HBM谈判筹码并触发景气拐点"
+    },
+    {
+      "id": "L5_02",
+      "dimension": "L5 上游瓶颈与价格弹性",
+      "name": "英伟达上游供应承诺与存货/需求错配风险",
+      "lead_lag": "同步/领先 (3-6M)",
+      "path_mapping": "Path_B",
+      "current_reading": "10月末供应承诺增至3,900亿美元(上季2,790B)，主因多年期存储采购",
+      "current_value": 390.0,
+      "warn_threshold": 300.0,
+      "confirm_threshold": 450.0,
+      "direction": "higher_is_worse",
+      "status": "warning",
+      "evidence": "英伟达Q3 CFO评述(2026-11)",
+      "invalidation_rule": "若数据中心收入增速持续>40%且库存周转天数稳定，高承诺反映锁定稀缺而非积压"
+    },
+    {
+      "id": "L5_03",
+      "dimension": "L5 上游瓶颈与价格弹性",
+      "name": "先进封装CoWoS紧缺度 vs 载板材料缺口",
+      "lead_lag": "领先 (6-12M)",
+      "path_mapping": "Path_A",
+      "current_reading": "台积电10月称后段略有短缺(缓解)；欣兴预警2027关键载板材料缺口20%",
+      "current_value": 20.0,
+      "warn_threshold": 10.0,
+      "confirm_threshold": 20.0,
+      "direction": "higher_is_worse",
+      "status": "triggered",
+      "evidence": "台积电法说会/欣兴管理层表述",
+      "invalidation_rule": "若载板厂披露稼动率下降或ABF/T-glass价格回落，则取消载板卡点预警"
+    },
+    {
+      "id": "L6_01",
+      "dimension": "L6 中国链差异化信号",
+      "name": "中国算力租赁杠杆与实际利用率",
+      "lead_lag": "同步 (0-3M)",
+      "path_mapping": "Path_B",
+      "current_reading": "新增智算融资租赁渗透率54.3%，全国智能算力实际利用率约36.8%(媒体综合)",
+      "current_value": 36.8,
+      "warn_threshold": 50.0,
+      "confirm_threshold": 40.0,
+      "direction": "lower_is_worse",
+      "status": "triggered",
+      "evidence": "信通院转述/媒体综合(2026)",
+      "invalidation_rule": "若头部算力租赁商公开披露利用率回升至>65%且不良率低位"
+    },
+    {
+      "id": "L6_02",
+      "dimension": "L6 中国链差异化信号",
+      "name": "国产先进代工利用率与海外算力管制窗口",
+      "lead_lag": "领先 (3-6M)",
+      "path_mapping": "Path_A",
+      "current_reading": "中芯国际利用率97.3%；美远程访问新规11月19日生效，中美休战2027年1月10日到期",
+      "current_value": 97.3,
+      "warn_threshold": 90.0,
+      "confirm_threshold": 95.0,
+      "direction": "higher_is_worse",
+      "status": "triggered",
+      "evidence": "企业披露与联邦公报(2026-11)",
+      "invalidation_rule": "若国产HBM3E量产良率突破50%且先进节点扩产公告落地，则供给天花板上移"
+    }
+  ],
+  "subsector_transmission": [
+    {
+      "sector": "光模块与光互连",
+      "representatives": "中际旭创、新易盛、Lumentum、Arista",
+      "gross_margin_2026q3": "32%-64% (中际净利率约32%，Arista毛利率63.6%)",
+      "contract_buffer": "极低（下单后按月交付，随机柜通电安装，无照付不议/押金）",
+      "lead_months_path_a": 0,
+      "lead_months_path_b": 0,
+      "path_a_impact": "最先被后移（收入确认递延1-2季，订单未取消）",
+      "path_b_impact": "量价齐杀、利润降幅远超收入（参考2018-2019及FY24去库先例）",
+      "revenue_elasticity_to_capex": 1.35
+    },
+    {
+      "sector": "常规DRAM与HBM存储",
+      "representatives": "SK海力士、美光、三星、长鑫科技",
+      "gross_margin_2026q3": "83%-90% (美光GAAP毛利率86.8%，SK营业利润率80%)",
+      "contract_buffer": "高（美光320亿承诺/127.5亿押金；SK长约锁2027-2028产能>50%）",
+      "lead_months_path_a": 2,
+      "lead_months_path_b": 1,
+      "path_a_impact": "采购节奏微调但长约与押金照常，盈利韧性极强",
+      "path_b_impact": "常规DRAM合约价先跌，瓦解HBM谈判筹码，长约价格带下限面临考验",
+      "revenue_elasticity_to_capex": 1.25
+    },
+    {
+      "sector": "AI服务器整机与ODM",
+      "representatives": "戴尔、超微、鸿海、工业富联",
+      "gross_margin_2026q3": "6%-17% (鸿海6.02%，超微12.7%，戴尔ISG营业利润率17%)",
+      "contract_buffer": "低-中（积压订单庞大但按客户机房进度拉货，受组件涨价挤压）",
+      "lead_months_path_a": 1,
+      "lead_months_path_b": 2,
+      "path_a_impact": "出货确收递延，在制品与存货周转天数拉长",
+      "path_b_impact": "积压订单增速骤降与砍单，低毛利下费用刚性放大盈利波动",
+      "revenue_elasticity_to_capex": 1.10
+    },
+    {
+      "sector": "AI加速芯片 (GPU/ASIC)",
+      "representatives": "英伟达、AMD、博通、Marvell、华为昇腾",
+      "gross_margin_2026q3": "54%-75% (英伟达74.8%，博通非GAAP 75%→73%，AMD 54%)",
+      "contract_buffer": "中（客户可先收货后安装；但自身背负3,900亿美元上游供应承诺）",
+      "lead_months_path_a": 3,
+      "lead_months_path_b": 3,
+      "path_a_impact": "短期缓冲最大（先收货入库），但客户仓库库存转为下一期消化压力",
+      "path_b_impact": "量价同承压，上游刚性供应承诺与存货面临减值，新云担保敞口回流",
+      "revenue_elasticity_to_capex": 1.05
+    },
+    {
+      "sector": "IC载板与上游核心材料",
+      "representatives": "揖斐电、欣兴、日东纺、味之素、台光电",
+      "gross_margin_2026q3": "30%-45% (台光电毛利率37.7%)",
+      "contract_buffer": "中高（2027-2028供给最稀缺环节，扩产周期长达2-3年）",
+      "lead_months_path_a": 4,
+      "lead_months_path_b": 4,
+      "path_a_impact": "自身即为2027-2028核心瓶颈，涨价与高稼动率延续",
+      "path_b_impact": "需求大幅下修时高资本开支新产能（2028-2029）面临投放即过剩风险",
+      "revenue_elasticity_to_capex": 0.90
+    },
+    {
+      "sector": "晶圆代工与先进封装",
+      "representatives": "台积电、日月光、安靠、中芯国际",
+      "gross_margin_2026q3": "66.4% (台积电) vs 18%-31% (封测/成熟制程)",
+      "contract_buffer": "高（台积电预收客户款3,595亿新台币，客户多元且含非AI逻辑）",
+      "lead_months_path_a": 5,
+      "lead_months_path_b": 5,
+      "path_a_impact": "CoWoS紧缺缓解但先进制程仍满载，盈利最稳健",
+      "path_b_impact": "产能利用率最后回落，资本开支（600-640亿美元）折旧压力滞后显现",
+      "revenue_elasticity_to_capex": 0.80
+    },
+    {
+      "sector": "电力设备与液冷机电",
+      "representatives": "GE Vernova、Vertiv、中国西电、英维克",
+      "gross_margin_2026q3": "25%-38% (设备+长期维保服务)",
+      "contract_buffer": "极高（变压器交期128-144周，订单跨越2-3年且含电网改造刚需）",
+      "lead_months_path_a": 6,
+      "lead_months_path_b": 6,
+      "path_a_impact": "受益于“缺电/自建电源”逻辑，交付排期拉长且议价权提升",
+      "path_b_impact": "最晚感应周期下行，主要风险来自2028年后新签订单增速放缓",
+      "revenue_elasticity_to_capex": 0.65
+    }
+  ],
+  "china_supply_chain": {
+    "as_of": "2026-12-11",
+    "accelerator_market": {
+      "2025_total_shipments_m": 4.0,
+      "2025_domestic_share_pct": 41.0,
+      "2026h1_nvidia_share_pct": 34.0,
+      "2026h1_huawei_share_pct": 28.0,
+      "2026h1_nvidia_yoy_pct": -44.0,
+      "evidence": "IDC(经路透转述)"
+    },
+    "big3_capex_2026q3_rmb_bn": {
+      "Alibaba": 50.48,
+      "Tencent": 81.43,
+      "Baidu": 7.35,
+      "total_rmb_bn": 139.26,
+      "total_usd_bn_approx": 19.34,
+      "ratio_to_alphabet_q3_pct": 37.6
+    },
+    "financing_and_utilization": {
+      "rmb_bond_coupon_pct": 2.6,
+      "us_hyperscaler_bond_rate_pct": 4.4,
+      "leasing_penetration_2026h1_pct": 54.3,
+      "national_ai_dc_utilization_pct": 36.8,
+      "smic_utilization_2026q3_pct": 97.3,
+      "cxmt_hbm3e_yield_est_pct": "20%-30%"
+    },
+    "us_capex_export_chain": {
+      "innolight_2026_9m_rev_rmb_bn": 69.55,
+      "innolight_2026_9m_net_profit_rmb_bn": 22.24,
+      "innolight_us_customer_rev_share_2025_pct": 57.3,
+      "eoptolink_2026_9m_rev_rmb_bn": 31.85,
+      "eoptolink_2026_9m_net_profit_rmb_bn": 11.37,
+      "fii_2026_9m_rev_rmb_bn": 941.40,
+      "fii_2026_9m_net_profit_rmb_bn": 40.38
+    }
+  }
+}

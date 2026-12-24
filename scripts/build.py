@@ -32,8 +32,8 @@ COLLECTIONS = {
     "issues": ("day", 60),
     "dcharts": ("day", 60),
     "charts": (None, 20),
-    "specials": (None, 30),
-    "sitedata": (None, 10),
+    "specials": (None, 50),
+    "sitedata": (None, 20),
 }
 
 
@@ -167,6 +167,8 @@ def main():
     shutil.copytree(ASSETS / "icons", OUT / "icons")
     if (ASSETS / "errata").exists():
         shutil.copytree(ASSETS / "errata", OUT / "errata")
+    if (ASSETS / "compute-tracker").exists():
+        shutil.copytree(ASSETS / "compute-tracker", OUT / "compute-tracker")
     shutil.copytree(ASSETS / "blob", OUT / "_blob")
     if pdf_names:
         (OUT / "pdf").mkdir(parents=True, exist_ok=True)

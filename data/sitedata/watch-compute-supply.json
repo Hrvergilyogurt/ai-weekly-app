@@ -1,0 +1,346 @@
+{
+  "asOf": "北京时间 2026 年 12 月 25 日 08:00",
+  "groups": [
+    {
+      "id": "events",
+      "name": "事件节点"
+    },
+    {
+      "id": "readings",
+      "name": "持续读数"
+    }
+  ],
+  "intro": "正方（路径 A：物理与交付瓶颈）指电力、变压器、载板材料与审批阻力导致项目交付后移、预算保留但节奏错配；反方（路径 B：回报审视与融资紧缩）指终端回报覆盖不足或边际信用收缩驱动主动削减。本面板承接定量引擎 20 项指标与跨期假设 H01—H08，严格执行五级证据阶梯（规划 → 送样认证 → 正式订单 → 实际出货验收 → 收入毛利现金流）与异口径隔离原则，配套在线交互看板（https://hrvergilyogurt.github.io/ai-weekly-app/compute-tracker/）。",
+  "items": [
+    {
+      "con": "四大云厂 2027 正式指引跌破 +20% 或高杠杆客户因融资/回报主动缩减承诺，RPO 与预付款净流出扩大",
+      "group": "readings",
+      "history": [],
+      "id": "h01-capex-rpo",
+      "latest": {
+        "date": "2026-12-25",
+        "text": "〔H01 · 增强 · 收入毛利现金流〕2026Q3 冻结表外承诺基准为五家 $3,199.85B（半年 +94%，严禁与单家新季报混加）。Oracle FY27 Q2 10-Q 确认单季 CapEx $30.825B、FCF -$24.4B、RPO $638B（较 Q1 净减 $26B）、可退还预付款期末负债 $13.3B 及 $15.7B 供应商设备贷款（5 年期、未提款）；Oracle 最新披露表外承诺 $263.0B 单列跟踪。美银 12 月 FMS 仅 14% 机构支持继续扩开支。"
+      },
+      "name": "H01 CapEx 执行、RPO 与防重算",
+      "pro": "2027 四大云厂 CapEx 正式指引维持 >+35% 且核心合同储备未缩水，外源融资仅影响交付节奏",
+      "question": "北美 AI 基建高增是否由核心长约支撑，还是高杠杆节点已开始显现现金流与退款压力？",
+      "sources": [
+        {
+          "label": "Oracle（美国证交会 10-Q）：FY27 Q2 季报（截至 2026-11-30）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+        },
+        {
+          "label": "微软（美国证交会 10-Q）：租赁与采购承诺附注（截至 2026-09-30）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000789019/000119312526436133/msft-20260930.htm"
+        },
+        {
+          "label": "AI算力产业链投资观察看板：双路径量化引擎",
+          "level": "本刊推算",
+          "url": "https://hrvergilyogurt.github.io/ai-weekly-app/compute-tracker/"
+        }
+      ],
+      "status": "mixed",
+      "statusLabel": "增强：融资约束抬升",
+      "when": "2027-01-28",
+      "whenLabel": "2027-01-28 四大云厂 Q4"
+    },
+    {
+      "con": "投资级合同背书 DDTL 定价突破 8.5%、无担保债高利差扩散至整体高收益债（HY OAS >4.5%）或核心芯片商续遭降级",
+      "group": "readings",
+      "history": [],
+      "id": "h02-credit-sp-nvda",
+      "latest": {
+        "date": "2026-12-25",
+        "text": "〔H02 · 增强 · 收入毛利现金流〕CoreWeave DDTL 4.5（$43 亿，8-K 载 $43.47 亿）获 A-/Baa1/A(low) 于 7.4% 交割，而其 B 级无担保债 OAS 达 1,070bp（四大云厂 77bp 的约 14 倍）。标普 12-22 将英伟达评级由 AA 下调至 AA-（负面展望），援引治理与 $118B 或有担保敞口（穆迪维持 Aa1）。美国高收益债整体 OAS 为 3.57%（12-21 FRED），10Y 美债 5.02%（12-22），暂未出现全面信用扩散。"
+      },
+      "name": "H02 新云信用分层与标普降英伟达",
+      "pro": "投资级 DDTL 维持 7%—7.5% 足额交割，整体 HY OAS 稳定在 4.0% 以下，信用风险局限于单一高杠杆主体",
+      "question": "信用市场分层是否仍停留在项目级 vs 无担保债，抑或已向龙头芯片商与公开债市整体蔓延？",
+      "sources": [
+        {
+          "label": "S&P Global Ratings：英伟达评级下调至 AA- 负面展望（2026-12-22）",
+          "level": "第三方可核实",
+          "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
+        },
+        {
+          "label": "CoreWeave（投资者关系）：DDTL 4.5 $4.3B 交割公告（2026-12-14）",
+          "level": "企业披露",
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-4-3-Billion-Investment-Grade-Financing-Facility-Further-Capitalizing-on-the-Strength-of-its-Contracted-Customer-Demand/default.aspx"
+        },
+        {
+          "label": "CoreWeave（美国证交会 8-K）：DDTL 4.5 披露文件（2026-12-07）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm"
+        },
+        {
+          "label": "FRED：ICE 美银美国高收益债期权调整利差（BAMLH0A0HYM2）",
+          "level": "第三方可核实",
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
+        }
+      ],
+      "status": "con",
+      "statusLabel": "增强：龙头首触降级",
+      "when": "2027-01-31",
+      "whenLabel": "跟踪 DDTL 与标普展望"
+    },
+    {
+      "con": "大型园区延期转为需求侧取消订单，或变压器交期迅速回落至 90 周以下且电费成本阻力显著消退",
+      "group": "readings",
+      "history": [],
+      "id": "h03-power-puct-nscale",
+      "latest": {
+        "date": "2026-12-25",
+        "text": "〔H03 · 增强 · 正式订单〕路径 A 强度维持 80.0%（核心 5 项：3 触发 / 2 预警），其中 L4_01 延期与审批阻力读数由 30% 升至 32%（逼近 35% 确认阈值）。FERC 12-17 批 Project Jupiter 燃气管但次日再延至 2027-05-17；Nscale Monarch 园区（毛电力 >8GW）12 月初遇强风钢架局部倒塌并于 12-09 停工；得州 PUCT 12-17 通过 58000 号 12CP 与 85% 最低账单新规（2027-01-06 生效），加速自备电源与 800VDC 架构需求。"
+      },
+      "name": "H03 电力交付漏斗、得州新规与 Nscale",
+      "pro": "电网审批、施工事故与强制最低电费规则持续将规划容量锁在在建阶段（2027E 上电转化率约 60.2%）",
+      "question": "数据中心延期主要由电力、设备与施工瓶颈（路径 A）驱动，还是开始演变为客户取消需求？",
+      "sources": [
+        {
+          "label": "FERC：Project Jupiter 相关管线项目批准公告（2026-12-17）",
+          "level": "第三方可核实",
+          "url": "https://www.ferc.gov/news-events/news/ferc-approves-pipeline-projects-boost-supply-improve-reliability-and-lower-costs"
+        },
+        {
+          "label": "FRED：10 年期美国国债收益率（DGS10）",
+          "level": "第三方可核实",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        },
+        {
+          "label": "AI算力产业链投资观察看板：电力漏斗模型",
+          "level": "本刊推算",
+          "url": "https://hrvergilyogurt.github.io/ai-weekly-app/compute-tracker/"
+        }
+      ],
+      "status": "pro",
+      "statusLabel": "路径A：瓶颈持续确认",
+      "when": "2027-01-06",
+      "whenLabel": "2027-01-06 PUCT 生效"
+    },
+    {
+      "con": "北美云厂下修 2027 光模块采购或头部厂商毛利率连续两季回落超 3 个百分点",
+      "group": "readings",
+      "history": [],
+      "id": "h04-optical-16t-cpo",
+      "latest": {
+        "date": "2026-12-25",
+        "text": "〔H04 · 维持 · 实际出货验收〕中际旭创 9M26 营收 695.47 亿元（+178.13%）、归母净利 222.38 亿元（+211.81%）；12-24 回应称预计 2027 年 800G/1.6T 需求显著增长，且至少一家重点客户已明确 2028 年需求、两大客户上调 2027 NPO 需求（仍处规划/询价阶段，严禁跨阶计入收入）。新易盛 12-18 称 1.6T 大规模放量；天孚通信 CPO 配套批量交付并完成 1.5 亿元回购注销。"
+      },
+      "name": "H04 光互连 800G/1.6T 与 CPO 阶梯",
+      "pro": "800G/1.6T 维持批量出货验收与高毛利兑现，且远期 2028 需求能见度持续改善",
+      "question": "光互连放量停留在规划询价还是已兑现为出货与利润，高毛利率能否顶住 2027—2028 扩产折旧？",
+      "sources": [
+        {
+          "label": "证券时报：新易盛/天孚通信 1.6T 与 CPO 动态（2026-12）",
+          "level": "媒体转述",
+          "url": "https://www.stcn.com/article/detail/4391820.html"
+        },
+        {
+          "label": "AI算力产业链投资观察看板：七大子环节传导矩阵",
+          "level": "本刊推算",
+          "url": "https://hrvergilyogurt.github.io/ai-weekly-app/compute-tracker/"
+        }
+      ],
+      "status": "pro",
+      "statusLabel": "维持：1.6T 批量出货",
+      "when": "2027-01-25",
+      "whenLabel": "2027 年 1 月年报预告"
+    },
+    {
+      "con": "常规 DRAM 合约价早于 2027H2 提前转跌，动摇存储原厂 HBM 议价筹码与毛利率中枢",
+      "group": "readings",
+      "history": [],
+      "id": "h05-dram-hbm-micron",
+      "latest": {
+        "date": "2026-12-25",
+        "text": "〔H05 · 修订 · 收入毛利现金流〕美光 FY27 Q1（SEC EX-99.1，12-17）披露营收 $63.61B（+366% YoY）、营业利润 $53.2B（83.6%）、Non-GAAP 毛利率 87%、RPO $172B、Q2 指引 $68B 并追加回购 $36B，但财报后股价走弱。本假设由原“单纯景气延续”修订为“基本面巅峰 vs 二级市场提前定价 2028—2029 供给释放与利润率均值回归”。"
+      },
+      "name": "H05 存储长约锁量与周期拐点定价",
+      "pro": "多年期长约与 80%+ 毛利率维持高景气兑现，2027H1 常规 DRAM 合约价未现环比下跌",
+      "question": "存储原厂创纪录业绩后，二级市场交易的是短期缺货还是 2028 年供给释放后的周期下行？",
+      "sources": [
+        {
+          "label": "Micron（美国证交会 EX-99.1）：FY27 Q1 业绩公告（2026-12-17）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+        },
+        {
+          "label": "TrendForce：需求能见度有限，2028 年 DRAM 合约价有下跌风险（2026-11-27）",
+          "level": "第三方估算",
+          "url": "https://www.trendforce.com/presscenter/news/20261127-13327.html"
+        }
+      ],
+      "status": "mixed",
+      "statusLabel": "修订：巅峰与远期博弈",
+      "when": "2027-01-22",
+      "whenLabel": "SK海力士 Q4 与 Q1 合约价"
+    },
+    {
+      "con": "台股四龙头月营收简单均值跌破 +25% 警戒线或欣兴载板稼动率显著回落",
+      "group": "readings",
+      "history": [],
+      "id": "h06-taiwan-abf-rev",
+      "latest": {
+        "date": "2026-12-25",
+        "text": "〔H06 · 增强 · 收入毛利现金流〕新增独立验证指标 L4_04（不稀释原路径 A 分母）。2026 年 11 月台股月营收：台积电 NT$561.91B（+63.5% YoY / -4.3% MoM，11M26 累计 NT$5,047.52B）、鸿海 NT$1.26T（+49.33% YoY）、欣兴 NT$19.751B（+71.14% YoY，连 9 月新高）、台光电 NT$26.512B（+226.1% YoY，历史新高）。四家简单均值 +102.5% YoY，验证 2027—2028 瓶颈向高端 ABF 载板与 CCL 材料轮动。"
+      },
+      "name": "H06 台股月营收与 ABF 载板轮动",
+      "pro": "CoWoS 边际缓解后，台积电、ABF 载板与高频高速 CCL 月营收维持高增，2027E 载板供需比 0.922",
+      "question": "台股硬件链月度硬营收是否确认第一物理约束正由 CoWoS 与 HBM 轮动至 IC 载板与材料？",
+      "sources": [
+        {
+          "label": "台积电（美国证交会 Form 6-K）：2026 年 11 月营收公告（2026-12-10）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm"
+        },
+        {
+          "label": "台积电：2026 年三季度法说会实录（2026-10-15）",
+          "level": "企业披露",
+          "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf"
+        }
+      ],
+      "status": "pro",
+      "statusLabel": "增强：四龙头均值+102%",
+      "when": "2027-01-08",
+      "whenLabel": "2027-01-08 12 月营收"
+    },
+    {
+      "con": "国产 HBM3E 量产良率突破 50% 或先进节点大幅扩产落地，显著抬升供给天花板",
+      "group": "readings",
+      "history": [],
+      "id": "h07-china-bis-s6088",
+      "latest": {
+        "date": "2026-12-25",
+        "text": "〔H07 · 增强 · 实际出货验收〕BIS 12-18 新增 47 实体（22 条/19 实体加注脚注 4）；S.6088 12-20 参院通过、12-21 众院 331-0 通过待签署。严格口径隔离：IDC 2026H1 中国 AI 加速卡份额中英伟达占 34%（67.8 万张）、前五国产合计约 47%、其余未归属约 19%（严禁简写 100%-34%=66% 为国产合计）。中芯 Q3 利用率 97.3%；估算全年需求逾 400 万颗、交付约 300 万颗；壁仞（6082.HK）2027-01-02 迎 33.47% 解禁。"
+      },
+      "name": "H07 国产算力缺口、BIS 与 S.6088",
+      "pro": "出口管制持续收紧强化国产替代需求，但先进制造与 HBM3E 良率约束造成百万颗级交付缺口",
+      "question": "美方管制加码下，国产 AI 算力的短期核心矛盾在需求不足还是先进代工与 HBM 供给天花板？",
+      "sources": [
+        {
+          "label": "美国联邦公报预审：BIS Final Rule 2026-26009（新增 47 实体，2026-12-18）",
+          "level": "第三方可核实",
+          "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+        },
+        {
+          "label": "美国政府出版局：联邦公报 91 FR 74970 远程访问规则（2026-11-19）",
+          "level": "第三方可核实",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf"
+        }
+      ],
+      "status": "mixed",
+      "statusLabel": "增强：管制与供给双约束",
+      "when": "2027-01-02",
+      "whenLabel": "01-02 解禁 / 01-10 休战"
+    },
+    {
+      "con": "2027H1 独立应用付费年化收入突破 $5,000 亿显著缓释回报忧虑，或企业支出连续两月转负触发路径 B",
+      "group": "readings",
+      "history": [],
+      "id": "h08-enterprise-token-roi",
+      "latest": {
+        "date": "2026-12-25",
+        "text": "〔H08 · 维持 · 实际出货验收〕Ramp 11 月企业 AI 付费采用率升至 57.8%（环比 +1.0pp，同比 +13.5pp），前 1% 企业人均月支 $9,656 vs 普通 $16.10；四周 Token 用量 +27.2%、支出 +12.0%、单价 -11.2%。Silicon Data H100 12-23 现货租价稳居 $3.19/GPU·h。OpenAI 12-15 报告称智能体占输出 Token 76%（注明算法已修订）。但 2026 年化应用收入 ~$276B 距 2028 门槛 $1.5—2.0T 仅覆盖约 16%。"
+      },
+      "name": "H08 企业 Token 支出与全链条回报覆盖",
+      "pro": "企业级采用率与 H100 租价保持韧性，证明需求未现系统性收缩，但头部与典型企业分化扩大",
+      "question": "微观企业付费与 GPU 租价增长，是否足以覆盖 2028 年 1.5—2.0 万亿美元全链条回报门槛？",
+      "sources": [
+        {
+          "label": "OpenAI：Enterprise Signals（2026-12-15，企业披露口径）",
+          "level": "企业披露",
+          "url": "https://openai.com/index/enterprise-ai-in-2027/"
+        },
+        {
+          "label": "Ramp：AI 指数（企业 Token 支出与单价周度读数）",
+          "level": "第三方可核实",
+          "url": "https://ramp.com/data/ai-index"
+        },
+        {
+          "label": "美国证交会 EDGAR：Anthropic, PBC 招股书修订稿 S-1/A（2026-11-10）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+        }
+      ],
+      "status": "watching",
+      "statusLabel": "维持：覆盖率约 16%",
+      "when": "2027-01-15",
+      "whenLabel": "2027-01-15 Ramp 12 月"
+    },
+    {
+      "con": "若 2027 CapEx 指引明显低于市场预期且 CoWoS 利用率松动，将削弱 2027 上游设备与载板景气",
+      "group": "events",
+      "history": [],
+      "id": "cat-tsmc-q4-20270114",
+      "latest": {
+        "date": "2026-12-25",
+        "text": "关键催化日历：2027-01-08 公布台积电 12 月月营收（随后鸿海、欣兴、台光电跟进验证 L4_04），2027-01-14 召开台积电 2026Q4 法说会。重点核查 2027 全年 CapEx 指引区间、N2 与 CoWoS 扩产节奏，以及管理层对 ABF 载板与存储长周期瓶颈的最新定性。"
+      },
+      "name": "催化：台积电 2026Q4 法说会与 12 月营收",
+      "pro": "若 2027 CapEx 指引超预期且 CoWoS/N2 产能维持紧平衡，将强化路径 A 交付约束与载板轮动逻辑",
+      "question": "台积电 2027 年资本开支与 CoWoS 扩产指引，是否确认封装缓解后瓶颈全面转向 ABF 载板与电力？",
+      "sources": [
+        {
+          "label": "台积电（美国证交会 Form 6-K）：2026 年 11 月营收公告（2026-12-10）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm"
+        },
+        {
+          "label": "台积电：2026 年三季度法说会实录（2026-10-15）",
+          "level": "企业披露",
+          "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf"
+        }
+      ],
+      "status": "pending",
+      "statusLabel": "待验：01-14 法说会",
+      "when": "2027-01-14",
+      "whenLabel": "2027-01-14 财报法说"
+    },
+    {
+      "con": "四大云厂将 2027 指引下调至 +20% 以下且归因于终端需求/ROI 不及预期（触发路径 B 确认信号）",
+      "group": "events",
+      "history": [],
+      "id": "cat-hyperscaler-q4-20270128",
+      "latest": {
+        "date": "2026-12-25",
+        "text": "关键催化日历：2027-01-28 起微软、Alphabet、Meta、亚马逊陆续披露 2026Q4 财报与 2027 正式 CapEx 指引。本模型 2027E 基准名义 CapEx 为 $1,159.1B（+34.0%），低于卖方一致预期约 $1.4T（偏离 -17.2%）。核心核验：管理层将增速放缓归因于“机房/电力交付推迟（路径 A）”还是“回报审视主动砍单（路径 B）”，以及 FCF 缺口变化。"
+      },
+      "name": "催化：北美四大云厂 2026Q4 财报季",
+      "pro": "2027 正式指引增速 >+35%—+45%，或增速回落但明确归因于电力/设备交付递延且未取消长约",
+      "question": "四大云厂 2027 正式资本开支指引将落在模型基准（+34%）附近，还是向路径 B 主动收缩切换？",
+      "sources": [
+        {
+          "label": "亚马逊（投资者关系）：2026 年三季度业绩（2026-10-29）",
+          "level": "企业披露",
+          "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/"
+        },
+        {
+          "label": "Meta（投资者关系）：2026 年三季度业绩（2026-10-21）",
+          "level": "企业披露",
+          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+        },
+        {
+          "label": "英伟达（美国证交会 10-Q）：截至 2026-10-25 季报",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        }
+      ],
+      "status": "pending",
+      "statusLabel": "待验：01-28 财报季",
+      "when": "2027-01-28",
+      "whenLabel": "2027-01-28 财报季启幕"
+    }
+  ],
+  "log": [
+    {
+      "at": "12 月 25 日 08:00",
+      "text": "完成 2026-12-11 → 2026-12-25 双周回补并上线《AI算力产业链投资观察》专用监测面板与在线交互看板。核心状态：景气象限维持「路径 A 主导（80.0%，3 触发 / 2 预警；L4_01 延期指标 30%→32% 逼近 35%）」；路径 B 维持 46.2%（2 触发 / 8 预警）。新增 2 项独立验证指标（L4_04 台股四龙头月营收、L4_05 光互连/800VDC）且不稀释原路径分母。重点入库标普 12-22 降英伟达至 AA-（负面）、美光 FY27 Q1 $63.61B/RPO $172B、得州 PUCT 58000 号、Nscale Monarch 钢架倒塌与停工、BIS 47 实体与 S.6088，以及跨期假设 H01—H08。"
+    }
+  ],
+  "note": "本面板于每周日 20:00（UTC+8）例行更新（每月 10—12 日窗补录台股月度营收），与《AI商业周刊》第 10 期起固定栏目「AI算力产业链投资观察」及在线交互看板（https://hrvergilyogurt.github.io/ai-weekly-app/compute-tracker/）共用单一事实源。仅追踪基本面、瓶颈、信用利差与可证伪条件，不提供个股目标价或买卖建议。",
+  "special": "ai-compute-inflection",
+  "title": "关键节点监测：AI算力产业链投资观察与双路径拐点",
+  "updatedAt": "2026-12-25T08:00:00+08:00"
+}

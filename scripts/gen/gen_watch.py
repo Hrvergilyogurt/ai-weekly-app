@@ -28,6 +28,7 @@ from .gemini import format_sources_for_prompt, generate_json, research_with_sear
 
 
 VALID_STATUS = {"pending", "watching", "pro", "con", "mixed"}
+WEEKLY_MANAGED_WATCHES = {"watch-us-china-llm", "watch-compute-supply"}
 
 
 def _compact_panel_summary(doc: dict[str, Any]) -> str:
@@ -178,6 +179,11 @@ def main() -> None:
     targets = sorted(sitedata_dir.glob("watch-*.json"))
     if args.only:
         targets = [p for p in targets if p.stem == args.only]
+    else:
+        skipped = [p.stem for p in targets if p.stem in WEEKLY_MANAGED_WATCHES]
+        if skipped:
+            print(f"[watch] 跳过周度托管面板（需 --only 显式运行）：{', '.join(skipped)}")
+        targets = [p for p in targets if p.stem not in WEEKLY_MANAGED_WATCHES]
     if not targets:
         print("[watch] 未找到匹配的监测面板", file=sys.stderr)
         sys.exit(1)

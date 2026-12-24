@@ -1,0 +1,6 @@
+﻿year,nominal_capex_usd_bn,bom_deflator_idx,real_capex_2024_usd_bn,nominal_yoy_pct,real_volume_yoy_pct,price_volume_gap_pp,vs_2027_consensus_pct
+2024,275.0,100.0,275.0,,,,
+2025,485.0,107.23,452.3,76.4,64.5,11.9,
+2026,865.0,129.02,670.4,78.4,48.2,30.2,
+2027,1159.1,136.38,849.9,34.0,26.8,7.2,-17.2
+2028,1298.2,127.74,1016.3,12.0,19.6,-7.6,
