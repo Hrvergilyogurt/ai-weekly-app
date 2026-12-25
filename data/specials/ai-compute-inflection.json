@@ -682,7 +682,7 @@
           "新云与龙头信用分层",
           "收入毛利现金流",
           "增强",
-          "CoreWeave DDTL 4.5（$43亿/8-K $43.47亿）7.4% 交割 vs B级无担保 OAS 1,070bp；标普降英伟达 AA-（负面）；整体 HY OAS 3.57%",
+          "CoreWeave DDTL 4.5（8-K 载 $43.47 亿延迟提款额度，以借款主体资产担保、以客户合同现金流为偿债基础，实际提款额未披露）7.4% 完成协议交割 vs B级无担保 OAS 1,070bp；标普降英伟达 AA-（负面）；整体 HY OAS 3.57%",
           "2027-01-31 后续 DDTL 与标普展望"
         ],
         [
@@ -920,6 +920,11 @@
       "label": "CoreWeave（投资者关系）：DDTL 4.5 $4.3B 交割公告（2026-12-14）",
       "level": "企业披露",
       "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-4-3-Billion-Investment-Grade-Financing-Facility-Further-Capitalizing-on-the-Strength-of-its-Contracted-Customer-Demand/default.aspx"
+    },
+    {
+      "label": "CoreWeave（美国证交会 8-K）：DDTL 4.5 延迟提款定期贷款协议（2026-12-11）",
+      "level": "企业披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm"
     },
     {
       "label": "台积电（美国证交会 Form 6-K）：2026 年 11 月营收公告（2026-12-10）",

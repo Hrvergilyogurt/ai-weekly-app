@@ -53,7 +53,7 @@
       "id": "h02-credit-sp-nvda",
       "latest": {
         "date": "2026-12-25",
-        "text": "〔H02 · 增强 · 收入毛利现金流〕CoreWeave DDTL 4.5（$43 亿，8-K 载 $43.47 亿）获 A-/Baa1/A(low) 于 7.4% 交割，而其 B 级无担保债 OAS 达 1,070bp（四大云厂 77bp 的约 14 倍）。标普 12-22 将英伟达评级由 AA 下调至 AA-（负面展望），援引治理与 $118B 或有担保敞口（穆迪维持 Aa1）。美国高收益债整体 OAS 为 3.57%（12-21 FRED），10Y 美债 5.02%（12-22），暂未出现全面信用扩散。"
+        "text": "〔H02 · 增强 · 收入毛利现金流〕CoreWeave DDTL 4.5（8-K 载 $43.47 亿延迟提款额度，以借款主体资产担保、以客户合同现金流为偿债基础，实际提款额未披露；新闻稿称 $43 亿）获 A-/Baa1/A(low) 于 7.4% 完成协议交割，其 B 级无担保债 OAS 达 1,070bp（四大云厂 77bp 的约 14 倍）。标普 12-22 将英伟达评级由 AA 下调至 AA-（负面展望），援引治理与 $118B 或有担保敞口（穆迪维持 Aa1）。美国高收益债整体 OAS 为 3.57%（12-21 FRED），10Y 美债 5.02%（12-22），暂未出现全面信用扩散。"
       },
       "name": "H02 新云信用分层与标普降英伟达",
       "pro": "投资级 DDTL 维持 7%—7.5% 足额交割，整体 HY OAS 稳定在 4.0% 以下，信用风险局限于单一高杠杆主体",
@@ -70,9 +70,9 @@
           "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-4-3-Billion-Investment-Grade-Financing-Facility-Further-Capitalizing-on-the-Strength-of-its-Contracted-Customer-Demand/default.aspx"
         },
         {
-          "label": "CoreWeave（美国证交会 8-K）：DDTL 4.5 披露文件（2026-12-07）",
+          "label": "CoreWeave（美国证交会 8-K）：DDTL 4.5 延迟提款定期贷款协议（2026-12-11）",
           "level": "企业披露",
-          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm"
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm"
         },
         {
           "label": "FRED：ICE 美银美国高收益债期权调整利差（BAMLH0A0HYM2）",

@@ -25,7 +25,7 @@ state["metadata"]["headline"] = "路径A主导强化（交付与监管约束收�
 state["metadata"]["primary_sources"] = list(dict.fromkeys(
     state["metadata"].get("primary_sources", []) + [
         "Oracle FY27 Q2 Form 10-Q (SEC 0001193125-26-497485, 2026-12-15)",
-        "CoreWeave DDTL 4.5 Closing Release & Form 8-K (2026-12-11/14) / 12-09 Form 8-K (0001769628-26-000490)",
+        "CoreWeave DDTL 4.5 Closing Release (2026-12-14) & Form 8-K (0001769628-26-000496, 2026-12-11) / Equity Placement Form 8-K (0001769628-26-000490, 2026-12-07)",
         "Micron FY27 Q1 EX-99.1 (SEC 0000723125-26-000042, 2026-12-17)",
         "S&P Global Ratings: NVIDIA lowered to AA- Negative (2026-12-22)",
         "TSMC Nov 2026 Revenue Form 6-K (0001046179-26-000870, 2026-12-10)",
@@ -116,11 +116,11 @@ ind_updates = {
     },
     "L3_02": {
         "evidence_tier": "L1",
-        "current_reading": "CoreWeave $43亿（8-K载$43.47亿）DDTL 4.5于12-11签约、12-14交割：隐含收益率7.4%（SOFR+300bp及OID）、2032-12-11到期，获惠誉A-/穆迪Baa1/DBRS A(low)",
+        "current_reading": "CoreWeave DDTL 4.5（8-K载$43.47亿延迟提款额度，以借款主体资产担保、以客户合同现金流为偿债基础，实际提款额未披露；新闻稿称$43亿）于12-11签约、12-14完成协议交割：隐含收益率7.4%（SOFR+300bp及OID）、2032-12-11到期，获惠誉A-/穆迪Baa1/DBRS A(low)",
         "current_value": 7.4,
         "status": "normal",
-        "evidence": "CoreWeave 12-14 官方交割公告 & 8-K 摘要",
-        "source_url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-4-3-Billion-Investment-Grade-Financing-Facility-Further-Capitalizing-on-the-Strength-of-its-Contracted-Customer-Demand/default.aspx",
+        "evidence": "CoreWeave 12-11 Form 8-K (0001769628-26-000496) & 12-14 交割公告",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
         "note_20261225": "与 L3_01 形成鲜明“母公司高收益 vs 项目级投资级”双层分化，优质合同背书资产融资渠道仍畅通（7.4% < 8.0% 预警线）。",
     },
     "L3_03": {
@@ -355,13 +355,14 @@ state["hypothesis_ledger"] = [
         "evidence_rung": "收入毛利现金流",
         "status": "增强",
         "as_of": "2026-12-25",
-        "latest_evidence": "CoreWeave DDTL 4.5（$43 亿，8-K 载 $43.47 亿）获 A-/Baa1/A(low) 于 7.4% 交割，而其 B 级无担保债 OAS 达 1,070bp（四大云厂 77bp 的 14 倍）；标普 12-22 将英伟达下调至 AA-（负面展望，指 $118B 担保风险）；美国整体 HY 利差 3.57%（12-21）。",
+        "latest_evidence": "CoreWeave DDTL 4.5（8-K 载 $43.47 亿延迟提款额度，以借款主体资产担保、以客户合同现金流为偿债基础，实际提款额未披露；新闻稿称 $43 亿）获 A-/Baa1/A(low) 于 7.4% 完成协议交割，而其 B 级无担保债 OAS 达 1,070bp（四大云厂 77bp 的 14 倍）；标普 12-22 将英伟达下调至 AA-（负面展望，指 $118B 担保风险）；美国整体 HY 利差 3.57%（12-21）。",
         "counter_evidence": "若 CoreWeave 无担保债 OAS 回落至 <400bp 且穆迪维持英伟达 Aa1，或相反 HY 整体利差突破 4.5% 触发全面信用收缩。",
         "next_check_date": "2027-01-31",
         "next_check_event": "CoreWeave 下一批 DDTL 定价与标普对英伟达负面展望跟踪",
         "sources": [
             {"label": "S&P Global Ratings：Nvidia 下调至 AA-", "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945", "level": "第三方可核实"},
             {"label": "CoreWeave DDTL 4.5 交割公告", "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-4-3-Billion-Investment-Grade-Financing-Facility-Further-Capitalizing-on-the-Strength-of-its-Contracted-Customer-Demand/default.aspx", "level": "企业披露"},
+            {"label": "CoreWeave（美国证交会 8-K）：DDTL 4.5 延迟提款定期贷款协议（2026-12-11）", "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm", "level": "企业披露"},
         ],
     },
     {
