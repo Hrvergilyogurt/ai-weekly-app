@@ -75,6 +75,9 @@ def main() -> int:
         ]
         targets.append(("plans", "plan", plan_paths))
 
+    if (DATA / "reports").exists():
+        targets.append(("reports", "reports", sorted((DATA / "reports").glob("*.json"))))
+
     for label, schema_name, paths in targets:
         ok, fail = validate_files(label, schema_name, paths)
         total_ok += ok

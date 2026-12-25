@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>机构研报资料库 · CB Insights &amp; PitchBook｜AI商业周刊</title>
+<style>
+  :root {
+    --bg: #f5f6f3;
+    --surface: #ffffff;
+    --ink: #111827;
+    --muted: #52606d;
+    --line: #d9dee4;
+    --accent: #1b365d;
+    --accent-soft: #e8eef6;
+    --cbi: #0f5257;
+    --cbi-soft: #e4f1f2;
+    --pb: #6b3b1e;
+    --pb-soft: #f6ede6;
+    --pool: #166534;
+    --pool-soft: #e6f4ea;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 14px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 24px 20px 64px; }
+  header.masthead {
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .kicker { font-size: 12px; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; text-transform: uppercase; }
+  h1 { margin: 4px 0 6px; font-size: 26px; line-height: 1.25; color: var(--ink); font-family: Georgia, "Songti SC", "Noto Serif SC", serif; }
+  .subtitle { margin: 0; color: var(--muted); font-size: 13px; max-width: 720px; }
+  .nav-links { display: flex; gap: 10px; flex-wrap: wrap; font-size: 13px; }
+  .nav-links a {
+    color: var(--accent);
+    text-decoration: none;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-weight: 500;
+  }
+  .nav-links a:hover { background: var(--accent-soft); border-color: var(--accent); }
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .kpi {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+  }
+  .kpi .label { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+  .kpi .val { font-size: 26px; font-weight: 700; color: var(--accent); line-height: 1.15; }
+  .kpi .sub { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .controls {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .ctrl-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .btn {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    padding: 5px 11px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 500;
+  }
+  .btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .ctrl-label { font-size: 12px; color: var(--muted); margin-right: 4px; font-weight: 600; }
+  input[type="search"], select {
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+  input[type="search"] { flex: 1; min-width: 220px; }
+  .meta-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-size: 12px; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+  }
+  .card.src-cbi { border-left-color: var(--cbi); }
+  .card.src-pb { border-left-color: var(--pb); }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px; font-size: 12px; }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 11px;
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .badge.cbi { background: var(--cbi-soft); color: var(--cbi); }
+  .badge.pb { background: var(--pb-soft); color: var(--pb); }
+  .badge.pool { background: var(--pool-soft); color: var(--pool); }
+  .badge.muted { background: #eef1f4; color: var(--muted); font-weight: 500; }
+  .card h2 { margin: 2px 0 3px; font-size: 18px; line-height: 1.35; }
+  .title-en { margin: 0 0 8px; font-size: 12px; color: var(--muted); font-style: italic; }
+  .summary { margin: 0 0 10px; font-size: 13.5px; color: #1f2937; }
+  .metrics { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .metric-chip {
+    background: #f8fafc;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+  .metric-chip strong { color: var(--accent); }
+  .metric-chip span.scope { color: var(--muted); font-size: 11px; }
+  .sub-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--muted);
+    border-top: 1px dashed var(--line);
+    padding-top: 10px;
+    margin-top: 8px;
+  }
+  .angle {
+    background: #fafbf9;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-size: 12.5px;
+    color: #374151;
+    margin-bottom: 8px;
+  }
+  .note-box {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 12px;
+    color: #78350f;
+    margin-bottom: 8px;
+  }
+  .unicorns-line { font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+  .unicorns-line span.u-chip {
+    display: inline-block;
+    background: #f1f5f9;
+    color: #334155;
+    padding: 1px 6px;
+    border-radius: 4px;
+    margin: 2px 4px 2px 0;
+    font-size: 11.5px;
+  }
+  .card-link {
+    margin-left: auto;
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .card-link:hover { text-decoration: underline; }
+  .empty { text-align: center; color: var(--muted); padding: 48px 16px; background: var(--surface); border: 1px dashed var(--line); border-radius: var(--radius); }
+  footer { margin-top: 32px; border-top: 1px solid var(--line); padding-top: 14px; font-size: 12px; color: var(--muted); }
+  @media (max-width: 640px) {
+    h1 { font-size: 21px; }
+    .card { padding: 14px; }
+    .card-link { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div>
+      <div class="kicker">AI Business Weekly · Research Library</div>
+      <h1>机构研报资料库：CB Insights &amp; PitchBook</h1>
+      <p class="subtitle">持续追踪全球 AI 产业生态与 AI 独角兽权威公开报告落地页，严格区分公开摘要与机构订阅墙内容，按周三 08:30 / 周日 20:30（北京时间）例行更新并联动选题库与独角兽名录。</p>
+    </div>
+    <nav class="nav-links">
+      <a href="../">← 返回《AI商业周刊》主站</a>
+      <a href="../compute-tracker/">算力投资观察看板</a>
+      <a href="../#special/vc-ai-reports-tracker">站内口径对照专题</a>
+    </nav>
+  </header>
+
+  <section class="kpis" id="kpiRow"></section>
+
+  <section class="controls">
+    <div class="ctrl-row">
+      <span class="ctrl-label">机构</span>
+      <div id="srcFilters" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
+      <span class="ctrl-label" style="margin-left:10px;">类型</span>
+      <select id="typeFilter"></select>
+      <label style="font-size:12px;color:var(--muted);display:flex;align-items:center;gap:4px;margin-left:auto;cursor:pointer;">
+        <input type="checkbox" id="poolOnly"> 仅看已入选题池
+      </label>
+    </div>
+    <div class="ctrl-row">
+      <span class="ctrl-label">主题</span>
+      <div id="catFilters" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
+    </div>
+    <div class="ctrl-row">
+      <input type="search" id="searchBox" placeholder="检索报告标题、中文摘要、量化指标或独角兽公司（如 Databricks、SpaceX、DeepSeek）...">
+    </div>
+  </section>
+
+  <div class="meta-bar">
+    <span id="resultCount"></span>
+    <span id="asOfLabel"></span>
+  </div>
+
+  <main class="grid" id="cards"></main>
+
+  <footer id="libFooter"></footer>
+</div>
+
+<script>
+const LIB = {"asOf":"2026-12-26","note":"本库由 scripts/gen/gen_reports.py 维护，每周三 08:30 与每周日 20:30（UTC+8）例行检索 CB Insights 与 PitchBook 最新 AI 产业生态与 AI 独角兽公开报告落地页。","reports":[{"access_tier":"公开摘要","categories":["AI产业生态","企业应用与Agent"],"course_modules":["课程模块五 · 5.2","课程模块七 · 7.1"],"discovered_date":"2026-12-26","editorial_score":4,"evidence_level":"第三方可核实","id":"cbi-2026-12-21-pharma-ai-readiness-2026","key_metrics":[{"metric":"新药上市平均研发成本","period":"2025","scope":"公开摘要行业基准","value":"$2.7B"},{"metric":"2025—2029 面临专利到期药品年收入","period":"2025—2029","scope":"大型药企风险敞口","value":">$90B"},{"metric":"AI 占大型药企外部合作交易比例","period":"2025-07 至 2026-12","scope":"CB Insights 交易库","value":">25%"},{"metric":"称 AI 已带来显著财务回报的生命科学高管占比","period":"2026","scope":"CB Insights 调研引用","value":"9%"}],"proposed_angle":"对比大型药企研发高投入（27 亿美元/新药）与仅 9% 报告显著回报的落差，拆解头部药企由「外包给 AI 制药初创」转向「直接买断/授权模型并用自有数据微调」的商业账本；可验证 2027 年药企 AI 授权交易金额占比。","published_date":"2026-12-21","report_type":"季度/年度旗舰","source":"CB Insights","summary":"基于 2025 年 7 月至 2026 年 12 月的交易、招聘、财报电话会与内部项目数据，从执行力（55%）、创新（30%）与人才（15%）三个维度为全球市值前 25 大药企打分。礼来（Lilly）与阿斯利康（AstraZeneca）凭密集 AI 交易居首；报告指出 AI 已占大型药企外部合作超四分之一，且药企正转向直接授权模型而非完全外包给初创公司，但多数项目仍停留在部门级试点。","title":"Pharma AI Readiness: How the 25 largest pharma companies by market cap compare","title_cn":"2026 全球前 25 大药企 AI 就绪度指数：高投入与 9% 回报落差","topic_pool_id":"#26","topic_status":"已入选题池","unicorns_mentioned":[],"url":"https://www.cbinsights.com/research/report/ai-readiness-index-pharma-2026/"},{"access_tier":"公开摘要","categories":["AI产业生态","具身智能与机器人","企业应用与Agent"],"course_modules":["课程模块五 · 5.5","课程模块七 · 7.3"],"discovered_date":"2026-12-26","editorial_score":4,"evidence_level":"第三方可核实","id":"cbi-2026-12-18-yc-fall-2026","key_metrics":[{"metric":"YC 2026 秋季批次覆盖企业数","period":"2026 Fall","scope":"8 大类 / 19 子类全样本","value":"239 家"},{"metric":"涉足物理世界产品企业占比","period":"2026 Fall","scope":"对比 2026 Winter 约 1/8","value":"约 1/6"}],"proposed_angle":"跟踪「造机器人背后的工具」（仿真平台与稀缺力觉/触觉演示数据）能否比整机厂商更早形成重复采购收入，对比英伟达已有仿真底座的竞争挤压。","published_date":"2026-12-18","report_type":"分析师札记/简报","source":"CB Insights","summary":"对 Y Combinator 2026 年秋季批次 239 家创业公司按 8 大类、19 个子类进行图谱拆解与商业前景评级。约六分之一的项目面向物理世界（以工业与国防为主），高于冬季批次的八分之一；相比直接造整机，更多初创切入机器人仿真平台（如 Asim、Outworld Labs，均获中性评级）与真实任务演示数据（如 Axonnic、Hemlock、Preload），同时围绕长生命周期智能体、电网扩容与专业服务自动化布局。","title":"Inside Y Combinator's Fall 2026 batch: AI is moving deeper into the physical world","title_cn":"YC 2026 秋季批次拆解：物理 AI 工具链与长程智能体升温","topic_status":"仅存档","unicorns_mentioned":["Asim","Outworld Labs","Axonnic","Hemlock","Preload"],"url":"https://www.cbinsights.com/research/y-combinator-fall-2026/"},{"access_tier":"公开摘要","categories":["AI产业生态","AI独角兽","企业应用与Agent"],"course_modules":["课程模块四 · 4.8","课程模块七 · 7.1"],"discovered_date":"2026-12-26","editorial_score":4,"evidence_level":"第三方估算","id":"pb-2026-12-11-ai-personal-assistants-q4-2026","key_metrics":[{"metric":"2026 年 AI 个人助手初创融资额","period":"截至 2026-12-04","scope":"同比为 2025 全年 9 倍","value":"$4.0B"},{"metric":"前 4 家公司占累计融资 52 亿美元比重","period":"截至 2026-12-04","scope":"PitchBook 赛道全样本","value":"63%"},{"metric":"种子轮后两年内升入 A 轮比例","period":"历史样本","scope":"PitchBook 统计","value":"21%"}],"proposed_angle":"以「40 亿美元融资、前 4 家吞下 63%、种子到 A 轮仅 21%、迄今全部退出均为并购」为主线，评估 Meta、OpenAI、Anthropic 内置免费/捆绑智能体后，独立个人助手的留存边界与潜在并购买方。","published_date":"2026-12-11","report_type":"细分赛道研报","source":"PitchBook","summary":"截至 2026 年 12 月 4 日，AI 个人助手初创融资达 40 亿美元，为 2025 年全年的 9 倍，但集中度极高（前 4 家占累计 52 亿美元融资的 63%）。尽管 Meta、OpenAI 与 Anthropic 已推出免费或捆绑式智能体，资本仍在涌入；头部以下企业面临严峻生存筛选，种子轮两年内晋级 A 轮比例仅 21%，迄今全部退出均为并购。报告划分 8 个子赛道并识别最具抗平台挤压能力的商业模式。","title":"AI Personal Assistants: Who Wins When the Platforms Build Their Own","title_cn":"AI 个人助手赛道：平台自带免费智能体下的独立幸存空间","topic_pool_id":"#25","topic_status":"已入选题池","unicorns_mentioned":[],"url":"https://pitchbook.com/news/reports/q4-2026-ai-personal-assistants-who-wins-when-the-platforms-build-their-own"},{"access_tier":"需机构订阅（仅录公开摘要）","categories":["AI产业生态","具身智能与机器人","投融资与退出"],"course_modules":["课程模块五 · 5.5"],"discovered_date":"2026-12-26","editorial_score":4,"evidence_level":"第三方估算","id":"pb-2026-12-02-robotics-physical-ai-q3-2026","key_metrics":[{"metric":"2026Q3 机器人与物理 AI 融资额","period":"2026Q3","scope":"环比 -9.9%（Q2 含 Anduril 50 亿美元）","value":"$17.0B"},{"metric":"占全球风险投资总额比重","period":"2026Q3","scope":"全球 VC 总盘同步收缩","value":"9.2%"}],"proposed_angle":"对比剔除 10 亿美元以上巨额轮后创季度新高的现象，分析资金从头部整机向欧洲无人机、机器人软件与核心零部件扩散的商业逻辑，并跟踪首批人形机器人上市公司表现。","published_date":"2026-12-02","report_type":"细分赛道研报","source":"PitchBook","summary":"2026 年三季度机器人与物理 AI 初创融资 170 亿美元，环比下降 9.9%（二季度含 Anduril 50 亿美元大单）；但剔除 10 亿美元以上巨额轮后，三季度创历史新高，占全球 VC 总额升至 9.2%。报告追踪资金从单一巨无霸向欧洲无人机、机器人软件与核心零部件分散，并复盘首批人形机器人上市案例的定价参照。","title":"Q3 2026 Robotics & Physical AI Report: Welcome to Wall-E Street","title_cn":"2026Q3 机器人与物理 AI 报告：融资向软件与零部件扩散","topic_status":"仅存档","unicorns_mentioned":["Anduril Industries"],"url":"https://pitchbook.com/news/reports/q3-2026-robotics-physical-ai-report-welcome-to-wall-e-street"},{"access_tier":"需机构订阅（仅录公开摘要）","categories":["AI产业生态","算力与基础设施","投融资与退出"],"course_modules":["课程模块二 · 2.2","课程模块四 · 4.10"],"discovered_date":"2026-12-26","editorial_score":4,"evidence_level":"第三方估算","id":"pb-2026-11-23-2027-ai-outlook","key_metrics":[{"metric":"年度重点推荐细分赛道数","period":"2027 Outlook","scope":"PitchBook 新兴科技研究组","value":"12 项"},{"metric":"预计电力/算力需求扩张倍数","period":"未来 7—9 年","scope":"PitchBook 展望预测（非实绩）","value":"4x"}],"proposed_angle":"对照 2027 年初各家财报指引，逐项检验其对小型模块化核电（SMR）、行业垂直模型及过热赛道资本损耗的预判。","published_date":"2026-11-23","report_type":"季度/年度旗舰","source":"PitchBook","status_note":"报告摘要提及「Anthropic $1.5 trillion IPO」，为机构展望概称口径；具体发行募资额（基础 813 亿美元 / 含绿鞋 935 亿美元）与完全稀释估值口径须以 Anthropic SEC 申报及本刊已核底稿为准。","summary":"PitchBook 梳理 2027 年值得关注的 12 项 AI 细分投资方向，覆盖电网/燃气管道拥堵催生的小型核反应堆（SMR）量产设计、面向编程/金融/医疗/法律/视频等场景的行业专用模型，以及竞争过度、可能引发资本损耗的拥挤子赛道。","title":"2027 Artificial Intelligence Outlook: Generational Opportunities Emerge—Our Top 12 Investment Ideas","title_cn":"2027 AI 年度展望：12 项核心赛道与过热出清预警","topic_status":"仅存档","unicorns_mentioned":["Anthropic"],"url":"https://pitchbook.com/news/reports/2027-artificial-intelligence-outlook-generational-opportunities-emerge-our-top-12-investment-ideas"},{"access_tier":"公开摘要","categories":["AI产业生态","投融资与退出","算力与基础设施"],"course_modules":["课程模块二 · 2.3","课程模块四 · 4.6","课程模块四 · 4.10"],"discovered_date":"2026-12-26","editorial_score":5,"evidence_level":"第三方可核实","id":"pb-2026-11-13-too-central-to-fail-nvidia-vc","key_metrics":[{"metric":"英伟达参与轮次占全球 VC 总额比重","period":"2026 YTD","scope":"2025 年同期仅 7.1%","value":"27.2%"},{"metric":"7 家前沿实验室占英伟达系 VC 交易额比重","period":"2026 YTD","scope":"仅占对应交易笔数的 6.4%","value":"80.3%"},{"metric":"AI 占美国 VC 交易总额比重","period":"截至 2026Q3","scope":"PitchBook 统计","value":"82.7%"}],"proposed_angle":"已并入第 11 期锁定深度 #11（全球 AI 并购与生态控制权），核查英伟达创投版图与循环融资集中度。","published_date":"2026-11-13","report_type":"分析师札记/简报","source":"PitchBook","status_note":"报告发于 11 月 13 日（黄仁勋 11 月 12 日辞任次日），当时写 Colette Kress 任临时 CEO；后续黄仁勋已于 11 天后复职，引用时须补充最新治理时间线。","summary":"量化评估英伟达在全球 AI 风险投资中的核心节点地位：2026 年初至报告日，有英伟达参与的融资轮占全球 VC 总金额达 27.2%（2025 年仅 7.1%）；其中含 OpenAI、Anthropic、xAI 在内的 7 家前沿实验室拿走英伟达参投金额的 80.3%（仅占笔数 6.4%）。报告同时提及英伟达收购 Hugging Face（129 亿美元）及与 Groq 达成 200 亿美元许可与人才协议。","title":"Q4 2026 Too Central to Fail: The AI Venture Ecosystem Built Around One Company's Strategy","title_cn":"英伟达与 AI 创投生态：单点集中度升至全球 VC 27.2%","topic_pool_id":"#11","topic_status":"已入选题池","unicorns_mentioned":["OpenAI","Anthropic","xAI","Hugging Face","Groq"],"url":"https://pitchbook.com/news/reports/q4-2026-too-central-to-fail-the-ai-venture-ecosystem-built-around-one-companys-strategy"},{"access_tier":"需机构订阅（仅录公开摘要）","categories":["AI独角兽","投融资与退出"],"course_modules":["课程模块四 · 4.12"],"discovered_date":"2026-12-26","editorial_score":5,"evidence_level":"第三方估算","id":"pb-2026-11-11-global-unicorn-tracker-q3-2026","key_metrics":[{"metric":"全球活跃独角兽总估值","period":"2026Q3","scope":"环比 +4.9%","value":"$8.3T"},{"metric":"全球活跃独角兽数量","period":"2026Q3","scope":"PitchBook 全口径","value":"1,679 家"},{"metric":"AI 公司占全球独角兽总估值比例","period":"2026Q3","scope":"PitchBook 估算","value":"约 2/3"}],"proposed_angle":"以「1,679 家独角兽、8.3 万亿美元估值、AI 占约三分之二但并购反超 IPO 且旧估值大幅折价」为主线，对比本刊 382 家在册 AI 独角兽名录与一级二级市场定价裂痕。","published_date":"2026-11-11","report_type":"独角兽追踪","source":"PitchBook","status_note":"报告为 2026Q3 统计截点（Databricks 当时为 50 亿美元轮）；Databricks 后续已于 2026 年 12 月 16 日公布新一轮 40 亿美元战略融资、估值 2,360 亿美元，引用时勿混用两轮口径。","summary":"2026 年三季度全球活跃独角兽总估值环比升 4.9% 至 8.3 万亿美元，在册数量扩至 1,679 家，AI 公司贡献约三分之二总估值。融资在 Databricks 50 亿美元巨额轮之外呈现边际扩散；退出端并购反超 IPO 成为首要流动性出口，SpaceX 收购 Cursor（Anysphere）推高季度并购额，但多家持陈旧私募估值的公司被迫大幅折价出售。","title":"Q3 2026 Global Unicorn Tracker: Hold Your Horses","title_cn":"2026Q3 全球独角兽追踪：并购反超 IPO 与旧估值折价测试","topic_pool_id":"#24","topic_status":"已入选题池","unicorns_mentioned":["Databricks","SpaceX","Anysphere (Cursor)"],"url":"https://pitchbook.com/news/reports/q3-2026-global-unicorn-tracker-hold-your-horses"},{"access_tier":"需机构订阅（仅录公开摘要）","categories":["AI产业生态","投融资与退出","AI独角兽"],"course_modules":["课程模块四 · 4.8","课程模块四 · 4.12"],"discovered_date":"2026-12-26","editorial_score":5,"evidence_level":"第三方估算","id":"pb-2026-11-04-q3-2026-ai-report","key_metrics":[{"metric":"2026 前三季 AI VC 累计融资额","period":"9M 2026","scope":"PitchBook 全口径","value":">$500B"},{"metric":"2026Q3 单季 AI VC 融资额","period":"2026Q3","scope":"环比 -43.4%；交易笔数 -10.5%","value":"$94.3B"},{"metric":"Q3 前五大退出中并购交易占比","period":"2026Q3","scope":"其中 4 笔为垂直应用","value":"5 / 5"}],"proposed_angle":"已与第 11 期锁定深度 #11 联动，补充「垂直应用融资反超横向平台」与「Q3 前五大退出全为并购」的对照数据。","published_date":"2026-11-04","report_type":"季度/年度旗舰","source":"PitchBook","status_note":"报告内 Databricks 50 亿美元/1,850 亿美元估值为 Q3 时点数字；12 月 16 日最新战略融资估值已升至 2,360 亿美元。","summary":"2026 年前三季全球 AI 风险投资突破 5,000 亿美元创纪录，但三季度单季环比回落 43.4% 至 943 亿美元，交易笔数下降 10.5%。结构上垂直应用融资反超横向基础平台；SpaceX 以 600 亿美元收购 Cursor 开发商 Anysphere 凸显付费用户与开发者日常工作流的战略价值，三季度前五大退出全数为并购（其中四笔涉及垂直应用）。","title":"AI Report: Fundraising Surpasses $500 Billion in 2026, a New Record","title_cn":"2026Q3 PitchBook AI 报告：前三季融资破 5,000 亿美元但垂直反超横向","topic_pool_id":"#11","topic_status":"已入选题池","unicorns_mentioned":["Databricks","SpaceX","Anysphere (Cursor)"],"url":"https://pitchbook.com/news/reports/q3-2026-ai-report-fundraising-surpasses-500-billion-in-2026-a-new-record"},{"access_tier":"公开摘要","categories":["AI产业生态","AI独角兽","企业应用与Agent"],"course_modules":["课程模块四 · 4.12"],"discovered_date":"2026-12-26","editorial_score":3,"evidence_level":"第三方估算","id":"cbi-2026-11-02-emerging-ai-50-nyc","key_metrics":[{"metric":"纽约市 AI 独角兽数量","period":"2026-11","scope":"旧金山 151 家，波士顿 27 家","value":"74 家"},{"metric":"纽约 AI 独角兽累计融资与员工数","period":"2026-11","scope":"占纽约生态资本近半、员工约 34%","value":"约 $39B / 63,600 人"},{"metric":"独角兽员工中位数 vs 生态中位数","period":"2026-11","scope":"56/74 家过去一年扩招","value":"490 vs 19 人"}],"proposed_angle":"作为美国区域 AI 产业集群样本存档，后续写垂直金融 AI 时可引述纽约 74 家独角兽中金融占 10 家及机构命中率数据。","published_date":"2026-11-02","report_type":"独角兽追踪","source":"CB Insights","summary":"纽约市已聚集 74 家 AI 独角兽（仅次于旧金山的 151 家），虽仅占当地 AI 企业数的 3.5%，却吸纳约 390 亿美元资本（近半数）和 6.36 万名员工（约 34%），其中 56 家过去一年实现扩招。行业分布集中于金融（10 家，含 Ramp、AlphaSense、Addepar、Chainalysis）、安全与监测（9 家）及商业分析（8 家）；投资机构中 Tiger Global 与红杉在纽约 AI 项目的独角兽命中率约 38%。","title":"The Emerging AI 50 in NYC","title_cn":"纽约 AI 生态与 74 家独角兽分布：金融与安全居首","topic_status":"仅存档","unicorns_mentioned":["Ramp","AlphaSense","Addepar","Chainalysis"],"url":"https://www.cbinsights.com/research/the-emerging-ai-50-in-nyc/"},{"access_tier":"公开摘要","categories":["算力与基础设施","投融资与退出","AI独角兽"],"course_modules":["课程模块二 · 2.3","课程模块三 · 3.3"],"discovered_date":"2026-12-26","editorial_score":4,"evidence_level":"第三方估算","id":"pb-2026-10-20-inference-chip-startups-q4-2026","key_metrics":[{"metric":"推理芯片初创融资额","period":"截至 2026-08-28","scope":"22 笔交易；对比 2025 全年 $5.2B","value":"约 $4.2B"},{"metric":"单笔融资中位数","period":"2026","scope":"2023 年为 $22.2M","value":"$130M"},{"metric":"投前估值中位数","period":"2026","scope":"2024 年为 $194M","value":">$1.7B"},{"metric":"北美占推理芯片 VC 金额比例","period":"2025 年以来","scope":"PitchBook 统计","value":"约 85%"}],"proposed_angle":"配合选题池 #2（云自研芯片客户账单）持续跟踪，用 d-Matrix、Tensordyne 等与 Cerebras/Groq 退出样本对照推理芯片单位成本差异。","published_date":"2026-10-20","report_type":"细分赛道研报","source":"PitchBook","summary":"截至 2026 年 8 月 28 日，推理 AI 芯片初创融资约 42 亿美元（22 笔），全年有望超越 2025 年的 52 亿美元；单笔交易中位数由 2023 年的 2,220 万美元升至 1.3 亿美元，投前估值中位数由 2024 年的 1.94 亿美元跃至 17 亿美元以上。报告预测 2030 年推理将占约 75% 算力需求，梳理数据中心推理 ASIC、边缘推理、存内计算、光子计算与 IP 授权五条路径。","title":"Inference Chip Startups Are Just Starting Their Bull Run","title_cn":"推理 AI 芯片初创观察：估值中位数跃过 17 亿美元","topic_status":"仅存档","unicorns_mentioned":["Cerebras Systems","Groq","d-Matrix","Tensordyne","Cirrascale","MemryX"],"url":"https://pitchbook.com/news/reports/q4-2026-inference-chip-startups-are-just-starting-their-bull-run"},{"access_tier":"需机构订阅（仅录公开摘要）","categories":["AI产业生态","AI独角兽","投融资与退出"],"course_modules":["课程模块四 · 4.8","课程模块四 · 4.12"],"discovered_date":"2026-12-26","editorial_score":5,"evidence_level":"第三方估算","id":"cbi-2026-10-08-state-of-ai-q3-2026","key_metrics":[{"metric":"2026Q3 全球 AI 融资额","period":"2026Q3","scope":"较 Q2 的 $153.1B 环比 -33%","value":"$103.3B"},{"metric":"2026Q3 新晋 AI 独角兽数","period":"2026Q3","scope":"创 18 个月新高","value":"42 家"},{"metric":"巨额轮占 AI 总融资比重","period":"2026Q3","scope":"154 笔巨额轮","value":"85%"},{"metric":"美国占全球 AI 融资比重","period":"2026Q3","scope":"CB Insights 全球样本","value":"61%"}],"proposed_angle":"作为全年纵向基线存档，并与 PitchBook Q3 报告（943 亿美元）并列对照；中国 AI 芯片占当季前四大 IPO 中的三席，可呼应国产算力板块估值与解禁周期分析。","published_date":"2026-10-08","report_type":"季度/年度旗舰","source":"CB Insights","summary":"2026 年三季度全球 AI 私营融资降至 1,033 亿美元，较二季度的 1,531 亿美元（含 Anthropic 三笔合计 650 亿美元融资）回落 33%，交易笔数触及 18 个月低点。但单季新晋 AI 独角兽仍达 42 家创 18 个月新高，显示资本虽减少出手频次但继续集中押注头部项目（154 笔巨额轮吸走 85% 资金）。中国 AI 芯片公司包揽当季前四大 IPO 退出中的三席。","title":"State of AI Q3'26","title_cn":"CB Insights 2026Q3 AI 态势：融资回落至 1,033 亿美元但新晋独角兽达 42 家","topic_status":"仅存档","unicorns_mentioned":["Anthropic"],"url":"https://www.cbinsights.com/research/report/ai-trends-q3-2026/"},{"access_tier":"需机构订阅（仅录公开摘要）","categories":["AI独角兽","投融资与退出"],"course_modules":["课程模块四 · 4.12"],"discovered_date":"2026-12-26","editorial_score":4,"evidence_level":"第三方估算","id":"pb-2026-08-11-global-unicorn-tracker-q2-2026","key_metrics":[{"metric":"2026 上半年独角兽总融资额","period":"H1 2026","scope":"444 笔交易，超 2021 全年纪录","value":"$396.1B"},{"metric":"全球独角兽总估值与数量","period":"2026Q2","scope":"AI 占估值 61.7%、占家数 40.3%","value":"$8.2T / 1,700+ 家"},{"metric":"超两年未再融资独角兽占比","period":"2026Q2","scope":"PitchBook 全样本","value":"47.6%"},{"metric":"前五大交易占 Q2 独角兽融资比重","period":"2026Q2","scope":"SpaceX 上市占当季退出额 94.9%","value":"60.1%"}],"proposed_angle":"作为 Q3 独角兽追踪报告（8.3 万亿美元 / 1,679 家）的环比对照基线，突出「前五笔交易吸走六成资金、近半数独角兽逾两年未融资」的双轨结构。","published_date":"2026-08-11","report_type":"独角兽追踪","source":"PitchBook","summary":"2026 年二季度末全球独角兽总估值 8.2 万亿美元（超 1,700 家），上半年吸纳 3,961 亿美元（444 笔），超过 2021 年全年总额。AI 占独角兽家数的 40.3% 却贡献 61.7% 估值；前五大融资占二季度金额 60.1%，SpaceX 上市单独贡献当季退出额的 94.9%。然而 47.6% 的独角兽超过两年未融资，商业质量框架下纯模型厂商排名靠后。","title":"Q2 2026 Global Unicorn Tracker: The One-Horned Market","title_cn":"2026Q2 全球独角兽追踪：近半数两年未融资与双轨市场","topic_status":"仅存档","unicorns_mentioned":["SpaceX"],"url":"https://pitchbook.com/news/reports/q2-2026-global-unicorn-tracker-the-one-horned-market"},{"access_tier":"需机构订阅（仅录公开摘要）","categories":["AI产业生态","AI独角兽","投融资与退出"],"course_modules":["课程模块四 · 4.8","课程模块四 · 4.12"],"discovered_date":"2026-12-26","editorial_score":4,"evidence_level":"第三方估算","id":"cbi-2026-07-23-state-of-ai-q2-2026","key_metrics":[{"metric":"2026Q2 全球 AI 融资额","period":"2026Q2","scope":"89% 集中于 142 笔巨额轮","value":"$153.1B"},{"metric":"2026Q2 新晋 AI 独角兽数","period":"2026Q2","scope":"Q1 为 32 家；全球存量达 671 家","value":"37 家"},{"metric":"亚洲占 Q2 新晋 AI 独角兽比重","period":"2026Q2","scope":"9/37（对比存量占比 15%）","value":"24%"}],"proposed_angle":"作为 2026 年逐季 AI 融资与独角兽出生曲线基线，留存 DeepSeek（592 亿美元）与 Project Prometheus（410 亿美元）等头部参考读数。","published_date":"2026-07-23","report_type":"季度/年度旗舰","source":"CB Insights","status_note":"全球 671 家存量、DeepSeek（$59.2B）与 Project Prometheus（$41B）数值引自 CB Insights 同日（2026-07-23）研报简讯。","summary":"2026 年二季度全球 AI 融资达 1,531 亿美元，其中 Anthropic 单独占据前五大融资中的三席，89% 资金流向 142 笔巨额轮。单季新晋 37 家 AI 独角兽（2022Q2 以来最高），使全球 AI 独角兽总数升至 671 家；美国占新晋 54%（20 家，低于存量 67%），亚洲占新晋 24%（9 家，高于存量 15%），DeepSeek 与 Project Prometheus 分居亚美最大新增估值样本。","title":"State of AI Q2'26","title_cn":"CB Insights 2026Q2 AI 态势：全球存量 671 家与亚洲占比回升","topic_status":"仅存档","unicorns_mentioned":["Anthropic","DeepSeek","Project Prometheus"],"url":"https://www.cbinsights.com/research/report/ai-trends-q2-2026/"},{"access_tier":"免费下载","categories":["AI产业生态","AI独角兽"],"course_modules":["课程模块四 · 4.12"],"discovered_date":"2026-12-26","editorial_score":4,"evidence_level":"第三方可核实","id":"cbi-2026-05-05-ai-100-2026","key_metrics":[{"metric":"年度入选初创企业数量","period":"2026","scope":"CB Insights 年度权威评选","value":"100 家"}],"proposed_angle":"作为每年五月对照本刊 AI 独角兽名录的基准榜单，核查入选企业后续一年的商业化兑现率与并购退出率。","published_date":"2026-05-05","report_type":"季度/年度旗舰","source":"CB Insights","summary":"CB Insights 2026 年度 AI 100 榜单，汇总全球最具发展潜力的 100 家私营人工智能初创公司，提供年度行业结构、早期技术热点与候选独角兽筛选参照。","title":"AI 100: The most promising artificial intelligence startups of 2026","title_cn":"CB Insights 2026 年度 AI 100 全球潜力初创榜单","topic_status":"仅存档","unicorns_mentioned":[],"url":"https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/"},{"access_tier":"需机构订阅（仅录公开摘要）","categories":["AI产业生态","具身智能与机器人","投融资与退出"],"course_modules":["课程模块四 · 4.8","课程模块五 · 5.5"],"discovered_date":"2026-12-26","editorial_score":4,"evidence_level":"第三方估算","id":"cbi-2026-04-14-state-of-ai-q1-2026","key_metrics":[{"metric":"2026Q1 全球私营 AI 融资额","period":"2026Q1","scope":"含 OpenAI $122B；剔除后 $104B（+45% QoQ）","value":"$226B"},{"metric":"1 亿美元以上巨额轮占比","period":"2026Q1","scope":"上季为 80%","value":"94%"},{"metric":"AI 领域并购交易笔数","period":"2026Q1","scope":"同比 +90%","value":"266 笔"},{"metric":"物理 AI 与机器人交易占比","period":"2026Q1","scope":"全年人形机器人融资预测 $10B","value":"11%"}],"proposed_angle":"作为 2026 年全年融资与并购速度的起点基准，对照 Q2、Q3 观察巨额轮占比（94%→89%→85%）与科技巨头加快收购年轻标的（平均退出年限 4.5 年 vs 行业 7.6 年）的变化。","published_date":"2026-04-14","report_type":"季度/年度旗舰","source":"CB Insights","summary":"2026 年一季度私营 AI 公司融资 2,260 亿美元，单季即超 2025 全年（其中 OpenAI 单笔 1,220 亿美元企业少数股权轮占 54%）；平均交易规模升至 1.6 亿美元，约为 2025 全年均值的 4 倍以上。物理 AI 与机器人占全部 AI 交易的 11%；并购达 266 笔（同比 +90%），科技巨头所购标的距创立平均仅 4.5 年，显著短于全行业 7.6 年均值。","title":"State of AI Q1'26 Report","title_cn":"CB Insights 2026Q1 AI 态势：单季 2,260 亿美元与巨头加速并购","topic_status":"仅存档","unicorns_mentioned":["OpenAI","Anthropic","xAI","Boston Dynamics","UBTECH"],"url":"https://www.cbinsights.com/research/report/ai-trends-q1-2026/"}],"run_log":[{"added_count":15,"at":"2026-12-26T00:45:00+08:00","text":"初始化建库并完成 2026 Q1—Q4 回填：录入 15 份经检索核实的 CB Insights（7 份）与 PitchBook（8 份）AI 产业生态及独角兽公开报告落地页。"}],"sources_monitored":["CB Insights","PitchBook"],"title":"CB Insights & PitchBook AI 研报资料库","updatedAt":"2026-12-26T00:46:37+08:00"};
+const state = { src: "ALL", cat: "ALL", type: "ALL", poolOnly: false, q: "" };
+
+function esc(v) {
+  return String(v == null ? "" : v)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function renderKPIs() {
+  const rs = LIB.reports || [];
+  const cbi = rs.filter(r => r.source === "CB Insights").length;
+  const pb = rs.filter(r => r.source === "PitchBook").length;
+  const pooled = rs.filter(r => r.topic_status === "已入选题池" || r.topic_status === "已成稿").length;
+  const refDate = new Date((LIB.asOf || "2026-12-25") + "T00:00:00Z");
+  const recent = rs.filter(r => {
+    const pd = new Date((r.published_date || "") + "T00:00:00Z");
+    return !isNaN(pd) && (refDate - pd) / 86400000 <= 30;
+  }).length;
+  document.getElementById("kpiRow").innerHTML = [
+    { label: "收录报告总数", val: rs.length, sub: "2026 年持续滚动归档" },
+    { label: "CB Insights", val: cbi, sub: "季报 / AI 100 / 独角兽与垂直指数" },
+    { label: "PitchBook", val: pb, sub: "AI 报告 / 全球独角兽追踪 / 赛道札记" },
+    { label: "近 30 天上新 / 已入选题池", val: recent + " / " + pooled, sub: "高分报告自动同步 TOPIC_POOL.md" }
+  ].map(k => `<div class="kpi"><div class="label">${esc(k.label)}</div><div class="val">${esc(k.val)}</div><div class="sub">${esc(k.sub)}</div></div>`).join("");
+  document.getElementById("asOfLabel").textContent = "数据截点：" + (LIB.asOf || "") + "｜最近更新：" + (LIB.updatedAt || "").replace("T", " ").slice(0, 16) + " UTC+8";
+}
+
+function renderFilters() {
+  const srcBtns = ["ALL", "CB Insights", "PitchBook"];
+  document.getElementById("srcFilters").innerHTML = srcBtns.map(s =>
+    `<button type="button" class="btn ${state.src === s ? "active" : ""}" data-src="${esc(s)}">${s === "ALL" ? "全部机构" : esc(s)}</button>`
+  ).join("");
+  document.querySelectorAll("[data-src]").forEach(el => {
+    el.addEventListener("click", () => { state.src = el.dataset.src; renderFilters(); renderCards(); });
+  });
+
+  const cats = ["ALL", ...new Set((LIB.reports || []).flatMap(r => r.categories || []))];
+  document.getElementById("catFilters").innerHTML = cats.map(c =>
+    `<button type="button" class="btn ${state.cat === c ? "active" : ""}" data-cat="${esc(c)}">${c === "ALL" ? "全部主题" : esc(c)}</button>`
+  ).join("");
+  document.querySelectorAll("[data-cat]").forEach(el => {
+    el.addEventListener("click", () => { state.cat = el.dataset.cat; renderFilters(); renderCards(); });
+  });
+
+  const types = ["ALL", ...new Set((LIB.reports || []).map(r => r.report_type).filter(Boolean))];
+  const sel = document.getElementById("typeFilter");
+  if (!sel.options.length) {
+    sel.innerHTML = types.map(t => `<option value="${esc(t)}">${t === "ALL" ? "全部类型" : esc(t)}</option>`).join("");
+  }
+}
+
+function matches(r) {
+  if (state.src !== "ALL" && r.source !== state.src) return false;
+  if (state.cat !== "ALL" && !(r.categories || []).includes(state.cat)) return false;
+  if (state.type !== "ALL" && r.report_type !== state.type) return false;
+  if (state.poolOnly && r.topic_status !== "已入选题池" && r.topic_status !== "已成稿") return false;
+  if (state.q) {
+    const hay = [
+      r.title, r.title_cn, r.summary, r.proposed_angle, r.source, r.report_type, r.status_note,
+      ...(r.categories || []),
+      ...(r.unicorns_mentioned || []),
+      ...(r.course_modules || []),
+      ...(r.key_metrics || []).map(m => (m.metric || "") + " " + (m.value || "") + " " + (m.scope || ""))
+    ].join(" ").toLowerCase();
+    if (!hay.includes(state.q)) return false;
+  }
+  return true;
+}
+
+function renderCards() {
+  const list = (LIB.reports || []).slice().sort((a, b) => (b.published_date || "").localeCompare(a.published_date || "")).filter(matches);
+  document.getElementById("resultCount").textContent = "当前展示 " + list.length + " / " + (LIB.reports || []).length + " 份报告";
+  const root = document.getElementById("cards");
+  if (!list.length) {
+    root.innerHTML = `<div class="empty">没有符合当前筛选条件的报告，请调整筛选项或关键词。</div>`;
+    return;
+  }
+  root.innerHTML = list.map(r => {
+    const isCbi = r.source === "CB Insights";
+    const poolBadge = (r.topic_status === "已入选题池" || r.topic_status === "已成稿")
+      ? `<span class="badge pool">${esc(r.topic_status)}${r.topic_pool_id ? " " + esc(r.topic_pool_id) : ""}</span>`
+      : `<span class="badge muted">${esc(r.topic_status || "仅存档")}</span>`;
+    const metricsHtml = (r.key_metrics || []).length
+      ? `<div class="metrics">${r.key_metrics.map(m => `<div class="metric-chip"><strong>${esc(m.value)}</strong> ${esc(m.metric)} <span class="scope">（${esc(m.period)}｜${esc(m.scope)}）</span></div>`).join("")}</div>`
+      : "";
+    const unicornsHtml = (r.unicorns_mentioned || []).length
+      ? `<div class="unicorns-line">提及重点公司 / 独角兽：${r.unicorns_mentioned.map(u => `<span class="u-chip">${esc(u)}</span>`).join("")}</div>`
+      : "";
+    const noteHtml = r.status_note ? `<div class="note-box">口径提醒：${esc(r.status_note)}</div>` : "";
+    const angleHtml = r.proposed_angle ? `<div class="angle"><strong>周刊切入点：</strong>${esc(r.proposed_angle)}</div>` : "";
+    const mods = (r.course_modules || []).join("；");
+    return `<article class="card ${isCbi ? "src-cbi" : "src-pb"}">
+      <div class="badges">
+        <span class="badge ${isCbi ? "cbi" : "pb"}">${esc(r.source)}</span>
+        <span class="badge muted">${esc(r.published_date)}</span>
+        <span class="badge muted">${esc(r.report_type)}</span>
+        <span class="badge muted">${esc(r.access_tier)}</span>
+        <span class="badge muted">${esc(r.evidence_level)}</span>
+        ${poolBadge}
+        <span class="badge muted">价值 ${esc(r.editorial_score)}/5</span>
+      </div>
+      <h2>${esc(r.title_cn)}</h2>
+      <p class="title-en">${esc(r.title)}</p>
+      <p class="summary">${esc(r.summary)}</p>
+      ${noteHtml}
+      ${metricsHtml}
+      ${unicornsHtml}
+      ${angleHtml}
+      <div class="sub-meta">
+        <span>主题：${esc((r.categories || []).join(" / "))}</span>
+        ${mods ? `<span>课程模块：${esc(mods)}</span>` : ""}
+        <a class="card-link" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">查看机构原文 →</a>
+      </div>
+    </article>`;
+  }).join("");
+}
+
+function renderFooter() {
+  const note = LIB.note || "";
+  document.getElementById("libFooter").innerHTML = `${esc(note)}｜合规边界：本资料库仅收录公开落地页摘要、披露口径与原文链接，不绕过机构订阅墙；引用任何完整报告细节须以订阅原件或一手披露为准。`;
+}
+
+document.getElementById("typeFilter").addEventListener("change", e => { state.type = e.target.value; renderCards(); });
+document.getElementById("poolOnly").addEventListener("change", e => { state.poolOnly = e.target.checked; renderCards(); });
+document.getElementById("searchBox").addEventListener("input", e => { state.q = e.target.value.trim().toLowerCase(); renderCards(); });
+
+renderKPIs();
+renderFilters();
+renderCards();
+renderFooter();
+</script>
+</body>
+</html>

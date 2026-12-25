@@ -169,6 +169,8 @@ def main():
         shutil.copytree(ASSETS / "errata", OUT / "errata")
     if (ASSETS / "compute-tracker").exists():
         shutil.copytree(ASSETS / "compute-tracker", OUT / "compute-tracker")
+    if (ASSETS / "research-library").exists():
+        shutil.copytree(ASSETS / "research-library", OUT / "research-library")
     shutil.copytree(ASSETS / "blob", OUT / "_blob")
     if pdf_names:
         (OUT / "pdf").mkdir(parents=True, exist_ok=True)

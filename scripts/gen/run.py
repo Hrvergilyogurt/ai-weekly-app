@@ -11,6 +11,7 @@
   python3 -m scripts.gen.run charts [--day YYYY-MM-DD]
   python3 -m scripts.gen.run special [--topic "题目"] [--slug slug] [--day YYYY-MM-DD]
   python3 -m scripts.gen.run plan [--mode plan|revise|approve|lock|sync] [--day YYYY-MM-DD] [--feedback "..."]
+  python3 -m scripts.gen.run reports [--day YYYY-MM-DD] [--lookback-days 14] [--backfill-2026] [--no-topic-pool] [--sync-only]
   python3 -m scripts.gen.run build-check
 """
 
@@ -49,7 +50,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="AI商业周刊 内容生成与构建入口")
     ap.add_argument(
         "task",
-        choices=["brief", "dchart", "watch", "daily", "weekly", "issue", "charts", "precharts", "unicorns", "special", "plan", "build-check"],
+        choices=["brief", "dchart", "watch", "daily", "weekly", "issue", "charts", "precharts", "unicorns", "special", "plan", "reports", "build-check"],
     )
     ap.add_argument("--day", help="目标日期 YYYY-MM-DD（默认北京时间今日）")
     ap.add_argument("--force", action="store_true", help="覆盖当日已有文件")
@@ -64,7 +65,11 @@ def main() -> None:
     ap.add_argument("--mode", choices=["plan", "revise", "approve", "lock", "sync"], default="plan", help="plan 任务执行模式")
     ap.add_argument("--feedback", default="", help="plan 任务人工修改意见或初始侧重")
     ap.add_argument("--reviewer", default="", help="plan 任务审阅人标识")
-    ap.add_argument("--issue-body-out", help="plan 任务将渲染的 Markdown 纪要写入指定文件路径")
+    ap.add_argument("--issue-body-out", help="plan/reports 任务将渲染的 Markdown 纪要写入指定文件路径")
+    ap.add_argument("--lookback-days", type=int, default=14, help="reports 任务增量检索回看天数")
+    ap.add_argument("--backfill-2026", action="store_true", help="reports 任务回填 2026-01-01 至今的报告")
+    ap.add_argument("--no-topic-pool", action="store_true", help="reports 任务不自动追加 TOPIC_POOL.md")
+    ap.add_argument("--sync-only", action="store_true", help="reports 任务仅基于本地 JSON 重建派生文档与看板")
     args = ap.parse_args()
 
     if args.task == "build-check":
@@ -127,6 +132,17 @@ def main() -> None:
             feedback=args.feedback,
             reviewer=args.reviewer,
             force=args.force,
+            dry_run=args.dry_run,
+            issue_body_out=args.issue_body_out,
+        )
+    elif args.task == "reports":
+        from .gen_reports import generate_reports
+        generate_reports(
+            args.day,
+            lookback_days=args.lookback_days,
+            backfill_2026=args.backfill_2026,
+            no_topic_pool=args.no_topic_pool,
+            sync_only=args.sync_only,
             dry_run=args.dry_run,
             issue_body_out=args.issue_body_out,
         )

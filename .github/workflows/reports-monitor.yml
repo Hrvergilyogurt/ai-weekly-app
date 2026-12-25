@@ -1,0 +1,101 @@
+name: VC Reports Monitor (CB Insights & PitchBook 研报监控)
+
+on:
+  schedule:
+    # 北京时间每周三 08:30（UTC 00:30）：衔接周中特报与周六独角兽/正刊
+    - cron: "30 0 * * 3"
+    # 北京时间每周日 20:30（UTC 12:30）：衔接周一 09:15 选题会
+    - cron: "30 12 * * 0"
+  workflow_dispatch:
+    inputs:
+      lookback_days:
+        description: "增量巡检回看天数"
+        type: string
+        default: "14"
+      backfill_2026:
+        description: "回填 2026-01-01 至今的公开报告"
+        type: boolean
+        default: false
+      no_topic_pool:
+        description: "不自动追加 TOPIC_POOL.md"
+        type: boolean
+        default: false
+      dry_run:
+        description: "试运行（不写盘、不提交、不发 Issue）"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: ai-weekly-publish
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+      GEMINI_BASE_URL: ${{ vars.GEMINI_BASE_URL || '' }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install --quiet jsonschema
+
+      - name: Run CB Insights & PitchBook monitor and rebuild docs
+        run: |
+          ARGS=("reports" "--lookback-days" "${{ inputs.lookback_days || '14' }}" "--issue-body-out" "/tmp/report_intake.md")
+          if [ "${{ inputs.backfill_2026 }}" = "true" ]; then
+            ARGS+=("--backfill-2026")
+          fi
+          if [ "${{ inputs.no_topic_pool }}" = "true" ]; then
+            ARGS+=("--no-topic-pool")
+          fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS+=("--dry-run")
+          fi
+          python3 -m scripts.gen.run "${ARGS[@]}"
+
+      - name: Commit and push updates if changed
+        if: inputs.dry_run != true
+        run: |
+          git config user.name "AI商业周刊 自动采编"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/reports data/sitedata/watch-vc-reports.json data/specials/vc-ai-reports-tracker.json data/plans/TOPIC_POOL.md assets/research-library docs
+          if git diff --cached --quiet; then
+            echo "没有新报告变化，跳过提交"
+            exit 0
+          fi
+          COUNT=$(python3 -c 'import json; print(len(json.load(open("data/reports/cb_pitchbook.json", encoding="utf-8"))["reports"]))')
+          git commit -m "自动更新（reports）：CB Insights & PitchBook 研报资料库（共 ${COUNT} 份）"
+          git pull --rebase origin main
+          git push origin main
+
+      - name: Notify newly discovered reports via GitHub Issue
+        if: inputs.dry_run != true
+        run: |
+          if [ ! -s /tmp/report_intake.md ]; then
+            echo "本次无新报告，跳过开 Issue"
+            exit 0
+          fi
+          TODAY_BJ=$(TZ=Asia/Shanghai date +%Y-%m-%d)
+          gh label create report-intake --color 0F5257 --description "CB Insights 与 PitchBook 研报监控上新提醒" --force || true
+          gh issue create \
+            --title "机构研报上新：CB Insights & PitchBook（${TODAY_BJ}）" \
+            --label report-intake \
+            --assignee Hrvergilyogurt \
+            --body-file /tmp/report_intake.md

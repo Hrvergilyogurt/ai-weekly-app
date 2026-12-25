@@ -283,6 +283,42 @@ def _collect_monday_signals(meeting_day: dt.date, target_saturday: dt.date) -> t
     if special_lines:
         parts.append("【信号6：近期已发布特别报道（禁止重复 slug 与题材）】\n" + "\n".join(special_lines))
 
+    # 7. CB Insights / PitchBook 最新机构研报资料库（供独角兽/资本市场/深度选题参考）
+    reports_path = DATA_DIR / "reports" / "cb_pitchbook.json"
+    if reports_path.exists():
+        rdoc = _read_json_safe(reports_path)
+        if isinstance(rdoc, dict) and isinstance(rdoc.get("reports"), list):
+            cutoff = (meeting_day - dt.timedelta(days=21)).isoformat()
+            all_r = [r for r in rdoc["reports"] if isinstance(r, dict)]
+            recent_r = [
+                r for r in all_r
+                if str(r.get("published_date") or "") >= cutoff
+                or str(r.get("discovered_date") or "") >= cutoff
+            ]
+            if not recent_r:
+                recent_r = sorted(all_r, key=lambda x: str(x.get("published_date") or ""), reverse=True)[:5]
+            else:
+                recent_r.sort(key=lambda x: str(x.get("published_date") or ""), reverse=True)
+            rep_lines: list[str] = []
+            for r in recent_r[:8]:
+                m_str = "；".join(
+                    f"{m.get('metric', '')} {m.get('value', '')}"
+                    for m in (r.get("key_metrics") or [])[:3]
+                    if isinstance(m, dict)
+                )
+                pool_tag = f" [选题池 {r.get('topic_pool_id', '')}]" if r.get("topic_pool_id") else ""
+                rep_lines.append(
+                    f"- [{r.get('source', '')} | {r.get('published_date', '')}]{pool_tag} 《{r.get('title_cn', '')}》"
+                    + (f"｜指标：{m_str}" if m_str else "")
+                    + (f"｜切入点：{r.get('proposed_angle', '')}" if r.get("proposed_angle") else "")
+                    + f"（{r.get('url', '')}）"
+                )
+            if rep_lines:
+                parts.append(
+                    "【信号7：CB Insights / PitchBook 最新机构研报与选题候选（引用须标明公开摘要口径）】\n"
+                    + "\n".join(rep_lines)
+                )
+
     return "\n\n".join(parts), summary
 
 

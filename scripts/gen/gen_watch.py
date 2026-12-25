@@ -28,7 +28,7 @@ from .gemini import format_sources_for_prompt, generate_json, research_with_sear
 
 
 VALID_STATUS = {"pending", "watching", "pro", "con", "mixed"}
-WEEKLY_MANAGED_WATCHES = {"watch-us-china-llm", "watch-compute-supply"}
+WEEKLY_MANAGED_WATCHES = {"watch-us-china-llm", "watch-compute-supply", "watch-vc-reports"}
 
 
 def _compact_panel_summary(doc: dict[str, Any]) -> str:

@@ -873,12 +873,50 @@ def _collect_recent_briefs(day: date, lookback_days: int = 10) -> str:
     return "\n".join(snippets[:30])
 
 
+def _collect_recent_report_unicorn_hints(day: date, lookback_days: int = 30) -> str:
+    """从 CB Insights / PitchBook 研报资料库提取近期提及的独角兽与估值/退出线索。"""
+    rep_path = DATA_DIR / "reports" / "cb_pitchbook.json"
+    if not rep_path.is_file():
+        return ""
+    try:
+        data = json.loads(rep_path.read_text("utf-8"))
+    except Exception:
+        return ""
+    cutoff = (day - timedelta(days=lookback_days)).isoformat()
+    hints: list[str] = []
+    for r in data.get("reports") or []:
+        if not isinstance(r, dict):
+            continue
+        pub = str(r.get("published_date") or "")
+        disc = str(r.get("discovered_date") or "")
+        if pub < cutoff and disc < cutoff:
+            continue
+        names = [str(u).strip() for u in (r.get("unicorns_mentioned") or []) if str(u).strip()]
+        is_unicorn_rep = "AI独角兽" in (r.get("categories") or []) or r.get("report_type") == "独角兽追踪"
+        if not names and not is_unicorn_rep:
+            continue
+        m_str = "；".join(
+            f"{m.get('metric', '')} {m.get('value', '')}"
+            for m in (r.get("key_metrics") or [])[:3]
+            if isinstance(m, dict)
+        )
+        line = f"- [{r.get('source', '')} {pub}] 《{r.get('title_cn', '')}》"
+        if names:
+            line += f"｜提及：{', '.join(names[:10])}"
+        if m_str:
+            line += f"｜关键读数：{m_str}"
+        line += f"（{r.get('url', '')}）"
+        hints.append(line)
+    return "\n".join(hints[:12])
+
+
 def research_weekly_patch(doc: dict[str, Any], roster: list[dict[str, Any]], day: date) -> dict[str, Any]:
     """调用 Gemini Search 自动检索自上次更新日以来的 AI 独角兽新动态。"""
     day_iso = day.isoformat()
     date_cn = fmt_date_cn(day)
     prev_as_of = doc.get("asOf", "")
     brief_hints = _collect_recent_briefs(day)
+    report_hints = _collect_recent_report_unicorn_hints(day)
     top_names = ", ".join(x["name"] for x in roster[:40])
 
     research_prompt = f"""当前日期为 {date_cn}（{day_iso}）。请核查自 {prev_as_of} 至 {day_iso} 期间全球 AI 独角兽（未上市、最近一轮估值 ≥ 10 亿美元、以 AI 为核心业务）的以下四类确凿变化：
@@ -889,6 +927,9 @@ def research_weekly_patch(doc: dict[str, Any], roster: list[dict[str, Any]], day
 
 近期本刊简报线索（仅供参考，仍需核实一手来源）：
 {brief_hints or "（无）"}
+
+近期 CB Insights / PitchBook 研报独角兽线索（仍需核实一手公告）：
+{report_hints or "（无）"}
 
 请逐条列出确凿事件、日期、金额、估值、领投方、所属层级（模型/基础设施/应用/具身智能/芯片）及可核实 `https://` 原文链接。"""
 

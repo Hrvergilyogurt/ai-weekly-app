@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "reports",
+  "description": "AI商业周刊 CB Insights 与 PitchBook 机构研报资料库 (data/reports/*.json)",
+  "type": "object",
+  "required": ["title", "asOf", "updatedAt", "sources_monitored", "reports", "run_log"],
+  "properties": {
+    "title": { "type": "string", "minLength": 2, "maxLength": 120 },
+    "asOf": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "updatedAt": { "type": "string", "minLength": 10 },
+    "sources_monitored": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "enum": ["CB Insights", "PitchBook"] }
+    },
+    "note": { "type": "string", "maxLength": 800 },
+    "reports": {
+      "type": "array",
+      "maxItems": 2000,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "source",
+          "title",
+          "title_cn",
+          "published_date",
+          "discovered_date",
+          "report_type",
+          "categories",
+          "url",
+          "access_tier",
+          "evidence_level",
+          "summary",
+          "key_metrics",
+          "unicorns_mentioned",
+          "course_modules",
+          "editorial_score",
+          "topic_status",
+          "proposed_angle"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]{4,80}$" },
+          "source": { "type": "string", "enum": ["CB Insights", "PitchBook"] },
+          "title": { "type": "string", "minLength": 4, "maxLength": 240 },
+          "title_cn": { "type": "string", "minLength": 4, "maxLength": 120 },
+          "published_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "discovered_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "report_type": {
+            "type": "string",
+            "enum": ["季度/年度旗舰", "独角兽追踪", "细分赛道研报", "分析师札记/简报"]
+          },
+          "categories": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 4,
+            "items": {
+              "type": "string",
+              "enum": [
+                "AI产业生态",
+                "AI独角兽",
+                "投融资与退出",
+                "算力与基础设施",
+                "具身智能与机器人",
+                "企业应用与Agent"
+              ]
+            }
+          },
+          "url": { "type": "string", "pattern": "^https://" },
+          "access_tier": {
+            "type": "string",
+            "enum": ["公开摘要", "免费下载", "需机构订阅（仅录公开摘要）"]
+          },
+          "evidence_level": {
+            "type": "string",
+            "enum": ["第三方可核实", "第三方估算", "媒体转述"]
+          },
+          "summary": { "type": "string", "minLength": 40, "maxLength": 600 },
+          "key_metrics": {
+            "type": "array",
+            "maxItems": 20,
+            "items": {
+              "type": "object",
+              "required": ["metric", "value", "scope", "period"],
+              "properties": {
+                "metric": { "type": "string", "minLength": 1, "maxLength": 120 },
+                "value": { "type": "string", "minLength": 1, "maxLength": 100 },
+                "scope": { "type": "string", "minLength": 1, "maxLength": 160 },
+                "period": { "type": "string", "minLength": 1, "maxLength": 60 }
+              }
+            }
+          },
+          "unicorns_mentioned": {
+            "type": "array",
+            "maxItems": 40,
+            "items": { "type": "string", "minLength": 1, "maxLength": 80 }
+          },
+          "course_modules": {
+            "type": "array",
+            "maxItems": 10,
+            "items": { "type": "string", "minLength": 1, "maxLength": 60 }
+          },
+          "editorial_score": { "type": "integer", "minimum": 1, "maximum": 5 },
+          "topic_status": {
+            "type": "string",
+            "enum": ["未入池", "已入选题池", "已成稿", "仅存档"]
+          },
+          "topic_pool_id": { "type": "string", "maxLength": 20 },
+          "proposed_angle": { "type": "string", "maxLength": 400 },
+          "status_note": { "type": "string", "maxLength": 300 }
+        }
+      }
+    },
+    "run_log": {
+      "type": "array",
+      "maxItems": 500,
+      "items": {
+        "type": "object",
+        "required": ["at", "text", "added_count"],
+        "properties": {
+          "at": { "type": "string", "minLength": 10, "maxLength": 40 },
+          "text": { "type": "string", "minLength": 4, "maxLength": 600 },
+          "added_count": { "type": "integer", "minimum": 0 }
+        }
+      }
+    }
+  }
+}

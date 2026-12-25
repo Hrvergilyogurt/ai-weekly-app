@@ -1,0 +1,280 @@
+{
+  "asOf": "北京时间 2026 年 12 月 26 日 00:46",
+  "groups": [
+    {
+      "id": "events",
+      "name": "事件节点"
+    },
+    {
+      "id": "readings",
+      "name": "持续读数"
+    }
+  ],
+  "intro": "持续追踪 CB Insights 与 PitchBook 公开发布的 AI 产业生态、投融资与全球独角兽报告落地页。本面板为机构研究发布节奏追踪（不构成投资建议），正方指报告显示商业落地与退出扩散，反方指集中度过高或估值折价承压。",
+  "items": [
+    {
+      "con": "交易笔数创新低或融资高度集中于少数头部模型厂，中小项目退出受阻",
+      "group": "readings",
+      "history": [
+        {
+          "date": "2026-07-23",
+          "text": "《CB Insights 2026Q2 AI 态势：全球存量 671 家与亚洲占比回升》：2026 年二季度全球 AI 融资达 1,531 亿美元，其中 Anthropic 单独占据前五大融资中的三席，89% 资金流向 142 笔巨额轮。单季新晋 37 家 AI 独角兽（2022Q2 以来最高），使全球 AI 独角兽总数升至 671 家；美国占新晋 54%（20 家，低于存量 67%），亚洲占新晋 24%（9 家，高于存量 15%），DeepSeek 与 Project Prometheus 分居亚美最大新增估值样本。"
+        },
+        {
+          "date": "2026-04-14",
+          "text": "《CB Insights 2026Q1 AI 态势：单季 2,260 亿美元与巨头加速并购》：2026 年一季度私营 AI 公司融资 2,260 亿美元，单季即超 2025 全年（其中 OpenAI 单笔 1,220 亿美元企业少数股权轮占 54%）；平均交易规模升至 1.6 亿美元，约为 2025 全年均值的 4 倍以上。物理 AI 与机器人占全部 AI 交易的 11%；并购达 266 笔（同比 +90%），科技巨头所购标的距创立平均仅 4.5 年，显著短于全行业 7.6 年均值。"
+        }
+      ],
+      "id": "cbi-state-of-ai",
+      "latest": {
+        "date": "2026-10-08",
+        "text": "最新一期《CB Insights 2026Q3 AI 态势：融资回落至 1,033 亿美元但新晋独角兽达 42 家》（2026-10-08，需机构订阅（仅录公开摘要））。2026 年三季度全球 AI 私营融资降至 1,033 亿美元，较二季度的 1,531 亿美元（含 Anthropic 三笔合计 650 亿美元融资）回落 33%，交易笔数触及 18 个月低点。但单季新晋 AI 独角兽仍达 42 家创 18 个月新高，显示资本虽减少出手频次但继续集中押注头部项目（154 笔巨额轮吸走 85% 资金）。中国 AI 芯片公司包揽当季前四大 IPO 退出中的三席。"
+      },
+      "name": "CB Insights：State of AI 季度与年度旗舰",
+      "pro": "季度融资与新晋独角兽数量同比回升，且并购/IPO 退出通畅",
+      "question": "全球私营 AI 融资额、巨额轮集中度与新晋独角兽节奏是否在降温或分化？",
+      "sources": [
+        {
+          "label": "CB Insights：CB Insights 2026Q3 AI 态势：融资回落至 1,033 亿美元但新晋独角兽达 42 家（2026-10-08）",
+          "level": "第三方估算",
+          "url": "https://www.cbinsights.com/research/report/ai-trends-q3-2026/"
+        },
+        {
+          "label": "CB Insights：CB Insights 2026Q2 AI 态势：全球存量 671 家与亚洲占比回升（2026-07-23）",
+          "level": "第三方估算",
+          "url": "https://www.cbinsights.com/research/report/ai-trends-q2-2026/"
+        },
+        {
+          "label": "CB Insights：CB Insights 2026Q1 AI 态势：单季 2,260 亿美元与巨头加速并购（2026-04-14）",
+          "level": "第三方估算",
+          "url": "https://www.cbinsights.com/research/report/ai-trends-q1-2026/"
+        }
+      ],
+      "status": "watching",
+      "statusLabel": "最新：2026-10",
+      "when": "2026-10-08",
+      "whenLabel": "每季结束后约 2–4 周"
+    },
+    {
+      "con": "多数传统大企业仍停留在部门级试点，付费转化偏慢",
+      "group": "events",
+      "history": [
+        {
+          "date": "2026-05-05",
+          "text": "《CB Insights 2026 年度 AI 100 全球潜力初创榜单》：CB Insights 2026 年度 AI 100 榜单，汇总全球最具发展潜力的 100 家私营人工智能初创公司，提供年度行业结构、早期技术热点与候选独角兽筛选参照。"
+        }
+      ],
+      "id": "cbi-ai-100",
+      "latest": {
+        "date": "2026-12-21",
+        "text": "最新一期《2026 全球前 25 大药企 AI 就绪度指数：高投入与 9% 回报落差》（2026-12-21，公开摘要）。基于 2025 年 7 月至 2026 年 12 月的交易、招聘、财报电话会与内部项目数据，从执行力（55%）、创新（30%）与人才（15%）三个维度为全球市值前 25 大药企打分。礼来（Lilly）与阿斯利康（AstraZeneca）凭密集 AI 交易居首；报告指出 AI 已占大型药企外部合作超四分之一，且药企正转向直接授权模型而非完全外包给初创公司，但多数项目仍停留在部门级试点。"
+      },
+      "name": "CB Insights：AI 100 年度榜单与行业就绪度",
+      "pro": "垂直行业（医药、工业、金融等）出现规模化商业部署与正向回报",
+      "question": "年度高潜力 AI 创业榜单与大企业 AI 就绪度指数指向哪些真实落地赛道？",
+      "sources": [
+        {
+          "label": "CB Insights：2026 全球前 25 大药企 AI 就绪度指数：高投入与 9% 回报落差（2026-12-21）",
+          "level": "第三方可核实",
+          "url": "https://www.cbinsights.com/research/report/ai-readiness-index-pharma-2026/"
+        },
+        {
+          "label": "CB Insights：CB Insights 2026 年度 AI 100 全球潜力初创榜单（2026-05-05）",
+          "level": "第三方可核实",
+          "url": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/"
+        }
+      ],
+      "status": "watching",
+      "statusLabel": "最新：2026-12",
+      "when": "2026-12-21",
+      "whenLabel": "年度发布 / 不定期专题"
+    },
+    {
+      "con": "资金与人才过度聚集于少数一线城市或单一头部实验室",
+      "group": "readings",
+      "history": [],
+      "id": "cbi-unicorns-hubs",
+      "latest": {
+        "date": "2026-11-02",
+        "text": "最新一期《纽约 AI 生态与 74 家独角兽分布：金融与安全居首》（2026-11-02，公开摘要）。纽约市已聚集 74 家 AI 独角兽（仅次于旧金山的 151 家），虽仅占当地 AI 企业数的 3.5%，却吸纳约 390 亿美元资本（近半数）和 6.36 万名员工（约 34%），其中 56 家过去一年实现扩招。行业分布集中于金融（10 家，含 Ramp、AlphaSense、Addepar、Chainalysis）、安全与监测（9 家）及商业分析（8 家）；投资机构中 Tiger Global 与红杉在纽约 AI 项目的独角兽命中率约 38%。"
+      },
+      "name": "CB Insights：AI 独角兽与区域生态专题",
+      "pro": "亚洲与欧洲新晋独角兽占比上升，在册企业保持招聘扩张",
+      "question": "全球 AI 独角兽存量、地区占比与招聘扩张如何向美国外或垂直场景迁移？",
+      "sources": [
+        {
+          "label": "CB Insights：纽约 AI 生态与 74 家独角兽分布：金融与安全居首（2026-11-02）",
+          "level": "第三方估算",
+          "url": "https://www.cbinsights.com/research/the-emerging-ai-50-in-nyc/"
+        }
+      ],
+      "status": "watching",
+      "statusLabel": "最新：2026-11",
+      "when": "2026-11-02",
+      "whenLabel": "按专题发布周期滚动"
+    },
+    {
+      "con": "同质化套壳增多，缺乏真实数据或物理验证壁垒",
+      "group": "events",
+      "history": [],
+      "id": "cbi-yc-early-stage",
+      "latest": {
+        "date": "2026-12-18",
+        "text": "最新一期《YC 2026 秋季批次拆解：物理 AI 工具链与长程智能体升温》（2026-12-18，公开摘要）。对 Y Combinator 2026 年秋季批次 239 家创业公司按 8 大类、19 个子类进行图谱拆解与商业前景评级。约六分之一的项目面向物理世界（以工业与国防为主），高于冬季批次的八分之一；相比直接造整机，更多初创切入机器人仿真平台（如 Asim、Outworld Labs，均获中性评级）与真实任务演示数据（如 Axonnic、Hemlock、Preload），同时围绕长生命周期智能体、电网扩容与专业服务自动化布局。"
+      },
+      "name": "CB Insights：YC 批次与早期趋势扫描",
+      "pro": "物理/工业与基础设施工具占比持续提升且获客户重复采购",
+      "question": "最早期创业者（YC 等批次）正在向物理 AI、工具链还是长程智能体迁移？",
+      "sources": [
+        {
+          "label": "CB Insights：YC 2026 秋季批次拆解：物理 AI 工具链与长程智能体升温（2026-12-18）",
+          "level": "第三方可核实",
+          "url": "https://www.cbinsights.com/research/y-combinator-fall-2026/"
+        }
+      ],
+      "status": "watching",
+      "statusLabel": "最新：2026-12",
+      "when": "2026-12-18",
+      "whenLabel": "每季/每半年批次追踪"
+    },
+    {
+      "con": "超四成独角兽逾两年未融资，旧估值在并购退出时面临大幅折价",
+      "group": "readings",
+      "history": [
+        {
+          "date": "2026-08-11",
+          "text": "《2026Q2 全球独角兽追踪：近半数两年未融资与双轨市场》：2026 年二季度末全球独角兽总估值 8.2 万亿美元（超 1,700 家），上半年吸纳 3,961 亿美元（444 笔），超过 2021 年全年总额。AI 占独角兽家数的 40.3% 却贡献 61.7% 估值；前五大融资占二季度金额 60.1%，SpaceX 上市单独贡献当季退出额的 94.9%。然而 47.6% 的独角兽超过两年未融资，商业质量框架下纯模型厂商排名靠后。"
+        }
+      ],
+      "id": "pb-global-unicorn",
+      "latest": {
+        "date": "2026-11-11",
+        "text": "最新一期《2026Q3 全球独角兽追踪：并购反超 IPO 与旧估值折价测试》（2026-11-11，需机构订阅（仅录公开摘要））。2026 年三季度全球活跃独角兽总估值环比升 4.9% 至 8.3 万亿美元，在册数量扩至 1,679 家，AI 公司贡献约三分之二总估值。融资在 Databricks 50 亿美元巨额轮之外呈现边际扩散；退出端并购反超 IPO 成为首要流动性出口，SpaceX 收购 Cursor（Anysphere）推高季度并购额，但多家持陈旧私募估值的公司被迫大幅折价出售。"
+      },
+      "name": "PitchBook：Global Unicorn Tracker 全球独角兽",
+      "pro": "融资向头部以外扩散，IPO 与高质量并购重启打开流动性出口",
+      "question": "1,600+ 家独角兽的总估值、久未融资占比与二级市场折价如何演变？",
+      "sources": [
+        {
+          "label": "PitchBook：2026Q3 全球独角兽追踪：并购反超 IPO 与旧估值折价测试（2026-11-11）",
+          "level": "第三方估算",
+          "url": "https://pitchbook.com/news/reports/q3-2026-global-unicorn-tracker-hold-your-horses"
+        },
+        {
+          "label": "PitchBook：2026Q2 全球独角兽追踪：近半数两年未融资与双轨市场（2026-08-11）",
+          "level": "第三方估算",
+          "url": "https://pitchbook.com/news/reports/q2-2026-global-unicorn-tracker-the-one-horned-market"
+        }
+      ],
+      "status": "watching",
+      "statusLabel": "最新：2026-11",
+      "when": "2026-11-11",
+      "whenLabel": "每季结束后约 6 周"
+    },
+    {
+      "con": "循环融资与单一龙头参与占比过高，引发市场集中度与估值回撤风险",
+      "group": "readings",
+      "history": [
+        {
+          "date": "2026-11-13",
+          "text": "《英伟达与 AI 创投生态：单点集中度升至全球 VC 27.2%》：量化评估英伟达在全球 AI 风险投资中的核心节点地位：2026 年初至报告日，有英伟达参与的融资轮占全球 VC 总金额达 27.2%（2025 年仅 7.1%）；其中含 OpenAI、Anthropic、xAI 在内的 7 家前沿实验室拿走英伟达参投金额的 80.3%（仅占笔数 6.4%）。报告同时提及英伟达收购 Hugging Face（129 亿美元）及与 Groq 达成 200 亿美元许可与人才协议。"
+        },
+        {
+          "date": "2026-11-04",
+          "text": "《2026Q3 PitchBook AI 报告：前三季融资破 5,000 亿美元但垂直反超横向》：2026 年前三季全球 AI 风险投资突破 5,000 亿美元创纪录，但三季度单季环比回落 43.4% 至 943 亿美元，交易笔数下降 10.5%。结构上垂直应用融资反超横向基础平台；SpaceX 以 600 亿美元收购 Cursor 开发商 Anysphere 凸显付费用户与开发者日常工作流的战略价值，三季度前五大退出全数为并购（其中四笔涉及垂直应用）。"
+        }
+      ],
+      "id": "pb-quarterly-ai",
+      "latest": {
+        "date": "2026-12-02",
+        "text": "最新一期《2026Q3 机器人与物理 AI 报告：融资向软件与零部件扩散》（2026-12-02，需机构订阅（仅录公开摘要））。2026 年三季度机器人与物理 AI 初创融资 170 亿美元，环比下降 9.9%（二季度含 Anduril 50 亿美元大单）；但剔除 10 亿美元以上巨额轮后，三季度创历史新高，占全球 VC 总额升至 9.2%。报告追踪资金从单一巨无霸向欧洲无人机、机器人软件与核心零部件分散，并复盘首批人形机器人上市案例的定价参照。"
+      },
+      "name": "PitchBook：Quarterly AI Report 季度投融资",
+      "pro": "垂直应用凭付费收入与工作流卡位主导新增融资与高额并购",
+      "question": "垂直应用融资是否持续超越横向模型平台？芯片巨头参与度如何影响估值结构？",
+      "sources": [
+        {
+          "label": "PitchBook：2026Q3 机器人与物理 AI 报告：融资向软件与零部件扩散（2026-12-02）",
+          "level": "第三方估算",
+          "url": "https://pitchbook.com/news/reports/q3-2026-robotics-physical-ai-report-welcome-to-wall-e-street"
+        },
+        {
+          "label": "PitchBook：英伟达与 AI 创投生态：单点集中度升至全球 VC 27.2%（2026-11-13）",
+          "level": "第三方可核实",
+          "url": "https://pitchbook.com/news/reports/q4-2026-too-central-to-fail-the-ai-venture-ecosystem-built-around-one-companys-strategy"
+        },
+        {
+          "label": "PitchBook：2026Q3 PitchBook AI 报告：前三季融资破 5,000 亿美元但垂直反超横向（2026-11-04）",
+          "level": "第三方估算",
+          "url": "https://pitchbook.com/news/reports/q3-2026-ai-report-fundraising-surpasses-500-billion-in-2026-a-new-record"
+        }
+      ],
+      "status": "watching",
+      "statusLabel": "最新：2026-12",
+      "when": "2026-12-02",
+      "whenLabel": "每季结束后约 5 周"
+    },
+    {
+      "con": "基础模型平台免费捆绑挤压独立初创，种子到 A 轮转化率低迷",
+      "group": "events",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "text": "《2026Q3 机器人与物理 AI 报告：融资向软件与零部件扩散》：2026 年三季度机器人与物理 AI 初创融资 170 亿美元，环比下降 9.9%（二季度含 Anduril 50 亿美元大单）；但剔除 10 亿美元以上巨额轮后，三季度创历史新高，占全球 VC 总额升至 9.2%。报告追踪资金从单一巨无霸向欧洲无人机、机器人软件与核心零部件分散，并复盘首批人形机器人上市案例的定价参照。"
+        },
+        {
+          "date": "2026-11-23",
+          "text": "《2027 AI 年度展望：12 项核心赛道与过热出清预警》：PitchBook 梳理 2027 年值得关注的 12 项 AI 细分投资方向，覆盖电网/燃气管道拥堵催生的小型核反应堆（SMR）量产设计、面向编程/金融/医疗/法律/视频等场景的行业专用模型，以及竞争过度、可能引发资本损耗的拥挤子赛道。"
+        },
+        {
+          "date": "2026-10-20",
+          "text": "《推理 AI 芯片初创观察：估值中位数跃过 17 亿美元》：截至 2026 年 8 月 28 日，推理 AI 芯片初创融资约 42 亿美元（22 笔），全年有望超越 2025 年的 52 亿美元；单笔交易中位数由 2023 年的 2,220 万美元升至 1.3 亿美元，投前估值中位数由 2024 年的 1.94 亿美元跃至 17 亿美元以上。报告预测 2030 年推理将占约 75% 算力需求，梳理数据中心推理 ASIC、边缘推理、存内计算、光子计算与 IP 授权五条路径。"
+        }
+      ],
+      "id": "pb-vertical-deep-dives",
+      "latest": {
+        "date": "2026-12-11",
+        "text": "最新一期《AI 个人助手赛道：平台自带免费智能体下的独立幸存空间》（2026-12-11，公开摘要）。截至 2026 年 12 月 4 日，AI 个人助手初创融资达 40 亿美元，为 2025 年全年的 9 倍，但集中度极高（前 4 家占累计 52 亿美元融资的 63%）。尽管 Meta、OpenAI 与 Anthropic 已推出免费或捆绑式智能体，资本仍在涌入；头部以下企业面临严峻生存筛选，种子轮两年内晋级 A 轮比例仅 21%，迄今全部退出均为并购。报告划分 8 个子赛道并识别最具抗平台挤压能力的商业模式。"
+      },
+      "name": "PitchBook：垂直赛道研报与年度 AI 展望",
+      "pro": "独立细分赛道出现可核实的商业化订单与多起退出案例",
+      "question": "具身智能、推理芯片、个人助手等细分赛道谁能守住独立利润池与退出渠道？",
+      "sources": [
+        {
+          "label": "PitchBook：AI 个人助手赛道：平台自带免费智能体下的独立幸存空间（2026-12-11）",
+          "level": "第三方估算",
+          "url": "https://pitchbook.com/news/reports/q4-2026-ai-personal-assistants-who-wins-when-the-platforms-build-their-own"
+        },
+        {
+          "label": "PitchBook：2026Q3 机器人与物理 AI 报告：融资向软件与零部件扩散（2026-12-02）",
+          "level": "第三方估算",
+          "url": "https://pitchbook.com/news/reports/q3-2026-robotics-physical-ai-report-welcome-to-wall-e-street"
+        },
+        {
+          "label": "PitchBook：2027 AI 年度展望：12 项核心赛道与过热出清预警（2026-11-23）",
+          "level": "第三方估算",
+          "url": "https://pitchbook.com/news/reports/2027-artificial-intelligence-outlook-generational-opportunities-emerge-our-top-12-investment-ideas"
+        },
+        {
+          "label": "PitchBook：推理 AI 芯片初创观察：估值中位数跃过 17 亿美元（2026-10-20）",
+          "level": "第三方估算",
+          "url": "https://pitchbook.com/news/reports/q4-2026-inference-chip-startups-are-just-starting-their-bull-run"
+        }
+      ],
+      "status": "watching",
+      "statusLabel": "最新：2026-12",
+      "when": "2026-12-11",
+      "whenLabel": "全年持续发布（按月追踪）"
+    }
+  ],
+  "log": [
+    {
+      "at": "12 月 26 日 00:46",
+      "text": "初始化 CB Insights 与 PitchBook 研报追踪面板，回填 2026 年共 15 份已核实公开报告摘要与核心指标，完整检索见在线资料库。"
+    }
+  ],
+  "note": "每周三 08:30 与每周日 20:30（北京时间）由 scripts/gen/gen_reports.py 例行更新，已纳入 WEEKLY_MANAGED_WATCHES。完整检索与指标筛选请访问 https://hrvergilyogurt.github.io/ai-weekly-app/research-library/",
+  "special": "vc-ai-reports-tracker",
+  "title": "关键节点监测：CB Insights 与 PitchBook AI 研报",
+  "updatedAt": "2026-12-26T00:46:37+08:00"
+}
