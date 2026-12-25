@@ -171,6 +171,8 @@ def main():
         shutil.copytree(ASSETS / "compute-tracker", OUT / "compute-tracker")
     if (ASSETS / "research-library").exists():
         shutil.copytree(ASSETS / "research-library", OUT / "research-library")
+    if (ASSETS / "precharts").exists():
+        shutil.copytree(ASSETS / "precharts", OUT / "precharts")
     shutil.copytree(ASSETS / "blob", OUT / "_blob")
     if pdf_names:
         (OUT / "pdf").mkdir(parents=True, exist_ok=True)

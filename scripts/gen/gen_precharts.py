@@ -33,10 +33,14 @@ from .common import (
 )
 from .gemini import format_sources_for_prompt, generate_json, research_with_search
 from .gen_issue import CHART_SPEC_GUIDE, _collect_week_context
+from .render.precharts_gallery import render_precharts_gallery
 from .render.svgchart import render as render_svg_chart
 
 
 PLANS_DIR = DATA_DIR / "plans"
+REPO_SLUG = "Hrvergilyogurt/ai-weekly-app"
+GALLERY_URL = "https://hrvergilyogurt.github.io/ai-weekly-app/precharts/"
+PAGES_BLOB_BASE = "https://hrvergilyogurt.github.io/ai-weekly-app/_blob"
 
 PRECHART_SLOTS: list[tuple[str, int, str]] = [
     ("封面故事", 4, "封面主题核心价量、产能/财务或产业链卡点接力（建议混用 relay / funnel_split / column / line）"),
@@ -87,14 +91,88 @@ def _resolve_target_saturday(day_str: str | None) -> dt.date:
     return d + dt.timedelta(days=days_until_sat)
 
 
-def generate_precharts(day_str: str | None = None, *, force: bool = False, dry_run: bool = False) -> dict[str, Any]:
+def _blob_id(url: str) -> str:
+    s = str(url or "").strip()
+    if "/_blob/" in s:
+        return s.split("/_blob/", 1)[1].split("?", 1)[0].split("#", 1)[0].removesuffix(".svg")
+    return ""
+
+
+def render_precharts_markdown(pack: dict[str, Any]) -> str:
+    """将预制图包确定性渲染为含一页画廊链接、可点击直链与折叠 SVG 预览的 Markdown 清单。"""
+    sat_iso = str(pack.get("issueDay") or "")
+    charts = list(pack.get("charts") or [])
+    week_dc_count = int(pack.get("weekDchartsCount") or 0)
+    md_lines = [
+        f"# 《AI商业周刊》{sat_iso} 周五提前制图验收清单",
+        "",
+        f"- **生成时间**：{pack.get('generatedAt', '')}",
+        f"- **一页可视化画廊（GitHub Pages）**：{GALLERY_URL}",
+        f"- **通过几何非空校验的图表**：**{len(charts)} 张**（另有本周每日图表 {week_dc_count} 张将在「图表精选」自动挂载）",
+        "",
+        "| # | 栏目 | 类型 | 标题 | 预览与校验 |",
+        "|---:|---|---|---|---|",
+    ]
+    for i, c in enumerate(charts, 1):
+        bid = _blob_id(str(c.get("url") or ""))
+        if bid:
+            gh_link = f"https://github.com/{REPO_SLUG}/blob/main/assets/blob/{bid}.svg"
+            pages_link = f"{PAGES_BLOB_BASE}/{bid}.svg"
+            links = f"[GitHub SVG]({gh_link}) · [Pages 直链]({pages_link}) (`{c.get('verify', '')}`)"
+        else:
+            links = f"`{c.get('url', '')}` (`{c.get('verify', '')}`)"
+        title_cell = str(c.get("title") or "").replace("|", "\\|")
+        md_lines.append(f"| {i} | {c.get('section', '')} | `{c.get('type', '')}` | {title_cell} | {links} |")
+
+    if charts:
+        md_lines.extend([
+            "",
+            f"<details><summary>展开全部 {len(charts)} 张图表可视化预览（GitHub 原生渲染）</summary>",
+            "",
+        ])
+        for i, c in enumerate(charts, 1):
+            bid = _blob_id(str(c.get("url") or ""))
+            if not bid:
+                continue
+            raw_url = f"https://raw.githubusercontent.com/{REPO_SLUG}/main/assets/blob/{bid}.svg"
+            title = str(c.get("title") or f"图 {i}")
+            md_lines.append(f"#### #{i}｜{c.get('section', '')} · {title}")
+            if c.get("caption"):
+                md_lines.append(f"> {c['caption']}")
+            md_lines.append("")
+            md_lines.append(f"![{title}]({raw_url})")
+            md_lines.append("")
+        md_lines.append("</details>")
+
+    return "\n".join(md_lines) + "\n"
+
+
+def generate_precharts(
+    day_str: str | None = None,
+    *,
+    force: bool = False,
+    dry_run: bool = False,
+    render_only: bool = False,
+) -> dict[str, Any]:
     sat = _resolve_target_saturday(day_str)
     sat_iso = sat.isoformat()
     out_json = PLANS_DIR / f"{sat_iso}.charts.json"
     out_md = PLANS_DIR / f"{sat_iso}.charts.md"
 
+    if render_only:
+        if not out_json.exists():
+            raise FileNotFoundError(f"render_only 模式下未找到 {out_json}")
+        pack = json.loads(out_json.read_text("utf-8"))
+        if dry_run:
+            print(f"[precharts] dry-run render_only：{out_json.name}（{len(pack.get('charts') or [])} 张）")
+            return pack
+        out_md.write_text(render_precharts_markdown(pack), encoding="utf-8")
+        gallery_path = render_precharts_gallery(sat_iso)
+        print(f"[precharts] 已重绘 {out_md} 与 {gallery_path}（共 {len(pack.get('charts') or [])} 张）")
+        return pack
+
     if out_json.exists() and not force and not dry_run:
-        print(f"[precharts] {out_json.name} 已存在，跳过（传 --force 覆盖）")
+        print(f"[precharts] {out_json.name} 已存在，跳过（传 --force 覆盖或 --render-only 重绘预览）")
         return json.loads(out_json.read_text("utf-8"))
 
     week_ctx, week_dcharts = _collect_week_context(sat)
@@ -191,17 +269,7 @@ def generate_precharts(day_str: str | None = None, *, force: bool = False, dry_r
         "weekDchartsCount": len(week_dcharts),
     }
 
-    md_lines = [
-        f"# 《AI商业周刊》{sat_iso} 周五提前制图验收清单",
-        "",
-        f"- **生成时间**：{pack['generatedAt']}",
-        f"- **通过几何非空校验的图表**：**{len(verified_charts)} 张**（另有本周每日图表 {len(week_dcharts)} 张将在「图表精选」自动挂载）",
-        "",
-        "| # | 栏目 | 类型 | 标题 | 文件 / 校验 |",
-        "|---|---|---|---|---|",
-    ]
-    for i, c in enumerate(verified_charts, 1):
-        md_lines.append(f"| {i} | {c['section']} | `{c['type']}` | {c['title']} | `{c['url']}` ({c['verify']}) |")
+    md_text = render_precharts_markdown(pack)
 
     if dry_run:
         print(f"[precharts] dry-run 生成 {len(verified_charts)} 张通过校验的图表")
@@ -209,8 +277,9 @@ def generate_precharts(day_str: str | None = None, *, force: bool = False, dry_r
 
     PLANS_DIR.mkdir(parents=True, exist_ok=True)
     save_json(out_json, pack)
-    out_md.write_text("\n".join(md_lines) + "\n", encoding="utf-8")
-    print(f"[precharts] 已写入 {out_json} 与 {out_md}（共 {len(verified_charts)} 张 100% 校验非空图表）")
+    out_md.write_text(md_text, encoding="utf-8")
+    gallery_path = render_precharts_gallery(sat_iso)
+    print(f"[precharts] 已写入 {out_json}、{out_md} 与 {gallery_path}（共 {len(verified_charts)} 张 100% 校验非空图表）")
     return pack
 
 

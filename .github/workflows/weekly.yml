@@ -187,7 +187,7 @@ jobs:
         run: |
           git config user.name "AI商业周刊 自动采编"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A data assets/blob docs scripts/gen/specs/course_outline.md
+          git add -A data assets/blob assets/precharts docs scripts/gen/specs/course_outline.md
           if git diff --cached --quiet; then
             echo "没有新变化，跳过提交"
             exit 0
@@ -216,6 +216,7 @@ jobs:
             echo "cc @Hrvergilyogurt"
             echo ""
             echo "- **目标发刊日**：${SAT_DAY}"
+            echo "- **一页可视化画廊**：https://hrvergilyogurt.github.io/ai-weekly-app/precharts/"
             echo "- **Run 日志**：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
             echo ""
             cat "${MD_FILE}"

@@ -70,6 +70,7 @@ def main() -> None:
     ap.add_argument("--backfill-2026", action="store_true", help="reports 任务回填 2026-01-01 至今的报告")
     ap.add_argument("--no-topic-pool", action="store_true", help="reports 任务不自动追加 TOPIC_POOL.md")
     ap.add_argument("--sync-only", action="store_true", help="reports 任务仅基于本地 JSON 重建派生文档与看板")
+    ap.add_argument("--render-only", action="store_true", help="precharts 任务仅根据现有 .charts.json 重绘清单与画廊")
     args = ap.parse_args()
 
     if args.task == "build-check":
@@ -111,8 +112,7 @@ def main() -> None:
         charts_main()
     elif args.task == "precharts":
         from .gen_precharts import generate_precharts
-        generate_precharts(args.day, force=args.force, dry_run=args.dry_run)
-        return
+        generate_precharts(args.day, force=args.force, dry_run=args.dry_run, render_only=args.render_only)
     elif args.task == "unicorns":
         from .gen_unicorns import generate_unicorns
         generate_unicorns(
