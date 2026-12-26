@@ -599,6 +599,15 @@ def _sanitize_article(
         nb["t"] = t
         if t in ("h", "p", "note", "quote", "formula") and "text" not in nb and isinstance(nb.get("content"), str):
             nb["text"] = nb.pop("content")
+        if t == "ask":
+            q = str(nb.pop("q", None) or nb.pop("question", None) or "").strip()
+            a = str(nb.pop("a", None) or nb.pop("answer", None) or nb.pop("text", None) or "").strip()
+            if q and a:
+                nb = {"t": "ask", "q": q, "a": a}
+            elif q or a:
+                nb = {"t": "p", "text": "\n".join(x for x in (q, a) if x)}
+            else:
+                continue
         cleaned_body.append(nb)
     if not cleaned_body:
         cleaned_body = [{"t": "p", "text": art.get("deck") or art.get("title") or ""}]
@@ -616,13 +625,17 @@ def _sanitize_article(
     if raw_figs:
         cleaned_figs = []
         seen_urls: set[str] = set()
-        first_h = next((b.get("text", "") for b in cleaned_body if b.get("t") == "h" and b.get("text")), "正文")
+        body_hs = [str(b.get("text") or "") for b in cleaned_body if b.get("t") == "h" and b.get("text")]
         for fidx, fg in enumerate(raw_figs[:12], 1):
             if not isinstance(fg, dict):
                 continue
             furl = str(fg.get("url") or "").strip()
             if not re.fullmatch(r"/_blob/[A-Za-z0-9_-]{4,120}", furl) or furl in seen_urls:
                 continue
+            if not dry_run:
+                bid = furl.split("/_blob/", 1)[1]
+                if not (BLOB_DIR / f"{bid}.svg").is_file():
+                    continue
             seen_urls.add(furl)
             ftitle = str(fg.get("title") or f"图 {fidx}").strip()[:120]
             if len(ftitle) < 2:
@@ -633,7 +646,13 @@ def _sanitize_article(
             falt = str(fg.get("alt") or fcaption).strip()[:600]
             if len(falt) < 10:
                 falt = fcaption
-            fafter = str(fg.get("after") or first_h).strip()[:200] or first_h
+            raw_after = str(fg.get("after") or "").strip()[:200]
+            if raw_after and raw_after in body_hs:
+                fafter = raw_after
+            elif body_hs:
+                fafter = body_hs[min(len(cleaned_figs), len(body_hs) - 1)]
+            else:
+                fafter = ""
             fkind = fg.get("kind") if fg.get("kind") in ("chart", "infographic") else "chart"
             fspan = fg.get("span") if fg.get("span") in ("wide", "col") else "wide"
             ffile = str(fg.get("file") or f"fig-n{no:02d}-{idx:02d}-{fidx}.svg").strip()
@@ -1278,6 +1297,7 @@ def proofread_issue(
     auto_anchor_fixes = 0
     auto_ask_fixes = 0
     auto_title_fixes = 0
+    auto_missing_fig_fixes = 0
     for art in articles:
         # 1) 内部标签 / slug 二次剥离（覆盖 LLM 终校新产生的文本）
         for k in ("title", "deck"):
@@ -1296,11 +1316,14 @@ def proofread_issue(
             if json.dumps(blk, ensure_ascii=False) != before_blk:
                 leak_fixes += 1
             if blk.get("t") == "ask":
-                qv = str(blk.get("q") or "").strip()
-                av = str(blk.get("a") or "").strip()
-                tv = str(blk.get("text") or "").strip()
-                if not qv or not av:
-                    fallback_txt = "\n".join(x for x in (qv, av, tv) if x).strip()
+                qv = str(blk.get("q") or blk.get("question") or "").strip()
+                av = str(blk.get("a") or blk.get("answer") or blk.get("text") or "").strip()
+                if qv and av:
+                    if set(blk.keys()) != {"t", "q", "a"} or blk.get("q") != qv or blk.get("a") != av:
+                        auto_ask_fixes += 1
+                    blk = {"t": "ask", "q": qv, "a": av}
+                else:
+                    fallback_txt = "\n".join(x for x in (qv, av) if x).strip()
                     auto_ask_fixes += 1
                     if not fallback_txt:
                         continue
@@ -1325,15 +1348,27 @@ def proofread_issue(
             title = candidate
             auto_title_fixes += 1
         seen_titles.add(title)
-        # 4) 精确校验并重锚 figures[].after 到真实 h 小标题（audit_issue 要求精确相等）
+        # 4) 过滤磁盘缺失的 SVG 图表（非 dry_run）并精确重锚 figures[].after
         body_hs = [str(b.get("text") or "") for b in (art.get("body") or []) if isinstance(b, dict) and b.get("t") == "h"]
-        for fidx, fg in enumerate(art.get("figures") or []):
+        kept_figs: list[dict[str, Any]] = []
+        for fg in art.get("figures") or []:
             if not isinstance(fg, dict):
                 continue
+            furl = str(fg.get("url") or "").strip()
+            if not dry_run and furl.startswith("/_blob/"):
+                bid = furl.split("/_blob/", 1)[1]
+                if not (BLOB_DIR / f"{bid}.svg").is_file():
+                    auto_missing_fig_fixes += 1
+                    continue
             aft = str(fg.get("after") or "").strip()
             if aft and aft not in body_hs:
-                fg["after"] = body_hs[min(fidx, len(body_hs) - 1)] if body_hs else ""
+                fg["after"] = body_hs[min(len(kept_figs), len(body_hs) - 1)] if body_hs else ""
                 auto_anchor_fixes += 1
+            kept_figs.append(fg)
+        if kept_figs:
+            art["figures"] = kept_figs
+        elif "figures" in art:
+            art.pop("figures", None)
 
     # 终校后再扫一遍残余大词、结构一致性与全刊量化指标
     final_buzz_hits: list[str] = []
@@ -1386,7 +1421,7 @@ def proofread_issue(
             f"- **空洞大词扫描**：初检命中 {initial_buzz_total} 处 → 兜底替换 {auto_buzz_fixes} 处 → 终校后残余 {len(final_buzz_hits)} 处"
             + (f"（{'、'.join(final_buzz_hits)}）" if final_buzz_hits else "（清零）"),
             f"- **内部标签清理**：自动清理 `view:`/内部 slug 残留 {leak_fixes} 处",
-            f"- **门禁自动规整**：标题去重 {auto_title_fixes} 处、`ask` 块规整 {auto_ask_fixes} 处、图表锚点重锚 {auto_anchor_fixes} 处",
+            f"- **门禁自动规整**：标题去重 {auto_title_fixes} 处、`ask` 块规整 {auto_ask_fixes} 处、缺失 SVG 剔除 {auto_missing_fig_fixes} 处、图表锚点重锚 {auto_anchor_fixes} 处",
             f"- **结构与一致性预警**：{len(struct_warnings)} 项" + ("（无异常）" if not struct_warnings else ""),
             f"- **引文与来源完整性预警**：{len(citation_warnings)} 项" + ("（无异常）" if not citation_warnings else ""),
             f"- **图表与文本卫生预警**：{len(hygiene_warnings)} 项" + ("（无异常）" if not hygiene_warnings else ""),

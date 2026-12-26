@@ -187,5 +187,112 @@ class TestProofreadAuditParity(unittest.TestCase):
             self.assertTrue(any(b.get("t") == "p" and "只有问题没有回答" in b.get("text", "") for b in a1["body"]))
 
 
+class TestSanitizeArticleParity(unittest.TestCase):
+    def test_sanitize_article_drops_missing_svg_reanchors_and_normalizes_ask(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            tmp_blob = Path(td)
+            real_svg = tmp_blob / "real1234.svg"
+            real_svg.write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300"></svg>', encoding="utf-8")
+
+            raw = {
+                "title": "测试稿件",
+                "deck": "导语",
+                "body": [
+                    {"t": "h", "text": "核心拆解"},
+                    {"t": "ask", "question": "为何改写？", "answer": "对齐门禁。"},
+                    {"t": "ask", "question": "只有问题"},
+                    {"t": "ask"},
+                ],
+                "figures": [
+                    {
+                        "file": "ghost.svg",
+                        "url": "/_blob/nonexistent123",
+                        "title": "幻觉图",
+                        "caption": "不存在的 SVG 文件",
+                        "after": "核心拆解",
+                    },
+                    {
+                        "file": "real.svg",
+                        "url": "/_blob/real1234",
+                        "title": "真实图",
+                        "caption": "磁盘上真实存在的 SVG 文件",
+                        "after": "失效小标题",
+                    },
+                ],
+                "sources": [
+                    {
+                        "label": "GovInfo：S. 6088",
+                        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+                        "level": "第三方可核实",
+                    }
+                ],
+            }
+            with patch.object(gen_issue, "BLOB_DIR", tmp_blob):
+                art = gen_issue._sanitize_article(
+                    raw,
+                    1,
+                    10,
+                    fallback_sources=[],
+                    default_section="热点话题",
+                    default_column="热点话题",
+                    dry_run=False,
+                )
+
+            self.assertEqual([f["url"] for f in art["figures"]], ["/_blob/real1234"])
+            self.assertEqual(art["figures"][0]["after"], "核心拆解")
+            ask_blocks = [b for b in art["body"] if b.get("t") == "ask"]
+            self.assertEqual(ask_blocks, [{"t": "ask", "q": "为何改写？", "a": "对齐门禁。"}])
+            self.assertTrue(any(b.get("t") == "p" and b.get("text") == "只有问题" for b in art["body"]))
+
+    def test_proofread_drops_missing_svg_when_not_dry_run(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            tmp_root = Path(td)
+            blob_dir = tmp_root / "assets" / "blob"
+            blob_dir.mkdir(parents=True)
+            (blob_dir / "keep9999.svg").write_text(
+                '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300"></svg>', encoding="utf-8"
+            )
+            doc = {
+                "day": "2026-12-26",
+                "no": 10,
+                "dateLabel": "2026年12月26日",
+                "theme": "测试",
+                "asOf": "2026年12月25日",
+                "front": {"title": "卷首", "byline": "编者", "paras": ["正文"], "figures": []},
+                "articles": [
+                    {
+                        "id": "n10-01",
+                        "section": "热点话题",
+                        "column": "热点话题",
+                        "title": "标题",
+                        "deck": "导语",
+                        "body": [
+                            {"t": "h", "text": "第一节"},
+                            {"t": "ask", "question": "问", "answer": "答"},
+                        ],
+                        "figures": [
+                            {"file": "ghost.svg", "url": "/_blob/missing888", "title": "缺失", "after": "第一节"},
+                            {"file": "keep.svg", "url": "/_blob/keep9999", "title": "保留", "after": "不存在"},
+                        ],
+                        "sources": [],
+                    }
+                ],
+            }
+            with patch.object(gen_issue, "BLOB_DIR", blob_dir), patch.object(gen_issue, "ROOT", tmp_root):
+                cleaned, report_md = gen_issue.proofread_issue(doc, run_llm_pass=False, dry_run=False)
+
+            self.assertIn("缺失 SVG 剔除 1 处", report_md)
+            self.assertEqual([f["url"] for f in cleaned["articles"][0]["figures"]], ["/_blob/keep9999"])
+            self.assertEqual(cleaned["articles"][0]["figures"][0]["after"], "第一节")
+
+            content_blob = blob_dir / "abcd1234.json"
+            content_blob.write_text(json.dumps(cleaned, ensure_ascii=False), encoding="utf-8")
+            meta_path = tmp_root / "2026-12-26.json"
+            meta_path.write_text(json.dumps({"contentAsset": "abcd1234"}, ensure_ascii=False), encoding="utf-8")
+            with patch.object(audit_issue, "ROOT", tmp_root):
+                errors, _ = audit_issue.audit_issue_file(meta_path)
+            self.assertEqual(errors, [])
+
+
 if __name__ == "__main__":
     unittest.main()

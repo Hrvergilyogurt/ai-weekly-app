@@ -141,6 +141,15 @@ jobs:
           path: ${{ steps.pdfinfo.outputs.pdf_path }}
           retention-days: 30
 
+      - name: Upload proofread report on failure
+        if: failure() && steps.pick.outputs.task == 'issue'
+        uses: actions/upload-artifact@v4
+        with:
+          name: AI商业周刊-${{ steps.pick.outputs.day }}-失败校对报告
+          path: data/issues/${{ steps.pick.outputs.day }}.proofread.md
+          if-no-files-found: ignore
+          retention-days: 14
+
       - name: Commit and open Review PR (issue - Option A 先审后发)
         if: steps.pick.outputs.task == 'issue'
         run: |
