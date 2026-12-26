@@ -1,7 +1,7 @@
 {
   "articles": [],
   "asOf": "2026年12月25日（美股为美东12月25日收盘）",
-  "contentAsset": "4e79fa48ea9adaea18e5cdddae5b2a9e",
+  "contentAsset": "60b137465e34ded7f08c82545f0823d7",
   "coverArt": {
     "alt": "本期封面主题插图：2026算力基建年终考：卡点与绕道（极简三色木刻版画风格，呈现主题核心隐喻）",
     "credit": "插图：AI商业周刊",
@@ -16,11 +16,11 @@
   },
   "no": 10,
   "pdf": {
-    "id": "f271d836702b581e978953ac23a8ffc6",
+    "id": "ed7a1929d89081e52489cb90845bfac8",
     "name": "AI商业周刊-第10期-20261226.pdf",
-    "pages": 103,
-    "sizeBytes": 5542248,
-    "url": "/_blob/f271d836702b581e978953ac23a8ffc6"
+    "pages": 99,
+    "sizeBytes": 5507453,
+    "url": "/_blob/ed7a1929d89081e52489cb90845bfac8"
   },
   "theme": "物理交付断点与绕道折衷：2026年AI算力资本开支的资产负债表清算"
 }
