@@ -3,7 +3,7 @@
   "changelog": [
     {
       "date": "2026-12-26",
-      "text": "新增 1 家（Plaud，A轮投后估值超10亿美元晋升独角兽）；估值更新 0 家；毕业 0 家；排除 1 家（Nyobolt，属电池储能硬件制造，非核心AI标的）。"
+      "text": "新增 0 家；估值更新 0 家；毕业 0 家；未列入新增 1 家（Nyobolt：属电池储能硬件制造，非核心AI标的）；已收录未重复计入：Plaud（12/23 已入册）"
     },
     {
       "date": "2026-12-23",
@@ -133,10 +133,10 @@
   "count": 382,
   "download": {
     "at": "2026-12-26T03:51:36Z",
-    "id": "e3d45e1356daefaf344c174d91629d71",
+    "id": "ba83594b47ec8911d9d54925e726720b",
     "name": "AI独角兽名录-20261226.xlsx",
     "sizeBytes": 138620,
-    "url": "/_blob/e3d45e1356daefaf344c174d91629d71"
+    "url": "/_blob/ba83594b47ec8911d9d54925e726720b"
   },
   "fx": {
     "CAD": 0.702,
@@ -543,12 +543,12 @@
     }
   ],
   "note": "名录汇总 CB Insights、Crunchbase、Dealroom、胡润、维基等榜单与本刊跟踪的融资报道，按最近一轮估值折算美元排序；榜单估值多为最近一轮的旧数，以公司公告和最新报道为准。",
-  "rosterAsset": "a05777eeb05f309b712b128fa89804be",
+  "rosterAsset": "6a6f473781f0e85987066032de1ae4f2",
   "updatedAt": "2026-12-26T03:51:36Z",
   "week": {
     "items": [
       {
-        "deal": "完成7300万美元A轮融资，投后估值超10亿美元",
+        "deal": "完成 7300 万美元 A 轮融资，投后估值超 10 亿美元（12/21）",
         "name": "Plaud",
         "src": {
           "label": "TradedVC：Plaud Secures $73 Million In Series A Funding Round（2026-12-23）",
@@ -556,7 +556,18 @@
           "url": "https://traded.co/vc/deal/plaud-secures-73-million-in-series-a-funding-round/"
         },
         "tag": "新晋",
-        "what": "端侧AI录音硬件与语音知识库智能体开发商"
+        "what": "AI 录音硬件与语音知识库智能体"
+      },
+      {
+        "deal": "连续完成 A3 轮及 Pre-B 轮（中金资本、优必选领投），公司确认跻身独角兽（12/21）",
+        "name": "中科第五纪",
+        "src": {
+          "label": "澎湃新闻：中科第五纪连续完成 A3 及 Pre-B 轮，跻身独角兽行列（2026-12-22）",
+          "level": "媒体转述",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34752120"
+        },
+        "tag": "新晋",
+        "what": "具身大脑与通用工业机器人"
       }
     ],
     "range": "12月19日—12月26日"

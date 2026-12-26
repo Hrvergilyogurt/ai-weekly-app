@@ -255,6 +255,61 @@ def _age_out_new_status(roster: list[dict[str, Any]], as_of_day: date) -> list[s
     return aged
 
 
+def _parse_week_item_date(item: dict[str, Any], roster_by_name: dict[str, dict[str, Any]], as_of_day: date) -> date | None:
+    """尽最大可能解析 week.items 条目的交易或入册日期，用于判断是否仍在最近 7 天窗口内。"""
+    deal = _clean_str(item.get("deal"))
+    # 1) 优先从 deal 文案中提取类似 (12/21)、12月21日、2026-12-21 的日期
+    m_iso = re.search(r"(20\d{2})-(\d{1,2})-(\d{1,2})", deal)
+    if m_iso:
+        try:
+            return date(int(m_iso.group(1)), int(m_iso.group(2)), int(m_iso.group(3)))
+        except ValueError:
+            pass
+    m_md = re.search(r"(?<!\d)(\d{1,2})[/月](\d{1,2})日?(?!\d)", deal)
+    if m_md:
+        mo, dy = int(m_md.group(1)), int(m_md.group(2))
+        yr = as_of_day.year
+        # 处理跨年（如 1 月初窗口包含 12 月下旬）
+        if mo > as_of_day.month + 6:
+            yr -= 1
+        try:
+            return date(yr, mo, dy)
+        except ValueError:
+            pass
+    # 2) 回退到名录中的 added 日期
+    r_item = roster_by_name.get(_clean_str(item.get("name")).lower())
+    if r_item:
+        added = _clean_str(r_item.get("added"))
+        try:
+            return date.fromisoformat(added[:10])
+        except ValueError:
+            pass
+    return None
+
+
+def _is_material_valuation_change(existing: dict[str, Any], new_val_usd: float | None, new_val_text: str) -> bool:
+    """判断同名公司的新条目是否构成实质性估值变化（避免同轮次重复抓入被误计为估值更新）。"""
+    old_vu = _to_float(existing.get("valUsd"))
+    if new_val_usd is None:
+        return False
+    if old_vu is None:
+        return True
+    if abs(new_val_usd - old_vu) > 0.05:
+        return True
+    old_val = _clean_str(existing.get("val"))
+    return bool(new_val_text and old_val and new_val_text != old_val and "超" not in old_val and "超" not in new_val_text)
+
+
+def _format_changelog_entries(names: list[str], notes_by_name: dict[str, str]) -> str:
+    if not names:
+        return ""
+    items = []
+    for n in names:
+        detail = _clean_str(notes_by_name.get(n.lower()))
+        items.append(f"{n}：{detail}" if detail else n)
+    return "（" + "；".join(items) + "）"
+
+
 def apply_patch(
     doc: dict[str, Any],
     roster: list[dict[str, Any]],
@@ -270,10 +325,13 @@ def apply_patch(
 
     added_names: list[str] = []
     updated_names: list[str] = []
+    skipped_existing_names: list[str] = []
     graduated_names: list[str] = []
     removed_names: list[str] = []
+    excluded_added_names: list[str] = []
+    detail_notes: dict[str, str] = {}
 
-    # 1) 新增
+    # 1) 新增（若已在册且估值无实质变化，跳过重复写入并保留原 added 日期）
     for entry in patch.get("add") or []:
         name = _clean_str(entry.get("name"))
         if not name:
@@ -285,6 +343,7 @@ def apply_patch(
         orig_amt = _to_float(orig.get("amount"))
         orig_cur = _clean_str(orig.get("currency")) or "USD"
         val_usd = _compute_val_usd(orig_amt, orig_cur, fx, _to_float(entry.get("valUsd")))
+        val_text = _clean_str(entry.get("val")) or (f"{val_usd:g} 亿美元" if val_usd else "未披露")
         item = {
             "name": name,
             "region": _norm_region(_clean_str(entry.get("region")), _clean_str(entry.get("country"))),
@@ -292,7 +351,7 @@ def apply_patch(
             "layer": _norm_layer(_clean_str(entry.get("layer"))),
             "what": _clean_str(entry.get("what")),
             "orig": {"amount": orig_amt, "currency": orig_cur},
-            "val": _clean_str(entry.get("val")) or (f"{val_usd:g} 亿美元" if val_usd else "未披露"),
+            "val": val_text,
             "valUsd": val_usd,
             "basis": _clean_str(entry.get("basis")) or "未说明",
             "date": _clean_str(entry.get("date")) or f"{day.year}.{day.month}",
@@ -309,12 +368,24 @@ def apply_patch(
         }
         key = name.lower()
         if key in by_name:
-            by_name[key].update(item)
-            updated_names.append(name)
+            existing = by_name[key]
+            old_val_usd = _to_float(existing.get("valUsd"))
+            if _is_material_valuation_change(existing, val_usd, val_text):
+                # 保留原有入册日期
+                item["added"] = _clean_str(existing.get("added")) or item["added"]
+                existing.update(item)
+                updated_names.append(existing["name"])
+                if old_val_usd is not None and val_usd is not None:
+                    detail_notes[key] = f"{old_val_usd:g}→{val_usd:g} 亿美元"
+                else:
+                    detail_notes[key] = val_text
+            else:
+                skipped_existing_names.append(existing["name"])
         else:
             roster.append(item)
             by_name[key] = item
             added_names.append(name)
+            detail_notes[key] = f"{item['round']}，估值 {val_text}" if item["round"] else f"估值 {val_text}"
 
     # 2) 估值/信息更新
     for upd in patch.get("update") or []:
@@ -323,14 +394,18 @@ def apply_patch(
         if key not in by_name:
             continue
         target = by_name[key]
+        old_vu = _to_float(target.get("valUsd"))
+        new_vu = old_vu
         if upd.get("orig"):
             orig_amt = _to_float(upd["orig"].get("amount"))
             orig_cur = _clean_str(upd["orig"].get("currency")) or "USD"
+            new_vu = _compute_val_usd(orig_amt, orig_cur, fx, _to_float(upd.get("valUsd")))
             target["orig"] = {"amount": orig_amt, "currency": orig_cur}
-            target["valUsd"] = _compute_val_usd(orig_amt, orig_cur, fx, _to_float(upd.get("valUsd")))
+            target["valUsd"] = new_vu
         elif upd.get("valUsd") is not None:
             vu = _to_float(upd.get("valUsd"))
-            target["valUsd"] = round(vu, 2) if vu is not None else target.get("valUsd")
+            new_vu = round(vu, 2) if vu is not None else old_vu
+            target["valUsd"] = new_vu
             target["orig"] = {"amount": target["valUsd"], "currency": "USD"}
         for fld in ("val", "basis", "date", "round", "higher", "note", "what"):
             if upd.get(fld) is not None:
@@ -343,7 +418,12 @@ def apply_patch(
                 "url": _clean_str(upd["src"].get("url")),
                 "level": _norm_level(_clean_str(upd["src"].get("level"))),
             }
-        updated_names.append(target["name"])
+        if target["name"] not in updated_names:
+            updated_names.append(target["name"])
+        if old_vu is not None and new_vu is not None and abs(new_vu - old_vu) > 0.05:
+            detail_notes[key] = f"{old_vu:g}→{new_vu:g} 亿美元"
+        elif target.get("val"):
+            detail_notes[key] = target["val"]
 
     # 3) 毕业（上市或被收购）
     grad_list: list[dict[str, Any]] = list(doc.get("graduated") or [])
@@ -360,10 +440,11 @@ def apply_patch(
             roster = [x for x in roster if x["name"].strip().lower() != key]
             by_name.pop(key, None)
         if key not in grad_existing:
+            how = _clean_str(g.get("how"))
             grad_list.insert(0, {
                 "name": name,
                 "date": _clean_str(g.get("date")) or f"{day.year}.{day.month}.{day.day}",
-                "how": _clean_str(g.get("how")),
+                "how": how,
                 "src": {
                     "label": _clean_str(src.get("label")) or name,
                     "url": _clean_str(src.get("url")),
@@ -372,20 +453,24 @@ def apply_patch(
             })
             grad_existing.add(key)
             graduated_names.append(name)
+            if how:
+                detail_notes[key] = how
 
     # 4) 移出（破产/估值跌破门槛）
     excl_by_name = {e["name"].strip().lower(): e for e in excluded}
     for rem in patch.get("remove") or []:
         name = _clean_str(rem.get("name"))
         key = name.lower()
+        reason = _clean_str(rem.get("reason")) or "移出名录"
         if key in by_name:
             roster = [x for x in roster if x["name"].strip().lower() != key]
             by_name.pop(key, None)
             removed_names.append(name)
+            detail_notes[key] = reason
         if name and key not in excl_by_name:
             excluded.append({
                 "name": name,
-                "reason": _clean_str(rem.get("reason")) or "移出名录",
+                "reason": reason,
                 "src_label": _clean_str((rem.get("src") or {}).get("label")),
                 "src_url": _clean_str((rem.get("src") or {}).get("url")),
             })
@@ -408,10 +493,14 @@ def apply_patch(
         else:
             excluded.append(entry)
             excl_by_name[key] = entry
+            excluded_added_names.append(name)
+            if entry["reason"]:
+                detail_notes[key] = entry["reason"]
 
     # 6) 满 14 天的新晋转为在册 & 排序
     aged_names = _age_out_new_status(roster, day)
     roster = _sort_roster(roster)
+    by_name = {x["name"].strip().lower(): x for x in roster}
 
     # 7) 更新 doc 元数据
     doc["asOf"] = date_cn
@@ -419,30 +508,77 @@ def apply_patch(
     doc["count"] = len(roster)
     doc["graduated"] = grad_list
 
-    if patch.get("week"):
-        doc["week"] = patch["week"]
+    # 8) 合并本周动态（保留同一 7 天窗口内已入册条目，防止例行检索漏掉同周前几日新晋/跃升公司）
+    week_start = day - timedelta(days=7)
+    default_range = f"{week_start.month}月{week_start.day}日—{day.month}月{day.day}日"
+    patch_week = patch.get("week") if isinstance(patch.get("week"), dict) else None
+    if patch_week is not None:
+        if patch.get("replace_week") is True:
+            doc["week"] = patch_week
+        else:
+            merged_items: list[dict[str, Any]] = []
+            seen_week: set[str] = set()
+            # 先纳入本次补丁给出的有效条目（要求公司仍在册或刚毕业）
+            for it in patch_week.get("items") or []:
+                nm = _clean_str(it.get("name"))
+                k = nm.lower()
+                if not nm or k in seen_week:
+                    continue
+                if k not in by_name and k not in grad_existing:
+                    continue
+                merged_items.append(it)
+                seen_week.add(k)
+            # 再保留原 doc["week"]["items"] 中仍在 7 天窗口内的条目
+            prev_items = (doc.get("week") or {}).get("items") or []
+            for it in prev_items:
+                nm = _clean_str(it.get("name"))
+                k = nm.lower()
+                if not nm or k in seen_week:
+                    continue
+                if k not in by_name and k not in grad_existing:
+                    continue
+                it_day = _parse_week_item_date(it, by_name, day)
+                if it_day is not None and week_start <= it_day <= day:
+                    merged_items.append(it)
+                    seen_week.add(k)
+            doc["week"] = {
+                "range": _clean_str(patch_week.get("range")) or default_range,
+                "items": merged_items[:12],
+            }
 
-    changelog_text = _clean_str(patch.get("changelog_text"))
-    if not changelog_text:
+    # 9) 按代码实际净增/去重结果生成 changelog，仅在显式 changelog_override=True 时采用人工手写文案
+    if patch.get("changelog_override") is True and _clean_str(patch.get("changelog_text")):
+        changelog_text = _clean_str(patch.get("changelog_text"))
+    else:
         parts = [
-            f"新增 {len(added_names)} 家" + (f"（{'、'.join(added_names)}）" if added_names else ""),
-            f"估值更新 {len(updated_names)} 家" + (f"（{'、'.join(updated_names)}）" if updated_names else ""),
-            f"毕业 {len(graduated_names)} 家" + (f"（{'、'.join(graduated_names)}）" if graduated_names else ""),
+            f"新增 {len(added_names)} 家{_format_changelog_entries(added_names, detail_notes)}",
+            f"估值更新 {len(updated_names)} 家{_format_changelog_entries(updated_names, detail_notes)}",
+            f"毕业 {len(graduated_names)} 家{_format_changelog_entries(graduated_names, detail_notes)}",
         ]
+        if removed_names:
+            parts.append(f"移出 {len(removed_names)} 家{_format_changelog_entries(removed_names, detail_notes)}")
+        if excluded_added_names:
+            parts.append(f"未列入新增 {len(excluded_added_names)} 家{_format_changelog_entries(excluded_added_names, detail_notes)}")
+        if skipped_existing_names:
+            parts.append(f"已收录未重复计入：{'、'.join(skipped_existing_names)}")
         if aged_names:
             parts.append(f"{'、'.join(aged_names)} 进入名录满 14 天，由新晋转为在册")
         changelog_text = "；".join(parts)
 
     changelog = list(doc.get("changelog") or [])
-    if not changelog or changelog[0].get("date") != day_iso or changelog[0].get("text") != changelog_text:
+    if changelog and changelog[0].get("date") == day_iso:
+        changelog[0]["text"] = changelog_text
+    else:
         changelog.insert(0, {"date": day_iso, "text": changelog_text})
     doc["changelog"] = changelog
 
     summary = {
         "added": added_names,
         "updated": updated_names,
+        "skipped_existing": skipped_existing_names,
         "graduated": graduated_names,
         "removed": removed_names,
+        "excluded_added": excluded_added_names,
         "aged": aged_names,
         "count": len(roster),
         "graduated_count": len(grad_list),
@@ -705,23 +841,60 @@ def build_excel(
     wb.save(out_path)
 
 
-def sync_charts_unicorns(patch: dict[str, Any], day: date) -> None:
-    """将本次新增或估值跃升的重点独角兽同步追加到 data/charts/unicorns.json。"""
+def _charts_row_is_duplicate(item: dict[str, Any], rows: list[dict[str, Any]]) -> bool:
+    """判断待写入 charts/unicorns.json 的行是否与已有记录重复（同日同名，或 30 天内同名同估值/同轮次）。"""
+    nm = _clean_str(item.get("name")).lower()
+    dt_str = _clean_str(item.get("date"))
+    val_yi = _to_float(item.get("valuation_yi"))
+    rd = re.sub(r"\s+", "", _clean_str(item.get("round"))).lower()
+    try:
+        dt = date.fromisoformat(dt_str[:10])
+    except ValueError:
+        dt = None
+
+    for r in rows:
+        if _clean_str(r.get("name")).lower() != nm:
+            continue
+        r_dt_str = _clean_str(r.get("date"))
+        if dt_str and r_dt_str == dt_str:
+            return True
+        r_val = _to_float(r.get("valuation_yi"))
+        r_rd = re.sub(r"\s+", "", _clean_str(r.get("round"))).lower()
+        try:
+            r_dt = date.fromisoformat(r_dt_str[:10])
+        except ValueError:
+            r_dt = None
+        same_val = (val_yi is not None and r_val is not None and abs(val_yi - r_val) <= 0.05)
+        same_round = bool(rd and r_rd and rd == r_rd)
+        if (same_val or same_round) and (dt is None or r_dt is None or abs((dt - r_dt).days) <= 30):
+            return True
+    return False
+
+
+def sync_charts_unicorns(
+    patch: dict[str, Any],
+    day: date,
+    summary: dict[str, Any] | None = None,
+) -> None:
+    """将本次实际新增、估值跃升或毕业的重点独角兽同步追加到 data/charts/unicorns.json。"""
     if not CHARTS_PATH.is_file():
         return
     charts = json.loads(CHARTS_PATH.read_text("utf-8"))
     rows: list[dict[str, Any]] = list(charts.get("rows") or [])
-    existing_keys = {(r.get("name", "").strip().lower(), r.get("date", "")) for r in rows}
+    skipped_set = {
+        _clean_str(n).lower() for n in ((summary or {}).get("skipped_existing") or [])
+    }
 
     day_iso = day.isoformat()
     date_cn = fmt_date_cn(day)
     added = 0
     for item in patch.get("charts_rows") or []:
-        k = (item.get("name", "").strip().lower(), item.get("date", ""))
-        if k in existing_keys:
+        nm = _clean_str(item.get("name")).lower()
+        if not nm or nm in skipped_set:
+            continue
+        if _charts_row_is_duplicate(item, rows):
             continue
         rows.append(item)
-        existing_keys.add(k)
         added += 1
 
     if added > 0:
@@ -936,10 +1109,27 @@ def research_weekly_patch(doc: dict[str, Any], roster: list[dict[str, Any]], day
     print(f"[unicorns] 正在检索自 {prev_as_of} 至 {day_iso} 的 AI 独角兽动态...")
     research = research_with_search(research_prompt, system=EDITORIAL_SYSTEM_PROMPT)
 
-    existing_sample = [
-        {"name": x["name"], "valUsd": x.get("valUsd"), "date": x.get("date"), "layer": x.get("layer")}
-        for x in roster[:60]
-    ]
+    # 头部 60 家 + 最近 30 天新增/状态为“新晋”的公司，一并作为防重复入库对照
+    recent_cutoff = (day - timedelta(days=30)).isoformat()
+    seen_sample: set[str] = set()
+    existing_sample: list[dict[str, Any]] = []
+    for x in roster[:60] + [
+        r for r in roster
+        if r.get("status") == "新晋" or _clean_str(r.get("added")) >= recent_cutoff
+    ]:
+        k = _clean_str(x.get("name")).lower()
+        if k in seen_sample:
+            continue
+        seen_sample.add(k)
+        existing_sample.append(
+            {
+                "name": x["name"],
+                "valUsd": x.get("valUsd"),
+                "date": x.get("date"),
+                "added": x.get("added"),
+                "layer": x.get("layer"),
+            }
+        )
     week_start = day - timedelta(days=7)
     week_range = f"{week_start.month}月{week_start.day}日—{day.month}月{day.day}日"
 
@@ -947,6 +1137,7 @@ def research_weekly_patch(doc: dict[str, Any], roster: list[dict[str, Any]], day
 
 【严格口径】
 - 仅收 AI 核心业务且估值 ≥ 10 亿美元（已宣布或已交割）的未上市公司；传统 SaaS、通用数据库、非 AI 金融科技、传统硬件记入 `exclude`。
+- 若公司在下方「在册头部与近期新晋公司参考」中已存在且无更高的新定价轮，**不得**重复放入 `add`。
 - 每条必须附真实 `https://` 链接（严禁 vertexaisearch、短链或官网首页）。
 - `layer` 必须为五选一：模型 / 基础设施 / 应用 / 具身智能 / 芯片。
 - `level` 必须为五选一：企业披露 / 第三方可核实 / 第三方估算 / 本刊推算 / 媒体转述。
@@ -960,11 +1151,10 @@ def research_weekly_patch(doc: dict[str, Any], roster: list[dict[str, Any]], day
   "remove": [],
   "exclude": [{{ "name": "", "reason": "", "src": {{"label": "", "url": "https://..."}} }}],
   "week": {{ "range": "{week_range}", "items": [{{ "name": "", "what": "", "deal": "", "tag": "新晋|估值跃升", "src": {{"label": "", "url": "https://...", "level": ""}} }}] }},
-  "charts_rows": [{{ "name": "", "country": "", "what": "", "date": "{day_iso}", "round": "", "amount_yi": 1.0, "valuation_yi": 10.0, "valuation_basis": "", "lead": "", "status": "名录动态|已毕业", "evidence": "", "source_url": "https://...", "report": "数据周报 {day_iso}" }}],
-  "changelog_text": "新增 X 家（...）；估值更新 Y 家（...）；毕业 Z 家；..."
+  "charts_rows": [{{ "name": "", "country": "", "what": "", "date": "{day_iso}", "round": "", "amount_yi": 1.0, "valuation_yi": 10.0, "valuation_basis": "", "lead": "", "status": "名录动态|已毕业", "evidence": "", "source_url": "https://...", "report": "数据周报 {day_iso}" }}]
 }}
 
-【在册头部公司参考（避免重名）】
+【在册头部与近期新晋公司参考（避免重复 add）】
 {json.dumps(existing_sample, ensure_ascii=False)}
 
 【最新检索结果】
@@ -985,6 +1175,7 @@ def persist_all(
     patch: dict[str, Any],
     day: date,
     *,
+    summary: dict[str, Any] | None = None,
     dry_run: bool = False,
 ) -> None:
     """写出 roster JSON blob、Excel blob、sitedata/unicorns.json、charts/unicorns.json 与课件提纲同步文件。"""
@@ -1042,7 +1233,7 @@ def persist_all(
             old_x.unlink()
 
     save_json(SITEDATA_PATH, doc)
-    sync_charts_unicorns(patch, day)
+    sync_charts_unicorns(patch, day, summary=summary)
     sync_course_outline(doc, roster, day)
     print(
         f"[unicorns] 更新完成：截至 {doc['asOf']}，在册 {len(roster)} 家、已毕业 {len(doc['graduated'])} 家；"
@@ -1071,7 +1262,7 @@ def generate_unicorns(
 
     doc, roster, excluded, summary = apply_patch(doc, roster, excluded, patch, day)
     print(f"[unicorns] 补丁摘要：{json.dumps(summary, ensure_ascii=False)}")
-    persist_all(doc, roster, excluded, patch, day, dry_run=dry_run)
+    persist_all(doc, roster, excluded, patch, day, summary=summary, dry_run=dry_run)
 
 
 def main() -> None:
