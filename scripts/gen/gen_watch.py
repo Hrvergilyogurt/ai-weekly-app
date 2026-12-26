@@ -8,6 +8,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import json
 import sys
 from pathlib import Path
@@ -28,7 +29,7 @@ from .gemini import format_sources_for_prompt, generate_json, research_with_sear
 
 
 VALID_STATUS = {"pending", "watching", "pro", "con", "mixed"}
-WEEKLY_MANAGED_WATCHES = {"watch-us-china-llm", "watch-compute-supply", "watch-vc-reports"}
+from .daily_state import WEEKLY_MANAGED_WATCHES, checked_today
 
 
 def _compact_panel_summary(doc: dict[str, Any]) -> str:
@@ -63,6 +64,12 @@ def _update_one_watch(path: Path, *, dry_run: bool = False) -> bool:
     asof_full = fmt_asof_full_bj(ts)
     log_at = f"{ts.month} 月 {ts.day} 日 {ts.hour:02d}:{ts.minute:02d}"
     today_iso = ts.date().isoformat()
+
+    if (os.getenv("AI_DAILY_DEDUP") == "1" and not dry_run
+            and checked_today(doc, today_iso)
+            and not validate_against_schema("sitedata", doc)):
+        print(f"[watch] {path.name} 今日已完成，跳过重复巡检")
+        return False
 
     summary = _compact_panel_summary(doc)
     research_prompt = f"""当前时间为 {asof_full}。下面是《AI商业周刊》专题监测面板「{doc.get('title')}」的现有状态（上次更新：{doc.get('asOf')}）：
