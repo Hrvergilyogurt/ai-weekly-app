@@ -1,6 +1,10 @@
 {
-  "asOf": "2026年12月23日",
+  "asOf": "2026年12月26日",
   "changelog": [
+    {
+      "date": "2026-12-26",
+      "text": "新增 1 家（Plaud，A轮投后估值超10亿美元晋升独角兽）；估值更新 0 家；毕业 0 家；排除 1 家（Nyobolt，属电池储能硬件制造，非核心AI标的）。"
+    },
     {
       "date": "2026-12-23",
       "text": "同步 12 月 11 日—12 月 23 日动态：新增 5 家（Irregular：以色列 AI 模型攻防安全测试，12/15 B 轮 2 亿美元、估值 15 亿美元；Conduct：英国企业 ERP/SAP 迁移 AI，12/10 B 轮 1 亿美元、投后估值 13.5 亿美元；Doppel：美国 AI 反社工安全平台，12/15 D 轮 1.5 亿美元、估值 12.5 亿美元；Plaud：AI 录音硬件与智能体，12/21 A 轮 7300 万美元、估值超 10 亿美元；中科第五纪：杭州具身大脑公司，12/21 官宣 A3 及 Pre-B 轮跻身独角兽）；估值更新 5 家（Databricks 1900→2360 亿美元、Perplexity 200→350 亿美元进入前 20、Physical Intelligence 115→206 亿美元、Rogo 20→37.5 亿美元、Goodfire 13→21 亿美元）；毕业 0 家；另将 Ramp（780 亿美元，支出管理）、Halter（53 亿美元，农业项圈）、Open Innovation AI（洽谈中）记入未列入，并更新 ClickHouse（250 亿美元）、Cyera（200 亿美元）未列入备注；同步补齐站点全量 rosterAsset JSON 并联动更新课件提纲 4.12 与附录六"
@@ -128,11 +132,11 @@
   ],
   "count": 382,
   "download": {
-    "at": "2026-12-23T18:03:35Z",
-    "id": "402fe9150b273757d27db4ce84e5c546",
-    "name": "AI独角兽名录-20261223.xlsx",
-    "sizeBytes": 138262,
-    "url": "/_blob/402fe9150b273757d27db4ce84e5c546"
+    "at": "2026-12-26T03:51:36Z",
+    "id": "e3d45e1356daefaf344c174d91629d71",
+    "name": "AI独角兽名录-20261226.xlsx",
+    "sizeBytes": 138620,
+    "url": "/_blob/e3d45e1356daefaf344c174d91629d71"
   },
   "fx": {
     "CAD": 0.702,
@@ -539,121 +543,22 @@
     }
   ],
   "note": "名录汇总 CB Insights、Crunchbase、Dealroom、胡润、维基等榜单与本刊跟踪的融资报道，按最近一轮估值折算美元排序；榜单估值多为最近一轮的旧数，以公司公告和最新报道为准。",
-  "rosterAsset": "cd1a3a725637c296cdaf2c2f7bd18044",
-  "updatedAt": "2026-12-23T18:03:35Z",
+  "rosterAsset": "a05777eeb05f309b712b128fa89804be",
+  "updatedAt": "2026-12-26T03:51:36Z",
   "week": {
     "items": [
       {
-        "deal": "战略融资 40 亿美元，TPG、Clearlake 等领投，估值升至 2360 亿美元（较 8 月升 24%），三季度年化收入超 80 亿美元（12/16）",
-        "name": "Databricks",
-        "src": {
-          "label": "Databricks 官方新闻稿：以 2360 亿美元估值完成 40 亿美元战略融资（2026-12-16）",
-          "level": "企业披露",
-          "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
-        },
-        "tag": "估值跃升",
-        "what": "企业数据与 AI 平台"
-      },
-      {
-        "deal": "CEO 确认完成新一轮融资，英伟达参投，估值由 200 亿美元升至 350 亿美元（12/14）",
-        "name": "Perplexity",
-        "src": {
-          "label": "TechCrunch：Perplexity 以 350 亿美元估值完成新一轮融资（2026-12-14）",
-          "level": "媒体转述",
-          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
-        },
-        "tag": "估值跃升",
-        "what": "AI 搜索引擎"
-      },
-      {
-        "deal": "据《福布斯》，融资 15 亿美元，Avenir、Lux Capital 领投，投后估值 206 亿美元（12/16）",
-        "name": "Physical Intelligence",
-        "src": {
-          "label": "《福布斯》：Physical Intelligence 以 206 亿美元估值融资 15 亿美元（2026-12-16）",
-          "level": "媒体转述",
-          "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/"
-        },
-        "tag": "估值跃升",
-        "what": "具身智能通用机器人基础模型"
-      },
-      {
-        "deal": "E 轮 4 亿美元，Bessemer、General Catalyst 领投，估值升至 37.5 亿美元，ARR 突破 1 亿美元（12/10）",
-        "name": "Rogo",
-        "src": {
-          "label": "PR Newswire：Rogo 完成 4 亿美元 E 轮融资，估值 37.5 亿美元（2026-12-10）",
-          "level": "企业披露",
-          "url": "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html"
-        },
-        "tag": "估值跃升",
-        "what": "金融投研与投行 AI 平台"
-      },
-      {
-        "deal": "C 轮 2 亿美元，NEA 领投，据报投后估值 21 亿美元（12/15）",
-        "name": "Goodfire",
-        "src": {
-          "label": "TechCrunch：Goodfire 以 21 亿美元估值融资 2 亿美元（2026-12-15）",
-          "level": "媒体转述",
-          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
-        },
-        "tag": "估值跃升",
-        "what": "AI 模型可解释性与安全审计"
-      },
-      {
-        "deal": "B 轮 2 亿美元，Greenoaks 领投，估值 15 亿美元，较上轮翻三倍以上（12/15）",
-        "name": "Irregular",
-        "src": {
-          "label": "ACCESS Newswire：Irregular 完成 2 亿美元 B 轮，估值 15 亿美元（2026-12-15）",
-          "level": "企业披露",
-          "url": "https://www.morningstar.com/news/accesswire/1552597msn/irregular-raises-200m-more-than-tripling-its-valuation-to-15b-as-frontier-ai-security-enters-a-new-era"
-        },
-        "tag": "新晋",
-        "what": "前沿 AI 模型攻防安全测试"
-      },
-      {
-        "deal": "B 轮 1 亿美元，ICONIQ 领投，投后估值 13.5 亿美元（12/10）",
-        "name": "Conduct",
-        "src": {
-          "label": "Conduct 官方博客：完成 1 亿美元 B 轮融资，估值 13.5 亿美元（2026-12-10）",
-          "level": "企业披露",
-          "url": "https://conduct.ai/blog/conduct-raises-100-million"
-        },
-        "tag": "新晋",
-        "what": "企业 ERP 与 SAP 迁移 AI 平台"
-      },
-      {
-        "deal": "D 轮 1.5 亿美元，9Yards Capital 领投，估值 12.5 亿美元（12/15）",
-        "name": "Doppel",
-        "src": {
-          "label": "Doppel 官方新闻稿：完成 1.5 亿美元 D 轮融资，估值 12.5 亿美元（2026-12-15）",
-          "level": "企业披露",
-          "url": "https://www.doppel.com/company/press-releases/doppel-raises-150m-series-d-at-over-1b-valuation"
-        },
-        "tag": "新晋",
-        "what": "AI 反社工与智能体安全防御"
-      },
-      {
-        "deal": "A 轮 7300 万美元，Vertex Ventures 等参投，CEO 称估值超过 10 亿美元（12/21）",
+        "deal": "完成7300万美元A轮融资，投后估值超10亿美元",
         "name": "Plaud",
         "src": {
-          "label": "Inc.：Plaud 完成 7300 万美元 A 轮融资，估值突破 10 亿美元（2026-12-21）",
-          "level": "媒体转述",
-          "url": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180"
+          "label": "TradedVC：Plaud Secures $73 Million In Series A Funding Round（2026-12-23）",
+          "level": "第三方可核实",
+          "url": "https://traded.co/vc/deal/plaud-secures-73-million-in-series-a-funding-round/"
         },
         "tag": "新晋",
-        "what": "AI 录音纪要硬件与智能体"
-      },
-      {
-        "deal": "连续完成 A3 轮及 Pre-B 轮（中金资本、优必选领投），公司确认跻身独角兽（12/21）",
-        "name": "中科第五纪",
-        "src": {
-          "label": "澎湃新闻：中科第五纪连续完成 A3 及 Pre-B 轮，跻身独角兽行列（2026-12-22）",
-          "level": "媒体转述",
-          "url": "https://www.thepaper.cn/newsDetail_forward_34752120"
-        },
-        "tag": "新晋",
-        "what": "具身大脑与通用工业机器人"
+        "what": "端侧AI录音硬件与语音知识库智能体开发商"
       }
     ],
-    "range": "12月11日—12月23日"
+    "range": "12月19日—12月26日"
   }
 }

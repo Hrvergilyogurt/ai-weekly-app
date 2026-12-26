@@ -1,6 +1,6 @@
 {
-  "asOf": "2026年12月23日",
-  "report": "数据周报 2026-12-23",
+  "asOf": "2026年12月26日",
+  "report": "数据周报 2026-12-26",
   "rows": [
     {
       "amount_yi": 1.08,
@@ -526,7 +526,23 @@
       "valuation_basis": "公司确认跻身独角兽，具体金额与估值未披露（按下限 10 亿美元计）",
       "valuation_yi": 10.0,
       "what": "具身大脑与通用工业机器人"
+    },
+    {
+      "amount_yi": 0.73,
+      "country": "美国",
+      "date": "2026-12-26",
+      "evidence": "已完成7300万美元A轮融资核准，投后估值突破10亿美元",
+      "layer": "应用",
+      "lead": "Vertex Ventures, Carbide Ventures",
+      "name": "Plaud",
+      "report": "数据周报 2026-12-26",
+      "round": "A轮",
+      "source_url": "https://traded.co/vc/deal/plaud-secures-73-million-in-series-a-funding-round/",
+      "status": "名录动态",
+      "valuation_basis": "投后估值",
+      "valuation_yi": 10.0,
+      "what": "端侧AI录音硬件与语音工作流智能体开发商"
     }
   ],
-  "updatedAt": "2026-12-23T18:03:35Z"
+  "updatedAt": "2026-12-26T03:51:36Z"
 }
