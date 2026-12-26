@@ -4,7 +4,7 @@ on:
   schedule:
     # 主调度：北京时间 06:17（UTC 22:17，美股收盘后且避开 UTC 00:xx 拥堵高峰），一次跑完 brief + watch + dchart
     - cron: "17 22 * * *"
-    # 兜底调度：北京时间 09:43（UTC 01:43），若当日简报与今日图表均已生成则 2 秒跳过，否则自动补跑
+    # 兜底调度：北京时间 09:43（UTC 01:43），与主调度共用当日简报、图表和监测面板完成检查
     - cron: "43 1 * * *"
   workflow_dispatch:
     inputs:
@@ -47,39 +47,33 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Decide task
+        id: pick
+        env:
+          MANUAL_TASK: ${{ inputs.task }}
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            echo "task=$MANUAL_TASK" >> "$GITHUB_OUTPUT"
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "task=daily" >> "$GITHUB_OUTPUT"
+          python3 scripts/gen/daily_state.py >> "$GITHUB_OUTPUT"
+
       - name: Setup Python
+        if: steps.pick.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Install Python dependencies
+        if: steps.pick.outputs.skip != 'true'
         run: pip install --quiet jsonschema
-
-      - name: Decide task
-        id: pick
-        run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "task=${{ inputs.task }}" >> "$GITHUB_OUTPUT"
-            echo "skip=false" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "43 1 * * *" ]; then
-            TODAY_BJ=$(TZ=Asia/Shanghai date +%Y-%m-%d)
-            if [ -f "data/briefs/${TODAY_BJ}.json" ] && [ -f "data/dcharts/${TODAY_BJ}.json" ]; then
-              echo "当日 (${TODAY_BJ}) 简报与今日图表均已存在，兜底调度跳过"
-              echo "task=daily" >> "$GITHUB_OUTPUT"
-              echo "skip=true" >> "$GITHUB_OUTPUT"
-            else
-              echo "检测到当日 (${TODAY_BJ}) 缺失更新，兜底调度触发补跑"
-              echo "task=daily" >> "$GITHUB_OUTPUT"
-              echo "skip=false" >> "$GITHUB_OUTPUT"
-            fi
-          else
-            echo "task=daily" >> "$GITHUB_OUTPUT"
-            echo "skip=false" >> "$GITHUB_OUTPUT"
-          fi
 
       - name: Generate content and rebuild docs
         if: steps.pick.outputs.skip != 'true'
         run: |
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then export AI_DAILY_DEDUP=1; fi
           ARGS=("${{ steps.pick.outputs.task }}")
           if [ -n "${{ inputs.day }}" ]; then
             ARGS+=(--day "${{ inputs.day }}")
@@ -90,6 +84,7 @@ jobs:
           python3 -m scripts.gen.run "${ARGS[@]}"
 
       - name: Commit and push if changed
+        if: steps.pick.outputs.skip != 'true'
         run: |
           git config user.name "AI商业周刊 自动采编"
           git config user.email "github-actions[bot]@users.noreply.github.com"
