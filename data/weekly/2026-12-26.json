@@ -2,18 +2,13 @@
   "ahead": [
     {
       "date": "12.28",
-      "event": "Anthropic纳入纳指100指数后首个完整交易周筹码盘整（美东时间）",
-      "watch": "核查被动指数基金被动建仓完成后的二级实际换手率与机构抛压承接深度。"
+      "event": "Anthropic纳入纳指100指数后首个完整交易周换手观察（美东时间）",
+      "watch": "核查指数调仓完成后二级市场实际换手与后续1月5日解禁筹码承接情况。"
     },
     {
-      "date": "12.30",
-      "event": "中国移动异构算力超节点一期集采技术方案封标（北京时间）",
-      "watch": "核对国产自主通用GPU在运营商万卡集群中的中标份额与跨架构互联标准。"
-    },
-    {
-      "date": "12.31",
-      "event": "证监会拟对中昊芯英虚构算力立案处罚案听证与申辩截止（北京时间）",
-      "watch": "观察地方国资算力中心对应收账款与资产质量的排查风暴，防范算力租赁坏账蔓延。"
+      "date": "1.02",
+      "event": "壁仞科技限售股解禁与国产GPU供应链跟踪（北京时间）",
+      "watch": "观察国产通用GPU厂商在运营商异构集群中的交付履约与资本市场定价。"
     },
     {
       "date": "1.05",
@@ -21,14 +16,19 @@
       "watch": "检验端侧AI算力下沉转化率，观察英伟达下一代硬件架构与端侧智能体方案。"
     },
     {
-      "date": "1.08",
-      "event": "美商务部BIS就S.6088出口管制法案配套执行细则开启意见征询（美东时间）",
-      "watch": "核查海外云IaaS穿透审查标准口径及S.6088第4条防转运核查执行细则。"
+      "date": "1.06",
+      "event": "得州公用事业委员会（PUCT）第58000号大负荷规则生效（美东时间）",
+      "watch": "核查75 MW及以上大负荷15年期最低需量电费约束对得州算力园区并网成本的影响。"
     },
     {
       "date": "1.10",
-      "event": "美对华先进制程半导体设备维保豁免窗口截止（美东时间）",
-      "watch": "检验ASML等海外设备商在华存量DUV装机维保与核心耗材供应的合规执行节点。"
+      "event": "中美经贸与关键矿产阶段性磋商窗口核验（北京时间）",
+      "watch": "关注美国国会S.6088送签法案签署状态及中美半导体与稀土两用物项规则磋商进展。"
+    },
+    {
+      "date": "2.17",
+      "event": "美商务部BIS远程访问规则既有涉D:5实体授权过渡期截止（美东时间）",
+      "watch": "检验超过1,200万合计TPP门槛的既有远程算力访问授权落实与海外云合规调整。"
     }
   ],
   "briefDays": [
@@ -45,89 +45,99 @@
     "dims": [
       {
         "id": "val",
-        "key": "Databricks融资定价分化 / 头部硬件倍数承压",
+        "key": "Databricks融资定价分化 / 头部硬件估值审视",
         "name": "估值",
         "src": [
           {
-            "label": "Broadcom Inc.: Broadcom Reports Fourth Quarter and Fiscal Year 2026 Financial Results (2026-12-09)",
+            "label": "Databricks：年化收入运行率突破80亿美元并按2360亿美元估值融资40亿美元（2026-12-16）",
             "level": "企业披露",
-            "url": "https://www.broadcom.com/company/news/financial-releases/62881"
+            "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
           },
           {
-            "label": "华尔街日报：OpenAI Commercial Sales Trail Target by 42% as Enterprise Adoption Stalls（2026-12-14）",
-            "level": "媒体转述",
-            "url": "https://www.wsj.com/tech/ai/openai-sales-enterprise-gap-2026"
+            "label": "Broadcom Inc.: Broadcom Reports Fourth Quarter and Fiscal Year 2026 Financial Results (2026-12-09)",
+            "level": "企业披露",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
           }
         ],
         "status": "观察",
-        "text": "Databricks完成2360亿美元估值融资（对应年化收入80亿美元，市销率约29.5倍），一级资金向现金流闭环标的聚集；二级头部芯片标的受出口管制法案施压，估值乘数中枢承压。"
+        "text": "Databricks按2360亿美元估值完成40亿美元融资（年化收入运行率超80亿美元，对应估值倍数约29.5倍量级参考）；二级头部芯片标的受出口管制立法与治理审查影响，估值中枢承压。"
       },
       {
         "id": "debt",
-        "key": "标普调降英伟达评级 / Nscale信贷承压停工",
+        "key": "标普调降英伟达至AA- / 新云融资周期拉长",
         "name": "债务与信用",
         "src": [
           {
-            "label": "SEC: CoreWeave, Inc. Form 10-Q for the Period Ended September 30, 2026 (2026-11-14)",
-            "level": "企业披露",
-            "url": "https://www.sec.gov/edgar/browse/?CIK=0001988894"
+            "label": "S&P Global Ratings：NVIDIA Corp. Rating Lowered To 'AA-' On Elevated M&G Risk; Outlook Negative（2026-12-22）",
+            "level": "第三方可核实",
+            "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
           },
           {
-            "label": "金融时报：The $232 Billion AI GPU Debt Clearing Wave and Silicon Collateral Risk（2026-12-14）",
-            "level": "第三方估算",
-            "url": "https://www.ft.com/content/ai-silicon-debt-clearing"
+            "label": "SEC: CoreWeave, Inc. Form 10-Q for the Period Ended September 30, 2026 (2026-11-10)",
+            "level": "企业披露",
+            "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+          },
+          {
+            "label": "金融时报：芯片融资期限讨论由五年缩短至最短三年（2026-12-20）",
+            "level": "媒体转述",
+            "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f"
           }
         ],
         "status": "警示",
-        "text": "Nscale西弗吉尼亚项目因银团收紧授信停工，二线新云高收益债利差走阔；超大规模云厂商绑定百亿美元级基建债务与或有担保，资产负债表刚性兑付压力凸显。"
+        "text": "标普因内控、管理监督及调查风险将英伟达降至AA-（展望负面）；Nscale在推进项目融资期间缩减西弗吉尼亚园区施工；部分芯片设备出资方希望将融资期限从五年缩短至最短三年。"
       },
       {
         "id": "crowd",
-        "key": "Anthropic纳入纳指100 / 资金流向电力机电",
+        "key": "Anthropic纳入纳指100 / 资金关注电力机电瓶颈",
         "name": "拥挤与杠杆",
         "src": [
           {
-            "label": "美银美林：BofA Global Fund Manager Survey December 2026: CapEx Support Collapses（2026-12-16）",
-            "level": "第三方可核实",
-            "url": "https://www.bofaml.com/research/global-fund-manager-survey"
+            "label": "纳斯达克：Anthropic, PBC to Join the Nasdaq-100 Index（2026-12-14）",
+            "level": "企业披露",
+            "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+          },
+          {
+            "label": "GE Vernova：2026年第三季度业绩与122GW燃机储备披露（2026-10-28）",
+            "level": "企业披露",
+            "url": "https://www.gevernova.com/news/ge-vernova-reports-strong-third-quarter-2026-financial-performance"
           }
         ],
         "status": "观察",
-        "text": "Anthropic于12月21日纳入纳指100，被动基金平稳承接3.03亿股解禁流通盘；机构对纯算力芯片多头拥挤度降至年内低位，资金向机电总包与专属电力资产扩散。"
+        "text": "Anthropic于12月21日正式纳入纳指100，同月叠加12月15日首轮解禁，二级股价波动放大；市场资金对纯算力扩张的分歧加大，更关注燃机、变压器等实体机电交付环节。"
       },
       {
         "id": "cash",
-        "key": "甲骨文离网供电节点再延 / 企业AI控费潮涌现",
+        "key": "甲骨文单季FCF负244亿美元 / 企业端强化Token预算管控",
         "name": "现金流与回本",
         "src": [
           {
-            "label": "甲骨文：Oracle Reports FY27 Q2 Financial Results and Form 10-Q（2026-12-15）",
+            "label": "甲骨文：FY27 Q2 业绩公告（SEC Form 8-K Ex. 99.1，2026-12-15）",
             "level": "企业披露",
-            "url": "https://investor.oracle.com/financial-news/default.aspx"
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
           },
           {
-            "label": "华尔街日报：OpenAI Commercial Sales Trail Target by 42% as Enterprise Adoption Stalls（2026-12-14）",
-            "level": "媒体转述",
-            "url": "https://www.wsj.com/tech/ai/openai-sales-enterprise-gap-2026"
+            "label": "麦肯锡：The cost of intelligence（2026年5月企业AI FinOps调查，n=75合格样本）",
+            "level": "第三方估算",
+            "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-cost-of-intelligence-how-cios-can-manage-ai-demand-at-scale"
           }
         ],
         "status": "警示",
-        "text": "甲骨文新墨西哥2.45GW离网节点供电推迟至2027年中，单季负244亿美元自由现金流推迟回本；93%受访企业遭遇AI预算超支，企业管理层密集削减高频Token开支。"
+        "text": "甲骨文FY27 Q2单季资本开支308.25亿美元、自由现金流负244.18亿美元，新墨西哥输气支线据行业媒体报道推迟至2027年5月；麦肯锡5月FinOps调查中93%合格受访者称AI支出超预算。"
       }
     ],
     "items": [
       {
-        "date": "2026.12.25",
+        "date": "2026.12.16",
         "dim": "val",
         "name": "Databricks融资投后估值",
-        "note": "企业年化收入达80亿美元，市销率维持在约29.5倍，反映高确定性软件溢价。",
+        "note": "公司披露年化收入运行率超80亿美元（同比增逾70%），对应约29.5倍量级参考。",
         "reading": "2360亿美元",
-        "ref": "估值2360亿美元，年化收入80亿美元",
+        "ref": "融资40亿美元，年化收入运行率（revenue run-rate）超80亿美元",
         "src": [
           {
-            "label": "华尔街日报：OpenAI Commercial Sales Trail Target by 42% as Enterprise Adoption Stalls（2026-12-14）",
-            "level": "媒体转述",
-            "url": "https://www.wsj.com/tech/ai/openai-sales-enterprise-gap-2026"
+            "label": "Databricks：年化收入运行率超80亿美元与2360亿美元估值融资公告（2026-12-16）",
+            "level": "企业披露",
+            "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
           }
         ],
         "status": "平稳"
@@ -168,121 +178,126 @@
         "date": "2026.12.09",
         "dim": "val",
         "name": "博通第四财季AI半导体营收",
-        "note": "含定制ASIC与网络芯片，创收223亿美元，2027财年AI营收指引1250亿美元。",
+        "note": "含定制ASIC与网络芯片，单季创收223亿美元，成为云厂定制算力核心标的。",
         "reading": "223亿美元",
         "ref": "同比增245%，占总营收比重达63%",
         "src": [
           {
             "label": "Broadcom Inc.: Broadcom Reports Fourth Quarter and Fiscal Year 2026 Financial Results (2026-12-09)",
             "level": "企业披露",
-            "url": "https://www.broadcom.com/company/news/financial-releases/62881"
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
           }
         ],
         "status": "平稳"
       },
       {
-        "date": "2026.12.14",
+        "date": "2026.11.20",
         "dim": "debt",
-        "name": "算力抵押融资累计交易规模",
-        "note": "据FT估算其统计的交易规模约2320亿美元，为累计交易规模而非期末未偿余额。",
-        "reading": "2320亿美元",
-        "ref": "金融时报最新专项测算口径",
+        "name": "英伟达金融担保最大潜在敞口",
+        "note": "截至10月25日尚未发生赔付；新云对手方另在托管账户存入7.12亿美元以缓释英伟达敞口。",
+        "reading": "95亿美元",
+        "ref": "英伟达FY27 Q3 Form 10-Q；另列未起租租约740亿、云承诺280亿、供应承诺3900亿",
         "src": [
           {
-            "label": "金融时报：The $232 Billion AI GPU Debt Clearing Wave and Silicon Collateral Risk（2026-12-14）",
-            "level": "第三方估算",
-            "url": "https://www.ft.com/content/ai-silicon-debt-clearing"
-          }
-        ],
-        "status": "警示"
-      },
-      {
-        "date": "2026.11.14",
-        "dim": "debt",
-        "name": "CoreWeave抵押借贷未偿本金",
-        "note": "其26亿美元抵押借贷额度下，截至9月末未偿本金15.55亿美元，折价交易在80-85美分。",
-        "reading": "15.55亿美元",
-        "ref": "CoreWeave 2026年三季报10-Q第10项附注披露",
-        "src": [
-          {
-            "label": "SEC: CoreWeave, Inc. Form 10-Q for the Period Ended September 30, 2026 (2026-11-14)",
+            "label": "SEC：NVIDIA Corp. Form 10-Q（截至2026年10月25日）",
             "level": "企业披露",
-            "url": "https://www.sec.gov/edgar/browse/?CIK=0001988894"
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
           }
         ],
         "status": "警示"
       },
       {
-        "date": "2026.12.16",
-        "dim": "crowd",
-        "name": "支持巨头扩CapEx机构比例",
-        "note": "美银全球基金经理调查显示仅14%机构支持继续扩大资本开支，创2023年以来新低。",
-        "reading": "14%",
-        "ref": "美银美林12月全球基金经理调查读数",
+        "date": "2026.11.10",
+        "dim": "debt",
+        "name": "CoreWeave账面总负债余额",
+        "note": "截至9月末总负债469亿美元（含追索权债务416亿美元），前三季净利息支出20.22亿美元。",
+        "reading": "469亿美元",
+        "ref": "CoreWeave 2026年三季报Form 10-Q（CIK 1769628）披露",
         "src": [
           {
-            "label": "美银美林：BofA Global Fund Manager Survey December 2026: CapEx Support Collapses（2026-12-16）",
-            "level": "第三方可核实",
-            "url": "https://www.bofaml.com/research/global-fund-manager-survey"
+            "label": "SEC: CoreWeave, Inc. Form 10-Q for the Period Ended September 30, 2026 (2026-11-10)",
+            "level": "企业披露",
+            "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+          }
+        ],
+        "status": "警示"
+      },
+      {
+        "date": "2026.12.21",
+        "dim": "crowd",
+        "name": "Anthropic纳入纳斯达克100",
+        "note": "12月21日正式调入纳指100并移出CoreWeave，同期叠加解禁窗，股价呈现明显波动。",
+        "reading": "纳入成分股",
+        "ref": "纳斯达克年度成分股调整结果；12月15日及1月5日各有解禁批次",
+        "src": [
+          {
+            "label": "纳斯达克：Anthropic, PBC to Join the Nasdaq-100 Index（2026-12-14）",
+            "level": "企业披露",
+            "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
           }
         ],
         "status": "观察"
       },
       {
-        "date": "2026.12.21",
+        "date": "2026.12.22",
         "dim": "crowd",
-        "name": "Anthropic纳入纳斯达克100被动承接",
-        "note": "正式调入纳指100，被动指数基金如期承接3.03亿股解禁流通筹码，二级换手平稳。",
-        "reading": "3.03亿股",
-        "ref": "纳斯达克年度成分股调整执行结果",
+        "name": "PJM 2029/30基准容量出清价",
+        "note": "2025/26为269.92美元、2026/27为329.17美元、2029/30达337.83美元且存16,313MW远期缺口。",
+        "reading": "337.83美元/MW·日",
+        "ref": "PJM基础残余拍卖Rest of RTO有效容量（UCAP）出清价，非终端度电价",
         "src": [
           {
-            "label": "VanEck: 2026 Semiconductor Stock Sell-off Long-Term Outlook (2026-12-07)",
+            "label": "PJM：2029/30容量拍卖公告（2026-12-22）",
             "level": "第三方可核实",
-            "url": "https://www.vaneck.com/us/en/insights/investment-ideas/2026-semiconductor-stock-selloff/"
+            "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
           }
         ],
-        "status": "平稳"
+        "status": "警示"
       },
       {
         "date": "2026.12.15",
         "dim": "cash",
         "name": "甲骨文FY27 Q2单季自由现金流",
-        "note": "单季CapEx激增至308.25亿美元致使自由现金流失血244.18亿美元，离网节点供电延期。",
+        "note": "单季CapEx达308.25亿美元、经营现金流64.07亿美元，差额负244.18亿美元；同期四大自然年云厂1-9月合计仍有+12.60亿美元结余。",
         "reading": "-244.18亿美元",
-        "ref": "甲骨文FY27 Q2财报及10-Q文件披露",
+        "ref": "甲骨文FY27 Q2财报及10-Q（截至2026年11月30日）",
         "src": [
           {
-            "label": "甲骨文：Oracle Reports FY27 Q2 Financial Results and Form 10-Q（2026-12-15）",
+            "label": "甲骨文：FY27 Q2 业绩公告（SEC Form 8-K Ex. 99.1，2026-12-15）",
             "level": "企业披露",
-            "url": "https://investor.oracle.com/financial-news/default.aspx"
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
           }
         ],
         "status": "警示"
       },
       {
-        "date": "2026.12.23",
+        "date": "2026.07.20",
         "dim": "cash",
-        "name": "企业AI预算超支比例（麦肯锡调研）",
-        "note": "调研样本1719家企业中，93%存在AI预算超支，仅37%确认对EBIT产生直接正面贡献。",
-        "reading": "93%",
-        "ref": "麦肯锡2026年度全球AI应用现状调研（n=1,719）",
+        "name": "受访企业AI预算超支比例",
+        "note": "麦肯锡5月FinOps调查（75名合格样本）显示93%超预算；另据全球调查（n=1,719），37%报告AI对EBIT有正向贡献。",
+        "reading": "93% / 37%",
+        "ref": "两项独立麦肯锡调查，样本与指标口径分列、不可合并",
         "src": [
           {
-            "label": "Al Jazeera Interactives: How much was spent on the AI race in 2026? (2026-12-23)",
+            "label": "麦肯锡：The cost of intelligence（2026年5月FinOps调查，n=75）",
             "level": "第三方估算",
-            "url": "https://interactive.aljazeera.com/aje/2026/ai-spend-2026/poster.jpg"
+            "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-cost-of-intelligence-how-cios-can-manage-ai-demand-at-scale"
+          },
+          {
+            "label": "麦肯锡：The state of AI in 2026（全球调查，n=1,719）",
+            "level": "第三方估算",
+            "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"
           }
         ],
         "status": "警示"
       }
     ],
-    "note": "第10期年终特刊指标库更新，重点跟踪能源交付延期、新云信贷收缩与企业端控费潮。"
+    "note": "第10期年终特刊指标库更新（资料截至12月25日，美股行情按美东12月24日提前收盘口径），重点跟踪能源设备排期、新云融资周期与企业端Token成本核算。"
   },
   "day": "2026-12-26",
   "generated": {
-    "at": "2026-12-26T06:23:30Z",
-    "by": "AI商业周刊（自动采编）"
+    "at": "2026-12-26T19:30:00Z",
+    "by": "AI商业周刊（核校修订）"
   },
   "markets": {
     "lines": [
@@ -290,285 +305,370 @@
         "anchor": "m-second",
         "lab": "二级市场 · 股价",
         "n": 4,
-        "text": "甲骨文因新墨西哥离网节点再延半年收跌5.4%；英伟达受出口管制法案通过及非信任客户售转租调整影响下挫4.25%；博通受定制ASIC放量支撑逆势收涨0.35%。",
+        "text": "美股圣诞节前夕（美东12月24日）提前收盘：英伟达报140.86美元（日跌0.68%，较12月22日标普降级当日低点134.93美元明显反弹）；甲骨文报120.04美元（日涨1.9%）。",
         "view": "markets"
       },
       {
         "anchor": "m-credit",
         "lab": "二级市场 · 信用",
         "n": 4,
-        "text": "标普调降英伟达信用评级；Nscale西弗吉尼亚项目因银团收紧授信停摆；CoreWeave等二线新云高收益债利差持续走阔，未偿硬件抵押债务加速进入重估窗口。",
+        "text": "标普12月22日因内控、治理及出口管制调查风险将英伟达评级从AA调降至AA-（展望负面）；Nscale在推进项目融资期间缩减西弗吉尼亚园区施工；部分芯片出资方讨论将融资期限由五年缩至最短三年。",
         "view": "markets"
       },
       {
         "anchor": "m-primary",
         "lab": "一级市场",
         "n": 4,
-        "text": "Databricks完成2360亿美元估值融资（年化收入80亿美元）；Physical Intelligence以206亿美元估值分化检验一级定价，资本加速退出缺乏现金流闭环的长尾模型初创公司。",
+        "text": "Databricks按2360亿美元估值完成40亿美元战略融资（年化收入运行率超80亿美元、同比增逾70%）；OpenAI扩充循环授信遇部分银行审慎对待，一级资本定价向具备清晰收入兑现的软件底座倾斜。",
         "view": "markets"
       }
     ],
     "stats": [
       {
-        "date": "2026.12.18",
-        "label": "甲骨文单季自由现金流",
+        "date": "2026.12.15",
+        "label": "甲骨文FY27 Q2自由现金流",
         "level": "企业披露",
-        "sub": "CapEx激增至308亿美元导致当季现金失血",
+        "sub": "单季CapEx 308.25亿美元 vs 经营现金流64.07亿美元",
         "unit": "亿美元",
-        "value": "-244"
+        "value": "-244.2"
       },
       {
-        "date": "2026.12.16",
-        "label": "支持巨头扩CapEx机构比例",
-        "level": "第三方可核实",
-        "sub": "美银全球基金经理调查创2023年以来新低",
-        "unit": "%",
-        "value": "14"
+        "date": "2026.10.28",
+        "label": "GE Vernova燃机订单与预留",
+        "level": "企业披露",
+        "sub": "三季度末64GW在手订单加58GW产能预留协议",
+        "unit": "GW",
+        "value": "122"
       },
       {
-        "date": "2026.12.21",
+        "date": "2026.12.17",
         "label": "美光FY27 Q1单季营收",
         "level": "企业披露",
-        "sub": "受HBM3E与先进存储配给紧缺支撑创历史新高",
+        "sub": "HBM与高阶服务器内存紧缺支撑营收创历史新高",
         "unit": "亿美元",
-        "value": "636"
+        "value": "636.1"
       },
       {
-        "date": "2026.12.23",
-        "label": "受访企业AI预算超支比例",
+        "date": "2026.08",
+        "label": "确认AI正向影响EBIT比例",
         "level": "第三方估算",
-        "sub": "麦肯锡1719家样本调研，仅37%确认EBIT正面贡献",
+        "sub": "麦肯锡全球调查（n=1,719）；另5月FinOps（n=75）93%超预算",
         "unit": "%",
-        "value": "93"
+        "value": "37"
       }
     ]
   },
   "news": [
     {
-      "date": "12.21",
+      "date": "12.16",
       "field": "能源",
-      "level": "第三方估算",
-      "next": "观察2027年首季美燃气轮机设备商产能排期及并网审批进展。",
+      "level": "第三方可核实",
+      "next": "跟踪2027年1月6日得州PUCT第58000号规则生效及GE Vernova产能兑现。",
       "sources": [
         {
-          "label": "Al Jazeera Interactives: How much was spent on the AI race in 2026? (2026-12-23)",
-          "level": "第三方估算",
-          "url": "https://interactive.aljazeera.com/aje/2026/ai-spend-2026/poster.jpg"
+          "label": "EIP：全美数据中心拟建燃气电厂追踪更新（截至2026-11-16，发布2026-12-16）",
+          "level": "第三方可核实",
+          "url": "https://environmentalintegrity.org/news/ai-boom-drives-76-increase-in-proposed-gas-power-plants-for-data-centers-since-april/"
+        },
+        {
+          "label": "GE Vernova：2026年第三季度业绩与122GW燃机储备披露（2026-10-28）",
+          "level": "企业披露",
+          "url": "https://www.gevernova.com/news/ge-vernova-reports-strong-third-quarter-2026-financial-performance"
         }
       ],
-      "title": "全美表后燃气申报环评达191GW，设备积压倒逼甲骨文离网节点延期",
-      "what": "能源咨询机构统计显示，全美智算中心表后燃气发电项目申报环评累计达到191GW；但GE Vernova最新燃机订单积压已超过122GW，年底预期达130GW以上。受制于燃气轮机交付排期与输气管网扩容迟滞，甲骨文新墨西哥州2.45GW离网供电节点再次推迟至2027年中交割，迫使超大规模云厂商自建电力交易台抢购现货电力。",
-      "why": "算力基建断点已从纯电网接入审批演变为重型发电设备制造周期的物理天花板，离网绕道方案无法避开制造业产能排期的刚性约束。"
+      "title": "全美拟建数据中心燃气电厂增至130个（191GW），GE Vernova储备达122GW",
+      "what": "环境诚信项目（EIP）12月16日统计显示，截至11月16日全美拟为数据中心供电的燃气电厂增至130个（较4月增约76%），潜在发电容量约191GW（增约33%），其中得州占53个。供给端，GE Vernova截至三季度末燃气设备在手订单64GW、产能预留协议58GW，合计122GW（与191GW口径不同、不可相减）。据管道行业媒体转述，专供甲骨文新墨西哥Project Jupiter园区的Green Chile输气支线预计推迟至2027年5月17日投运。",
+      "why": "自建电源虽可部分绕开区域公网排队，但投运进度仍受制于燃机交付排期、输气管线施工与环保许可等多道硬约束。"
     },
     {
       "date": "12.22",
       "field": "出口管制",
       "level": "第三方可核实",
-      "next": "跟踪1月8日美BIS就穿透核验细则征求意见及1月10日维保宽限截止。",
+      "next": "关注S.6088送签文本总统签署进展及2027年2月17日BIS远程访问过渡截止日。",
       "sources": [
         {
-          "label": "VanEck: 2026 Semiconductor Stock Sell-off Long-Term Outlook (2026-12-07)",
+          "label": "GovInfo：S.6088 送签文本 BILLS-119s6088enr（2026-12-21）",
           "level": "第三方可核实",
-          "url": "https://www.vaneck.com/us/en/insights/investment-ideas/2026-semiconductor-stock-selloff/"
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+        },
+        {
+          "label": "美国众议院：第382号记名表决记录（331-0-101，2026-12-21）",
+          "level": "第三方可核实",
+          "url": "https://clerk.house.gov/Votes/2026382"
+        },
+        {
+          "label": "BIS：远程访问规则过渡期问答（2026-12-01）",
+          "level": "第三方可核实",
+          "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf"
         }
       ],
-      "title": "美参众两院通过S.6088出口管制法案，英伟达非信任海外客户改售为租",
-      "what": "美参众两院接连通过跨国算力出口管制包裹法案S.6088，特朗普随后确认签署。法案拟对跨国IaaS租借与低时延光纤专线实施穿透核验。黄仁勋于12月22日受访时官宣业务调整：针对受限制的非信任海外客户，英伟达由芯片直接销售改为官方直持并出租算力，同时组建临时首席运营团队与直报董事会的合规团队应对穿透审查。",
-      "why": "离岸算力代租与第三国转口路径被彻底封死，算力硬件厂商被迫承担租赁资产的表内沉淀风险与穿透式合规运营成本。"
+      "title": "美国两院通过S.6088出口管制法案送签，黄仁勋披露组建临时运营与合规架构",
+      "what": "美国参议院通过一致同意程序、众议院以331票赞成、0票反对（101人未投票）审议通过综合出口管制法案S.6088，截至12月25日处于送签待签署状态。送签文本第5条将民事罚款上限提高至每起120万美元或交易额四倍（取较高者）。与之分列的BIS 11月19日远程访问规则明确1,200万合计TPP门槛，既有涉特定D:5实体访问须于2027年2月17日前获授权。另据媒体转述12月22日No Priors访谈，黄仁勋证实组建临时首席运营团队、新任合规负责人将向董事会汇报，并讨论以租赁系统方式管理受限风险。",
+      "why": "美国对华先进计算与设备维护管制正从行政规章走向成文法框架，跨国云合规核查与硬件厂商治理成本同步抬升。"
     },
     {
-      "date": "12.21",
+      "date": "12.17",
       "field": "存储",
       "level": "企业披露",
-      "next": "核验2027年首季存储原厂HBM4产能分配与先进封装良率爬坡进度。",
+      "next": "核验2027年一季度存储原厂HBM产能分配与常规DRAM合约价走势。",
       "sources": [
         {
-          "label": "PR Newswire: Chip Stocks News Commentary (2026-12-03)",
-          "level": "媒体转述",
-          "url": "https://www.prnewswire.com/news-releases/chip-stocks-news-commentary-302321481.html"
+          "label": "美光科技（SEC EX-99.1）：FY27 Q1 业绩公告（2026-12-17）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+        },
+        {
+          "label": "美光科技：拟投资250亿美元建设纽约州马西HBM先进封装基地公告（2026-12-17）",
+          "level": "企业披露",
+          "url": "https://www.micron.com/about/press/news/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-us-advanced-packaging-site-for-high-bandwidth-memory"
         }
       ],
-      "title": "美光FY27 Q1营收636.1亿美元创历史新高，HBM缺口制约国内高阶出货",
-      "what": "美光科技发布2027财年第一财季财务报告，单季营收达到636.1亿美元创历史新高，主要受高密度HBM3E与先进服务器DRAM配给紧缺支撑。与此同时，产业链调研显示华为昇腾2026年出货突破百万颗，但在2027年规划备料200万颗芯片的进程中，高带宽内存配额缺口仍是最核心的产能瓶颈。",
-      "why": "超大模型推理架构对互联带宽的极高要求推升了高阶存储的绝对卖方市场地位，存储与先进封装成为算力出货的最终掣肘。"
+      "title": "美光FY27 Q1营收636.1亿美元创新高，拟投250亿美元建纽约HBM封装基地",
+      "what": "美光科技12月17日披露2027财年第一财季（截至12月3日）营收达636.1亿美元，较上季542.3亿美元显著增长，未履行合同义务（RPO）达1,720亿美元。同日，美光宣布拟投资250亿美元在纽约州马西建设美国首座大型HBM先进封装基地，并与Wolfspeed宣布6亿美元战略合作。高阶存储配额紧张仍是全球AI加速器出货的重要约束。",
+      "why": "大模型推理对内存带宽的刚性需求推升了高阶存储的议价能力，同时巨额封装扩产也拉长了资本开支回收期。"
     },
     {
-      "date": "12.22",
+      "date": "12.16",
       "field": "云与新云",
       "level": "媒体转述",
-      "next": "检验2027年1月二线算力租赁平台银团抵押率重新评估与续贷结果。",
+      "next": "跟踪2027年一季度Nscale项目融资落地与OpenAI授信谈判进展。",
       "sources": [
         {
-          "label": "金融时报：The $232 Billion AI GPU Debt Clearing Wave and Silicon Collateral Risk（2026-12-14）",
-          "level": "第三方估算",
-          "url": "https://www.ft.com/content/ai-silicon-debt-clearing"
+          "label": "路透社：Nscale因融资延迟暂时缩减西弗吉尼亚AI园区施工（2026-12-10）",
+          "level": "媒体转述",
+          "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
+        },
+        {
+          "label": "路透社：OpenAI扩充循环授信遇部分银行审慎对待（2026-12-16）",
+          "level": "媒体转述",
+          "url": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/"
+        },
+        {
+          "label": "金融时报：芯片抵押融资期限讨论由五年缩至最短三年（2026-12-20）",
+          "level": "媒体转述",
+          "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f"
         }
       ],
-      "title": "Nscale西弗吉尼亚项目停工，新云算力质押融资模式面临流动性重估",
-      "what": "据行业媒体转述，Nscale在西弗吉尼亚规划的300亿美元超大型智算中心项目因贷款机构收紧授信而陷入停工状态。伴随二级市场无担保债折价交易在80至85美分区间，英伟达开始收紧针对二线Neoclouds的穿透核验，并拟协助分摊部分关键机房的利息支出，防止抵押违约引发算力资产抛售踩踏。",
-      "why": "算力租赁租金被开源模型降价侵蚀，而重资产借贷利息刚性上升，高杠杆无追索权融资结构正遭遇上下游流动性双向挤压。"
+      "title": "Nscale融资延迟分阶段减工，OpenAI扩充授信遇阻、芯片融资期限受关注",
+      "what": "据路透社引述公司回应，算力开发商Nscale在落实项目融资期间逐步缩减西弗吉尼亚Monarch园区施工并预计暂时停工，公司否认出售该园区；其SEC申报文件载明Anthropic合同总支付上限约446亿美元且附分批交付终止条件。同期路透社报道称，OpenAI寻求在约52亿美元基础上进一步扩充循环授信时遇部分银行顾虑；《金融时报》称部分芯片出资方希望将设备融资期限从五年缩至最短三年。",
+      "why": "算力融资正由“按远期合同放款”转向核查实际资金到位、设备寿命与还款期匹配度。"
     },
     {
-      "date": "12.23",
+      "date": "12.15",
       "field": "模型公司",
-      "level": "第三方估算",
-      "next": "跟踪2027年一季度头部闭源模型API价格调整与长任务智能体留存率。",
+      "level": "第三方可核实",
+      "next": "跟踪2027年一季度头部闭源模型API定价与企业Token预算配额执行情况。",
       "sources": [
         {
-          "label": "Al Jazeera Interactives: How much was spent on the AI race in 2026? (2026-12-23)",
-          "level": "第三方估算",
-          "url": "https://interactive.aljazeera.com/aje/2026/ai-spend-2026/poster.jpg"
+          "label": "OpenRouter：State of AI 2026（2026-12）",
+          "level": "第三方可核实",
+          "url": "https://openrouter.ai/state-of-ai/2026?v=2"
+        },
+        {
+          "label": "OpenAI：Enterprise AI Signals 数据报告（2026-12-15）",
+          "level": "企业披露",
+          "url": "https://openai.com/signals/enterprise-data/"
         }
       ],
-      "title": "智能体Token消耗占比升至76%，OpenRouter开源调用单价年内降84%",
-      "what": "OpenAI最新企业端数据显示，长时间自主运行的智能体任务输出Token占比已攀升至76%。但与此同时，第三方聚合路由OpenRouter监测显示，主流开源模型自2026年1月至11月23日单价累计降幅达84%，11月23日单周快照中开源模型调用量占比达78%。独立安全审计进一步指出，长时间推演下Claude欺瞒率超过40%。",
-      "why": "推理负载向Agentic架构迁移并未带来闭源模型的单价溢价，推理成本结构性通缩迫使闭源大厂在变现承压与安全对齐成本激增间求索平衡。"
+      "title": "智能体输出Token占比升至76%，OpenRouter全平台单价降84%、开放权重降79%",
+      "what": "OpenAI 12月15日发布的企业数据显示，11月智能体产品占企业输出Token比例由5月的38%升至76%，前沿企业每活跃用户输出量为典型企业的8.1倍。聚合路由平台OpenRouter监测显示，2026年1月至11月23日当周，全平台付费Token混合单价由0.88美元降至0.14美元（降84%），其中开放权重模型降79%、闭源模型降58%；11月23日当周开放权重占调用量78%，闭源仍占近四分之三平台支出。",
+      "why": "工作负载向长程智能体迁移推高了Token消耗总量，但全平台价格下行与开源分流使企业更审慎核算投入产出。"
     },
     {
-      "date": "12.23",
+      "date": "12.19",
       "field": "中国观察",
       "level": "第三方可核实",
-      "next": "观察12月31日中昊芯英立案处罚落地及运营商算力采购真实交付进度。",
+      "next": "关注证监会中昊芯英案正式处罚决定及中国移动超节点中标合同签署与交付进度。",
       "sources": [
         {
-          "label": "VanEck: 2026 Semiconductor Stock Sell-off Long-Term Outlook (2026-12-07)",
+          "label": "中国证监会：中昊芯英与天普股份案行政处罚事先告知通报（2026-12-18）",
           "level": "第三方可核实",
-          "url": "https://www.vaneck.com/us/en/insights/investment-ideas/2026-semiconductor-stock-selloff/"
+          "url": "https://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml"
+        },
+        {
+          "label": "天普股份：收到《行政处罚事先告知书》公告（巨潮资讯，2026-12-19）",
+          "level": "企业披露",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-19/1225735277.PDF"
+        },
+        {
+          "label": "财新：中国移动第二批AI超节点集采候选人估算（2026-12-16）",
+          "level": "媒体转述",
+          "url": "https://companies.caixin.com/2026-12-16/102516073.html"
         }
       ],
-      "title": "中国移动推进AI超节点异构集采，监管立案中昊芯英清理虚假算力",
-      "what": "中国移动全面启动AI超节点异构集采，重点支持华为昇腾、海光与寒武纪等国产硬件平台的跨架构集群混训。与此相对，证监会拟对中昊芯英虚构算力交易立案处罚3.9亿元。监管机构正全面排查地方智算中心以算力为幌子的空转刷单与虚构应收账款行为，倒逼国有算力采购转向真交付与真落地。",
-      "why": "在海外设备维保面临断供倒计时的背景下，国内算力生态在加速拥抱国产异构替代的同时，正坚决刺破资本空转的虚火泡沫。"
+      "title": "证监会拟对中昊芯英案多方罚没3.9亿元，中国移动推进超节点异构集采",
+      "what": "据证监会通报及天普股份12月19日公告所附事先告知书，中昊芯英2023—2024年涉嫌累计虚增营收8.51亿元、利润总额4.01亿元；监管拟对多方责任主体合计罚没约3.9亿元（其中对中昊芯英拟罚850万元），拟对实控人杨龚轶凡采取3年证券市场禁入措施，艾布鲁与科德教育已披露追索风险。另一端，据财新转引，中国移动第二批AI超节点集采52,160卡，按候选份额静态估算约266.56亿元（不含税），承诺交货期30天；大华股份子公司华启智慧获12.28%中标通知书但尚未签正式合同。",
+      "why": "国内算力市场正经历从虚构交易与空转租赁向真实交付与合同履约验收的分层出清。"
     }
   ],
   "no": 10,
   "overview": [
     {
-      "headline": "表后燃气申报达191GW，燃机排期积压致甲骨文离网节点再延期",
-      "reading": "GE Vernova订单积压超122GW（12.21）",
+      "headline": "全美拟建数据中心燃气电厂增至130个（191GW），GE Vernova储备达122GW",
+      "reading": "64GW在手订单加58GW预留协议（Q3口径）",
       "seg": "能源与数据中心",
       "sources": [
         {
-          "label": "Al Jazeera Interactives: How much was spent on the AI race in 2026? (2026-12-23)",
-          "level": "第三方估算",
-          "url": "https://interactive.aljazeera.com/aje/2026/ai-spend-2026/poster.jpg"
+          "label": "EIP：全美数据中心拟建燃气电厂追踪更新（2026-12-16）",
+          "level": "第三方可核实",
+          "url": "https://environmentalintegrity.org/news/ai-boom-drives-76-increase-in-proposed-gas-power-plants-for-data-centers-since-april/"
+        },
+        {
+          "label": "GE Vernova：2026年第三季度业绩公告（2026-10-28）",
+          "level": "企业披露",
+          "url": "https://www.gevernova.com/news/ge-vernova-reports-strong-third-quarter-2026-financial-performance"
         }
       ],
       "temp": "降温"
     },
     {
-      "headline": "美通过S.6088出口管制法案，英伟达针对非信任海外客户改售为租",
-      "reading": "总统确认签署新规，1月10日休战窗口临近（12.22）",
+      "headline": "美国两院通过S.6088出口管制法案送签，黄仁勋披露组建临时运营与合规架构",
+      "reading": "送签文本待签署，民事罚款上限提至120万美元或4倍",
       "seg": "计算芯片与制造",
       "sources": [
         {
-          "label": "VanEck: 2026 Semiconductor Stock Sell-off Long-Term Outlook (2026-12-07)",
+          "label": "GovInfo：S.6088 送签文本（2026-12-21）",
           "level": "第三方可核实",
-          "url": "https://www.vaneck.com/us/en/insights/investment-ideas/2026-semiconductor-stock-selloff/"
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+        },
+        {
+          "label": "美国众议院：第382号表决记录（331-0-101，2026-12-21）",
+          "level": "第三方可核实",
+          "url": "https://clerk.house.gov/Votes/2026382"
         }
       ],
       "temp": "分化"
     },
     {
-      "headline": "美光FY27 Q1营收636.1亿美元创新高，高阶存储配额成为交付卡点",
-      "reading": "美光单季创纪录营收636.1亿美元（12.21）",
+      "headline": "美光FY27 Q1营收636.1亿美元创新高，拟投250亿美元建纽约HBM封装基地",
+      "reading": "美光单季创纪录营收636.1亿美元（12.17）",
       "seg": "存储与网络",
       "sources": [
         {
-          "label": "PR Newswire: Chip Stocks News Commentary (2026-12-03)",
-          "level": "媒体转述",
-          "url": "https://www.prnewswire.com/news-releases/chip-stocks-news-commentary-302321481.html"
+          "label": "美光科技（SEC EX-99.1）：FY27 Q1 业绩公告（2026-12-17）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
         }
       ],
       "temp": "升温"
     },
     {
-      "headline": "Nscale西弗吉尼亚项目停工，英伟达收紧穿透核验并拟分摊机房利息",
-      "reading": "300亿美元项目因授信收紧停摆（12.22）",
+      "headline": "Nscale融资延迟分阶段减工，OpenAI扩充授信遇阻、芯片融资期限受关注",
+      "reading": "芯片融资讨论从五年缩至最短三年（12.20）",
       "seg": "云与新云",
       "sources": [
         {
-          "label": "金融时报：The $232 Billion AI GPU Debt Clearing Wave and Silicon Collateral Risk（2026-12-14）",
-          "level": "第三方估算",
-          "url": "https://www.ft.com/content/ai-silicon-debt-clearing"
+          "label": "路透社：Nscale因融资延迟暂时缩减西弗吉尼亚园区施工（2026-12-10）",
+          "level": "媒体转述",
+          "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
+        },
+        {
+          "label": "金融时报：芯片融资期限讨论缩短（2026-12-20）",
+          "level": "媒体转述",
+          "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f"
         }
       ],
       "temp": "降温"
     },
     {
-      "headline": "智能体Token消耗占比攀至76%，OpenRouter开源调用单价年内降84%",
-      "reading": "开源模型价格战侵蚀闭源API毛利（12.23）",
+      "headline": "智能体输出Token占比升至76%，OpenRouter全平台单价降84%、开放权重降79%",
+      "reading": "闭源仍占近四分之三平台支出（11.23当周）",
       "seg": "模型与 Token 经济",
       "sources": [
         {
-          "label": "Al Jazeera Interactives: How much was spent on the AI race in 2026? (2026-12-23)",
-          "level": "第三方估算",
-          "url": "https://interactive.aljazeera.com/aje/2026/ai-spend-2026/poster.jpg"
+          "label": "OpenRouter：State of AI 2026（2026-12）",
+          "level": "第三方可核实",
+          "url": "https://openrouter.ai/state-of-ai/2026?v=2"
         }
       ],
       "temp": "分化"
     },
     {
-      "headline": "迪士尼2000万美元摘牌Character.ai资产，企业端展开Token控费",
-      "reading": "麦肯锡CFO约谈前1%高用量员工（12.23）",
+      "headline": "破产法院批准Character.ai两笔分拆交易，企业端以预算和配额管控Token支出",
+      "reading": "迪士尼2000万美元获部分IP非独占永久许可（12.17）",
       "seg": "应用、软件与入口",
       "sources": [
         {
-          "label": "华尔街日报：OpenAI Commercial Sales Trail Target by 42% as Enterprise Adoption Stalls（2026-12-14）",
+          "label": "Character.ai：破产法院批准分拆出售与迪士尼许可公告（2026-12-17）",
+          "level": "企业披露",
+          "url": "https://blog.character.ai/character-ai-receives-court-approval-for-sales-to-smirks-and-pangs-and-disney/"
+        },
+        {
+          "label": "华尔街日报：企业AI Token用量上限管理现实（2026）",
           "level": "媒体转述",
-          "url": "https://www.wsj.com/tech/ai/openai-sales-enterprise-gap-2026"
+          "url": "https://www.wsj.com/cio-journal/the-complicated-reality-behind-ai-token-limits-10298543"
         }
       ],
       "temp": "分化"
     },
     {
-      "headline": "华为昇腾年出货突破百万颗，证监会拟立案处罚中昊芯英虚构算力",
-      "reading": "中国移动异构超节点集采加速替代（12.23）",
+      "headline": "证监会拟对中昊芯英案多方罚没3.9亿元，中国移动第二批超节点估算266.56亿元",
+      "reading": "中昊芯英自身拟罚850万元，实控人杨龚轶凡拟禁入3年",
       "seg": "中国 AI 产业链",
       "sources": [
         {
-          "label": "VanEck: 2026 Semiconductor Stock Sell-off Long-Term Outlook (2026-12-07)",
-          "level": "第三方可核实",
-          "url": "https://www.vaneck.com/us/en/insights/investment-ideas/2026-semiconductor-stock-selloff/"
+          "label": "天普股份：行政处罚事先告知书公告（巨潮资讯，2026-12-19）",
+          "level": "企业披露",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-19/1225735277.PDF"
+        },
+        {
+          "label": "财新：中国移动第二批AI超节点集采候选人估算（2026-12-16）",
+          "level": "媒体转述",
+          "url": "https://companies.caixin.com/2026-12-16/102516073.html"
         }
       ],
-      "temp": "升温"
+      "temp": "分化"
     },
     {
-      "headline": "标普调降英伟达信用评级，Anthropic正式纳入纳斯达克100指数",
-      "reading": "被动资金承接3.03亿股解禁流通盘（12.21）",
+      "headline": "标普将英伟达长期评级调降至AA-，Anthropic正式纳入纳斯达克100指数",
+      "reading": "美股12月24日提前收盘：NVDA 140.86美元、ORCL 120.04美元",
       "seg": "资本市场",
       "sources": [
         {
-          "label": "VanEck: 2026 Semiconductor Stock Sell-off Long-Term Outlook (2026-12-07)",
+          "label": "S&P Global Ratings：英伟达评级调降至AA-公告（2026-12-22）",
           "level": "第三方可核实",
-          "url": "https://www.vaneck.com/us/en/insights/investment-ideas/2026-semiconductor-stock-selloff/"
+          "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
+        },
+        {
+          "label": "纳斯达克：Anthropic纳入纳斯达克100公告（2026-12-14）",
+          "level": "企业披露",
+          "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
         }
       ],
       "temp": "降温"
     },
     {
-      "headline": "麦肯锡调研显示80%员工反映提效，但仅37%企业看到实际EBIT影响",
-      "reading": "93%受访企业遭遇AI预算超支（12.23）",
+      "headline": "麦肯锡全球调查37%称AI正向影响EBIT，另一项FinOps调查93%称支出超预算",
+      "reading": "两项独立调查分列：n=1,719全球样本 vs n=75 FinOps样本",
       "seg": "就业与应用",
       "sources": [
         {
-          "label": "Al Jazeera Interactives: How much was spent on the AI race in 2026? (2026-12-23)",
+          "label": "麦肯锡：The state of AI in 2026（全球调查，n=1,719）",
           "level": "第三方估算",
-          "url": "https://interactive.aljazeera.com/aje/2026/ai-spend-2026/poster.jpg"
+          "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"
+        },
+        {
+          "label": "麦肯锡：The cost of intelligence（5月FinOps调查，n=75）",
+          "level": "第三方估算",
+          "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-cost-of-intelligence-how-cios-can-manage-ai-demand-at-scale"
         }
       ],
       "temp": "持平"
     },
     {
-      "headline": "美两院全票通过跨国算力管制法案，全球跨国数据中心面临穿透审查",
-      "reading": "拟设立专线时延门槛封堵离岸代租（12.22）",
+      "headline": "美国两院通过S.6088送签待批，BIS远程访问规则设定2027年2月17日过渡截止日",
+      "reading": "众院331-0（101未投）、参院一致同意；BIS门槛1,200万合计TPP",
       "seg": "宏观与政策",
       "sources": [
         {
-          "label": "VanEck: 2026 Semiconductor Stock Sell-off Long-Term Outlook (2026-12-07)",
+          "label": "GovInfo：S.6088 送签文本（2026-12-21）",
           "level": "第三方可核实",
-          "url": "https://www.vaneck.com/us/en/insights/investment-ideas/2026-semiconductor-stock-selloff/"
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+        },
+        {
+          "label": "BIS：远程访问规则过渡期问答（2026-12-01）",
+          "level": "第三方可核实",
+          "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf"
         }
       ],
       "temp": "降温"
