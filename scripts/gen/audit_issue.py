@@ -53,7 +53,9 @@ KNOWN_SEC_CIKS: dict[str, str] = {
 
 BANNED_HOSTS = (
     "aiweek.cn",
+    "aiweekly.cn",
     "ai-business-weekly.com",
+    "aibusinessweekly.com",
     "vertexaisearch.cloud.google.com",
     "drive.google.com",
     "bit.ly",

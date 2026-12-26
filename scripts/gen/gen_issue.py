@@ -538,6 +538,109 @@ def _article_body_chars(art: dict[str, Any]) -> int:
     return sum(len(json.dumps(b, ensure_ascii=False)) for b in (art.get("body") or []))
 
 
+def _normalize_list_item(item: Any) -> str | dict[str, str] | None:
+    if isinstance(item, str):
+        s = item.strip()[:800]
+        return s or None
+    if isinstance(item, dict):
+        name = str(item.get("name") or "").strip()
+        note = str(item.get("note") or "").strip()
+        if name and note and set(item.keys()).issubset({"name", "note"}):
+            return {"name": name[:80], "note": note[:600]}
+        head = str(item.get("title") or item.get("label") or item.get("step") or name or "").strip()
+        body = str(item.get("text") or item.get("content") or item.get("detail") or item.get("desc") or note or "").strip()
+        if head and body and head != body:
+            return f"{head}：{body}"[:800]
+        out = (head or body)[:800]
+        return out or None
+    return None
+
+
+def _normalize_body_block(blk: dict[str, Any]) -> tuple[dict[str, Any] | None, bool]:
+    """Normalize a single article body block to satisfy issue.json and audit_issue. Returns (block_or_none, ask_modified)."""
+    if not isinstance(blk, dict):
+        return None, False
+    ask_modified = False
+    t = str(blk.get("t") or blk.get("type") or "").strip().lower()
+    if t in ("heading", "h2", "h3", "title"):
+        t = "h"
+    elif t in ("paragraph", "text"):
+        t = "p"
+    elif t in ("ul", "ol", "bullets"):
+        t = "list"
+    if t not in ALLOWED_BLOCKS:
+        if t == "stats" and isinstance(blk.get("items"), list):
+            stats_items = [
+                f"{x.get('l', '')}：{x.get('v', '')}".strip()[:800]
+                for x in blk["items"]
+                if isinstance(x, dict) and (x.get("l") or x.get("v"))
+            ][:30]
+            if stats_items:
+                return {"t": "list", "items": stats_items}, False
+        return None, False
+
+    nb = {k: v for k, v in blk.items() if k != "type"}
+    nb["t"] = t
+    if t in ("h", "p", "note", "quote", "formula") and "text" not in nb and isinstance(nb.get("content"), str):
+        nb["text"] = nb.pop("content")
+
+    if t == "ask":
+        q = str(nb.pop("q", None) or nb.pop("question", None) or "").strip()
+        a = str(nb.pop("a", None) or nb.pop("answer", None) or nb.pop("text", None) or "").strip()
+        if q and a:
+            ask_modified = set(blk.keys()) != {"t", "q", "a"} or blk.get("q") != q or blk.get("a") != a
+            return {"t": "ask", "q": q[:1500], "a": a[:1500]}, ask_modified
+        fallback_txt = "\n".join(x for x in (q, a) if x).strip()
+        if not fallback_txt:
+            return None, True
+        return {"t": "p", "text": fallback_txt[:3000]}, True
+
+    if t in ("list", "steps"):
+        raw_items = nb.get("items")
+        norm_items: list[str | dict[str, str]] = []
+        if isinstance(raw_items, list):
+            for x in raw_items:
+                nx = _normalize_list_item(x)
+                if nx is not None:
+                    norm_items.append(nx)
+                if len(norm_items) >= 30:
+                    break
+        if not norm_items:
+            return None, False
+        nb["items"] = norm_items
+
+    if t == "table":
+        if isinstance(nb.get("head"), list):
+            nb["head"] = [str(c).strip()[:400] for c in nb["head"][:8]]
+        if isinstance(nb.get("rows"), list):
+            nb["rows"] = [
+                [str(c).strip()[:400] for c in row[:8]]
+                for row in nb["rows"][:40]
+                if isinstance(row, list)
+            ]
+
+    if isinstance(nb.get("text"), str):
+        nb["text"] = nb["text"][:3000]
+    if isinstance(nb.get("by"), str):
+        nb["by"] = nb["by"][:120]
+    if isinstance(nb.get("note"), str):
+        nb["note"] = nb["note"][:400]
+    if isinstance(nb.get("cap"), str):
+        nb["cap"] = nb["cap"][:400]
+
+    return nb, ask_modified
+
+
+def _ensure_deck_bounds(title: str, deck: str) -> str:
+    d = str(deck or "").strip()
+    t = str(title or "").strip()
+    if len(d) < 10:
+        d = f"{t}：{d}" if d and d != t else f"{t}深度拆解与数据核验"
+    if len(d) < 10:
+        d = (d + "（本刊深度观察与数据核验）")[:800]
+    return d[:800]
+
+
 def _sanitize_article(
     art: dict[str, Any],
     idx: int,
@@ -549,19 +652,21 @@ def _sanitize_article(
     dry_run: bool = False,
 ) -> dict[str, Any]:
     art["id"] = f"n{no:02d}-{idx:02d}"
+    # 剥离模型幻觉生成的 art（合法题图统一由 generate_issue 从 data/art/<day>.json 挂载）
+    art.pop("art", None)
     sec = str(art.get("section") or "").strip()
     if sec not in SECTION_TARGETS:
         sec = default_section if default_section in SECTION_TARGETS else "深度"
     art["section"] = sec
     col = str(art.get("column") or "").strip()
-    if not col:
-        art["column"] = default_column or sec
-    if not str(art.get("title") or "").strip():
-        art["title"] = art["column"]
-    if not str(art.get("deck") or "").strip():
-        art["deck"] = art["title"]
-    art.setdefault("byline", "本刊编辑部")
-    art.setdefault("module", "课程模块一 · 1.1")
+    art["column"] = (col or default_column or sec)[:30]
+    title = str(art.get("title") or "").strip()
+    if len(title) < 2:
+        title = art["column"]
+    art["title"] = title[:200]
+    art["deck"] = _ensure_deck_bounds(art["title"], str(art.get("deck") or ""))
+    art["byline"] = (str(art.get("byline") or "").strip() or "本刊编辑部")[:60]
+    art["module"] = (str(art.get("module") or "").strip() or "课程模块一 · 1.1")[:80]
 
     cleaned_related = []
     for rel in (art.get("related") or [])[:4]:
@@ -580,35 +685,9 @@ def _sanitize_article(
 
     cleaned_body = []
     for blk in art.get("body") or []:
-        if not isinstance(blk, dict):
-            continue
-        t = str(blk.get("t") or blk.get("type") or "").strip().lower()
-        if t in ("heading", "h2", "h3", "title"):
-            t = "h"
-        elif t in ("paragraph", "text"):
-            t = "p"
-        elif t in ("ul", "ol", "bullets"):
-            t = "list"
-        if t not in ALLOWED_BLOCKS:
-            if t == "stats" and isinstance(blk.get("items"), list):
-                cleaned_body.append(
-                    {"t": "list", "items": [f"{x.get('l', '')}：{x.get('v', '')}" for x in blk["items"] if isinstance(x, dict)]}
-                )
-            continue
-        nb = {k: v for k, v in blk.items() if k != "type"}
-        nb["t"] = t
-        if t in ("h", "p", "note", "quote", "formula") and "text" not in nb and isinstance(nb.get("content"), str):
-            nb["text"] = nb.pop("content")
-        if t == "ask":
-            q = str(nb.pop("q", None) or nb.pop("question", None) or "").strip()
-            a = str(nb.pop("a", None) or nb.pop("answer", None) or nb.pop("text", None) or "").strip()
-            if q and a:
-                nb = {"t": "ask", "q": q, "a": a}
-            elif q or a:
-                nb = {"t": "p", "text": "\n".join(x for x in (q, a) if x)}
-            else:
-                continue
-        cleaned_body.append(nb)
+        nb, _ = _normalize_body_block(blk)
+        if nb is not None:
+            cleaned_body.append(nb)
     if not cleaned_body:
         cleaned_body = [{"t": "p", "text": art.get("deck") or art.get("title") or ""}]
     art["body"] = cleaned_body
@@ -637,6 +716,9 @@ def _sanitize_article(
                 if not (BLOB_DIR / f"{bid}.svg").is_file():
                     continue
             seen_urls.add(furl)
+            if not body_hs:
+                cleaned_body.insert(0, {"t": "h", "text": "核心拆解"})
+                body_hs = ["核心拆解"]
             ftitle = str(fg.get("title") or f"图 {fidx}").strip()[:120]
             if len(ftitle) < 2:
                 ftitle = f"图 {fidx}"
@@ -649,10 +731,8 @@ def _sanitize_article(
             raw_after = str(fg.get("after") or "").strip()[:200]
             if raw_after and raw_after in body_hs:
                 fafter = raw_after
-            elif body_hs:
-                fafter = body_hs[min(len(cleaned_figs), len(body_hs) - 1)]
             else:
-                fafter = ""
+                fafter = body_hs[min(len(cleaned_figs), len(body_hs) - 1)]
             fkind = fg.get("kind") if fg.get("kind") in ("chart", "infographic") else "chart"
             fspan = fg.get("span") if fg.get("span") in ("wide", "col") else "wide"
             ffile = str(fg.get("file") or f"fig-n{no:02d}-{idx:02d}-{fidx}.svg").strip()
@@ -669,6 +749,7 @@ def _sanitize_article(
                 }
             )
         if cleaned_figs:
+            art["body"] = cleaned_body
             art["figures"] = cleaned_figs
         else:
             art.pop("figures", None)
@@ -1299,14 +1380,23 @@ def proofread_issue(
     auto_title_fixes = 0
     auto_missing_fig_fixes = 0
     for art in articles:
-        # 1) 内部标签 / slug 二次剥离（覆盖 LLM 终校新产生的文本）
+        # 1) 内部标签 / slug 二次剥离（覆盖 LLM 终校新产生的文本）+ 校验 art 合法性
+        art_obj = art.get("art")
+        if isinstance(art_obj, dict):
+            aurl = str(art_obj.get("url") or "").strip()
+            if not re.fullmatch(r"/_blob/[A-Za-z0-9_-]{4,120}", aurl):
+                art.pop("art", None)
+            elif not dry_run:
+                abid = aurl.split("/_blob/", 1)[1]
+                if not any((BLOB_DIR / f"{abid}.{ext}").is_file() for ext in ("svg", "jpg", "jpeg", "png", "webp")):
+                    art.pop("art", None)
         for k in ("title", "deck"):
             if isinstance(art.get(k), str):
                 ck = _strip_internal_tags(art[k])
                 if ck != art[k]:
                     leak_fixes += 1
                     art[k] = ck
-        # 2) 规范化 ask 块 & 剥离正文内部标签 & 兜底替换残余大词
+        # 2) 规范化正文块（含 list/steps/table/ask/长度上限）& 剥离内部标签 & 兜底替换残余大词
         new_body: list[dict[str, Any]] = []
         for blk in art.get("body") or []:
             if not isinstance(blk, dict):
@@ -1315,54 +1405,73 @@ def proofread_issue(
             _sanitize_body_strings(blk)
             if json.dumps(blk, ensure_ascii=False) != before_blk:
                 leak_fixes += 1
-            if blk.get("t") == "ask":
-                qv = str(blk.get("q") or blk.get("question") or "").strip()
-                av = str(blk.get("a") or blk.get("answer") or blk.get("text") or "").strip()
-                if qv and av:
-                    if set(blk.keys()) != {"t", "q", "a"} or blk.get("q") != qv or blk.get("a") != av:
-                        auto_ask_fixes += 1
-                    blk = {"t": "ask", "q": qv, "a": av}
-                else:
-                    fallback_txt = "\n".join(x for x in (qv, av) if x).strip()
-                    auto_ask_fixes += 1
-                    if not fallback_txt:
-                        continue
-                    blk = {"t": "p", "text": fallback_txt}
-            auto_buzz_fixes += _scrub_buzzwords_block(blk)
-            new_body.append(blk)
+            nb, ask_mod = _normalize_body_block(blk)
+            if ask_mod:
+                auto_ask_fixes += 1
+            if nb is None:
+                continue
+            auto_buzz_fixes += _scrub_buzzwords_block(nb)
+            new_body.append(nb)
+        if not new_body:
+            new_body = [{"t": "p", "text": str(art.get("deck") or art.get("title") or "正文")[:3000]}]
         art["body"] = new_body
         for k in ("title", "deck"):
             if isinstance(art.get(k), str):
                 art[k], h = _scrub_buzzwords_str(art[k])
                 auto_buzz_fixes += h
-        # 3) 标题去重
-        title = str(art.get("title") or "").strip()
+        # 3) 字段长度收敛 + 标题去重
+        if isinstance(art.get("column"), str):
+            art["column"] = art["column"].strip()[:30]
+        if isinstance(art.get("byline"), str):
+            art["byline"] = (art["byline"].strip() or "本刊编辑部")[:60]
+        if isinstance(art.get("module"), str):
+            art["module"] = (art["module"].strip() or "课程模块一 · 1.1")[:80]
+        title = str(art.get("title") or art.get("column") or "稿件").strip()[:200]
+        if len(title) < 2:
+            title = "稿件"
         if title in seen_titles:
             sec_tag = str(art.get("section") or "稿件").strip()
-            candidate = f"{title}（{sec_tag}）"
+            candidate = f"{title}（{sec_tag}）"[:200]
             seq = 2
             while candidate in seen_titles:
-                candidate = f"{title}（{sec_tag}{seq}）"
+                candidate = f"{title}（{sec_tag}{seq}）"[:200]
                 seq += 1
-            art["title"] = candidate
             title = candidate
             auto_title_fixes += 1
+        art["title"] = title
+        art["deck"] = _ensure_deck_bounds(art["title"], str(art.get("deck") or ""))
         seen_titles.add(title)
-        # 4) 过滤磁盘缺失的 SVG 图表（非 dry_run）并精确重锚 figures[].after
-        body_hs = [str(b.get("text") or "") for b in (art.get("body") or []) if isinstance(b, dict) and b.get("t") == "h"]
+        # 4) 二次清洗 sources（拦黑名单假域名/CIC错配/误标）
+        if isinstance(art.get("sources"), list):
+            clean_srcs: list[dict[str, str]] = []
+            seen_surls: set[str] = set()
+            for s in art["sources"]:
+                cs = _sanitize_source(s)
+                if cs and cs["url"] not in seen_surls:
+                    clean_srcs.append(cs)
+                    seen_surls.add(cs["url"])
+            art["sources"] = clean_srcs[:80]
+        # 5) 过滤磁盘缺失的 SVG 图表（非 dry_run）并精确重锚 figures[].after（确保 body 必有 h 标题）
+        body_hs = [str(b.get("text") or "") for b in (art.get("body") or []) if isinstance(b, dict) and b.get("t") == "h" and b.get("text")]
         kept_figs: list[dict[str, Any]] = []
         for fg in art.get("figures") or []:
             if not isinstance(fg, dict):
                 continue
             furl = str(fg.get("url") or "").strip()
+            if not re.fullmatch(r"/_blob/[A-Za-z0-9_-]{4,120}", furl):
+                auto_missing_fig_fixes += 1
+                continue
             if not dry_run and furl.startswith("/_blob/"):
                 bid = furl.split("/_blob/", 1)[1]
                 if not (BLOB_DIR / f"{bid}.svg").is_file():
                     auto_missing_fig_fixes += 1
                     continue
+            if not body_hs:
+                art["body"].insert(0, {"t": "h", "text": "核心拆解"})
+                body_hs = ["核心拆解"]
             aft = str(fg.get("after") or "").strip()
-            if aft and aft not in body_hs:
-                fg["after"] = body_hs[min(len(kept_figs), len(body_hs) - 1)] if body_hs else ""
+            if not aft or aft not in body_hs:
+                fg["after"] = body_hs[min(len(kept_figs), len(body_hs) - 1)]
                 auto_anchor_fixes += 1
             kept_figs.append(fg)
         if kept_figs:
@@ -1726,6 +1835,9 @@ def generate_issue(
                 cs = fallback_sources[0]
             if cs:
                 fg["src"] = cs
+                fg["value"] = str(fg.get("value") or "").strip()[:30]
+                fg["unit"] = str(fg.get("unit") or "").strip()[:12]
+                fg["text"] = str(fg.get("text") or "").strip()[:200]
                 cleaned_front_figs.append(fg)
         front["figures"] = cleaned_front_figs
 

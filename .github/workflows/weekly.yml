@@ -146,7 +146,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: AI商业周刊-${{ steps.pick.outputs.day }}-失败校对报告
-          path: data/issues/${{ steps.pick.outputs.day }}.proofread.md
+          path: |
+            data/issues/${{ steps.pick.outputs.day }}.proofread.md
+            data/issues/${{ steps.pick.outputs.day }}.json
           if-no-files-found: ignore
           retention-days: 14
 

@@ -15,6 +15,8 @@ class TestSanitizeSourceParity(unittest.TestCase):
     def test_rejects_banned_hosts(self) -> None:
         for url in (
             "https://aiweek.cn/post/1",
+            "https://aiweekly.cn/models/capex-lcoe-2026",
+            "https://aibusinessweekly.com/methodology/btm-power-lcoe-2026",
             "https://vertexaisearch.cloud.google.com/grounding-api-redirect/abc",
             "https://drive.google.com/file/d/123/view",
             "https://t.co/xyz",
@@ -292,6 +294,119 @@ class TestSanitizeArticleParity(unittest.TestCase):
             with patch.object(audit_issue, "ROOT", tmp_root):
                 errors, _ = audit_issue.audit_issue_file(meta_path)
             self.assertEqual(errors, [])
+
+
+class TestSchemaComplianceParity(unittest.TestCase):
+    def test_strips_hallucinated_art_coerces_items_and_adds_heading_for_figures(self) -> None:
+        from scripts.gen.common import validate_against_schema
+
+        with tempfile.TemporaryDirectory() as td:
+            tmp_root = Path(td)
+            blob_dir = tmp_root / "assets" / "blob"
+            blob_dir.mkdir(parents=True)
+            (blob_dir / "validfig1.svg").write_text(
+                '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300"></svg>', encoding="utf-8"
+            )
+            raw = {
+                "title": "国产异构混训",
+                "deck": "短导语",
+                "art": {
+                    "file": "p-strazik.svg",
+                    "url": "/_blob/p-strazik-gas-turbine-backlog.svg",
+                    "alt": "幻觉插图",
+                    "credit": "插图",
+                },
+                "body": [
+                    {"t": "p", "text": "本文无任何小标题但含配图与对象数组。"},
+                    {
+                        "t": "list",
+                        "items": [
+                            {"text": "==显存带宽敏感层==：留在存量集群。"},
+                            {"title": "流水线并行", "detail": "传递激活值张量。"},
+                            {"name": "保留结构", "note": "合法 name+note 对象"},
+                        ],
+                    },
+                    {"t": "steps", "items": [{"text": "步骤一"}]},
+                ],
+                "figures": [
+                    {
+                        "file": "valid.svg",
+                        "url": "/_blob/validfig1",
+                        "title": "有效图",
+                        "caption": "有效图的完整说明文字不少于十字",
+                        "after": "",
+                    }
+                ],
+                "sources": [
+                    {
+                        "label": "GovInfo：S. 6088",
+                        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+                        "level": "第三方可核实",
+                    }
+                ],
+            }
+            with patch.object(gen_issue, "BLOB_DIR", blob_dir):
+                art = gen_issue._sanitize_article(
+                    raw,
+                    1,
+                    10,
+                    fallback_sources=[],
+                    default_section="企业案例",
+                    default_column="企业案例",
+                    dry_run=False,
+                )
+
+            self.assertNotIn("art", art)
+            self.assertEqual(art["body"][0], {"t": "h", "text": "核心拆解"})
+            self.assertEqual(art["figures"][0]["after"], "核心拆解")
+            list_blk = [b for b in art["body"] if b["t"] == "list"][0]
+            self.assertEqual(list_blk["items"][0], "==显存带宽敏感层==：留在存量集群。")
+            self.assertEqual(list_blk["items"][1], "流水线并行：传递激活值张量。")
+            self.assertEqual(list_blk["items"][2], {"name": "保留结构", "note": "合法 name+note 对象"})
+
+            issue_doc = {
+                "day": "2026-12-26",
+                "no": 10,
+                "dateLabel": "2026年12月26日",
+                "asOf": "2026年12月25日",
+                "theme": "2026年算力基建年终考测试主题句",
+                "generated": {"at": "2026-12-26T14:00:00Z", "by": "AI商业周刊（自动采编）"},
+                "pdf": {
+                    "id": "pdf1234",
+                    "name": "AI商业周刊-第10期-20261226.pdf",
+                    "url": "/_blob/pdf1234",
+                    "pages": 80,
+                    "sizeBytes": 1024,
+                },
+                "front": {
+                    "title": "卷首语标题示例",
+                    "byline": "编者",
+                    "paras": ["这是一段满足最小长度要求的卷首语测试段落内容。"],
+                    "figures": [
+                        {
+                            "value": "122",
+                            "unit": "GW",
+                            "text": "GE Vernova在手燃机积压订单规模",
+                            "src": {
+                                "label": "GE Vernova Q3 2026",
+                                "url": "https://www.gevernova.com/news/press-releases/ge-vernova-reports-strong-third-quarter-2026",
+                                "level": "企业披露",
+                            },
+                        }
+                    ],
+                },
+                "articles": [art],
+            }
+            schema_errs = validate_against_schema("issue", issue_doc)
+            self.assertEqual(schema_errs, [], f"Expected 0 schema errors, got: {schema_errs}")
+
+            content_blob = blob_dir / "efgh5678.json"
+            content_blob.write_text(json.dumps(issue_doc, ensure_ascii=False), encoding="utf-8")
+            meta_path = tmp_root / "2026-12-26.json"
+            meta_path.write_text(json.dumps({"contentAsset": "efgh5678"}, ensure_ascii=False), encoding="utf-8")
+            with patch.object(audit_issue, "ROOT", tmp_root):
+                audit_errs, _ = audit_issue.audit_issue_file(meta_path)
+            self.assertEqual(audit_errs, [], f"Expected 0 audit errors, got: {audit_errs}")
 
 
 if __name__ == "__main__":
