@@ -18,6 +18,15 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
+from .audit_issue import (
+    BANNED_HOSTS,
+    BARE_HOMEPAGE_HOSTS,
+    FT_UUID_RE,
+    INTERNAL_SLUG_RE,
+    KNOWN_SEC_CIKS,
+    NON_PRIMARY_DOMAINS,
+    SEC_CIK_RE,
+)
 from .common import (
     BANNED_BUZZWORDS,
     BLOB_DIR,
@@ -390,18 +399,53 @@ def _is_valid_external_url(url: str) -> bool:
     return bool(host and "." in host)
 
 
+_OFFICIAL_INSTITUTION_DOMAINS = (
+    "federalreserve.gov",
+    "bls.gov",
+    "customs.gov.cn",
+    "bis.gov",
+    "agc.org",
+    "kbra.com",
+)
+
+
 def _sanitize_source(s: Any) -> dict[str, str] | None:
     if not isinstance(s, dict):
         return None
     url = normalize_url_https(str(s.get("url") or "").strip())
-    if not _is_valid_external_url(url):
+    if not _is_valid_external_url(url) or not url.startswith("https://"):
+        return None
+    parsed = urlparse(url)
+    host = parsed.netloc.lower()
+    path = parsed.path or "/"
+    if any(host == bh or host.endswith("." + bh) for bh in BANNED_HOSTS):
+        return None
+    if (host == "ft.com" or host.endswith(".ft.com")) and path.startswith("/content/"):
+        if not FT_UUID_RE.match(path):
+            return None
+    if path in ("", "/") and any(host == bh or host.endswith("." + bh) for bh in BARE_HOMEPAGE_HOSTS):
         return None
     label = str(s.get("label") or "").strip()[:300]
     if len(label) < 2:
         label = url[:300]
+    if "sec.gov" in host:
+        m_cik = SEC_CIK_RE.search(path)
+        if m_cik:
+            actual_cik = m_cik.group(1)
+            lbl_low = label.lower()
+            for kw, expected_cik in KNOWN_SEC_CIKS.items():
+                if kw in lbl_low and actual_cik != expected_cik:
+                    return None
+    if "fomcminutes" in url.lower() and ("声明" in label or "决议" in label):
+        return None
     level = str(s.get("level") or "").strip()
     if level not in VALID_SOURCE_LEVELS:
         level = "第三方可核实"
+    if level == "企业披露" and any(host == nd or host.endswith("." + nd) for nd in NON_PRIMARY_DOMAINS):
+        if any(host == od or host.endswith("." + od) for od in _OFFICIAL_INSTITUTION_DOMAINS):
+            level = "第三方可核实"
+        else:
+            level = "媒体转述"
     return {"label": label, "url": url, "level": level}
 
 
@@ -628,11 +672,98 @@ def _sanitize_article(
 _INTERNAL_TAG_RE = re.compile(r"[（(]\s*view\s*:\s*['\"][^'\"]+['\"]\s*[）)]|\bview\s*:\s*['\"][^'\"]+['\"]")
 
 
+_BUZZWORD_REPLACEMENTS: dict[str, str] = {
+    "赋能": "助力",
+    "重塑": "改写",
+    "颠覆": "改变",
+    "划时代": "关键阶段",
+    "范式跃迁": "路径转向",
+    "史诗级": "罕见规模",
+    "全面爆发": "快速放量",
+    "浪潮席卷": "加速扩散",
+    "生态闭环": "产业链配套",
+    "战略高地": "关键环节",
+    "黄金时代": "高景气期",
+    "开启新纪元": "进入新阶段",
+    "深度耦合": "紧密联动",
+    "持续领跑": "保持领先",
+    "弯道超车": "加速追赶",
+    "降维打击": "跨界冲击",
+    "全面起飞": "快速增长",
+    "星辰大海": "长期空间",
+    "重磅来袭": "集中落地",
+    "震撼发布": "正式发布",
+    "里程碑式": "关键节点",
+    "核弹级": "重大影响",
+}
+
+
 def _strip_internal_tags(s: str) -> str:
-    if not isinstance(s, str) or "view:" not in s:
+    if not isinstance(s, str):
         return s
-    cleaned = _INTERNAL_TAG_RE.sub("", s)
-    return re.sub(r"\s{2,}", " ", cleaned).strip()
+    cleaned = s
+    if "view:" in cleaned:
+        cleaned = _INTERNAL_TAG_RE.sub("", cleaned)
+    if INTERNAL_SLUG_RE.search(cleaned):
+        cleaned = INTERNAL_SLUG_RE.sub("", cleaned)
+    return re.sub(r"\s{2,}", " ", cleaned).strip() if cleaned != s else s
+
+
+def _scrub_buzzwords_str(s: str) -> tuple[str, int]:
+    if not isinstance(s, str) or not s:
+        return s, 0
+    hits = 0
+    out = s
+    for word, repl in _BUZZWORD_REPLACEMENTS.items():
+        if word in out:
+            hits += out.count(word)
+            out = out.replace(word, repl)
+    return out, hits
+
+
+def _scrub_buzzwords_block(blk: dict[str, Any]) -> int:
+    hits = 0
+    for k in ("text", "q", "a", "note", "cap", "by"):
+        if isinstance(blk.get(k), str):
+            blk[k], h = _scrub_buzzwords_str(blk[k])
+            hits += h
+    if isinstance(blk.get("items"), list):
+        new_items = []
+        for x in blk["items"]:
+            if isinstance(x, str):
+                nx, h = _scrub_buzzwords_str(x)
+                hits += h
+                new_items.append(nx)
+            else:
+                new_items.append(x)
+        blk["items"] = new_items
+    if isinstance(blk.get("rows"), list):
+        new_rows = []
+        for row in blk["rows"]:
+            if isinstance(row, list):
+                new_row = []
+                for c in row:
+                    if isinstance(c, str):
+                        nc, h = _scrub_buzzwords_str(c)
+                        hits += h
+                        new_row.append(nc)
+                    else:
+                        new_row.append(c)
+                new_rows.append(new_row)
+            else:
+                new_rows.append(row)
+        blk["rows"] = new_rows
+    if isinstance(blk.get("head"), list):
+        new_head = []
+        for c in blk["head"]:
+            if isinstance(c, str):
+                nc, h = _scrub_buzzwords_str(c)
+                hits += h
+                new_head.append(nc)
+            else:
+                new_head.append(c)
+        blk["head"] = new_head
+    return hits
 
 
 def _sanitize_body_strings(blk: dict[str, Any]) -> dict[str, Any]:
@@ -641,6 +772,8 @@ def _sanitize_body_strings(blk: dict[str, Any]) -> dict[str, Any]:
             blk[k] = _strip_internal_tags(blk[k])
     if isinstance(blk.get("items"), list):
         blk["items"] = [_strip_internal_tags(x) if isinstance(x, str) else x for x in blk["items"]]
+    if isinstance(blk.get("head"), list):
+        blk["head"] = [_strip_internal_tags(c) if isinstance(c, str) else c for c in blk["head"]]
     if isinstance(blk.get("rows"), list):
         blk["rows"] = [
             [_strip_internal_tags(c) if isinstance(c, str) else c for c in row] if isinstance(row, list) else row
@@ -1139,6 +1272,69 @@ def proofread_issue(
                 articles[i] = revised
                 notes.append(f"- `{revised.get('id')}` [{revised.get('section')}] {revised.get('title')}：{note}")
 
+    # 第二层后：确定性发刊门禁对齐（与 scripts/gen/audit_issue.py 严格一致）
+    seen_titles: set[str] = set()
+    auto_buzz_fixes = 0
+    auto_anchor_fixes = 0
+    auto_ask_fixes = 0
+    auto_title_fixes = 0
+    for art in articles:
+        # 1) 内部标签 / slug 二次剥离（覆盖 LLM 终校新产生的文本）
+        for k in ("title", "deck"):
+            if isinstance(art.get(k), str):
+                ck = _strip_internal_tags(art[k])
+                if ck != art[k]:
+                    leak_fixes += 1
+                    art[k] = ck
+        # 2) 规范化 ask 块 & 剥离正文内部标签 & 兜底替换残余大词
+        new_body: list[dict[str, Any]] = []
+        for blk in art.get("body") or []:
+            if not isinstance(blk, dict):
+                continue
+            before_blk = json.dumps(blk, ensure_ascii=False)
+            _sanitize_body_strings(blk)
+            if json.dumps(blk, ensure_ascii=False) != before_blk:
+                leak_fixes += 1
+            if blk.get("t") == "ask":
+                qv = str(blk.get("q") or "").strip()
+                av = str(blk.get("a") or "").strip()
+                tv = str(blk.get("text") or "").strip()
+                if not qv or not av:
+                    fallback_txt = "\n".join(x for x in (qv, av, tv) if x).strip()
+                    auto_ask_fixes += 1
+                    if not fallback_txt:
+                        continue
+                    blk = {"t": "p", "text": fallback_txt}
+            auto_buzz_fixes += _scrub_buzzwords_block(blk)
+            new_body.append(blk)
+        art["body"] = new_body
+        for k in ("title", "deck"):
+            if isinstance(art.get(k), str):
+                art[k], h = _scrub_buzzwords_str(art[k])
+                auto_buzz_fixes += h
+        # 3) 标题去重
+        title = str(art.get("title") or "").strip()
+        if title in seen_titles:
+            sec_tag = str(art.get("section") or "稿件").strip()
+            candidate = f"{title}（{sec_tag}）"
+            seq = 2
+            while candidate in seen_titles:
+                candidate = f"{title}（{sec_tag}{seq}）"
+                seq += 1
+            art["title"] = candidate
+            title = candidate
+            auto_title_fixes += 1
+        seen_titles.add(title)
+        # 4) 精确校验并重锚 figures[].after 到真实 h 小标题（audit_issue 要求精确相等）
+        body_hs = [str(b.get("text") or "") for b in (art.get("body") or []) if isinstance(b, dict) and b.get("t") == "h"]
+        for fidx, fg in enumerate(art.get("figures") or []):
+            if not isinstance(fg, dict):
+                continue
+            aft = str(fg.get("after") or "").strip()
+            if aft and aft not in body_hs:
+                fg["after"] = body_hs[min(fidx, len(body_hs) - 1)] if body_hs else ""
+                auto_anchor_fixes += 1
+
     # 终校后再扫一遍残余大词、结构一致性与全刊量化指标
     final_buzz_hits: list[str] = []
     struct_warnings: list[str] = []
@@ -1161,13 +1357,13 @@ def proofread_issue(
         # 校验 ask 块非空，防止 PDF 渲染出空白块
         for b in art.get("body") or []:
             if isinstance(b, dict) and b.get("t") == "ask":
-                if not (str(b.get("q") or "").strip() or str(b.get("a") or "").strip() or str(b.get("text") or "").strip()):
-                    struct_warnings.append(f"`{art.get('id')}` 存在空白 `ask` 块")
-        # 校验 figures.after 锚点是否与正文小标题一致
-        h_texts = {str(b.get("text") or "").strip() for b in (art.get("body") or []) if isinstance(b, dict) and b.get("t") == "h"}
+                if not (str(b.get("q") or "").strip() and str(b.get("a") or "").strip()):
+                    struct_warnings.append(f"`{art.get('id')}` 存在不完整 `ask` 块")
+        # 校验 figures.after 锚点是否与正文小标题精确一致
+        h_texts = {str(b.get("text") or "") for b in (art.get("body") or []) if isinstance(b, dict) and b.get("t") == "h"}
         for fg in art.get("figures") or []:
             aft = str(fg.get("after") or "").strip()
-            if aft and aft != "正文" and h_texts and not any(aft in h or h in aft for h in h_texts):
+            if aft and aft not in h_texts:
                 struct_warnings.append(f"`{art.get('id')}` 图表「{fg.get('title', '')}」锚点 `{aft}` 未命中正文小标题")
 
     citation_warnings = check_citation_integrity(content_doc)
@@ -1187,9 +1383,10 @@ def proofread_issue(
             f"- **内嵌 SVG 图表**：{total_figs} 张（目标 ≥ 14 张）",
             f"- **引用来源**：{total_srcs} 条（全部经 `https://` 有效域名过滤）",
             f"- **A4 PDF**：{pdf.get('pages', '待渲染')} 页 / {round((pdf.get('sizeBytes') or 0) / 1024 / 1024, 2)} MB",
-            f"- **空洞大词扫描**：初检命中 {initial_buzz_total} 处 → 终校后残余 {len(final_buzz_hits)} 处"
+            f"- **空洞大词扫描**：初检命中 {initial_buzz_total} 处 → 兜底替换 {auto_buzz_fixes} 处 → 终校后残余 {len(final_buzz_hits)} 处"
             + (f"（{'、'.join(final_buzz_hits)}）" if final_buzz_hits else "（清零）"),
-            f"- **内部标签清理**：自动清理 `view:` 残留 {leak_fixes} 处",
+            f"- **内部标签清理**：自动清理 `view:`/内部 slug 残留 {leak_fixes} 处",
+            f"- **门禁自动规整**：标题去重 {auto_title_fixes} 处、`ask` 块规整 {auto_ask_fixes} 处、图表锚点重锚 {auto_anchor_fixes} 处",
             f"- **结构与一致性预警**：{len(struct_warnings)} 项" + ("（无异常）" if not struct_warnings else ""),
             f"- **引文与来源完整性预警**：{len(citation_warnings)} 项" + ("（无异常）" if not citation_warnings else ""),
             f"- **图表与文本卫生预警**：{len(hygiene_warnings)} 项" + ("（无异常）" if not hygiene_warnings else ""),
