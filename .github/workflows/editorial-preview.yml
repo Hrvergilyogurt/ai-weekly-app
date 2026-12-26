@@ -1,0 +1,44 @@
+name: Editorial preview (选题会只读试跑)
+
+on:
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "选题会基准日 YYYY-MM-DD（留空为北京时间今日）"
+        type: string
+        default: ""
+  # One commissioning run for the 2026-12-27 change. Subsequent runs are manual.
+  push:
+    branches: [main]
+    paths: [".github/workflows/editorial-preview.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.before == '84a1694335414a26ad603e84ab749f1507aedce0')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet jsonschema
+      - name: Verify course, brief and exclusion checks
+        run: python3 -m unittest scripts.gen.render.tests.test_meeting_materials
+      - name: Preview meeting with research and draft validation
+        env:
+          INPUT_DAY: ${{ github.event_name == 'push' && '2026-12-27' || inputs.day }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+          GEMINI_PRO_MODEL: ${{ vars.GEMINI_PRO_MODEL || vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+          GEMINI_BASE_URL: ${{ vars.GEMINI_BASE_URL || '' }}
+        run: |
+          python3 -m scripts.gen.run plan --day "${INPUT_DAY}" --dry-run --skip-build
+      - name: Verify that no plan files changed
+        if: always()
+        run: test -z "$(git status --porcelain --untracked-files=all -- data/plans)"
