@@ -24,11 +24,14 @@ from .common import (
     load_spec,
     normalize_url_https,
     now_bj,
+    next_issue_no,
+    issue_saturday,
     parse_day,
     save_json,
     validate_against_schema,
 )
 from .gemini import format_sources_for_prompt, generate_json, research_with_search
+from .meeting_materials import load_materials
 
 
 def _safe_slug(slug: str) -> str:
@@ -108,6 +111,13 @@ def generate_special(
     plan_context_block = ("\n\n【本周选题会参考】\n" + "\n".join(plan_context_lines)) if plan_context_lines else ""
     from .research_support import desk_support
     plan_context_block += desk_support("special", topic or active_planned or plan_theme)
+
+    materials = None
+    if not topic:
+        materials = load_materials(next_issue_no(issue_saturday(d)), load_spec("course_outline"))
+        plan_context_block += materials.restriction
+        if materials.errors({"columns": [active_planned]}):
+            raise ValueError("已选特别报道现处于储备状态，请先修订选题会计划")
 
     if topic:
         research_prompt = f"""当前日期 {date_cn}（{day_iso}）。请围绕专题《{topic}》做一次深度产业与财经调研，供《AI商业周刊》撰写「特别报道 · 网站先发」长文（约 3000–5000 字）。
@@ -255,6 +265,8 @@ def generate_special(
 
         last_errs = validate_against_schema("specials", doc)
         last_errs.extend(check_sources(doc.get("sources") or []))
+        if materials:
+            last_errs.extend(materials.errors({"articles": [dict(doc, slug=chosen_slug)]}))
         if not last_errs:
             break
         print(f"[special] 第 {attempt + 1} 次校验失败：{last_errs[:4]}", file=sys.stderr)

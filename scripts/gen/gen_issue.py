@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""生成每周六完整周刊（27 篇《经济学人》体例 + 18–24 张多类型 SVG 图表 + 双层校对关 + A4 PDF）。
+"""生成每周六完整周刊（28 篇《经济学人》体例 + 16–23 张多类型 SVG 图表 + 双层校对关 + A4 PDF）。
 
 用法：
   python3 -m scripts.gen.gen_issue [--day YYYY-MM-DD] [--force] [--dry-run] [--skip-pdf] [--skip-proofread]
@@ -53,7 +53,7 @@ from .render.svg_sanitize import sanitize_svg
 from .render.svgchart import render as render_svg_chart
 
 
-# 28 篇标准周刊版式（19 个固定栏目，含「每周要闻」：72–92 页、7.8–9.5 万字、18–25 张内嵌 SVG 图表）
+# 28 篇标准周刊版式（20 个固定栏目，含「每周要闻」和「AI算力产业链投资观察」：72–92 页、8.0–9.5 万字、16–23 张内嵌 SVG 图表）
 # 拆分为 17 个高聚焦写作批次，支持 4 线程并发 + 逐批独立联网深搜，避免打包压缩。
 ARTICLE_BATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     (
@@ -1522,7 +1522,7 @@ def proofread_issue(
     report_lines.extend(
         [
             "## 量化指标总览",
-            f"- **总篇数**：{len(articles)} 篇（目标 25–29 篇）",
+            f"- **总篇数**：{len(articles)} 篇（目标 26–30 篇）",
             f"- **正文总字数**：约 {total_chars:,} 字符（目标 ≥ 65,000）",
             f"- **内嵌 SVG 图表**：{total_figs} 张（目标 ≥ 14 张）",
             f"- **引用来源**：{total_srcs} 条（全部经 `https://` 有效域名过滤）",
@@ -1753,7 +1753,10 @@ def generate_issue(
     asof = f"{fmt_date_cn(friday)}（美股为美东{friday.month}月{friday.day}日收盘）"
 
     week_ctx, week_dcharts = _collect_week_context(d)
+    from .meeting_materials import load_materials
     course_outline = load_spec("course_outline")
+    materials = load_materials(no, course_outline)
+    course_outline += materials.restriction
     issue_spec = load_spec("issue")
 
     editorial_plan = load_editorial_plan(d)
@@ -1768,9 +1771,11 @@ def generate_issue(
         plan_front_block = f"\n\n{plan_front_summary}{next_ideas_line}"
         print(f"[issue] 已加载周一选题会框架：data/plans/{editorial_plan.get('issueDay', day_iso)}.json（status={editorial_plan.get('status', 'draft')}）")
 
-    print(f"[issue] 开始策划《AI商业周刊》第 {no:02d} 期（{date_label}，27 篇标准版式）...")
+    print(f"[issue] 开始策划《AI商业周刊》第 {no:02d} 期（{date_label}，28 篇标准版式）...")
     from .research_support import desk_support
     plan_full_block += desk_support("issue", plan_full_block or week_ctx[:16000])
+    plan_full_block += materials.restriction
+    plan_front_block += materials.restriction
     plan_research = research_with_search(
         f"""今天是 {date_label}（{day_iso}）。请结合本周（截至 {friday.isoformat()}）AI 商业与产业链最重要事件，为《AI商业周刊》第 {no:02d} 期做整期选题策划与核心事实核查。
 
@@ -1841,7 +1846,7 @@ def generate_issue(
                 cleaned_front_figs.append(fg)
         front["figures"] = cleaned_front_figs
 
-    # 第二步：4 线程并发撰写 16 个高聚焦批次（共 27 篇）
+    # 第二步：4 线程并发撰写 17 个高聚焦批次（共 28 篇）
     batch_results: dict[int, list[dict[str, Any]]] = {}
     max_workers = 1 if dry_run else 4
     do_batch_search = not dry_run
@@ -2006,6 +2011,10 @@ def generate_issue(
         run_llm_pass=not skip_proofread,
         dry_run=dry_run,
     )
+
+    conflicts = materials.errors(content_doc)
+    if conflicts:
+        raise RuntimeError("正刊排期冲突 " + " / ".join(conflicts))
 
     # 第四步：生成 A4 PDF 并存入 assets/blob/
     pdf_name = f"AI商业周刊-第{no:02d}期-{day_iso.replace('-', '')}.pdf"

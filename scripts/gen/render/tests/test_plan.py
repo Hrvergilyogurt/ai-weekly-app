@@ -511,14 +511,14 @@ class TestDownstreamIntegrationAndFallback(unittest.TestCase):
                 mock.patch.object(gen_issue, "generate_json", side_effect=_fake_gen_json),
             ):
                 doc = gen_issue.generate_issue("2026-12-19", dry_run=True, skip_pdf=True)
-                self.assertEqual(len(doc["articles"]), len(gen_plan.FIXED_SECTIONS_19))
-                # 1 front prompt + 4 batch prompts
-                self.assertEqual(len(captured_json_prompts), 5)
+                self.assertEqual(len(doc["articles"]), sum(len(pairs) for _, pairs in gen_issue.ARTICLE_BATCHES))
+                # 1 front prompt + 1 prompt per production batch
+                self.assertEqual(len(captured_json_prompts), 1 + len(gen_issue.ARTICLE_BATCHES))
                 # Front prompt has editorialNotes & nextPreviewIdeas
                 self.assertIn("主编硬指令：第09期严禁撞题", captured_json_prompts[0])
                 self.assertIn("CoWoS", captured_json_prompts[0])
-                # Batch 2 prompt (index 2) has 深度 & anti-dup guard, but NOT 本周独角兽 (Batch 3)
-                batch2_prompt = captured_json_prompts[2]
+                # Deep-dive prompt has 深度 & anti-dup guard, but NOT 本周独角兽 (Batch 3)
+                batch2_prompt = next(p for p in captured_json_prompts[1:] if "[深度]" in p)
                 self.assertIn("[深度]", batch2_prompt)
                 self.assertIn("防重硬约束", batch2_prompt)
                 self.assertNotIn("[本周独角兽]", batch2_prompt)
@@ -541,9 +541,9 @@ class TestDownstreamIntegrationAndFallback(unittest.TestCase):
             self.assertNotIn("plans", feed.get("files", {}))
 
 
-class TestMultiArticle27Layout(unittest.TestCase):
-    def _make_27_article_plan(self) -> dict:
-        plan = _make_sample_plan(editorial_notes="对齐往期27篇标准版式，严守字数与配图配额")
+class TestMultiArticle28Layout(unittest.TestCase):
+    def _make_28_article_plan(self) -> dict:
+        plan = _make_sample_plan(editorial_notes="对齐往期28篇标准版式，严守字数与配图配额")
         cols = []
         seq = 1
         for sec, count, _ in gen_plan.STANDARD_SECTION_QUOTAS:
@@ -557,7 +557,7 @@ class TestMultiArticle27Layout(unittest.TestCase):
                 elif sec == "公司观察":
                     t_chars = 2400
                     charts = [f"{sec}{k}-收入增速图"]
-                elif sec in ("行业分析", "资本市场"):
+                elif sec in ("行业分析", "资本市场", "AI算力产业链投资观察"):
                     t_chars = 3800
                     charts = [f"{sec}-图1", f"{sec}-图2"]
                 elif sec == "图表精选":
@@ -583,41 +583,41 @@ class TestMultiArticle27Layout(unittest.TestCase):
                 )
                 seq += 1
         plan["columns"] = cols
-        plan["coverStory"]["workingTitle"] = cols[0]["workingTitle"]
+        plan["coverStory"]["workingTitle"] = next(c["workingTitle"] for c in cols if c["section"] == "封面故事")
         return plan
 
-    def test_27_article_plan_validates_and_renders_totals_chars_and_charts(self):
-        plan = self._make_27_article_plan()
-        self.assertEqual(len(plan["columns"]), 27)
+    def test_28_article_plan_validates_and_renders_totals_chars_and_charts(self):
+        plan = self._make_28_article_plan()
+        self.assertEqual(len(plan["columns"]), 28)
         self.assertEqual(common.validate_against_schema("plan", plan), [])
         self.assertEqual(gen_plan._validate_plan_doc(plan), [])
 
         md = gen_plan.render_plan_markdown(plan)
-        self.assertIn("共 **27** 篇", md)
+        self.assertIn("共 **28** 篇", md)
         self.assertIn("总目标字数约", md)
-        self.assertIn("规划配图 **19** 张", md)
+        self.assertIn("规划配图 **20** 张", md)
         self.assertIn("7,200", md)
         self.assertIn("北美算力GW需求曲线", md)
 
-        # format_plan_summary for Batch 2 includes both 深度 articles and all 4 公司观察 articles with target_chars & chart_ideas
-        batch2_summary = common.format_plan_summary(plan, sections=["深度", "行业分析", "资本市场", "公司观察"])
+        # format_plan_summary for Batch 2 includes both 深度 articles and all 3 公司观察 articles with target_chars & chart_ideas
+        batch2_summary = common.format_plan_summary(plan, sections=["深度", "行业分析", "资本市场", "公司观察", "AI算力产业链投资观察"])
         self.assertIn("共 8 篇", batch2_summary)
         self.assertIn("深度第1篇独立测试标题", batch2_summary)
         self.assertIn("深度第2篇独立测试标题", batch2_summary)
-        self.assertIn("公司观察第4篇独立测试标题", batch2_summary)
+        self.assertIn("公司观察第3篇独立测试标题", batch2_summary)
         self.assertIn("目标约5000字", batch2_summary)
         self.assertIn("配图规划(2张)", batch2_summary)
         self.assertNotIn("社论第1篇", batch2_summary)
 
     def test_global_duplicate_working_title_rejected_across_any_two_articles(self):
-        plan = self._make_27_article_plan()
+        plan = self._make_28_article_plan()
         # Duplicate between two 社论 articles (not involving 封面故事)
         plan["columns"][2]["workingTitle"] = plan["columns"][1]["workingTitle"]
         errs = gen_plan._validate_plan_doc(plan)
         self.assertTrue(any("重复 workingTitle" in e for e in errs))
 
     def test_gen_issue_injects_all_multi_article_entries_per_batch(self):
-        plan = self._make_27_article_plan()
+        plan = self._make_28_article_plan()
         fake_res = SimpleNamespace(
             text="调研文本",
             sources=[SourceLink(title="Reuters", url="https://www.reuters.com/technology/test-27")],
@@ -670,14 +670,15 @@ class TestMultiArticle27Layout(unittest.TestCase):
                 mock.patch.object(gen_issue, "generate_json", side_effect=_fake_gen_json),
             ):
                 gen_issue.generate_issue("2026-12-19", dry_run=True, skip_pdf=True)
-                # Batch 1 prompt (index 1) has all 4 社论 + 2 热点话题 + 封面故事 target_chars & chart_ideas
-                batch1_prompt = captured_prompts[1]
-                self.assertIn("社论第4篇独立测试标题", batch1_prompt)
-                self.assertIn("热点话题第2篇独立测试标题", batch1_prompt)
-                self.assertIn("目标约7200字", batch1_prompt)
-                self.assertIn("北美算力GW需求曲线", batch1_prompt)
-                # Batch 3 prompt (index 3) has both 企业案例 articles
-                batch3_prompt = captured_prompts[3]
+                def section_prompt(section):
+                    return next(p for p in captured_prompts[1:] if f"[{section}]" in p)
+
+                self.assertIn("社论第4篇独立测试标题", section_prompt("社论"))
+                self.assertIn("热点话题第2篇独立测试标题", section_prompt("热点话题"))
+                self.assertIn("目标约7200字", section_prompt("封面故事"))
+                self.assertIn("北美算力GW需求曲线", section_prompt("封面故事"))
+                self.assertIn("AI算力产业链投资观察第1篇", section_prompt("AI算力产业链投资观察"))
+                batch3_prompt = section_prompt("企业案例")
                 self.assertIn("企业案例第1篇独立测试标题", batch3_prompt)
                 self.assertIn("企业案例第2篇独立测试标题", batch3_prompt)
 

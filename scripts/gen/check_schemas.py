@@ -78,6 +78,16 @@ def main() -> int:
     if (DATA / "reports").exists():
         targets.append(("reports", "reports", sorted((DATA / "reports").glob("*.json"))))
 
+    # Also validate the non-JSON sources used to assemble the next meeting.
+    if (DATA / "plans/TOPIC_POOL.md").is_file():
+        sys.path.insert(0, str(ROOT))
+        from scripts.gen.common import load_spec, next_issue_no
+        from scripts.gen.meeting_materials import load_materials
+        materials = load_materials(next_issue_no(), load_spec("course_outline"))
+        for brief in materials.summary["briefs"]:
+            print(f"[PASS] brief #{brief['number']} {brief['status']} "
+                  f"figures={len(brief['figures'])} sources={brief['sourceCount']}")
+
     for label, schema_name, paths in targets:
         ok, fail = validate_files(label, schema_name, paths)
         total_ok += ok

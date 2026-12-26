@@ -13,17 +13,19 @@
 
 ---
 
-## 2. 上游输入信号（7 类）
+## 2. 上游输入与核对规则
 
 周一选题会生成器（`scripts/gen/gen_plan.py`）须汇总以下 7 类本地信号，并辅以联网检索验证本周硬日程：
 
-1. **上期周刊元数据与正文目录**（`data/issues/` + `assets/blob/<contentAsset>.json`）：读取 `no`、`theme`、全部 18 篇文章标题与 `module`，避免连续两期题材或模块过度重叠，并明确哪些议题需要承接跟进。
+1. **上期周刊元数据与正文目录**（`data/issues/` + `assets/blob/<contentAsset>.json`）：读取 `no`、`theme`、全部文章标题与 `module`，避免连续两期题材或模块过度重叠，并明确哪些议题需要承接跟进。
 2. **上期「一周行业纵览」**（`data/weekly/`）：重点消费 `ahead[]`（下周硬日程）、`overview[]`（10 个产业链环节冷暖温度）、`bubble.dims[]`（四维泡沫警示状态）与 `news[]` 的 `next` 验证点。
 3. **近 7 日每日简报与每日图表**（`data/briefs/`、`data/dcharts/`）：捕获周末及周一早间最新突发事件与已成图数据线索。
 4. **周一 08:00 数据周报**（`data/charts/*.json` 5 张表）：`ai_labs`、`hyperscalers`、`indicators`、`token_share`、`unicorns` 的 `asOf` 与关键读数。
 5. **周一 08:15 关键节点监测**（`data/sitedata/watch-*.json` 4 个面板）：`watch-ai-capex`、`watch-anthropic-ipo`、`watch-bull-case`、`watch-midterms-ai` 的 `pending` / `watching` 待验节点。
 6. **近期特别报道清单**（`data/specials/*.json`）：避免 `suggestedSlug` 与选题重复。
-7. **完整课程提纲**（`scripts/gen/specs/course_outline.md`）：**禁止切片截断**，全量读取以确保模块一至模块八及附录锚点覆盖均衡。
+7. **课程提纲**。完整读取 `scripts/gen/specs/course_outline.md` 及其“来源”指向的 Word 正文和表格。正文案例与完整索引用于定位章节。索引落后、材料缺失或标题不符时先纠正材料。
+8. **完整选题池与策划书**。按 `data/plans/TOPIC_POOL.md` 的编号、当前状态和策划书链接读取已公开的策划摘要。本期已有排期及候选按原状态处理。带 `manual_hold` 的条目只用于去重，旧日期失效，禁止转入封面、栏目、特别报道主备选和预告。只有主编明确启用并更新池内状态后才能重新考虑。获准公开的策划摘要放在 `reference/editorial_briefs/`，按第 28 条的链接格式登记。若需本地核对私有 Word，在仓库外以摘要同名存放 .docx，用环境变量 `AIW_PRIVATE_BRIEF_DIR` 指定目录。原件只在本地核对，不写入计划或模型输入。
+9. **复核**。生成及修订时在 `inputsSummary.materials` 留存文件校验值和读取结果。用 `python -m scripts.gen.run plan --day YYYY-MM-DD --dry-run --skip-build` 试跑，无需发稿或更新 GitHub 议题。
 
 ---
 
@@ -77,5 +79,5 @@
 ## 5. Gotchas
 
 - **日期键必须是目标周六**：由 `common.issue_saturday(d)` 计算，确保周一至周六所有生成器命中同一份计划文件。
-- **18 栏目全覆盖与全刊防重**：`columns[]` 必须覆盖全部 18 个固定 `section`（目标 27 篇 / 允许 25–29 篇），且所有规划文章的 `workingTitle` 必须互不重复（尤其 `深度`、`热点话题`、`行业分析` 不得与 `封面故事` 撞题）。
+- **20 栏目全覆盖与全刊防重**：`columns[]` 必须覆盖全部 20 个固定 `section`（目标 28 篇 / 允许 26–30 篇），且所有规划文章的 `workingTitle` 必须互不重复（尤其 `深度`、`热点话题`、`行业分析` 不得与 `封面故事` 撞题）。
 - **Tracker 约束**：`special.*.tracker` 仅允许引用既有 `watch-*` 面板或留空（受前端 `sitedata` 10 份文档上限限制，禁止新造面板）。

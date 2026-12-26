@@ -1,0 +1,93 @@
+"""Exercise the actual meeting entry point without contacting Gemini or publishing."""
+from copy import deepcopy
+from pathlib import Path
+import json
+import tempfile
+import unittest
+from unittest.mock import patch
+
+from scripts.gen import common, gen_plan
+from scripts.gen.gemini import ResearchResult
+from scripts.gen.meeting_materials import load_materials
+
+
+class TestMeetingMaterials(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.index = common.load_spec("course_outline")
+        cls.materials = load_materials(11, cls.index)
+
+    def test_course_and_brief(self):
+        m = self.materials
+        self.assertGreaterEqual(m.summary["poolCount"], 28)
+        self.assertIn("2.3 教学案例　光互连需求下调的边界", m.context)
+        self.assertIn("4.5 教学案例　光模块企业的两张现金流量表", m.context)
+        self.assertIn("4.6 融资辨析　已到账、已定价与预计预收", m.context)
+        self.assertIn("4.11 估值练习　产业增长、企业盈利与市场定价", m.context)
+        b = next(b for b in m.summary["briefs"] if b["number"] == 28)
+        self.assertEqual(b["figures"], ["图一", "图二"])
+        self.assertGreaterEqual(b["sourceCount"], 5)
+        self.assertIn(28, m.summary["held"])
+        self.assertNotIn("#28 ", m.context)
+        self.assertIn("#28 ", m.restriction)
+        self.assertIn("locked_for_issue_11", m.context)
+        self.assertNotIn("_for_issue_12", m.context)
+
+    def test_broken_index_or_missing_brief_stops_meeting(self):
+        with self.assertRaises(ValueError):
+            load_materials(11, "无来源的索引")
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "reference").mkdir()
+            (root / "reference/course_outline").symlink_to(common.ROOT / "reference/course_outline")
+            (root / "data").symlink_to(common.ROOT / "data")
+            with self.assertRaises(FileNotFoundError):
+                load_materials(11, self.index, root)
+
+    def test_no_automatic_reuse_but_unrelated_watch_is_allowed(self):
+        check = self.materials.errors
+        renamed = "光模块备货，谁来承担现金压力"
+        for doc in (
+            {"theme": renamed}, {"coverStory": {"workingTitle": renamed}},
+            {"columns": [{"workingTitle": "光模块厂商", "angle": "采购付现与回款脱节"}]},
+            {"articles": [{"title": "中际旭创与新易盛的扩产资金来源"}]},
+            {"special": {"primary": {"suggestedSlug": "optical-order-cash"}}},
+            {"special": {"backups": [{"workingTitle": "从 备货 到收现"}]}},
+            {"weeklyGuidance": {"focusThemes": [renamed]}},
+            {"nextPreviewIdeas": [renamed]}, {"editorialNotes": renamed},
+        ):
+            with self.subTest(doc=doc):
+                self.assertTrue(check(doc))
+        self.assertFalse(check({
+            "columns": [{"section": "AI算力产业链投资观察", "workingTitle": "光模块端口与交换芯片的速率升级"},
+                        {"workingTitle": "云厂商的现金回收与垫资"}],
+            "inputsSummary": {"recentSpecials": ["optical-order-cash"]},
+            "sources": [{"title": renamed}],
+        }))
+
+    def test_replay_11_no_writes_with_conflict_and_retry(self):
+        # Replay only the model boundary with the previous issue. Use real repo inputs.
+        prior = json.loads((common.ROOT / "data/plans/2026-12-26.json").read_text("utf-8"))
+        conflict = deepcopy(prior)
+        conflict["special"]["backups"][0]["suggestedSlug"] = "optical-order-cash"
+        with (
+            tempfile.TemporaryDirectory() as td,
+            patch.object(gen_plan, "next_issue_no", return_value=11) as issue,
+            patch.object(gen_plan, "research_with_search", return_value=ResearchResult("离线回放")) as research,
+            patch.object(gen_plan, "generate_json", side_effect=[conflict, prior]) as gen,
+            patch.object(gen_plan, "save_json", side_effect=AssertionError("dry-run 写入 JSON")),
+            patch.object(Path, "write_text", side_effect=AssertionError("dry-run 写入文本")),
+        ):
+            result = gen_plan.generate_plan("2026-12-27", dry_run=True, issue_body_out=str(Path(td) / "issue.md"))
+        self.assertEqual(str(issue.call_args.args[0]), "2027-01-02")
+        self.assertEqual(result["issueNo"], 11)
+        self.assertEqual(result["special"]["targetDay"], "2026-12-30")
+        self.assertEqual(gen.call_count, 2)
+        self.assertIn("储备题 #28", gen.call_args.args[0])
+        for prompt in (research.call_args.args[0], gen.call_args.args[0]):
+            self.assertIn(self.materials.restriction, prompt)
+            self.assertIn(self.materials.context, prompt)
+        self.assertIn(self.index, gen.call_args.args[0])
+        self.assertEqual(result["inputsSummary"]["materials"], self.materials.summary)
+        self.assertEqual(self.materials.errors(result), [])
+        self.assertEqual(len(set(c["section"] for c in result["columns"])), 20)

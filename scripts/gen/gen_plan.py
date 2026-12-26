@@ -38,6 +38,7 @@ from .common import (
     validate_against_schema,
 )
 from .gemini import format_sources_for_prompt, generate_json, research_with_search
+from .meeting_materials import load_materials
 
 
 # 与 gen_issue.py ARTICLE_BATCHES 精确一致的 20 个固定栏目（按 4 个批次分组，含「每周要闻」与「AI算力产业链投资观察」）
@@ -323,7 +324,7 @@ def _collect_monday_signals(meeting_day: dt.date, target_saturday: dt.date) -> t
 
 
 def _validate_plan_doc(doc: dict[str, Any]) -> list[str]:
-    """执行 Schema 校验 + 来源校验 + 18 栏目全覆盖校验 + 全刊 workingTitle 去重校验。"""
+    """执行 Schema 校验 + 来源校验 + 20 栏目全覆盖校验 + 全刊 workingTitle 去重校验。"""
     errs = validate_against_schema("plan", doc)
     if isinstance(doc.get("sources"), list):
         errs.extend(check_sources(doc["sources"]))
@@ -486,7 +487,7 @@ def render_plan_markdown(plan_doc: dict[str, Any], *, repo: str = "Hrvergilyogur
             lines.append("- **本周决策**：已设为 `skip`，周三不自动发布特别报道。")
     lines.append("")
 
-    # 三、周六正刊内容框架（支持 27 篇标准版式与单篇字数/配图规划）
+    # 三、周六正刊内容框架（支持 28 篇标准版式与单篇字数/配图规划）
     cols = [c for c in (plan_doc.get("columns") or []) if isinstance(c, dict)]
     total_articles = len(cols)
     total_chars = sum(c["target_chars"] for c in cols if isinstance(c.get("target_chars"), int))
@@ -584,13 +585,13 @@ def _write_plan_outputs(
     issue_body_out: str | None = None,
 ) -> str:
     md_text = render_plan_markdown(plan_doc)
-    if issue_body_out:
+    if issue_body_out and not dry_run:
         out_p = Path(issue_body_out)
         out_p.parent.mkdir(parents=True, exist_ok=True)
         out_p.write_text(md_text, encoding="utf-8")
     if dry_run:
         print(f"[plan] dry-run 第 {plan_doc.get('issueNo'):02d} 期（{plan_doc.get('issueDay')}），status={plan_doc.get('status')}")
-        print(md_text[:1800])
+        print(f"[plan] 已渲染 {len(plan_doc.get('columns', []))} 篇，未写入计划与议题正文")
     else:
         save_json(json_path, plan_doc)
         md_path.parent.mkdir(parents=True, exist_ok=True)
@@ -827,6 +828,10 @@ def generate_plan(
     json_path = plans_dir / f"{sat_iso}.json"
     md_path = plans_dir / f"{sat_iso}.md"
 
+    course_outline = load_spec("course_outline")
+    materials = load_materials(issue_no, course_outline)
+    meeting_context = materials.context + materials.restriction
+
     # 确定性模式（不调用 Gemini）：approve / lock / sync
     if mode in ("approve", "lock", "sync"):
         if not json_path.exists():
@@ -842,6 +847,8 @@ def generate_plan(
             if feedback.strip():
                 doc["editorialNotes"] = _append_editorial_note(str(doc.get("editorialNotes") or ""), feedback)
         errs = _validate_plan_doc(doc)
+        if mode != "sync":
+            errs.extend(materials.errors(doc))
         if errs:
             raise RuntimeError("选题会计划校验失败: " + "; ".join(errs[:5]))
         _write_plan_outputs(doc, json_path, md_path, dry_run=dry_run, issue_body_out=issue_body_out)
@@ -855,8 +862,8 @@ def generate_plan(
             raise ValueError("mode=revise 必须提供非空的 --feedback 修改意见")
 
         existing_doc = json.loads(json_path.read_text("utf-8"))
-        preserved_inputs = existing_doc.get("inputsSummary")
-        course_outline = load_spec("course_outline")
+        preserved_inputs = dict(existing_doc.get("inputsSummary") or {})
+        preserved_inputs["materials"] = materials.summary
 
         revise_prompt = f"""请根据主编/编辑部反馈，修订《AI商业周刊》第 {existing_doc.get('issueNo', issue_no):02d} 期（{sat_iso} 发刊）的周一选题会框架 JSON。
 
@@ -865,12 +872,14 @@ def generate_plan(
 
 【硬性约束】
 1. 保持 `issueDay`="{existing_doc.get('issueDay', sat_iso)}"、`issueNo`={existing_doc.get('issueNo', issue_no)}、`meetingDay`="{existing_doc.get('meetingDay', meeting_day.isoformat())}"、`weekRange`="{existing_doc.get('weekRange', week_range)}"、`status`="{existing_doc.get('status', 'draft')}" 不变。
-2. `columns` 必须覆盖全部 18 个固定栏目，并尽量对齐 **27 篇标准版式**（允许 25–29 篇）：{QUOTA_GUIDE_TEXT}。每篇标注 `target_chars` 与 `chart_ideas`。
+2. `columns` 必须覆盖全部 20 个固定栏目，并尽量对齐 **28 篇标准版式**（允许 26–30 篇）：{QUOTA_GUIDE_TEXT}。每篇标注 `target_chars` 与 `chart_ideas`。
 3. 全刊所有规划文章的 `workingTitle` 必须互不重复，且所有非封面栏目严禁与「封面故事」或 `coverStory.workingTitle` 撞题。
 4. `special.*.tracker` 仅允许使用既有 `watch-*` 面板或空字符串 `""`。
 5. 请在 `editorialNotes` 中清晰汇总本次人工修改意图，便于下游生成器执行。
 
-【完整课程提纲（用于校准 module 字段）】
+{meeting_context}
+
+【完整课程提纲索引（用于校准 module 字段）】
 {course_outline}
 
 【修订前的选题会 JSON】
@@ -900,11 +909,10 @@ def generate_plan(
             if reviewer.strip():
                 doc["reviewedBy"] = reviewer.strip()[:60]
                 doc["reviewedAt"] = doc["updatedAt"]
-            if preserved_inputs is not None:
-                doc["inputsSummary"] = preserved_inputs
+            doc["inputsSummary"] = preserved_inputs
             _normalize_plan_doc(doc)
 
-            last_errs = _validate_plan_doc(doc)
+            last_errs = _validate_plan_doc(doc) + materials.errors(doc)
             if not last_errs:
                 break
             print(f"[plan] revise 第 {attempt + 1} 次校验失败：{last_errs[:4]}", file=sys.stderr)
@@ -919,7 +927,7 @@ def generate_plan(
     if json_path.exists() and not force and not dry_run:
         print(f"[plan] {json_path.name} 已存在，跳过生成（传 --force 覆盖或使用 --mode revise）")
         existing = json.loads(json_path.read_text("utf-8"))
-        if issue_body_out:
+        if issue_body_out and not dry_run:
             out_p = Path(issue_body_out)
             out_p.parent.mkdir(parents=True, exist_ok=True)
             out_p.write_text(render_plan_markdown(existing), encoding="utf-8")
@@ -928,20 +936,21 @@ def generate_plan(
     signals_text, inputs_summary = _collect_monday_signals(meeting_day, sat)
     from .research_support import desk_support
     signals_text += desk_support("plan", feedback + "\n" + signals_text)
-    # 完整读取课程提纲（严禁切片截断）
-    course_outline = load_spec("course_outline")
+    inputs_summary["materials"] = materials.summary
     plan_spec = load_spec("plan")
 
     feedback_block = f"\n\n【主编本次选题会初始指令/侧重（高优先级）】\n{feedback.strip()}" if feedback.strip() else ""
 
-    research_prompt = f"""今天是 {fmt_date_cn(meeting_day)}（{meeting_day.isoformat()}，周一选题会），我们需要为《AI商业周刊》第 {issue_no:02d} 期（目标周六发刊日：{sat_iso}，统计周期：{week_range}；周三特别报道预计发布日：{wed.isoformat()}）召开选题策划会。
+    research_prompt = f"""本次选题会基准日为 {fmt_date_cn(meeting_day)}（{meeting_day.isoformat()}），我们需要为《AI商业周刊》第 {issue_no:02d} 期（目标周六发刊日：{sat_iso}，统计周期：{week_range}；周三特别报道预计发布日：{wed.isoformat()}）召开选题策划会。
 
-请结合下方编辑部已有 6 类本地信号，并联网核查本周（{meeting_day.isoformat()} 至 {sat_iso}）全球与中国 AI 产业最新动态、周末突发新闻、本周硬日程（财报、政策听证会、重要模型/芯片发布会、法院聆讯、IPO 节点等），输出一份结构清晰的选题会调研纪要，包含：
+请区分已发生事实和未来日程，不得把未来事件当作已发生事实。请结合下方编辑部已有的本地信号，并联网核查本周（{meeting_day.isoformat()} 至 {sat_iso}）全球与中国 AI 产业最新动态、周末突发新闻、本周硬日程（财报、政策听证会、重要模型/芯片发布会、法院聆讯、IPO 节点等），输出一份结构清晰的选题会调研纪要，包含：
 1. 本周最核心的 1 条主线矛盾（总主题与封面故事核心假设、待核实数据、证伪条件）。
 2. 周三特别报道的 1 个主选题 + 2 个备选选题（须避开近期已发专题，并指出可挂接的既有 watch-* 面板）。
 3. 周六「一周行业纵览」需要重点盯防的产业链环节、泡沫四维验证点与硬日程。
-4. 周六正刊 **27 篇标准版式**（允许 25–29 篇，覆盖全部 18 个固定栏目：{QUOTA_GUIDE_TEXT}）的差异化切入方向、单篇目标字数与配图规划（确保全刊任意两篇绝不撞题，尤其「深度」「热点话题」「行业分析」绝不与「封面故事」撞题）。
+4. 周六正刊 **28 篇标准版式**（允许 26–30 篇，覆盖全部 20 个固定栏目：{QUOTA_GUIDE_TEXT}）的差异化切入方向、单篇目标字数与配图规划（确保全刊任意两篇绝不撞题，尤其「深度」「热点话题」「行业分析」绝不与「封面故事」撞题）。
 5. 权威参考来源链接（https://）。{feedback_block}
+
+{meeting_context}
 
 {signals_text}"""
 
@@ -975,7 +984,9 @@ def generate_plan(
 【选题会规范】
 {plan_spec[:2500]}
 
-【完整课程提纲】
+{meeting_context}
+
+【完整课程提纲索引】
 {course_outline}
 
 【本周本地信号】
@@ -1013,11 +1024,11 @@ def generate_plan(
         if feedback.strip() and not (doc.get("editorialNotes") or "").strip():
             doc["editorialNotes"] = feedback.strip()[:2000]
         if isinstance(doc.get("special"), dict):
-            doc["special"].setdefault("targetDay", wed.isoformat())
+            doc["special"]["targetDay"] = wed.isoformat()
             doc["special"].setdefault("selected", "primary")
         _normalize_plan_doc(doc)
 
-        last_errs = _validate_plan_doc(doc)
+        last_errs = _validate_plan_doc(doc) + materials.errors(doc)
         if not last_errs:
             break
         print(f"[plan] 第 {attempt + 1} 次校验失败：{last_errs[:4]}", file=sys.stderr)
