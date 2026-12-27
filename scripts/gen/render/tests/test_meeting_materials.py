@@ -101,10 +101,20 @@ class TestMeetingMaterials(unittest.TestCase):
         for prompt in (research.call_args_list[0].args[0], gen.call_args.args[0]):
             self.assertIn(self.materials.restriction, prompt)
             self.assertIn(self.materials.context, prompt)
+            self.assertIn("西弗吉尼亚州梅森县", prompt)
+            self.assertIn("区间重叠、禁止相加", prompt)
         self.assertIn(self.index, gen.call_args.args[0])
         self.assertEqual(result["inputsSummary"]["materials"], self.materials.summary)
+        self.assertEqual(result["inputsSummary"]["factcheck"]["path"], "data/plans/2027-01-02.factcheck.md")
+        self.assertEqual(len(result["inputsSummary"]["factcheck"]["sha256"]), 64)
         self.assertEqual(self.materials.errors(result), [])
         self.assertEqual(len(set(c["section"] for c in result["columns"])), 20)
+
+    def test_missing_factcheck_note(self):
+        with tempfile.TemporaryDirectory() as td:
+            text, meta = gen_plan._load_factcheck_note(Path(td), "2099-01-01")
+            self.assertEqual(text, "")
+            self.assertIsNone(meta)
 
 class TestEditorialEvidence(unittest.TestCase):
     def test_empty_and_fabricated(self):

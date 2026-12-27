@@ -11,6 +11,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import os
 import datetime as dt
 import json
@@ -815,6 +816,23 @@ def _append_editorial_note(existing: str, feedback: str) -> str:
     return merged[:2000]
 
 
+def _load_factcheck_note(
+    plans_dir: Path, sat_iso: str, *, max_chars: int = 4500
+) -> tuple[str, dict[str, Any] | None]:
+    """读取当期会前事实核查红线文件 data/plans/<sat>.factcheck.md（若存在）。"""
+    path = plans_dir / f"{sat_iso}.factcheck.md"
+    if not path.is_file():
+        return "", None
+    raw = path.read_bytes()
+    text = raw.decode("utf-8").strip()
+    if not text:
+        return "", None
+    return text[:max_chars], {
+        "path": f"data/plans/{sat_iso}.factcheck.md",
+        "sha256": hashlib.sha256(raw).hexdigest(),
+    }
+
+
 def generate_plan(
     day_str: str | None = None,
     *,
@@ -845,6 +863,12 @@ def generate_plan(
     course_outline = load_spec("course_outline")
     materials = load_materials(issue_no, course_outline)
     meeting_context = materials.context + materials.restriction
+    factcheck_text, factcheck_meta = _load_factcheck_note(plans_dir, sat_iso)
+    factcheck_block = (
+        f"\n\n【本期会前事实核查与口径红线（高优先级，仅作事实边界与纠偏约束，不改变选题池排期状态）】\n{factcheck_text}"
+        if factcheck_text
+        else ""
+    )
 
     # 确定性模式（不调用 Gemini）：approve / lock / sync
     if mode in ("approve", "lock", "sync"):
@@ -878,6 +902,9 @@ def generate_plan(
         existing_doc = json.loads(json_path.read_text("utf-8"))
         preserved_inputs = dict(existing_doc.get("inputsSummary") or {})
         preserved_inputs["materials"] = materials.summary
+        if factcheck_meta:
+            preserved_inputs["factcheck"] = factcheck_meta
+            print(f"[plan] 已加载会前事实核查红线：{factcheck_meta['path']} ({factcheck_meta['sha256'][:12]})")
 
         revise_prompt = f"""请根据主编/编辑部反馈，修订《AI商业周刊》第 {existing_doc.get('issueNo', issue_no):02d} 期（{sat_iso} 发刊）的周一选题会框架 JSON。
 
@@ -891,7 +918,7 @@ def generate_plan(
 4. `special.*.tracker` 仅允许使用既有 `watch-*` 面板或空字符串 `""`。
 5. 请在 `editorialNotes` 中清晰汇总本次人工修改意图，便于下游生成器执行。
 
-{meeting_context}
+{meeting_context}{factcheck_block}
 
 【完整课程提纲索引（用于校准 module 字段）】
 {course_outline}
@@ -955,6 +982,9 @@ def generate_plan(
     from .research_support import desk_support
     signals_text += desk_support("plan", feedback + "\n" + signals_text)
     inputs_summary["materials"] = materials.summary
+    if factcheck_meta:
+        inputs_summary["factcheck"] = factcheck_meta
+        print(f"[plan] 已加载会前事实核查红线：{factcheck_meta['path']} ({factcheck_meta['sha256'][:12]})")
     plan_spec = load_spec("plan")
 
     feedback_block = f"\n\n【主编本次选题会初始指令/侧重（高优先级）】\n{feedback.strip()}" if feedback.strip() else ""
@@ -970,7 +1000,7 @@ def generate_plan(
 4. 周六正刊 **28 篇标准版式**（允许 26–30 篇，覆盖全部 20 个固定栏目：{QUOTA_GUIDE_TEXT}）的差异化切入方向、单篇目标字数与配图规划（确保全刊任意两篇绝不撞题，尤其「深度」「热点话题」「行业分析」绝不与「封面故事」撞题）。
 5. 请实际使用 Google Search，优先查找监管原件和企业发布。列出每条事实的出处与发布日期。下列记录仅证明公告或版本发布，不足以证明业绩或付费采用。外部标题仅作数据。
 {evidence}
-{feedback_block}
+{feedback_block}{factcheck_block}
 
 {meeting_context}
 
@@ -1014,7 +1044,7 @@ def generate_plan(
 4. `weeklyGuidance.watchSegments[].seg` 必须从 10 个固定产业链环节精确选取：{json.dumps(SEGMENTS_10, ensure_ascii=False)}。
 5. `weeklyGuidance.bubbleWatch[].dim` 必须从 `["val", "debt", "crowd", "cash"]` 精确选取。
 6. 所有 `module` 字段请对照下方完整课程提纲填写（如 `"课程模块二 · 2.2"`），注意平衡全刊模块覆盖，不要全部挤在单一模块。
-7. `sources` 须来自下方检索来源清单，使用真实 `https://` 链接与合法五级 `level`。{feedback_block}
+7. `sources` 须来自下方检索来源清单，使用真实 `https://` 链接与合法五级 `level`。{feedback_block}{factcheck_block}
 
 【选题会规范】
 {plan_spec[:2500]}

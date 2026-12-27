@@ -25,7 +25,7 @@
 6. **近期特别报道清单**（`data/specials/*.json`）：避免 `suggestedSlug` 与选题重复。
 7. **课程提纲**。完整读取 `scripts/gen/specs/course_outline.md` 及其“来源”指向的 Word 正文和表格。正文案例与完整索引用于定位章节。索引落后、材料缺失或标题不符时先纠正材料。
 8. **完整选题池与策划书**。按 `data/plans/TOPIC_POOL.md` 的编号、当前状态和策划书链接读取已公开的策划摘要。本期已有排期及候选按原状态处理。带 `manual_hold` 的条目只用于去重，旧日期失效，禁止转入封面、栏目、特别报道主备选和预告。只有主编明确启用并更新池内状态后才能重新考虑。获准公开的策划摘要放在 `reference/editorial_briefs/`，按第 28 条的链接格式登记。若需本地核对私有 Word，在仓库外以摘要同名存放 .docx，用环境变量 `AIW_PRIVATE_BRIEF_DIR` 指定目录。原件只在本地核对，不写入计划或模型输入。
-9. **复核**。生成及修订时在 `inputsSummary.materials` 留存文件校验值和读取结果。用 `python -m scripts.gen.run plan --day YYYY-MM-DD --dry-run --skip-build` 试跑，无需发稿或更新 GitHub 议题。
+9. **复核**。生成及修订时在 `inputsSummary.materials` 留存文件校验值和读取结果。若存在 `data/plans/<YYYY-MM-DD>.factcheck.md` 会前核查清单，`gen_plan.py` 自动注入 `plan`/`revise` 提示词并在 `inputsSummary.factcheck` 留存 `path` 与 `sha256`。用 `python -m scripts.gen.run plan --day YYYY-MM-DD --dry-run --skip-build` 试跑，无需发稿或更新 GitHub 议题。
 
 ---
 
