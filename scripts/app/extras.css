@@ -137,3 +137,10 @@ body:has(dialog.aiw-view[open]){overflow:hidden}
  .aiw-tools div{gap:3px}.aiw-tools button{padding:0 8px}.aiw-view .aiw-scroll{padding:12px 12px calc(24px + env(safe-area-inset-bottom))}
 }
 @media print{.aiw-expand,dialog.aiw-view[open]{display:none!important}body:has(dialog.aiw-view[open]){overflow:visible}.liv-chart,.fig,.ccard{break-inside:avoid}}
+
+/* Main navigation and permanent column directory. */
+.nav2 .prim .reading-link{display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:16px;white-space:nowrap;font-weight:700;color:var(--accent);padding:10px 15px;border-bottom:3px solid transparent;margin-bottom:-1px}
+.nav2 .prim .reading-link:hover{border-color:var(--accent)}
+.colgrid a.reading-link{display:block;text-decoration:none;color:var(--ink);text-align:left}
+@media(max-width:980px){.nav2 .prim .reading-link{flex:1 1 0;padding:10px 6px 9px}}
+@media(max-width:420px){.nav2 .prim .reading-link,.nav2 .prim button:not(.nav-search){font-size:14px;padding-inline:3px;min-width:max-content}.nav2 .prim .nav-search{padding-inline:8px}}

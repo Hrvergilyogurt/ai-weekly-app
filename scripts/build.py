@@ -13,6 +13,11 @@
 import hashlib, json, re, shutil, sys
 from pathlib import Path
 
+if __package__:
+    from .reading import site as reading_site
+else:
+    from reading import site as reading_site
+
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "source" / "site.html"
 DATA = ROOT / "data"
@@ -98,7 +103,7 @@ def referenced_blobs(html, feed):
 
 
 def build_html(config, blobs):
-    html = SRC.read_text("utf-8")
+    html = reading_site.navigation(SRC.read_text("utf-8"))
     fonts_css = (ASSETS / "fonts" / "fonts.css").read_text("utf-8")
     shim = (APP / "shim.js").read_text("utf-8"); extras_js = (APP / "extras.js").read_text("utf-8"); extras_css = (APP / "extras.css").read_text("utf-8")
     base = (config.get("baseUrl") or "").rstrip("/")
@@ -173,6 +178,7 @@ def main():
     if missing: warn(f"有 {len(missing)} 个网站文件还没下载，App 里会显示不出来：{' '.join(missing)}")
     if OUT.exists(): shutil.rmtree(OUT)
     shutil.copytree(ASSETS / "icons", OUT / "icons")
+    reading_site.build(OUT / "reading")
     if (ASSETS / "errata").exists():
         shutil.copytree(ASSETS / "errata", OUT / "errata")
     if (ASSETS / "compute-tracker").exists():
