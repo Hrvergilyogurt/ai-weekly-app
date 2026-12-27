@@ -58,12 +58,13 @@ jobs:
           python-version: "3.12"
 
       - name: Install Python dependencies
-        run: pip install --quiet jsonschema
+        run: pip install --quiet jsonschema beautifulsoup4 pypdf
 
       - name: Run editorial planning meeting
         id: plan
         env:
           INPUT_MODE: ${{ inputs.mode || 'plan' }}
+          AIW_EVIDENCE_DIR: ${{ runner.temp }}/meeting-audit
           INPUT_DAY: ${{ inputs.day || '' }}
           INPUT_FEEDBACK: ${{ inputs.feedback || '' }}
           INPUT_FORCE: ${{ inputs.force || 'false' }}
@@ -134,3 +135,12 @@ jobs:
             fi
             gh issue comment "${EXISTING_NUM}" --body "${COMMENT}"
           fi
+
+      - name: Save claim and source audit
+        if: always() && hashFiles('scripts/gen/meeting_audit.py') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: meeting-audit-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/meeting-audit/evidence.json
+          if-no-files-found: ignore
+          retention-days: 30

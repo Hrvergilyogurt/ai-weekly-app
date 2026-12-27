@@ -27,11 +27,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install --quiet jsonschema
+      - run: pip install --quiet jsonschema beautifulsoup4 pypdf
       - name: Verify course, brief and exclusion checks
         run: python3 -m unittest scripts.gen.render.tests.test_meeting_materials
       - name: Preview meeting with research and draft validation
         env:
+          AIW_EVIDENCE_DIR: ${{ runner.temp }}/meeting-audit
           INPUT_DAY: ${{ github.event_name == 'push' && '2026-12-27' || inputs.day }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
@@ -42,3 +43,12 @@ jobs:
       - name: Verify that no plan files changed
         if: always()
         run: test -z "$(git status --porcelain --untracked-files=all -- data/plans)"
+
+      - name: Save claim and source audit
+        if: always() && hashFiles('scripts/gen/meeting_audit.py') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: meeting-audit-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/meeting-audit/evidence.json
+          if-no-files-found: ignore
+          retention-days: 30

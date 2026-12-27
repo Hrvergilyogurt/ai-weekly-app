@@ -11,6 +11,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import datetime as dt
 import json
 import re
@@ -574,6 +575,11 @@ def render_plan_markdown(plan_doc: dict[str, Any], *, repo: str = "Hrvergilyogur
             lines.append(f"- {idea}")
         lines.append("")
 
+    report = (plan_doc.get("inputsSummary") or {}).get("candidateAudit")
+    if report:
+        lines.extend(["## 检索候选核查", "",
+            f"候选 {report['candidates']} 条，追溯原件线索 {report['followups']} 条。逐句初审（含追溯）{report['counts']}。",
+            f"核验记录见 Actions 运行 {report['run']} 的 meeting-audit 附件。仅短引对应的子主张可供复核，未覆盖、受限和冲突项均须人工复查。", ""])
     urls = set((plan_doc.get("inputsSummary") or {}).get("primaryUrls") or [])
     if urls:
         lines.extend(["## 一手发布记录（仅核对发布主体、标题或版本及日期）", ""])
@@ -928,6 +934,10 @@ def generate_plan(
         if last_errs:
             raise RuntimeError("选题会修订校验失败: " + "; ".join(last_errs[:5]))
 
+        if os.getenv("AIW_EVIDENCE_DIR"):
+            from .meeting_audit import audit
+            sources = preserved_inputs.get("candidateUrls", []) + [s["url"] for s in doc.get("sources", [])]
+            audit(doc, sources, os.environ["AIW_EVIDENCE_DIR"])
         _write_plan_outputs(doc, json_path, md_path, dry_run=dry_run, issue_body_out=issue_body_out)
         return doc
 
@@ -1066,6 +1076,9 @@ def generate_plan(
     if last_errs:
         raise RuntimeError("选题会框架校验失败: " + "; ".join(last_errs[:5]))
 
+    if os.getenv("AIW_EVIDENCE_DIR"):
+        from .meeting_audit import audit
+        audit(doc, [s.url for s in research.sources], os.environ["AIW_EVIDENCE_DIR"])
     rendered = render_plan_markdown(doc)
     for row in primary:
         if row not in doc["sources"] or f"<{row['url']}>" not in rendered:

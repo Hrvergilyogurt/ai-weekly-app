@@ -148,3 +148,28 @@ class TestEditorialEvidence(unittest.TestCase):
         page = '<time property="datePublished" datetime="2026-12-24T01:00:00Z">23 DEC 2026</time>'
         self.assertEqual(publication_date("AWS ML",page,day),(dt.date(2026,12,23),"正文日期"))
         self.assertEqual(publication_date("AWS ML","",day),(day,"RSS日期"))
+
+class TestClaimAudit(unittest.TestCase):
+    def test_exact_claim_and_quote(self):
+        from scripts.gen.meeting_audit import judge
+        r={"refs":[],"text":"First quarter revenue was 42 million."}
+        statements={"theme":"首季收入4200万美元"}
+        entry=dict(field="theme",claim=statements["theme"],verdict="支持",quote="revenue was 42 million")
+        judge(r,{"checks":[entry]},statements)
+        self.assertEqual(r["status"],"支持")
+        judge(r,{"checks":[dict(entry,quote="revenue was 52 million")]},statements)
+        self.assertEqual(r["status"],"不足")
+        judge(r,{"checks":[dict(entry,claim="另一笔收入")]},statements)
+        self.assertEqual(r["status"],"未对齐原句")
+        judge(r,{"checks":[entry],"status":"材料不全"},statements)
+        self.assertEqual(r["status"],"材料不全")
+
+    def test_candidate_archive(self):
+        from scripts.gen import meeting_audit as a
+        doc=dict(theme="待核查的判断",issueDay="2027-01-02",inputsSummary={},sources=[])
+        with tempfile.TemporaryDirectory() as folder, patch.object(a,"get_text",return_value={"status":"无法核验"}):
+            a.audit(doc, ["https://example.org/a","https://example.net/b"],folder)
+            raw=json.loads((Path(folder)/"evidence.json").read_text())
+            self.assertEqual(len(raw["rows"]),2)
+            self.assertEqual(raw["statements"]["theme"],doc["theme"])
+            self.assertEqual(doc["sources"],[])
