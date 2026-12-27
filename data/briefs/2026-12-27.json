@@ -1,0 +1,133 @@
+{
+  "asOf": "北京时间 12 月 27 日 09:41",
+  "date": "2026年12月27日",
+  "day": "2026-12-27",
+  "figure": {
+    "src": {
+      "label": "T&D World：PJM容量拍卖出现创纪录16.3吉瓦供电缺口（2026-12-24）",
+      "level": "第三方可核实",
+      "url": "https://www.tdworld.com/reliability-and-resiliency/news/55427092/pjm-hits-record-163-gw-capacity-shortfall-against-reliability-target-in-2029-2030-wholesale-auction-as-prices-hit-federal-cap"
+    },
+    "text": "美国最大区域电网PJM公布的2029/2030年度电力拍卖供电缺口，清算价格触顶337.83美元/兆瓦·日。",
+    "unit": "兆瓦",
+    "value": "16313"
+  },
+  "generated": {
+    "at": "2026-12-27T01:42:00Z",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "items": [
+    {
+      "link": {
+        "label": "查看算力基础设施与电网负荷看板",
+        "view": "data"
+      },
+      "srcs": [
+        {
+          "label": "T&D World：PJM容量拍卖出现创纪录16.3吉瓦供电缺口（2026-12-24）",
+          "level": "第三方可核实",
+          "url": "https://www.tdworld.com/reliability-and-resiliency/news/55427092/pjm-hits-record-163-gw-capacity-shortfall-against-reliability-target-in-2029-2030-wholesale-auction-as-prices-hit-federal-cap"
+        },
+        {
+          "label": "TMCnet：PJM最新电力容量拍卖缺口超16吉瓦（2026-12-25）",
+          "level": "第三方可核实",
+          "url": "https://insight.tmcnet.com/insight/grid-capacity-shortfall-tops-16-gw-in-pjms-latest-auction-0e4ed7"
+        }
+      ],
+      "tag": "数据中心",
+      "text": "覆盖美东13州及华盛顿特区的区域电网运营商PJM公布2029/2030交付年基础残余拍卖结果。受AI数据中心负荷激增与电气化提速冲击，全网锁定有效容量131466兆瓦，较法定可靠性目标出现16313兆瓦（约16.3吉瓦）缺口，创历史新高，缺口规模达上一年度的2.39倍。全网清算价格触及337.83美元/兆瓦·日价格上限。拍卖锁定的162亿美元容量电费中，99.4%流向存量火电与核电机组，新建机组不足1%。独立监管人呼吁各州叫停新增大型数据中心并网，除非自备发电增量。",
+      "title": "美最大电网容量缺口创纪录 16.3吉瓦缺口逼停并网",
+      "why": "数据中心用电已撞上电网物理承载天花板。维州北部等核心算力走廊扩容停滞，迫使云厂商将2027年算力交付推迟或改用自备燃机重资产方案，电力供应周期正式取代芯片交期成为制约算力集群扩张的第一瓶颈。"
+    },
+    {
+      "link": {
+        "label": "查看数据中心信用与债务风险专题",
+        "view": "dccredit"
+      },
+      "srcs": [
+        {
+          "label": "财富：英伟达1180亿美元表外担保遭审视 标普下调其信用评级（2026-12-24）",
+          "level": "媒体转述",
+          "url": "https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/"
+        },
+        {
+          "label": "Agora Intelligence：标普降级英伟达透视1180亿AI数据中心债务担保（2026-12-23）",
+          "level": "第三方可核实",
+          "url": "https://agora-intelligence.com/en/blog/nvidia-sp-downgrade-118-billion-guarantees-ai-data-center-debt/"
+        }
+      ],
+      "tag": "信用",
+      "text": "标普全球评级将英伟达长期发行人信用评级由AA降至AA-，展望维持负面。除内控缺陷与合规调查外，标普重点审查其为下游数据中心及算力租售伙伴提供的表外信贷与残值担保。英伟达10-Q季报附注披露，其表外最大担保敞口上限达1180亿美元，包括为软银旗下俄亥俄州4.25吉瓦算力园区提供的1050亿美元残值担保，以及对新兴云算力商的土地机房担保。标普警示，若表外担保推高其调整后杠杆率超1.5倍，将触发进一步降级。",
+      "title": "标普下调英伟达评级至AA- 1180亿美元表外担保受审",
+      "why": "英伟达通过卖方信贷与残值兜底托举下游算力采购，加速了芯片出货，但也将下游商业化失败风险反噬至自身资产负债表。华尔街对缺乏资信背书的新兴算力租赁商发债审查趋严，借贷利差走阔40至70个基点。"
+    },
+    {
+      "link": {
+        "label": "查看边缘计算与专用芯片演进看板",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "TechRadar：英特尔类脑芯片运行语言模型实测降低96%能耗（2026-12-26）",
+          "level": "媒体转述",
+          "url": "https://www.techradar.com/pro/our-brains-dont-need-data-centers-to-generate-language-so-whats-stopping-us-from-using-language-models-that-could-assist-you-all-day-on-a-single-battery-charge-experts-build-a-new-llm-which-uses-96-less-energy-could-this-be-the-silver-bullet-for-ai-power-issues"
+        },
+        {
+          "label": "Superpower Daily：研究证实实验性语言模型实现逾96%节能（2026-12-25）",
+          "level": "第三方可核实",
+          "url": "https://superpowerdaily.com/posts/researchers-say-experimental-language-model-used-over-96-less-energy-in-chip-comparison"
+        }
+      ],
+      "tag": "芯片",
+      "text": "加利福尼亚大学圣克鲁兹分校与英特尔团队公布工程实测，其研发的“无矩阵乘法语言模型”（MatMul-free LM）成功在第二代神经拟态芯片Loihi 2上运行。该架构摒弃了主流Transformer重度依赖的浮点矩阵乘法（GEMM），将模型权重约束在三进制离散集合{-1, 0, +1}内，采用多层门控循环单元替代自注意力机制，仅需执行累加与跳过操作。端到端推理测试显示，生成等量Token时该方案较常规GPU同级模型综合电耗下降超96.0%，六项标准基准准确率紧咬常规小模型。",
+      "title": "英特尔类脑芯片实测 无矩阵乘法推理降耗九成",
+      "why": "端侧轻量化Agent受制于终端电池与散热约束。无矩阵乘法算法与存算一体类脑芯片结合，验证了30亿参数以下轻量模型在极低功耗下常开运行的可行性，为推理端摆脱高昂且高耗能的通用GPU体系提供了新型硬件路径。"
+    },
+    {
+      "link": {
+        "label": "查看自动驾驶与具身智能落地案例",
+        "view": "cases"
+      },
+      "srcs": [
+        {
+          "label": "Verne：Verne与小马智行进军德国市场（2026-12-23）",
+          "level": "企业披露",
+          "url": "https://www.letsverne.com/news-grid/verne-and-pony-enter-germany"
+        },
+        {
+          "label": "Superpower Daily：Verne联合小马智行与优步筹备柏林路测（2026-12-24）",
+          "level": "第三方可核实",
+          "url": "https://superpowerdaily.com/posts/verne-prepares-berlin-robotaxi-trials-with-pony-ai-and-uber-for-early-2027"
+        }
+      ],
+      "tag": "AI 应用",
+      "text": "小马智行宣布与欧洲移动出行运营实体Verne及优步签署三方协议，正式切入德国市场。其合作方Verne已获得德国联邦机动车运输管理局（KBA）颁发的具备全国适用效力的Level 4级公开道路自动驾驶路测许可。分工方面，小马智行负责输出L4软硬件全栈系统；Verne负责本地车队组织与监管申报；优步与Verne负责运营平台接入。常态化路测定于2027年一季度在柏林核心城区启动，首期覆盖夏洛滕堡与克罗伊茨贝格等路网。",
+      "title": "小马智行获德国L4测试许可 联手优步布局柏林车队",
+      "why": "这是中国自动驾驶全栈技术方案首次获得欧盟最高车规级监管机构全国性前装L4准入。面对欧美半导体出口管制壁垒，中国智驾企业正通过“技术输出+本地合规运营商”的轻资产模式切入海外发达市场，验证算法与工程适配能力。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "Fortune",
+      "src": {
+        "label": "财富：英伟达1180亿美元表外担保遭审视 标普下调其信用评级（2026-12-24）",
+        "level": "媒体转述",
+        "url": "https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/"
+      },
+      "text": "深度调查拆解了英伟达向数据中心开发商提供千亿美元级残值担保与卖方信贷的运作机制，警示若终端模型变现放缓，该结构将放大产业链流动性风险。",
+      "title": "英伟达1180亿美元表外兜底背后的AI影子信贷链条"
+    }
+  ],
+  "watch": [
+    {
+      "text": "美联邦能源监管委员会表决过渡期供电框架，核查是否对百兆瓦以上AI数据中心强制推行非保障性并网协议。",
+      "when": "2027年1月上旬"
+    },
+    {
+      "text": "微软与谷歌等云巨头披露2026年四季度财报，重点关注电网延期与内存涨价压力下2027年资本开支指引。",
+      "when": "2027年1月中旬起"
+    }
+  ],
+  "weekday": "周日"
+}

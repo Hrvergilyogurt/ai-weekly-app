@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 22 日 11:28",
+  "asOf": "北京时间 2026 年 12 月 27 日 09:44",
   "groups": [
     {
       "id": "events",
@@ -17,6 +17,10 @@
       "group": "events",
       "history": [
         {
+          "date": "2026-12-18",
+          "text": "美东 12 月 18 日，CoreWeave 单日续涨 7.56% 收报 55.51 美元。纳斯达克 100 指数剔除调整生效前夕出现空头平仓交易；资金端持续消化公司 12 月 14 日落地的 43 亿美元 Meta 关联信贷额度（隐含收益率 7.4%，低于三季度末 7.9% 的存量加权债务成本）。"
+        },
+        {
           "date": "2026-12-11",
           "text": "美东 12 月 11 日盘后，纳斯达克公布纳斯达克 100 指数年度重组名单，CoreWeave 被剔除，调整将于 12 月 21 日生效，被动 ETF 将产生调仓卖压。产业端，公司同日宣布拟在佛州印第安敦工业旧址建设 192.5 兆瓦闭环风冷 AI 数据中心园区，资产扩张仍按节奏推进。利差与偿债表现仍待下一笔投资级贷款定价确认。"
         },
@@ -31,13 +35,23 @@
       ],
       "id": "crwv-q3",
       "latest": {
-        "date": "2026-12-18",
-        "text": "美东 12 月 18 日，CoreWeave 单日续涨 7.56% 收报 55.51 美元。纳斯达克 100 指数剔除调整生效前夕出现空头平仓交易；资金端持续消化公司 12 月 14 日落地的 43 亿美元 Meta 关联信贷额度（隐含收益率 7.4%，低于三季度末 7.9% 的存量加权债务成本）。"
+        "date": "2026-12-22",
+        "text": "美东 12 月 21 日，密西西比州政府通报 CoreWeave 计划投资逾 61 亿美元在该州埃利斯维尔分期建设 140 MW 算力中心，享受税收优惠。同日公司正式被纳斯达克 100 指数剔除；次日投资人史蒂夫·艾斯曼公开警示其高负债破产风险，引发被动盘与做空压力，股价 12 月 22 日单日再跌 4.7% 收报 52.27 美元，前期平仓涨幅明显回吐。"
       },
       "name": "CoreWeave 三季报",
       "pro": "新签合同以投资级客户为主；新增融资利差收窄；交付按期",
       "question": "新云的增量还划算吗：新签合同、交付进度、新增融资成本",
       "sources": [
+        {
+          "label": "Invezz：CoreWeave shares slide after stark warning: 'company could go bankrupt'（2026-12-22）",
+          "level": "媒体转述",
+          "url": "https://invezz.com/pk/news/2026/12/22/coreweave-shares-slide-after-stark-warning-company-could-go-bankrupt/"
+        },
+        {
+          "label": "Mississippi Governor Office：CoreWeave Plans More Than $6.1 Billion Multiyear Investment in Ellisville（2026-12-21）",
+          "level": "企业披露",
+          "url": "https://governorreeves.ms.gov/coreweave-plans-more-than-6-1-billion-multiyear-investment-in-ellisville/"
+        },
         {
           "label": "Unusual Whales：CoreWeave shares jump 7.8%, extending a one-month rebound to 16.3%（2026-12-18）",
           "level": "第三方可核实",
@@ -74,8 +88,8 @@
           "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-coreweave-tops-q3-2026-forecast-and-shares-rise-57-93CH-5017354"
         }
       ],
-      "status": "pro",
-      "statusLabel": "读数偏多：空头平仓获信贷支持",
+      "status": "mixed",
+      "statusLabel": "各有支撑：落地密州园区但遭剔除纳指",
       "when": "2026-11-10",
       "whenLabel": "11 月 10 日美股收盘后（北京时间 11 月 11 日早间），电话会美东 17:00"
     },
@@ -83,6 +97,10 @@
       "con": "融资条件收紧；客户集中度上升",
       "group": "events",
       "history": [
+        {
+          "date": "2026-12-18",
+          "text": "美东 12 月 18 日，Nebius 收涨至 106.17 美元。公司同日宣布两项运营进展：一是与英国 Neos Networks 合作在纽波特园区为其 AI 云节点敷设多路 400 Gbps 光纤互联；二是将 CDW、TD SYNNEX 等企业 IT 分销商纳入销售网络以消化 HGX 算力集群。"
+        },
         {
           "date": "2026-12-16",
           "text": "美东 12 月 16 日，投行 Baird 将 Nebius 评级下调至中性，目标价腰斩至 110 美元。Baird 指出新泽西 Vineland 园区交付推迟，且 2027 年 400 亿至 450 亿美元资本支出规划面临 60 亿至 110 亿美元外部融资敞口；受科技股反弹与 Meta 订单托底支撑，当天股价收涨 9.15% 报 93.40 美元。"
@@ -106,13 +124,23 @@
       ],
       "id": "nbis-q3",
       "latest": {
-        "date": "2026-12-18",
-        "text": "美东 12 月 18 日，Nebius 收涨至 106.17 美元。公司同日宣布两项运营进展：一是与英国 Neos Networks 合作在纽波特园区为其 AI 云节点敷设多路 400 Gbps 光纤互联；二是将 CDW、TD SYNNEX 等企业 IT 分销商纳入销售网络以消化 HGX 算力集群。"
+        "date": "2026-12-24",
+        "text": "美东 12 月 22 日，以色列政府宣布与 Nebius 签署为期 6 年、总额 26 亿新谢克尔（约 7.8 亿美元）的国家级算力协议，计划 2030 年前部署逾 20 万张 GPU。但受行业出口管制政策与庞大资本开支融资担忧影响，Cantor Fitzgerald 与 Baird 随后下调评级，NBIS 连续回调并在 12 月 24 日收报 95.17 美元，周内跌破百元关口。"
       },
       "name": "Nebius 三季报",
       "pro": "现货算力价格和利用率继续上行",
       "question": "现货算力的价格和利用率还在往上走吗",
       "sources": [
+        {
+          "label": "Invezz：Why is Nebius stock falling despite $780 million Israel deal?（2026-12-22）",
+          "level": "媒体转述",
+          "url": "https://invezz.com/au/news/2026/12/22/why-is-nebius-stock-falling-despite-dollar780-million-israel-deal/"
+        },
+        {
+          "label": "KFGO：Israel signs $780 million deal with Nebius for AI computing power（2026-12-22）",
+          "level": "媒体转述",
+          "url": "https://kfgo.com/2026/12/22/israel-signs-780-million-deal-with-nebius-ai-computing-power/"
+        },
         {
           "label": "ET Datacenters：Neos Networks deploys optical connectivity for Nebius Newport facility（2026-12-18）",
           "level": "媒体转述",
@@ -165,7 +193,7 @@
         }
       ],
       "status": "mixed",
-      "statusLabel": "各有支撑：拓渠道与欧洲光纤互联",
+      "statusLabel": "各有支撑：获以国长协但遭降级破百元",
       "when": "2026-11-12",
       "whenLabel": "美东 11 月 12 日开盘前（北京时间 11 月 12 日晚），电话会美东 08:00"
     },
@@ -173,6 +201,10 @@
       "con": "新云或模型公司客户推迟提货；表外担保增加",
       "group": "events",
       "history": [
+        {
+          "date": "2026-12-21",
+          "text": "美东 12 月 21 日傍晚，美众议院以 331:0 全票通过《出口管制现代化法案》（S.6088），整合了 AI OVERWATCH、芯片安全法案等多项涉华管制条款，已正式送交总统签署。法案明令禁止向受关注国家出口 Blackwell 级别芯片，强制搭载硬件级位置验证与溯源，并对 DUV 及 HBM 设备施加多边管制。涉华合规风险正式从行政问询定格为联邦成文法约束。"
+        },
         {
           "date": "2026-12-20",
           "text": "美东 12 月 20 日，美参议院赶在休会前以全体一致同意程序表决通过出口管制包裹法案，整合了《人工智能监管法案》《芯片安全法案》《MATCH法案》与《BLADE法案》，旨在全面封堵向中国等国出口 Blackwell 级别的高端 AI 芯片，并强制要求内置地理位置验证等硬件溯源机制。众议院定于美东 12 月 21 日快速通道审议，Blackwell 涉华合规风险从行政问询上升至联邦成文法约束。"
@@ -208,13 +240,18 @@
       ],
       "id": "nvda-q3",
       "latest": {
-        "date": "2026-12-21",
-        "text": "美东 12 月 21 日傍晚，美众议院以 331:0 全票通过《出口管制现代化法案》（S.6088），整合了 AI OVERWATCH、芯片安全法案等多项涉华管制条款，已正式送交总统签署。法案明令禁止向受关注国家出口 Blackwell 级别芯片，强制搭载硬件级位置验证与溯源，并对 DUV 及 HBM 设备施加多边管制。涉华合规风险正式从行政问询定格为联邦成文法约束。"
+        "date": "2026-12-24",
+        "text": "美东 12 月 24 日，美国总统特朗普在海湖庄园明确表态将正式签署参众两院全票通过的《出口管制现代化法案》（S.6088），消除了市场对行使否决权的观望博弈。法案明令禁止向受关注国家出口 Blackwell 级别芯片，强制硬件级物理位置验证，并对 DUV 及 HBM 施加多边管制。涉华合规风险正式从国会立法阶段定格为联邦成文法约束。"
       },
       "name": "英伟达三季报",
       "pro": "数据中心收入与指引继续超预期",
       "question": "上游订单背后有没有付得起钱的客户",
       "sources": [
+        {
+          "label": "CBS News：Trump says he will sign export controls bill into law（2026-12-24）",
+          "level": "媒体转述",
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+        },
         {
           "label": "美国之音：国会两院通过加强限制向中国出售先进芯片的法案（2026-12-21）",
           "level": "第三方可核实",
@@ -287,7 +324,7 @@
         }
       ],
       "status": "con",
-      "statusLabel": "反方：众院全票通过芯片法案交总统",
+      "statusLabel": "反方：总统确认签署芯片出口管制法案",
       "when": "2026-11-17",
       "whenLabel": "美东 11 月 17 日收盘后已公布"
     },
@@ -673,6 +710,10 @@
       "group": "readings",
       "history": [
         {
+          "date": "2026-12-18",
+          "text": "美东 12 月 18 日，CoreWeave 收报 55.51 美元。市场持续消化其 12 月 14 日获得的 43 亿美元 Meta 关联信贷额度（隐含收益率 7.4%）。尽管特定优质资产展现了结构化融资能力，但单季 8.46 亿美元净利息支出对盈利的刚性侵蚀依然存在，信用端利差未见实质收窄。"
+        },
+        {
           "date": "2026-12-16",
           "text": "美东 12 月 16 日，Baird 下调 CoreWeave 目标价至 75 美元，指出近期贷款与增发覆盖了流动性需求，但单季 8.46 亿美元净利息对盈利侵蚀刚性。受空头回补催化，当天股价大涨 14.82% 报 47.35 美元；12 月 21 日纳斯达克 100 指数调仓卖压仍待过峰。"
         },
@@ -723,13 +764,23 @@
       ],
       "id": "crwv-credit",
       "latest": {
-        "date": "2026-12-18",
-        "text": "美东 12 月 18 日，CoreWeave 收报 55.51 美元。市场持续消化其 12 月 14 日获得的 43 亿美元 Meta 关联信贷额度（隐含收益率 7.4%）。尽管特定优质资产展现了结构化融资能力，但单季 8.46 亿美元净利息支出对盈利的刚性侵蚀依然存在，信用端利差未见实质收窄。"
+        "date": "2026-12-22",
+        "text": "美东 12 月 22 日，CoreWeave 收跌至 52.27 美元。市场关注其截至三季度末高达 475 亿美元的债务本金，单季利息支出 8.46 亿美元远超 2.07 亿美元营业利润，且 2027 年面临 110 亿美元到期本金偿还，其 5 年期 CDS 利差扩大至 1,169 个基点。即便此前落地 Meta 关联结构化信贷，存量极高杠杆对自由现金流与信用估值的压制持续加剧。"
       },
       "name": "CoreWeave 债券与新增融资成本",
       "pro": "二级市场收益率回落到 15% 以下，新增融资利差收窄",
       "question": "存量便宜、增量变贵，这个判断还成立吗",
       "sources": [
+        {
+          "label": "Invezz：CoreWeave shares slide after stark warning: 'company could go bankrupt'（2026-12-22）",
+          "level": "媒体转述",
+          "url": "https://invezz.com/pk/news/2026/12/22/coreweave-shares-slide-after-stark-warning-company-could-go-bankrupt/"
+        },
+        {
+          "label": "American Compute：CoreWeave Backlog and Debt - SEC Filings Compilation（2026-12-19）",
+          "level": "第三方可核实",
+          "url": "https://www.amcompute.com/insights/coreweave-backlog-and-debt"
+        },
         {
           "label": "Unusual Whales：CoreWeave shares jump 7.8%, extending a one-month rebound to 16.3%（2026-12-18）",
           "level": "第三方可核实",
@@ -797,7 +848,7 @@
         }
       ],
       "status": "con",
-      "statusLabel": "反方：单笔信贷难掩利息侵蚀",
+      "statusLabel": "反方：CDS达1169基点，偿债压制估值",
       "when": "",
       "whenLabel": "持续"
     },
@@ -1367,6 +1418,10 @@
   ],
   "log": [
     {
+      "at": "12 月 27 日 09:44",
+      "text": "监测窗口内监管与信用端迎来重大定格：特朗普明确将签署S.6088芯片法案，Blackwell涉华禁售与多边管制倒计时；得州PUCT确定12CP新规1月6日生效，锁定15年85%电费保底；CoreWeave推61亿美元密州新园区但遭空头警示破产风险、纳指剔除致股价回调；Nebius虽获以色列7.8亿美元长协但遭投行降级跌破百元。"
+    },
+    {
       "at": "12 月 22 日 11:28",
       "text": "美东时间 12 月 21 日，美国众议院以 331:0 全票通过《出口管制现代化法案》并送交白宫，英伟达 Blackwell 级芯片涉华管制的硬件溯源机制上升为联邦成文法。同日 Anthropic 正式纳入纳斯达克 100 指数，但因麦坎德利什单方面宣布限制外部预训练研发遭遇开发者与开源界抵制，被动配置买盘遭提前透支，首日收跌 4.24% 报 148.50 美元。"
     },
@@ -1521,14 +1576,10 @@
     {
       "at": "12 月 10 日 08:15",
       "text": "读数更新：英伟达担保敞口补入12月9日提交的三季度10-Q：担保最高敞口约1180亿美元，比上一份10-Q 增加约95亿美元，供应链与产能承诺约3900亿美元（媒体转述），财务数字不变、无重述，仍为读数偏向反方，statusLabel 改写。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
-    },
-    {
-      "at": "12 月 10 日 16:14",
-      "text": "读数更新：市场定价更新为美东12月9日收盘（纳指涨0.16%，英伟达涨2.28%，10年期美债约4.94%），仍为各有支撑。检索未见为溪进化派、为溪商业和财新陈龙专栏的新文章；其他各项无新读数。"
     }
   ],
   "note": "每个交易日北京时间约 08:13（美股收盘后）和 16:13（亚洲收盘后）更新。本面板只呈现可检验的读数，不预测股价，不提供投资建议。本刊写作与编辑使用 Anthropic 的 Claude；Anthropic 相关节点只依据其公开文件和媒体报道。",
   "special": "bull-case-check",
   "title": "陈龙看多逻辑 · 关键节点监测",
-  "updatedAt": "2026-12-22T11:28:24+08:00"
+  "updatedAt": "2026-12-27T09:44:21+08:00"
 }

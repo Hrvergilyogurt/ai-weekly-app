@@ -1,0 +1,86 @@
+{
+  "alt": "横条图：五大云厂商2026年三季度末剩余履约义务（RPO）规模。微软以6,830亿美元位居第一，甲骨文为6,640亿美元，亚马逊为5,780亿美元，Alphabet（谷歌）达5,680亿美元，CoreWeave为1,040亿美元；五家机构在手订单合计达25,970亿美元。",
+  "asOf": "北京时间 12 月 27 日 09:42",
+  "caption": "来源：美国证券交易委员会：各厂商Form 10-Q季报披露（2026-10-30）〔企业披露〕、American Compute：算力承购追踪数据库（2026-12-19）〔第三方可核实〕、Yield Theory（2026-11-06）〔第三方估算〕。统计口径为ASC 606会计准则下未履约合同总额（RPO）。",
+  "checks": [
+    "2.6万亿",
+    "109%",
+    "37%",
+    "6830亿"
+  ],
+  "date": "2026年12月27日",
+  "day": "2026-12-27",
+  "file": "d20261227-hyperscaler-rpo-backlog.svg",
+  "generated": {
+    "at": "2026-12-27T09:42:49+08:00",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "link": {
+    "anchor": "neocloud-backlog",
+    "label": "新云 · 算力承购与合同负债",
+    "view": "market"
+  },
+  "read": [
+    "北美四大超大规模云厂商及算力服务商CoreWeave披露的最新财报显示，按ASC 606会计准则统计，五家机构账面剩余履约义务（RPO）在12个月内由12,410亿美元扩张至25,970亿美元，同比增幅达109%。微软以6,830亿美元在手订单居首；甲骨文与CoreWeave订单积压规模分别升至6,640亿与1,040亿美元，相当于其各自年化营收的9倍与14倍，资产负债表远期杠杆显著抬升。",
+    "在手订单急速膨胀主要受下游模型开发机构对高端GPU算力产能的长协锁量驱动。OpenAI与Anthropic两大头部实验室向上述五家机构签出的算力采购长单累计达9,889亿美元，占整体积压订单的37.0%。云服务商通过股本注资与算力消纳协议深度捆绑，将前瞻性资本开支转化为账面订单凭据，在估值模型中维系了投入资本回报率（ROIC）的闭环预期。",
+    "后续核心检验点在于积压订单向当期营收与经营现金流的实际转化节奏。甲骨文在备案文件中披露，其6,640亿美元订单中仅有13%预计在未来12个月内确认为收入，加权履约周期已延展至2.5年以上。当下游模型机构依赖外部股权融资维持算力租用支出时，缺乏实质足额抵押的长期承购协议将面临账面合同重组与违约再谈判的信用暴露。"
+  ],
+  "spec": {
+    "alt": "横条图：五大云厂商2026年三季度末剩余履约义务（RPO）规模。微软以6,830亿美元位居第一，甲骨文为6,640亿美元，亚马逊为5,780亿美元，Alphabet（谷歌）达5,680亿美元，CoreWeave为1,040亿美元；五家机构在手订单合计达25,970亿美元。",
+    "decimals": 0,
+    "file": "d20261227-hyperscaler-rpo-backlog.svg",
+    "note": "数据来自各厂商SEC Form 10-Q文件与承购追踪数据库，统计口径为ASC 606会计准则下的剩余履约义务（RPO），反映已签署合同但尚未确认为营收的在手金额。",
+    "rows": [
+      {
+        "label": "微软 (Microsoft)",
+        "note": "同比增 71.6%",
+        "value": 6830
+      },
+      {
+        "label": "甲骨文 (Oracle)",
+        "note": "同比增 45.9%",
+        "value": 6640
+      },
+      {
+        "label": "亚马逊 (Amazon)",
+        "note": "同比增 189.0%",
+        "value": 5780
+      },
+      {
+        "label": "Alphabet (谷歌)",
+        "note": "同比增 259.5%",
+        "value": 5680
+      },
+      {
+        "label": "CoreWeave",
+        "note": "同比增 246.7%",
+        "value": 1040
+      }
+    ],
+    "theme": "ft_warm",
+    "type": "hbar",
+    "unit": "在手订单RPO（亿美元）",
+    "width": "wide"
+  },
+  "srcs": [
+    {
+      "label": "美国证券交易委员会：微软与甲骨文等各厂商 10-Q 季报（2026-10-30）",
+      "level": "企业披露",
+      "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+    },
+    {
+      "label": "American Compute：Hyperscaler and Neocloud Backlog Tracker（2026-12-19）",
+      "level": "第三方可核实",
+      "url": "https://amcompute.com/offtake-tracker"
+    },
+    {
+      "label": "Yield Theory：Hyperscaler Backlog 2026: $2.6T of Cloud Contracts by Company（2026-11-06）",
+      "level": "第三方估算",
+      "url": "https://www.yieldtheory.app/hyperscaler-backlog-2026"
+    }
+  ],
+  "tag": "新云",
+  "title": "五大云厂商在手算力订单达2.6万亿美元",
+  "url": "/_blob/9178ddc815b33a15a2578626825d9b0b",
+  "weekday": "周日"
+}
