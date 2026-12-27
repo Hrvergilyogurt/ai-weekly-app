@@ -1,0 +1,261 @@
+{
+  "title": "上市与投资级之间：AI 巨头的信用阶梯",
+  "section": "特别报道 · 网站先发",
+  "column": "特别报道",
+  "issueLabel": "网站先发 · #32 触发门禁制追踪卡",
+  "day": "2026-12-27",
+  "asOf": "2026年12月27日",
+  "updatedAt": "2026-12-27T16:15:00+08:00",
+  "minutes": 10,
+  "module": "课程模块四 · 4.2、4.6、4.10；模块六 · 6.8",
+  "deck": "Anthropic 上市满月后股价较 83 美元发行价涨近九成、市值站上 2.1 万亿美元，OpenAI 也已保密递交 S-1 草案；但截至 12 月 27 日，穆迪、标普、惠誉三大机构仍未对两家给出公开主体评级。本追踪卡对照 SpaceX 三连投资级与 250 亿美元发债先例，拆解财务主因、LTBT 治理三处纠偏及 2027 年四项触发门禁。",
+  "figures": [
+    {
+      "url": "/_blob/3c8e6a0f0f817802c52744f3414f99da",
+      "title": "信用与治理关键时间线（2026 年 6 月 — 2027 年触发门禁）",
+      "alt": "三条泳道时间线对照 SpaceX、Anthropic 与 OpenAI 从 2026 年 6 月至 2027 年四大触发门禁的评级、发债、上市与治理节点",
+      "caption": "2026 年 6 月至 12 月 SpaceX、Anthropic 与 OpenAI 信用与治理演变时间轴，以及 2027 年四项提级成稿门禁。来源：SEC EDGAR（Anthropic 424B4/8-K；SpaceX 8-K）、穆迪/惠誉/标普评级公告、晨星 Sustainalytics、OpenAI 公告〔企业披露／第三方可核实〕；*标项为媒体转述或推导。",
+      "after": "一｜股权与债权的温差：9 月的债市剧本没有兑现",
+      "kind": "infographic"
+    },
+    {
+      "url": "/_blob/f60c983ae47cb9f4194c33a84045f317",
+      "title": "信用阶梯与资本结构对照（截至 2026 年 12 月 27 日）",
+      "alt": "信用评级阶梯标尺与三栏对比卡片：并列展示 SpaceX（Baa1/BBB+/BBB）、Anthropic（三大未评，KBRA BB+）与 OpenAI（三大未评）的现金流底盘、表外承诺、债务工具及治理折价因素",
+      "caption": "SpaceX、Anthropic 与 OpenAI 信用阶梯定位及财务/治理双层拆解。注：Anthropic 9M26 营收含云伙伴总包口径，OpenAI 数字来自媒体转述非审计材料且为净收入口径，二者不可混比加总。",
+      "after": "二｜财务主因：为什么 SpaceX 行，两家 AI 实验室还不行",
+      "kind": "infographic"
+    }
+  ],
+  "body": [
+    {
+      "t": "p",
+      "text": "口径与编辑边界：资料截至北京时间 2026 年 12 月 27 日。严格区分「无公开主体评级 ≠ 拒评 ≠ 垃圾级」；KBRA 的 BB+（2026 年 6 月）与黑石「预计 BB 区间」（10 月末）严格分列；Anthropic 170 亿美元芯片债严标「早期谈判、未签约」；OpenAI 1.25 万亿美元严标「私募估值、非 IPO 定价」。"
+    },
+    {
+      "t": "stats",
+      "items": [
+        {
+          "v": "0 / 3 家",
+          "l": "截至 12 月 27 日，穆迪、标普、惠誉对 Anthropic 与 OpenAI 发布的公开主体评级数〔第三方可核实〕"
+        },
+        {
+          "v": "Baa1 / BBB+ / BBB",
+          "l": "SpaceX 6 月上市即获三家投资级评级，并定价 250 亿美元五档高级债〔第三方可核实／企业披露〕"
+        },
+        {
+          "v": "$150 亿（附 IG 开关）",
+          "l": "Anthropic 担保循环信贷（零提款），须获三大中至少两家投资级后方可解除抵押担保〔企业披露〕"
+        },
+        {
+          "v": "$9,009 亿 vs $2,323.5 亿",
+          "l": "Anthropic 表外合同义务总计（含 $1,862 亿条件项）对比 IPO 备考现金及短投〔企业披露〕"
+        },
+        {
+          "v": "5 年 → 3 年",
+          "l": "据报私募贷款方正要求与 OpenAI 相关的芯片抵押贷缩短期限并租约期内清偿〔媒体转述〕"
+        },
+        {
+          "v": "4 人 / 3 席 / 85%",
+          "l": "424B4 核定 LTBT：4 名受托人、3 席在任信托董事，85% 仅限 F 股退场后改废信托条款〔企业披露〕"
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "text": "一｜股权与债权的温差：9 月的债市剧本没有兑现"
+    },
+    {
+      "t": "p",
+      "text": "2026 年 9 月，《金融时报》曾报道 Anthropic 与 OpenAI 正借投行游说 11.7 万亿美元美国投资级公司债市场，希望复刻 SpaceX 在 6 月上市即拿到投资级评级的路径〔媒体转述〕。三个多月过去，两家的股市与债市呈现清晰分化：Anthropic（纳斯达克：ANT）11 月 19 日以每股 83 美元挂牌，基础发行 9.8 亿股（813.4 亿美元），含绿鞋 1.47 亿股（935.4 亿美元），连同战略伙伴 260 亿美元并列私募，毛募资合计约 1,195 亿美元〔企业披露〕；12 月 24 日股价收于 157.05 美元（较发行价涨 89.2%，按含绿鞋总股本约 133.7 亿股推算总市值约 2.10 万亿美元〔媒体转述／本刊推算〕）。"
+    },
+    {
+      "t": "p",
+      "text": "但在信贷端，穆迪、标普、惠誉截至 12 月 27 日均未发布 Anthropic 或 OpenAI 的公开主体评级。市场可见的 Anthropic 评级仅为 Kroll Bond Rating Agency（KBRA）6 月给予的 BB+（投机级最高一档，展望稳定）；黑石 10 月末则向投资者表示预计其上市后仍处 BB 区间〔媒体转述〕。招股书进一步证实，Anthropic 9 月签订的 150 亿美元担保循环信贷（2031 年 9 月到期，截至 9 月 30 日零提款、备用信用证 2.05 亿美元）明确设有「担保与抵押解除日」（Guarantee and Collateral Release Date）：须获三大机构中至少两家给予投资级评级，公司方可选择解除抵押与担保〔企业披露〕。"
+    },
+    {
+      "t": "h",
+      "text": "二｜财务主因：为什么 SpaceX 行，两家 AI 实验室还不行"
+    },
+    {
+      "t": "p",
+      "text": "判断投资级门槛，核心标尺是未来多年可核验的自由现金流覆盖倍数与下行缓冲，而非股权市值或技术叙事。将三家公司的法定申报与媒体口径并排对照，差距首先落在账本现金流结构，而非治理结构。"
+    },
+    {
+      "t": "table",
+      "headers": ["对比维度", "SpaceX（SPCX）", "Anthropic, PBC（ANT）", "OpenAI（未上市）"],
+      "rows": [
+        ["三大公开主体评级", "穆迪 Baa1 / 惠誉 BBB+ / 标普 BBB（稳定）〔第三方可核实〕", "截至 12-27 三大均未发布公开主体评级", "截至 12-27 三大均未发布公开主体评级"],
+        ["其他评级 / 预期", "—", "KBRA BB+（6 月）；黑石预计 BB 区间（10 月末）〔媒体转述〕", "标普 8 月研究明示其未获标普评级〔媒体转述〕"],
+        ["股权与上市进度", "2026-06 纳斯达克上市〔企业披露〕", "2026-11-19 上市，$83 发行；12-24 收 $157.05〔企业披露／媒体转述〕", "06-08 保密递 S-1；11 月私募估值 $1.25 万亿（非 IPO 定价）〔媒体转述〕"],
+        ["核心经营财务锚点", "Q2 2026 Connectivity 营收 $42.91 亿、经营利润 $16.56 亿、经调整 EBITDA $25.97 亿〔企业披露〕", "9M26 营收 $332.42 亿、经营亏 $12.60 亿、经营现金流 +$65.69 亿（10-31 年化约 $810 亿）〔企业披露〕", "非审计媒体口径：2026 预计营收约 $350 亿、预计烧钱约 $450 亿〔媒体转述〕"],
+        ["流动性 vs 长期承诺", "IPO 后流动性逾 $1,000 亿（现金约 $1,015 亿）〔第三方可核实〕", "备考现金及短投 $2,323.51 亿 vs 表外合同义务 $9,009 亿（含 $1,862 亿条件项）〔企业披露〕", "03-31 承诺资本 $1,220 亿〔企业披露〕；有金额算力合同汇总约 $7,204 亿〔第三方估算〕"],
+        ["核心公开债 / 信贷", "06-23 定价 $250 亿五档无担保债（5.350%–6.650%）〔企业披露〕；认购峰值约 $890 亿〔媒体转述〕", "零公开债；$150 亿担保循环信贷（零提款）〔企业披露〕；约 $170 亿芯片债早期谈判未签约〔媒体转述〕", "循环信贷约 $47 亿〔企业披露〕；部分芯片抵押贷期限被压至 3 年〔媒体转述〕"],
+        ["治理结构特征", "单人投票权集中无日落 → 惠誉扣减 2 子级〔第三方可核实〕", "PBC + LTBT（选 4/7 董事）+ F 股 50.1% 投票权〔企业披露〕；ESG 高风险〔第三方可核实〕", "重组后基金会持 26% 股权并保留董事任免权〔媒体转述〕"]
+      ]
+    },
+    {
+      "t": "p",
+      "text": "口径说明：Anthropic 9M26 财务来自 SEC 424B4 法定披露，营收含经云伙伴销售的总包口径；其 9M26 净亏损高达 1,040.39 亿美元，但其中 943.24 亿美元来自可转债、衍生负债与 SAFE 的非现金公允价值重估，分析偿债能力时应以经营亏损（12.60 亿美元）与经营现金流（+65.69 亿美元）为准。OpenAI 尚未公开审计财报，相关财务数字均属媒体转述且口径不一，不可与 Anthropic 直接加总或线性比值。"
+    },
+    {
+      "t": "p",
+      "text": "SpaceX 之所以能在 6 月迅速打开投资级债券市场，核心是「发射壁垒 + 星链订阅经常性现金流」提供了可测算的偿债底盘，即便叠加 AI 业务初期投入导致自由现金流阶段性为负，评级机构仍预计其 EBITDA 杠杆可维持在 2x–3x 目标区间以内〔第三方可核实〕。反观纯 AI 实验室：Anthropic 虽然经营现金流已经转正，但面临 9,009 亿美元庞大表外合同义务（另估算 1,500–1,750 亿美元无固定金额承诺，表列确定采购承诺 3,138.19 亿美元至 2030 年后）与极快的 GPU 折旧换代周期〔企业披露〕；OpenAI 则在无公开审计报表与预计全年烧钱约 450 亿美元的双重约束下，承受更直接的贷款期限压缩〔媒体转述〕。"
+    },
+    {
+      "t": "h",
+      "text": "三｜次因与折价项：LTBT 治理三处纠偏与外部审视"
+    },
+    {
+      "t": "p",
+      "text": "一个关键反证是，股权投票权高度集中本身并不会一票否决投资级：惠誉在 6 月 22 日给予 SpaceX 债项 BBB+ 评级时，明确因「单人控制投票权且无日落条款、董事会独立性受限」下调了 2 个子级（−2 notches），但仍维持投资级〔第三方可核实〕。因此，治理瑕疵在债权人眼中更像是风险折价与条款约束的次因。就 Anthropic 而言，需要把 9 月《金融时报》关于长期利益信托（LTBT）的报道误差逐一按 SEC 424B4 原文校正，同时客观呈现在案质疑。"
+    },
+    {
+      "t": "table",
+      "headers": ["LTBT 核查项", "2026 年 9 月 FT 报道口径", "424B4（2026-11-18）原文核定事实〔企业披露〕"],
+      "rows": [
+        ["在任受托人人数", "3 人", "4 人（法定 5 席，空缺 1 席）：Neil Shah（主席）、Richard Fontaine、Ben Bernanke、Christopher Stubbs（10 月 21 日加入）"],
+        ["85% 投票门槛", "罢免受托人的门槛", "仅在创始人 F 类股全部退场且受托人反对时，A 类股单方改废信托条款或赎回 T 类股的门槛；罢免个别受托人由法定受托人过半数，或其余受托人一致同意加提名治理委员会批准执行"],
+        ["在任信托董事", "4 席", "3 席在任、1 席空缺（7 席董事会中 T 类股有权选 4 席）：Reed Hastings、Vas Narasimhan、Christopher Liddell"]
+      ]
+    },
+    {
+      "t": "p",
+      "text": "对照 9 月 17 日《金融时报》读者来信（Ewan Kingston）提出的多项独立性质疑，424B4 核实以下事实〔企业披露〕：第一，4 名受托人入选背景分别为全球健康与影响评估、国家安全政策、宏观与金融危机治理、实验物理与科学应用 AI，均未列明「对齐技术研究」；第二，5 名受托人席位仍空缺 1 席且未载补齐时间表；第三，受托人年薪为 40 万美元（主席另加 2.5 万美元，不与利润挂钩），未载明全职要求；第四，任期一年、可无限连任，招股书直言「迄今实践中高管与受托人就物色、面试与选任密切合作」；第五，2026 年 8 月公司向受托人 Fontaine 任 CEO 的智库 CNAS 捐赠 45 万美元，用于 AI 与国家安全研究。至于媒体履历提及的前受托人 Cuéllar 转任首席全球事务官，424B4 正文未检索到该姓名，暂不标「企业披露」，待后续公司正式人事公告核补。"
+    },
+    {
+      "t": "p",
+      "text": "在外部 ESG 评级侧，晨星 Sustainalytics 于 2026 年 11 月评定 Anthropic 为「高 ESG 风险」（High ESG Risk），列举的主要缺口包括商业伦理与利益冲突披露不足、无董事会层面的 ESG 监督委员会、缺乏公开 ESG 报告，以及产品安全审查与版权诉讼（含 15 亿美元图书版权和解）等财务实质性敞口〔第三方可核实〕。对于债券投资者而言，此类非传统治理结构与或有诉讼增加了对求偿优先级与资金分配纪律的审慎折价。"
+    },
+    {
+      "t": "h",
+      "text": "四｜为什么设为触发门禁制：2027 年四项验证节点"
+    },
+    {
+      "t": "p",
+      "text": "由于当前三项关键债市变量均尚未落地，且第 12 期（2027-01-09）已排入聚焦英伟达自身的深度候选《好财报与坏治理：英伟达的四个月》（#29），本专题在选题池登记为「触发门禁制」（waiting_for_trigger），命中以下四项中任意一项即启动 4,500–5,000 字正刊深度。"
+    },
+    {
+      "t": "table",
+      "headers": ["触发门禁", "当前基准状态（2026-12-27）", "一旦触发，重点核查指标"],
+      "rows": [
+        ["① Anthropic 约 170 亿芯片债签约", "与高盛、Apollo、黑石早期谈判、未签约〔媒体转述〕", "核查真实票息、期限、GPU 残值担保比例及与英伟达 5,000 亿美元平台的合同绑定"],
+        ["② 三大机构首次公开主体评级", "Anthropic 与 OpenAI 均零公开评级〔第三方可核实〕", "核查是否跨过 BBB− / Baa3 门槛、治理修饰因子扣减幅度及是否触发 150 亿循环信贷抵押解除"],
+        ["③ Anthropic 首次公开发行公司债", "上市满月零公开债，仅依赖股权与循环信贷〔企业披露〕", "对比其新发债利差与 SpaceX 2031–2056 曲线（5.350%–6.650%）的定价差"],
+        ["④ OpenAI 公开递交 S-1 招股书", "停留在 6 月 8 日保密递表阶段〔媒体转述〕", "核查审计口径营收/现金烧钱、与 Anthropic 口径差异及基金会 26% 股权控制条款"]
+      ]
+    },
+    {
+      "t": "ask",
+      "q": "接下来几周还有哪些配套日期需要一并盯着？",
+      "a": "股权侧可跟踪 2027 年 1 月 5 日前后市场关注的 Anthropic 早期解禁筹码承接情况；第 11 期（2027-01-02）《AI 商业周刊》「每周要闻」将先刊发两则 150 字快讯；中国大模型上市定价对照见选题池 #19（仅作股权与信用两套标尺的跨洋参照，不作排名）。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Anthropic, PBC｜Form 424B4 终版招股书（CIK 2130357，含 $15B 循环信贷 IG 解除条款、$900.9B 承诺与 LTBT 章节，2026-11-18）",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "level": "企业披露"
+    },
+    {
+      "label": "Anthropic, PBC｜Form 8-K（交割确认与合计约 $119.5B 毛募资额，2026-11-19）",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+      "level": "企业披露"
+    },
+    {
+      "label": "Anthropic, PBC｜LTBT Trust Agreement Exhibit 99.1（2026-10-26）",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit991-sx1.htm",
+      "level": "企业披露"
+    },
+    {
+      "label": "Anthropic｜Christopher Stubbs 加入长期利益信托公告（2026-10-21）",
+      "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+      "level": "企业披露"
+    },
+    {
+      "label": "SpaceX｜Form 8-K Exhibit 99.1：$25B 首发五档无担保高级债定价公告（CIK 1181412，2026-06-23）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026044955/exhibit991-pricing8xk.htm",
+      "level": "企业披露"
+    },
+    {
+      "label": "SpaceX｜Form 8-K Exhibit 99.1：Q2 2026 业绩新闻稿（2026-08-04）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052515/earningsreleaseq22608042.htm",
+      "level": "企业披露"
+    },
+    {
+      "label": "OpenAI｜完成 $1,220 亿承诺资本融资、投后估值 $8,520 亿公告（2026-03-31）",
+      "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+      "level": "企业披露"
+    },
+    {
+      "label": "Moody's Ratings｜首次给予 SpaceX Baa1 长期发行人评级（2026-06-18）",
+      "url": "https://ratings.moodys.com/ratings-news/467655",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "Fitch Ratings｜SpaceX 拟发债 BBB+ 评级与 −2 notches 治理评估（2026-06-22）",
+      "url": "https://www.fitchratings.com/research/corporate-finance/fitch-rates-spacex-proposed-senior-unsecured-notes-bbb-22-06-2026",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "S&P Global Ratings｜SpaceX 拟发无担保债 BBB 评级（2026-06-23）",
+      "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3584842",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "Morningstar Sustainalytics｜Anthropic ESG Risk Rating（High ESG Risk，2026-11）",
+      "url": "https://connect.sustainalytics.com/anthropics-esg-risk-rating",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "American Compute｜Anthropic as a GPU Offtaker（2026-12-19）",
+      "url": "https://www.amcompute.com/insights/anthropic-as-a-gpu-offtaker",
+      "level": "第三方估算"
+    },
+    {
+      "label": "American Compute｜OpenAI as a GPU Offtaker（2026-12-19）",
+      "url": "https://www.amcompute.com/insights/openai-as-a-gpu-offtaker",
+      "level": "第三方估算"
+    },
+    {
+      "label": "Dealroom 转述 FT｜KBRA 于 2026 年 6 月给予 Anthropic BB+ 评级（2026-10-16）",
+      "url": "https://dealroom.co/news/163182-anthropic-rated-junk-at-bb-as-it-chases-2t-ipo/",
+      "level": "媒体转述"
+    },
+    {
+      "label": "Financial Times｜Investment-grade inflation（涉 KBRA 参与后续 $60bn 芯片融资，2026-12-07）",
+      "url": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7",
+      "level": "媒体转述"
+    },
+    {
+      "label": "The Defiant 转述彭博｜Anthropic 洽谈约 $17B 英伟达芯片债（早期未签，2026-12-16）",
+      "url": "https://thedefiant.io/frontier/ai/anthropic-in-talks-for-17-billion-in-chip-debt-bloomberg",
+      "level": "媒体转述"
+    },
+    {
+      "label": "Dealroom 汇总 FT 等｜OpenAI 芯片抵押贷期限由 5 年压至 3 年与烧钱预期（2026-12-21）",
+      "url": "https://dealroom.co/news/other-jxh6is-openai-faces-harsher-demands-from-lenders-as-doubts-about-its-future-gro/",
+      "level": "媒体转述"
+    },
+    {
+      "label": "Business Insider｜OpenAI 确认保密递交 S-1 与 Brockman 称 2027 最可能（2026-12-10）",
+      "url": "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12",
+      "level": "媒体转述"
+    },
+    {
+      "label": "MarketChameleon｜ANT 2026-12-24 收盘 $157.05 与总市值约 $2.10T（2026-12-24）",
+      "url": "https://marketchameleon.com/Overview/ANT/Summary/",
+      "level": "媒体转述"
+    },
+    {
+      "label": "Seeking Alpha｜SpaceX $25B 首发债认购峰值 $89B 与定价复盘（2026-07-16）",
+      "url": "https://seekingalpha.com/article/4922668-spacex-25-billion-debut-bond-sale-tests-capacity-of-investment-grade-markets",
+      "level": "媒体转述"
+    },
+    {
+      "label": "Financial Times｜Anthropic $2tn IPO puts powerful external trustees in spotlight（2026-09）",
+      "url": "https://www.ft.com/content/9536c7b9-c600-48ec-8fe2-453b0ca187e9",
+      "level": "媒体转述"
+    }
+  ]
+}

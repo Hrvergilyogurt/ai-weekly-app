@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+<rect width="1200" height="660" fill="#fffdf9"/>
+<rect x="44" y="24" width="56" height="4" fill="#990f3d"/>
+<text x="110" y="31" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#990f3d">图一｜信用与治理关键时间线（2026 年 6 月 — 2027 年触发门禁）</text>
+<text x="44" y="66" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#111827">股债两套标尺：从 SpaceX 三连投资级到两大 AI 实验室的 2027 门禁</text>
+<text x="44" y="94" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="14" font-weight="400" fill="#4b5563">截至 2026 年 12 月 27 日，穆迪、标普、惠誉均未发布 Anthropic 或 OpenAI 公开主体评级</text>
+<line x1="44" y1="112" x2="1156" y2="112" stroke="#e5dfd5" stroke-width="1.2"/>
+<rect x="44" y="130" width="1112" height="122" rx="6" fill="#f7f3ec" stroke="#e5dfd5" stroke-width="1"/>
+<rect x="44" y="266" width="1112" height="148" rx="6" fill="#ffffff" stroke="#e5dfd5" stroke-width="1"/>
+<rect x="44" y="428" width="1112" height="122" rx="6" fill="#f7f3ec" stroke="#e5dfd5" stroke-width="1"/>
+<rect x="44" y="130" width="116" height="122" rx="6" fill="#0f766e"/>
+<text x="102" y="184" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="15" font-weight="700" fill="#ffffff">SpaceX</text>
+<text x="102" y="206" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="400" fill="#ccfbf1">投资级对照</text>
+<rect x="44" y="266" width="116" height="148" rx="6" fill="#990f3d"/>
+<text x="102" y="334" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="15" font-weight="700" fill="#ffffff">Anthropic</text>
+<text x="102" y="356" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="400" fill="#ffe4e6">信用与 LTBT</text>
+<rect x="44" y="428" width="116" height="122" rx="6" fill="#334155"/>
+<text x="102" y="482" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="15" font-weight="700" fill="#ffffff">OpenAI</text>
+<text x="102" y="504" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="400" fill="#e2e8f0">未上市/递表</text>
+<line x1="260" y1="126" x2="260" y2="554" stroke="#d6cfc2" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="188" y="562" width="144" height="44" rx="5" fill="#1e293b"/>
+<text x="260" y="581" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">2026-06</text>
+<text x="260" y="598" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#cbd5e1">起步分叉</text>
+<line x1="458" y1="126" x2="458" y2="554" stroke="#d6cfc2" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="386" y="562" width="144" height="44" rx="5" fill="#1e293b"/>
+<text x="458" y="581" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">2026-09</text>
+<text x="458" y="598" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#cbd5e1">游说与授信</text>
+<line x1="656" y1="126" x2="656" y2="554" stroke="#d6cfc2" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="584" y="562" width="144" height="44" rx="5" fill="#1e293b"/>
+<text x="656" y="581" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">2026-10 / 11</text>
+<text x="656" y="598" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#cbd5e1">上市与披露</text>
+<line x1="854" y1="126" x2="854" y2="554" stroke="#d6cfc2" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="782" y="562" width="144" height="44" rx="5" fill="#1e293b"/>
+<text x="854" y="581" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">2026-12</text>
+<text x="854" y="598" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#cbd5e1">满月检验</text>
+<line x1="1056" y1="126" x2="1056" y2="554" stroke="#d6cfc2" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="984" y="562" width="144" height="44" rx="5" fill="#990f3d"/>
+<text x="1056" y="581" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">2027+</text>
+<text x="1056" y="598" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#f3f4f6">四大触发门禁</text>
+<rect x="172.0" y="144" width="176" height="94" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="172.0" y="144" width="4" height="94" rx="2" fill="#0f766e"/>
+<text x="184.0" y="164" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#0f766e">06-18 三连投资级</text>
+<text x="184.0" y="182.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="600" fill="#111827">穆迪 Baa1 · 惠誉 BBB+</text>
+<text x="184.0" y="200.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#111827">标普 BBB（展望稳定）</text>
+<text x="184.0" y="217.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#374151">06-23 发 $250 亿债</text>
+<rect x="370.0" y="152" width="176" height="78" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="370.0" y="152" width="4" height="78" rx="2" fill="#0f766e"/>
+<text x="382.0" y="172" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#0f766e">08-04 Q2 财报锚点</text>
+<text x="382.0" y="190.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#111827">星链分部营收 $42.9 亿</text>
+<text x="382.0" y="208.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#374151">经调整 EBITDA $26.0 亿</text>
+<rect x="568.0" y="152" width="176" height="78" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="568.0" y="152" width="4" height="78" rx="2" fill="#0f766e"/>
+<text x="580.0" y="172" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#0f766e">惠誉治理评估参照</text>
+<text x="580.0" y="190.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#111827">控制权集中扣 2 子级</text>
+<text x="580.0" y="208.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#374151">仍靠经常性现金流稳住</text>
+<rect x="766.0" y="152" width="176" height="78" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="766.0" y="152" width="4" height="78" rx="2" fill="#0f766e"/>
+<text x="778.0" y="172" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#0f766e">12 月维持投资级</text>
+<text x="778.0" y="190.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#111827">五档高级债已正常交割</text>
+<text x="778.0" y="208.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#6b7280">（对照：NVDA 降 AA-）</text>
+<rect x="968.0" y="152" width="176" height="78" rx="5" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.2"/>
+<rect x="968.0" y="152" width="4" height="78" rx="2" fill="#0f766e"/>
+<text x="980.0" y="172" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#0f766e">对照标尺持续跟踪</text>
+<text x="980.0" y="190.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#111827">EBITDA 杠杆 ≤2.5x 线</text>
+<text x="980.0" y="208.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#374151">AI 资本开支现金消耗</text>
+<rect x="172.0" y="282" width="176" height="114" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="172.0" y="282" width="4" height="114" rx="2" fill="#990f3d"/>
+<text x="184.0" y="302" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#990f3d">KBRA 首评 BB+*</text>
+<text x="184.0" y="320.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#111827">投机级最高档（稳定）</text>
+<text x="184.0" y="338.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#374151">涉 $350 亿芯片 SPV</text>
+<text x="184.0" y="355.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#374151">次级债收益率约 8.5%</text>
+<text x="184.0" y="373.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="10" font-weight="400" fill="#6b7280">*媒体转述 FT</text>
+<rect x="370.0" y="282" width="176" height="114" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="370.0" y="282" width="4" height="114" rx="2" fill="#990f3d"/>
+<text x="382.0" y="302" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#990f3d">09-04 循环信贷扩容</text>
+<text x="382.0" y="320.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="600" fill="#111827">$150 亿担保额度</text>
+<text x="382.0" y="338.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#111827">含「两家投资级解除」</text>
+<text x="382.0" y="355.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#374151">09-09 FT 报游说评级</text>
+<text x="382.0" y="373.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#6b7280">09-17 读者来信质疑</text>
+<rect x="568.0" y="282" width="176" height="114" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="568.0" y="282" width="4" height="114" rx="2" fill="#990f3d"/>
+<text x="580.0" y="302" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#990f3d">11-18/19 上市定价</text>
+<text x="580.0" y="320.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="600" fill="#111827">424B4 更正 FT 三处</text>
+<text x="580.0" y="338.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#374151">$83 发行 · 含私募 $1,195 亿</text>
+<text x="580.0" y="355.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#374151">黑石预计 BB 区间*</text>
+<text x="580.0" y="372.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="600" fill="#b45309">ESG: High Risk（晨星）</text>
+<rect x="766.0" y="282" width="176" height="114" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="766.0" y="282" width="4" height="114" rx="2" fill="#990f3d"/>
+<text x="778.0" y="302" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#990f3d">12-24 $157.05 (+89%)</text>
+<text x="778.0" y="320.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="600" fill="#111827">总市值约 $2.10 万亿*</text>
+<text x="778.0" y="338.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="600" fill="#990f3d">三大机构仍零公开评级</text>
+<text x="778.0" y="355.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#374151">谈约 $170 亿芯片债*</text>
+<text x="778.0" y="373.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="10" font-weight="400" fill="#6b7280">（早期谈判、未签约）</text>
+<rect x="968.0" y="282" width="176" height="114" rx="5" fill="#fff1f2" stroke="#fda4af" stroke-width="1.2"/>
+<rect x="968.0" y="282" width="4" height="114" rx="2" fill="#990f3d"/>
+<text x="980.0" y="302" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#990f3d">提级成稿门禁①–③</text>
+<text x="980.0" y="320.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#111827">① $170 亿债签约披露</text>
+<text x="980.0" y="338.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#111827">② 三大出首评/解除抵押</text>
+<text x="980.0" y="355.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#111827">③ 首次发行公开公司债</text>
+<text x="980.0" y="373.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="10" font-weight="400" fill="#6b7280">另看 01-05 首波解禁</text>
+<rect x="172.0" y="442" width="176" height="94" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="172.0" y="442" width="4" height="94" rx="2" fill="#334155"/>
+<text x="184.0" y="462" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#334155">06-08 保密递 S-1</text>
+<text x="184.0" y="480.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#111827">未公开财务与招股书</text>
+<text x="184.0" y="498.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#374151">此前 03-31 官宣融资</text>
+<text x="184.0" y="515.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#374151">$1,220 亿承诺资本</text>
+<rect x="370.0" y="442" width="176" height="94" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="370.0" y="442" width="4" height="94" rx="2" fill="#334155"/>
+<text x="382.0" y="462" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#334155">08-18 标普明确标注</text>
+<text x="382.0" y="480.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#111827">OpenAI 处于未评级</text>
+<text x="382.0" y="498.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#374151">09-09 与 Anthropic</text>
+<text x="382.0" y="515.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#374151">同步游说投资级债市</text>
+<rect x="568.0" y="442" width="176" height="94" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="568.0" y="442" width="4" height="94" rx="2" fill="#334155"/>
+<text x="580.0" y="462" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#334155">11-06 私募首批到账</text>
+<text x="580.0" y="480.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="600" fill="#111827">约 $110 亿 / $1.25 万亿*</text>
+<text x="580.0" y="497.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#6b7280">（私募估值非 IPO 定价）</text>
+<text x="580.0" y="514.2" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#374151">预计 2026 烧钱 $450 亿*</text>
+<rect x="766.0" y="442" width="176" height="94" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="766.0" y="442" width="4" height="94" rx="2" fill="#b45309"/>
+<text x="778.0" y="462" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#334155">12-08/21 上市窗口</text>
+<text x="778.0" y="480.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#111827">称 2027 最可能*</text>
+<text x="778.0" y="498.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="600" fill="#b45309">12-20 芯片贷收紧*</text>
+<text x="778.0" y="515.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#374151">期限由 5 年压至 3 年</text>
+<rect x="968.0" y="442" width="176" height="94" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="968.0" y="442" width="4" height="94" rx="2" fill="#334155"/>
+<text x="980.0" y="462" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#334155">提级成稿门禁④</text>
+<text x="980.0" y="480.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#111827">④ 公开递交 S-1 招股书</text>
+<text x="980.0" y="498.0" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#374151">核查审计亏损、烧钱</text>
+<text x="980.0" y="515.5" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#374151">与基金会 26% 任免权</text>
+<text x="44" y="626" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="400" fill="#6b7280">来源：SEC EDGAR（Anthropic 424B4/8-K；SpaceX 8-K）、穆迪/惠誉/标普评级公告、晨星 Sustainalytics、OpenAI 公告〔企业披露／第三方可核实〕；*标项为媒体转述或推导。</text>
+<text x="1156" y="626" text-anchor="end" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="600" fill="#9ca3af">AI 商业周刊 · 2026-12-27</text>
+</svg>
