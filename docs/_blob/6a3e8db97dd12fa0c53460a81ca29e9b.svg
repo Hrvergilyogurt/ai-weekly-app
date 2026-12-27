@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<rect width="1200" height="630" fill="#f4f7fa"/>
+<rect x="44" y="22" width="56" height="4" fill="#1e3a5f"/>
+<text x="110" y="29" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#1e3a5f">图二｜「大进大出」增速拉动对照</text>
+<text x="44" y="64" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#0f172a">AI 两类核心商品对进口增速拉动（+15.67 pp）显著高于出口（+9.27 pp）</text>
+<text x="44" y="92" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="14" fill="#334155">2026年1–11月美元口径全国总出口与总进口同比增速拆解（单位：百分点 pp）｜含 9–11 月单月占比走势</text>
+<line x1="44" y1="108" x2="1156" y2="108" stroke="#d8e1eb" stroke-width="1.2"/>
+<rect x="44" y="126" width="712" height="426" rx="6" fill="#ffffff" stroke="#d8e1eb" stroke-width="1.2"/>
+<text x="68" y="158" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">全国外贸同比增速拆解：出口 vs 进口（2026年1–11月，美元口径）</text>
+<rect x="68" y="176" width="14" height="12" rx="2" fill="#1e3a5f"/>
+<text x="88" y="186" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" fill="#334155">集成电路（HS 8542）</text>
+<rect x="242" y="176" width="14" height="12" rx="2" fill="#2d8a8a"/>
+<text x="262" y="186" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" fill="#334155">自动数据处理设备及零部件（ADP）</text>
+<rect x="502" y="176" width="14" height="12" rx="2" fill="#cbd5e1"/>
+<text x="522" y="186" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" fill="#334155">其余全部商品合计</text>
+<line x1="166" y1="214" x2="166" y2="444" stroke="#64748b" stroke-width="1.3"/>
+<text x="166.0" y="460" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.5" fill="#64748b">0 pp</text>
+<line x1="238.0" y1="214" x2="238.0" y2="444" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="238.0" y="460" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.5" fill="#64748b">5 pp</text>
+<line x1="310.0" y1="214" x2="310.0" y2="444" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="310.0" y="460" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.5" fill="#64748b">10 pp</text>
+<line x1="382.0" y1="214" x2="382.0" y2="444" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="382.0" y="460" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.5" fill="#64748b">15 pp</text>
+<line x1="454.0" y1="214" x2="454.0" y2="444" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="454.0" y="460" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.5" fill="#64748b">20 pp</text>
+<line x1="526.0" y1="214" x2="526.0" y2="444" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="526.0" y="460" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.5" fill="#64748b">25 pp</text>
+<line x1="598.0" y1="214" x2="598.0" y2="444" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="598.0" y="460" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.5" fill="#64748b">30 pp</text>
+<line x1="670.0" y1="214" x2="670.0" y2="444" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="670.0" y="460" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.5" fill="#64748b">35 pp</text>
+<text x="154" y="278" text-anchor="end" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="14" font-weight="700" fill="#0f172a">全国总出口</text>
+<text x="154" y="298" text-anchor="end" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" fill="#64748b">$42,122 亿</text>
+<rect x="166" y="256" width="85.1" height="52" fill="#1e3a5f"/>
+<rect x="251.1" y="256" width="48.4" height="52" fill="#2d8a8a"/>
+<rect x="299.5" y="256" width="203.5" height="52" rx="0" fill="#cbd5e1"/>
+<text x="208.6" y="287" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">+5.91</text>
+<text x="275.3" y="287" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#ffffff">+3.36</text>
+<text x="401.2" y="287" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="700" fill="#334155">+14.13 pp</text>
+<text x="513.0" y="288" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#1e3a5f">+23.4%</text>
+<path d="M 167 250 L 167 242 L 298.5 242 L 298.5 250" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+<text x="170" y="234" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="700" fill="#1e3a5f">AI 两类合计 +9.27 pp（占增量 39.6%）</text>
+<text x="154" y="390" text-anchor="end" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="14" font-weight="700" fill="#0f172a">全国总进口</text>
+<text x="154" y="410" text-anchor="end" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" fill="#64748b">$30,527 亿</text>
+<rect x="166" y="368" width="153.9" height="52" fill="#1e3a5f"/>
+<rect x="319.9" y="368" width="71.7" height="52" fill="#2d8a8a"/>
+<rect x="391.6" y="368" width="209.2" height="52" fill="#cbd5e1"/>
+<text x="243.0" y="399" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#ffffff">+10.69 pp</text>
+<text x="355.8" y="399" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">+4.98</text>
+<text x="496.3" y="399" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="700" fill="#334155">+14.53 pp</text>
+<text x="610.9" y="400" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#c84b31">+30.2%</text>
+<path d="M 167 362 L 167 354 L 390.6 354 L 390.6 362" fill="none" stroke="#c84b31" stroke-width="1.8"/>
+<text x="170" y="346" text-anchor="start" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="700" fill="#c84b31">AI 两类合计 +15.67 pp（占增量 51.9%）</text>
+<rect x="68" y="482" width="664" height="52" rx="5" fill="#f1f5f9" stroke="#d8e1eb" stroke-width="1"/>
+<text x="82" y="504" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#1e3a5f">人民币口径同步交叉验算（1–11月）</text>
+<text x="82" y="524" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" fill="#334155">出口 +18.1%（AI 拉动 +8.38 pp：IC +5.41 / ADP +2.97）｜进口 +24.6%（AI 拉动 +14.09 pp：IC +9.50 / ADP +4.59）</text>
+<rect x="778" y="126" width="378" height="170" rx="6" fill="#ffffff" stroke="#d8e1eb" stroke-width="1.2"/>
+<rect x="778" y="126" width="378" height="5" rx="2" fill="#c84b31"/>
+<text x="798" y="158" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="14" font-weight="700" fill="#0f172a">AI 两类合计净差额（2026年1–11月）</text>
+<text x="798" y="206" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="34" font-weight="700" fill="#c84b31">−$1,535.9 亿</text>
+<rect x="798" y="218" width="262" height="24" rx="4" fill="#fef2f2" stroke="#fecaca" stroke-width="1"/>
+<text x="808" y="235" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#c84b31">净逆差同比扩大 +$509.0 亿（+49.6%）</text>
+<text x="798" y="263" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" fill="#334155">• 集成电路净逆差：−$2,505.4 亿（扩大 +24.2%）</text>
+<text x="798" y="283" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" fill="#334155">• ADP 设备净顺差：+$969.5 亿（收窄 −2.1%）</text>
+<rect x="778" y="314" width="378" height="238" rx="6" fill="#ffffff" stroke="#d8e1eb" stroke-width="1.2"/>
+<text x="798" y="344" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="14" font-weight="700" fill="#0f172a">9–11 月单月 AI 两类占比走势</text>
+<line x1="826" y1="486.0" x2="1128" y2="486.0" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="818" y="490.0" text-anchor="end" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" fill="#64748b">10%</text>
+<line x1="826" y1="438.0" x2="1128" y2="438.0" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="818" y="442.0" text-anchor="end" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" fill="#64748b">20%</text>
+<line x1="826" y1="390.0" x2="1128" y2="390.0" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="818" y="394.0" text-anchor="end" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" fill="#64748b">30%</text>
+<text x="854" y="505" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#334155">9月</text>
+<text x="968" y="505" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#334155">10月</text>
+<text x="1082" y="505" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#334155">11月</text>
+<polyline points="854,380.4 968,391.0 1082,402.0" fill="none" stroke="#c84b31" stroke-width="2.6"/>
+<polyline points="854,448.1 968,447.1 1082,452.9" fill="none" stroke="#1e3a5f" stroke-width="2.6"/>
+<circle cx="854" cy="380.4" r="4.5" fill="#c84b31" stroke="#ffffff" stroke-width="1.5"/>
+<text x="854" y="370.4" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#c84b31">32.0%</text>
+<circle cx="968" cy="391.0" r="4.5" fill="#c84b31" stroke="#ffffff" stroke-width="1.5"/>
+<text x="968" y="381.0" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#c84b31">29.8%</text>
+<circle cx="1082" cy="402.0" r="4.5" fill="#c84b31" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1082" y="392.0" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#c84b31">27.5%</text>
+<circle cx="854" cy="448.1" r="4.5" fill="#1e3a5f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="854" y="466.1" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#1e3a5f">17.9%</text>
+<circle cx="968" cy="447.1" r="4.5" fill="#1e3a5f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="968" y="465.1" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#1e3a5f">18.1%</text>
+<circle cx="1082" cy="452.9" r="4.5" fill="#1e3a5f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1082" y="470.9" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#1e3a5f">16.9%</text>
+<line x1="798" y1="516" x2="1136" y2="516" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="798" y="531" width="12" height="3" fill="#c84b31"/>
+<text x="815" y="536" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.5" fill="#334155">占总进口比重</text>
+<rect x="902" y="531" width="12" height="3" fill="#1e3a5f"/>
+<text x="919" y="536" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.5" fill="#334155">占总出口比重（差 10.6–14.1 pp）</text>
+<text x="44" y="582" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" fill="#64748b">来源：中国海关总署 2026 年 9–11 月统计快讯表 1/5/6 美元表〔第三方可核实〕；拉动百分点由表 1 同比反推基数结合表 5/6 精确增量测算〔本刊推算〕。</text>
+<text x="44" y="604" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" fill="#64748b">注：1–11 月总出口增量 +$7,987.5 亿（IC +$2,017.7 亿、ADP +$1,147.7 亿），总进口增量 +$7,080.7 亿（IC +$2,506.1 亿、ADP +$1,168.3 亿）。</text>
+</svg>

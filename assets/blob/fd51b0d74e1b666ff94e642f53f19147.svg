@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#f8f9fb"/>
+<rect x="44" y="22" width="56" height="4" fill="#0f766e"/>
+<text x="110" y="29" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#0f766e">图三｜三层结构拆解与 2027 政策检验时间轴</text>
+<text x="44" y="64" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#111827">中国 AI 出口三层结构拆解与 2027 年欧美双轨政策检验节点</text>
+<text x="44" y="92" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="14" fill="#374151">区分周期价格、加工组装与物理供给三层的利润留存与政策暴露，锚定 2027 年四大核心检验日期</text>
+<line x1="44" y1="108" x2="1156" y2="108" stroke="#d1d5db" stroke-width="1.2"/>
+<rect x="44" y="124" width="356" height="320" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+<rect x="44" y="124" width="356" height="5" rx="2" fill="#b45309"/>
+<text x="60" y="158" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="14.5" font-weight="700" fill="#b45309">第一层｜周期价格层</text>
+<rect x="282" y="141" width="104" height="24" rx="12" fill="#fef3c7"/>
+<text x="334.0" y="157" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="700" fill="#b45309">政策暴露：中等</text>
+<text x="62" y="182" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="700" fill="#374151">存储与芯片涨价主导（量滞价升、利润外流）</text>
+<line x1="62" y1="194" x2="382" y2="194" stroke="#e5e7eb" stroke-width="1"/>
+<circle cx="68" cy="216" r="3" fill="#b45309"/>
+<text x="79" y="220" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.8" fill="#111827">1–11 月 IC 出口额 +112.1% vs 数量 +3.1%</text>
+<circle cx="68" cy="250" r="3" fill="#b45309"/>
+<text x="79" y="254" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.8" fill="#111827">隐含均价 +105.7%（$0.56 → $1.16/个）</text>
+<circle cx="68" cy="284" r="3" fill="#b45309"/>
+<text x="79" y="288" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.8" fill="#111827">SK 海力士中国实体占外部营收 23.74%</text>
+<circle cx="68" cy="318" r="3" fill="#b45309"/>
+<text x="79" y="322" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.8" fill="#111827">仅留存集团营业利润 0.73%（韩国留 90.7%）</text>
+<rect x="60" y="360" width="324" height="66" rx="5" fill="#fef3c7" stroke="#f59e0b" stroke-width="0.9"/>
+<text x="70" y="385" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#b45309">政策检验：美 301 芯片关税 2027-06-23 起跳；</text>
+<text x="70" y="408" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" fill="#374151">S. 6088 §3 涉外资在华晶圆厂设备维保对齐</text>
+<rect x="422" y="124" width="356" height="320" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+<rect x="422" y="124" width="356" height="5" rx="2" fill="#b91c1c"/>
+<text x="438" y="158" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="14.5" font-weight="700" fill="#b91c1c">第二层｜加工组装与转口层</text>
+<rect x="660" y="141" width="104" height="24" rx="12" fill="#fee2e2"/>
+<text x="712.0" y="157" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="700" fill="#b91c1c">政策暴露：最高</text>
+<text x="440" y="182" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="700" fill="#374151">关境大进大出、顺差收窄、外资高权重</text>
+<line x1="440" y1="194" x2="760" y2="194" stroke="#e5e7eb" stroke-width="1"/>
+<circle cx="446" cy="216" r="3" fill="#b91c1c"/>
+<text x="457" y="220" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.8" fill="#111827">ADP 出口 +62.6%，但进口 +138.6%</text>
+<circle cx="446" cy="250" r="3" fill="#b91c1c"/>
+<text x="457" y="254" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.8" fill="#111827">ADP 净顺差反降 −2.1% 至 $969.5 亿</text>
+<circle cx="446" cy="284" r="3" fill="#b91c1c"/>
+<text x="457" y="288" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.8" fill="#111827">保税物流 +43.6% / 加工贸易 +29.5%</text>
+<circle cx="446" cy="318" r="3" fill="#b91c1c"/>
+<text x="457" y="322" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.8" fill="#111827">西安加工贸易 72.8%｜苏州外资 59.8%</text>
+<rect x="438" y="360" width="324" height="66" rx="5" fill="#fee2e2" stroke="#ef4444" stroke-width="0.9"/>
+<text x="448" y="385" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#b91c1c">政策检验：S. 6088 禁令/云远程访问/4倍罚金；</text>
+<text x="448" y="408" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" fill="#374151">美 301 过剩产能拟征关税涵中国及越/泰/马等 14 地</text>
+<rect x="800" y="124" width="356" height="320" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+<rect x="800" y="124" width="356" height="5" rx="2" fill="#0f766e"/>
+<text x="816" y="158" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="14.5" font-weight="700" fill="#0f766e">第三层｜物理供给刚性层</text>
+<rect x="1022" y="141" width="120" height="24" rx="12" fill="#ccfbf1"/>
+<text x="1082.0" y="157" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" font-weight="700" fill="#0f766e">政策暴露：相对最低</text>
+<text x="818" y="182" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="700" fill="#374151">欧美电网与算力基建交期硬约束（韧性最强）</text>
+<line x1="818" y1="194" x2="1138" y2="194" stroke="#e5e7eb" stroke-width="1"/>
+<circle cx="824" cy="216" r="3" fill="#0f766e"/>
+<text x="835" y="220" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.8" fill="#111827">1–10 月变压器出口 $93.5 亿（+28.3%）</text>
+<circle cx="824" cy="250" r="3" fill="#0f766e"/>
+<text x="835" y="254" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.8" fill="#111827">对美出口 $11.3 亿（+75.1%，10月 +92.8%）</text>
+<circle cx="824" cy="284" r="3" fill="#0f766e"/>
+<text x="835" y="288" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.8" fill="#111827">400–500MVA 超大型液体变压器 +226.3%</text>
+<circle cx="824" cy="318" r="3" fill="#0f766e"/>
+<text x="835" y="322" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.8" fill="#111827">前三季光电子器件制造增加值 +28.4%</text>
+<rect x="816" y="360" width="324" height="66" rx="5" fill="#ccfbf1" stroke="#14b8a6" stroke-width="0.9"/>
+<text x="826" y="385" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#0f766e">政策检验：豁免于 S. 6088 算力主范围；</text>
+<text x="826" y="408" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" fill="#374151">中期须防美 301 电网审查与欧盟 NIS2 去风险</text>
+<rect x="44" y="464" width="1112" height="272" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+<text x="68" y="494" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="15.5" font-weight="700" fill="#111827">2027 年四大核心政策与数据检验节点（按时间推进）</text>
+<text x="1132" y="494" text-anchor="end" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" fill="#6b7280">已通过法律 / 公告期 / 提案阶段严格分列</text>
+<line x1="94" y1="534" x2="1106" y2="534" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+<rect x="130" y="500" width="112" height="22" rx="11" fill="#b91c1c"/>
+<text x="186" y="515" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#ffffff">2027-01-01</text>
+<circle cx="186" cy="534" r="8" fill="#b91c1c" stroke="#ffffff" stroke-width="2.5"/>
+<line x1="186" y1="542" x2="186" y2="556" stroke="#b91c1c" stroke-width="1.8"/>
+<rect x="60.0" y="556" width="252" height="104" rx="5" fill="#f8fafc" stroke="#d1d5db" stroke-width="1.1"/>
+<rect x="60.0" y="556" width="252" height="3" rx="1" fill="#b91c1c"/>
+<text x="186" y="581" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#111827">S. 6088 白宫签署法定截止日</text>
+<text x="186" y="605" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.8" fill="#374151">国会两院全票通过；特朗普</text>
+<text x="186" y="625" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.8" fill="#374151">12-24 称将签署；商务部 12-25</text>
+<text x="186" y="645" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.8" fill="#374151">警告必将坚决反制</text>
+<rect x="406" y="500" width="112" height="22" rx="11" fill="#b45309"/>
+<text x="462" y="515" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#ffffff">2027-01-10</text>
+<circle cx="462" cy="534" r="8" fill="#b45309" stroke="#ffffff" stroke-width="2.5"/>
+<line x1="462" y1="542" x2="462" y2="556" stroke="#b45309" stroke-width="1.8"/>
+<rect x="336.0" y="556" width="252" height="104" rx="5" fill="#f8fafc" stroke="#d1d5db" stroke-width="1.1"/>
+<rect x="336.0" y="556" width="252" height="3" rx="1" fill="#b45309"/>
+<text x="462" y="581" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#111827">休战延期国内法律公告落地</text>
+<text x="462" y="605" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.8" fill="#374151">原 301 豁免与 BIS 50% 规则</text>
+<text x="462" y="625" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.8" fill="#374151">暂停届满日，须发联邦公报</text>
+<text x="462" y="645" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.8" fill="#374151">及中方正式续期公告</text>
+<rect x="682" y="500" width="112" height="22" rx="11" fill="#1e3a8a"/>
+<text x="738" y="515" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#ffffff">2027-01-14</text>
+<circle cx="738" cy="534" r="8" fill="#1e3a8a" stroke="#ffffff" stroke-width="2.5"/>
+<line x1="738" y1="542" x2="738" y2="556" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="612.0" y="556" width="252" height="104" rx="5" fill="#f8fafc" stroke="#d1d5db" stroke-width="1.1"/>
+<rect x="612.0" y="556" width="252" height="3" rx="1" fill="#1e3a8a"/>
+<text x="738" y="581" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#111827">海关 2026 全年外贸终账</text>
+<text x="738" y="605" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.8" fill="#374151">176 号公告确认快讯日（月刊</text>
+<text x="738" y="625" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.8" fill="#374151">01-18）；统计局全年 GDP 待</text>
+<text x="738" y="645" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.8" fill="#374151">公布日程，预计 1 月中下旬</text>
+<rect x="958" y="500" width="112" height="22" rx="11" fill="#0f766e"/>
+<text x="1014" y="515" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#ffffff">2027-07-10</text>
+<circle cx="1014" cy="534" r="8" fill="#0f766e" stroke="#ffffff" stroke-width="2.5"/>
+<line x1="1014" y1="542" x2="1014" y2="556" stroke="#0f766e" stroke-width="1.8"/>
+<rect x="888.0" y="556" width="252" height="104" rx="5" fill="#f8fafc" stroke="#d1d5db" stroke-width="1.1"/>
+<rect x="888.0" y="556" width="252" height="3" rx="1" fill="#0f766e"/>
+<text x="1014" y="581" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#111827">中美休战 6 个月新到期日</text>
+<text x="1014" y="605" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.8" fill="#374151">吉隆坡联合安排延期新大限</text>
+<text x="1014" y="625" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.8" fill="#374151">涵盖对等关税暂停与稀土管制</text>
+<text x="1014" y="645" text-anchor="middle" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.8" fill="#374151">暂停，不含国会芯片法案</text>
+<rect x="60" y="678" width="1080" height="44" rx="5" fill="#f1f5f9" stroke="#d1d5db" stroke-width="1"/>
+<text x="74" y="697" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.8" font-weight="700" fill="#1e3a8a">伴随关键节点：</text>
+<text x="160" y="697" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.8" fill="#374151">01-05 / 01-25 USTR 301 结构性过剩产能意见截止与听证（提案阶段）｜生效+60天 / +150天 S. 6088 云远程访问终规与 MATCH 盟友设备对齐</text>
+<text x="160" y="714" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.8" fill="#b91c1c">06-18 欧盟对华混动车 200 天硬配额到期（191,780 辆）｜06-23 美 301 芯片关税由 0% 上调生效（双双压在 07-10 休战大限前 3 周）</text>
+<text x="44" y="762" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" fill="#6b7280">来源：海关总署、国家统计局、商务部、CCCME、美国联邦公报/GovInfo、欧盟官方公报 (EU) 2026/2614〔第三方可核实〕；SK 海力士 SEC 6-K〔企业披露〕。</text>
+<text x="44" y="784" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" fill="#6b7280">注：截至 2026-12-27，S. 6088 待总统签署、USTR 301 过剩产能仍处提案阶段，均不计入已发生损失；海关月度快讯不单列全国光模块总额。</text>
+</svg>
