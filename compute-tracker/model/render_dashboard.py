@@ -129,6 +129,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 </header>
 
 <main class="wrap">
+  <section class="card" aria-label="专题研究"><a href="optical-order-cash.html" style="color:#174e73;font-weight:700">专题研究 · 光模块的订单预期与备货成本 ↗</a><p>2026-12-27 ｜ 中际旭创与新易盛的销售收现、采购付款和库存对照</p></section>
   <section class="grid-4" id="kpiRow"></section>
 
   <section class="grid-2">

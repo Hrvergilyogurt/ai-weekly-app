@@ -134,25 +134,32 @@ def main() -> None:
     st_cn = {"triggered": "触发", "warning": "预警", "normal": "正常"}
     dir_cn = {"up": "↑ 边际强化", "flat": "→ 维持平稳", "down": "↓ 边际承压"}
 
+    total_inds = len(ie["indicators"])
+    meta = d.get("metadata", {})
+    highlights = meta.get("weekly_highlights") or [
+        {"title": c["name"], "text": c["summary"]} for c in (wow.get("changed_indicators") or [])[:5]
+    ]
+    prev_label = f"{wow['prev_date']} 快照" if wow else "基线快照"
+
     # ---- Build Markdown ----
     md = [
         f"# AI算力产业链每周投资观察（{as_of}）",
         "",
-        f"- **数据截点**：{as_of}（北京时间）｜**对比基线**：{wow['prev_date']} 初始静态模型",
+        f"- **数据截点**：{as_of}（北京时间）｜**对比基线**：{prev_label}",
         f"- **景气象限**：{ie['regime_cn']}",
-        f"- **路径强度**：路径 A（物理/电力瓶颈，核心 5 项）**{ie['path_a_summary']['intensity_pct']:.1f}%**（Δ {wow['delta_path_a_pp']:+.1f} pp）；路径 B（ROI/信用挤压，核心 13 项）**{ie['path_b_summary']['intensity_pct']:.1f}%**（Δ {wow['delta_path_b_pp']:+.1f} pp）",
-        f"- **指标分布**：共 20 项（含 2 项独立高频确认指标），触发 **{ie['counts']['triggered']}** / 预警 **{ie['counts']['warning']}** / 正常 **{ie['counts']['normal']}**",
+        f"- **路径强度**：路径 A（物理/电力瓶颈，核心 {ie['path_a_summary']['total']} 项：{ie['path_a_summary']['triggered']} 触发 / {ie['path_a_summary']['warning']} 预警）**{ie['path_a_summary']['intensity_pct']:.1f}%**（Δ {wow['delta_path_a_pp']:+.1f} pp）；路径 B（ROI/信用挤压，核心 {ie['path_b_summary']['total']} 项：{ie['path_b_summary']['triggered']} 触发 / {ie['path_b_summary']['warning']} 预警）**{ie['path_b_summary']['intensity_pct']:.1f}%**（Δ {wow['delta_path_b_pp']:+.1f} pp）",
+        f"- **指标分布**：共 {total_inds} 项（含 2 项独立高频确认指标，不稀释 A/B 分母），模型评估：触发 **{ie['counts']['triggered']}** / 预警 **{ie['counts']['warning']}** / 正常 **{ie['counts']['normal']}**",
         f"- **在线交互看板**：https://hrvergilyogurt.github.io/ai-weekly-app/compute-tracker/",
         "",
-        "## 一、核心结论（本周 5 项实质变化）",
+        f"## 一、核心结论（本周 {len(highlights)} 项实质变化与口径核查）",
         "",
-        f"1. **信用分层加深并触及龙头**：CoreWeave B 级无担保债 OAS 走阔至 1,070bp（约为四大云厂均值 77bp 的 14 倍），但其以借款主体资产作担保、以客户合同现金流为偿债基础的 DDTL 4.5（8-K 载 43.47 亿美元延迟提款额度，实际提款额未披露；新闻稿称 43 亿美元）仍以 7.4% 隐含收益率获得 A-/Baa1/A(low) 投资级评级并完成协议交割；与此同时，标普 12 月 22 日将英伟达长期信用评级由 AA 下调至 AA-（负面展望），提示治理缺陷与 1,180 亿美元生态担保风险。",
-        "2. **云厂现金流缺口与表外隔离**：Oracle FY27 Q2（截至 11 月 30 日）Form 10-Q 确认单季自由现金流为 -244 亿美元（CapEx 308.25 亿 vs OCF 64 亿），账面确认 133 亿美元可退还预付款期末负债及 157 亿美元 5 年期供应商贷款额度（未提款），未起租租赁承诺由 2,880 亿转为 2,630 亿（跨期隔离，不并入 Q3 冻结总表 3.20 万亿美元）。",
-        "3. **物理交付与电网定价约束强化**：FERC 12 月 17 日批准 Project Jupiter 燃气管道，但 12 月 18 日实施计划将目标投产日再延至 2027 年 5 月 17 日；Nscale 西弗吉尼亚 Monarch 园区（毛电力逾 8GW）12 月初遭遇强风钢架局部坍塌并于 12 月 9 日因融资停工；得州 PUCT 12 月 17 日通过 58000 号 12CP 与 85% 最低账单新规（2027 年 1 月 6 日生效）。",
-        "4. **硬件出货硬数据仍强，但股市定价远期斜率**：美光 FY27 Q1 营收 636.1 亿美元（+366% YoY）、Non-GAAP 毛利率 87%、RPO 1,720 亿美元，Q2 指引 680 亿美元；11 月台股四大核心龙头营收全线高增（台积电 +63.5%、鸿海 +49.3%、欣兴 +71.1%、台光电 +226.1%，简单均值 +102.5%）。光模块侧，中际旭创 9M26 营收 695.47 亿/净利 222.38 亿、新易盛 1.6T 放量、天孚通信 CPO 配套批量交付，但高估值与 2027-2028 扩产折旧令股价与业绩背离。",
-        "5. **出口管制收紧与中国算力缺口**：BIS 12 月 18 日新增 47 个实体（22 条/19 个唯一实体加注脚注 4，合格在途过渡期至 2027-01-19）；美国 S.6088 法案于 12 月 20—21 日通过参众两院待总统签署。国内侧，中芯 Q3 利用率 97.3%，券商估算 2026 年 AI 芯片需求超 400 万颗、交付约 300 万颗，近一年 7 家上市国产 GPU 自高点平均回撤超 50%，关注壁仞 2027-01-02 解禁。",
+    ]
+    for idx, hl in enumerate(highlights, start=1):
+        md.append(f"{idx}. **{hl['title']}**：{hl['text']}")
+
+    md += [
         "",
-        "## 二、六维 20 项景气验证指标汇总（含新增 L4_04 / L4_05）",
+        f"## 二、六维 {total_inds} 项景气验证指标汇总（含独立验证 L4_04 / L4_05）",
         "",
         "| ID | 维度 | 指标名称 | 归属 | 证据 | 最新读数与口径 | 状态 |",
         "|---|---|---|---|---|---|---|",
@@ -194,8 +201,8 @@ def main() -> None:
         "",
         "## 六、口径隔离与研究边界附注",
         "",
-        "- **证据四级分层**：L1 一手原始披露（SEC 10-Q/10-K/8-K/6-K、官方新闻室与监管公告）；L2 权威第三方统计（TrendForce、FRED、Dell'Oro、S&P、Silicon Data）；L3 媒体转述或卖方估算；L4 模型自算与情景推演。",
-        "- **口径防混**：冻结 2026Q3 五家表外承诺合计 3,199.85B 美元，不与 Oracle FY27 Q2 的 2,630 亿未起租承诺跨期混加；IDC 2026H1 中国加速卡份额（英伟达 34%、五家国产约 47%、余 19% 未拆分）不直接以 66% 认定国产合计占比。",
+        "- **证据四级分层**：L1 一手原始披露（SEC 10-Q/10-K/8-K/6-K、DART、PJM、Federal Register、官方新闻室与监管公告）；L2 权威第三方统计（TrendForce、FRED、Dell'Oro、S&P、Silicon Data）；L3 媒体转述或卖方估算；L4 模型自算与情景推演。",
+        "- **口径防混**：冻结 2026Q3 五家表外承诺合计 3,199.85B 美元，不与 Oracle FY27 Q2 的 2,630 亿未起租承诺跨期混加；IDC 2026H1 中国加速卡份额（英伟达 34%、五家国产约 47%、余 19% 未拆分）不直接以 66% 认定国产合计占比；未生效法案（如 S.6088 截至 12-27 未见正式签署公告）不提前计入已发生管制；S&P 下调英伟达评级原文与 10-Q 附注 $118B 最大担保敞口分列引述。",
         "- **合规声明**：本报告聚焦产业链基本面、供需瓶颈、信用利差与景气拐点验证，不构成任何具体证券的买卖建议。",
     ]
 
@@ -205,23 +212,23 @@ def main() -> None:
     md_path.write_text(md_text, "utf-8")
 
     # ---- Build formatted Word (.docx) ----
+    hl_paras = [
+        p(r(f"• {hl['title']}：", bold=True) + r(hl["text"]), left_indent=240, space_after=60)
+        for hl in highlights
+    ]
     body = [
         p(r(f"AI算力产业链每周投资观察（{as_of}）"), style="Title"),
-        p(r(f"数据截点：{as_of}（北京时间）｜对比基线：{wow['prev_date']} 初始静态模型｜在线看板：hrvergilyogurt.github.io/ai-weekly-app/compute-tracker/"), style="Subtitle"),
+        p(r(f"数据截点：{as_of}（北京时间）｜对比基线：{prev_label}｜在线看板：hrvergilyogurt.github.io/ai-weekly-app/compute-tracker/"), style="Subtitle"),
         p(
             r("本期景气象限：", bold=True, color="1B365D") + r(f"{ie['regime_cn']}。") +
-            r(f" 路径A（物理/电力瓶颈，5项核心）：{ie['path_a_summary']['intensity_pct']:.1f}%（Δ {wow['delta_path_a_pp']:+.1f} pp）；") +
-            r(f"路径B（ROI/信用挤压，13项核心）：{ie['path_b_summary']['intensity_pct']:.1f}%（Δ {wow['delta_path_b_pp']:+.1f} pp）；") +
-            r(f"全部20项指标（含2项高频确认）：触发 {ie['counts']['triggered']} / 预警 {ie['counts']['warning']} / 正常 {ie['counts']['normal']}。"),
+            r(f" 路径A（物理/电力瓶颈，{ie['path_a_summary']['total']}项核心）：{ie['path_a_summary']['intensity_pct']:.1f}%（Δ {wow['delta_path_a_pp']:+.1f} pp）；") +
+            r(f"路径B（ROI/信用挤压，{ie['path_b_summary']['total']}项核心）：{ie['path_b_summary']['intensity_pct']:.1f}%（Δ {wow['delta_path_b_pp']:+.1f} pp）；") +
+            r(f"全部{total_inds}项指标（含2项高频确认）：模型评估 触发 {ie['counts']['triggered']} / 预警 {ie['counts']['warning']} / 正常 {ie['counts']['normal']}。"),
             shade="F0F4F8", border_left="1B365D", left_indent=120, space_after=120
         ),
         p(r("一、核心结论与本周实质变化"), style="Heading1"),
-        p(r("• 信用分层加深并触及龙头：", bold=True) + r("CoreWeave B级无担保债OAS走阔至1,070bp（约为四大云厂均值77bp的14倍），而其以借款主体资产作担保、以客户合同现金流为偿债基础的DDTL 4.5（8-K载43.47亿美元延迟提款额度，实际提款额未披露；新闻稿称43亿美元）仍以7.4%隐含收益率获A-/Baa1/A(low)投资级评级并完成协议交割；标普12月22日将英伟达由AA下调至AA-（负面展望），指出治理缺陷及1,180亿美元生态担保风险。"), left_indent=240, space_after=60),
-        p(r("• 云厂现金流缺口与表外隔离：", bold=True) + r("Oracle FY27 Q2 Form 10-Q确认单季FCF为-244亿美元（CapEx 308.25亿 vs OCF 64亿），账面确认133亿美元可退还预付款期末负债及157亿美元5年期供应商贷款额度（未提款），未起租租赁承诺由2,880亿转为2,630亿（跨期隔离，不并入Q3冻结总表3.20万亿）。"), left_indent=240, space_after=60),
-        p(r("• 物理交付与电网规则收紧：", bold=True) + r("FERC 12月17日批Project Jupiter燃气管但18日再延目标投产日至2027-05-17；Nscale Monarch园区（毛电力>8GW）12月初强风致钢架局部坍塌并于12-09因融资停工；得州PUCT通过58000号12CP与85%最低需量电费规则（2027-01-06生效）。"), left_indent=240, space_after=60),
-        p(r("• 出货硬数据仍强，估值开始定价远期斜率：", bold=True) + r("美光FY27 Q1营收636.1亿美元（+366% YoY）、Non-GAAP毛利率87%、RPO 1,720亿、Q2指引680亿；11月台股四大龙头营收均值同比+102.5%（台积电+63.5%、鸿海+49.3%、欣兴+71.1%、台光电+226.1%）。光模块侧，中际旭创9M26净利222.38亿、新易盛1.6T放量、天孚通信CPO配套批量交付。"), left_indent=240, space_after=60),
-        p(r("• 出口管制与中国算力双轨：", bold=True) + r("BIS 12-18新增47实体（22条/19唯一实体加注脚注4，过渡期至2027-01-19）；美国S.6088法案已过参众两院待总统签署。国内中芯Q3利用率97.3%，券商估2026年需求超400万颗/交付约300万颗；近一年7家上市国产GPU平均回撤超50%，壁仞2027-01-02迎33.47%解禁。"), left_indent=240, space_after=90),
-        p(r("二、六维 20 项景气验证指标看板"), style="Heading1"),
+        *hl_paras,
+        p(r(f"二、六维 {total_inds} 项景气验证指标看板"), style="Heading1"),
         table(
             ["ID", "指标", "归属", "证据", "最新读数与口径", "状态"],
             [[i["id"], i["name"], i["path_mapping"], i.get("evidence_tier", "L2"), i["current_reading"], st_cn[i["evaluated_status"]]] for i in ie["indicators"]],

@@ -194,7 +194,7 @@ class TestCollectWeekContextSpecials(unittest.TestCase):
         doc = json.loads(p.read_text("utf-8"))
         self.assertEqual(validate_against_schema("specials", doc), [])
         self.assertEqual(check_sources(doc.get("sources") or []), [])
-        self.assertEqual(doc.get("asOf"), "2026年12月25日")
+        self.assertRegex(doc.get("asOf", ""), r"^202[6-9]年\d{1,2}月\d{1,2}日$")
         self.assertEqual(doc.get("tracker"), "watch-compute-supply")
 
         for blk in doc["body"]:

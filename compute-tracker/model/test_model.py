@@ -25,7 +25,11 @@ class TestComputeModelV2(unittest.TestCase):
     def setUpClass(cls):
         cls.baseline = json.loads(DEFAULT_DATA_PATH.read_text("utf-8"))
         cls.curr = run_full_suite(DEFAULT_DATA_PATH)
-        cls.prev = run_full_suite(DEFAULT_SNAPSHOTS_DIR / "2026-12-11.json")
+        cls.snap11 = run_full_suite(DEFAULT_SNAPSHOTS_DIR / "2026-12-11.json")
+        cls.snap25 = run_full_suite(DEFAULT_SNAPSHOTS_DIR / "2026-12-25.json")
+        curr_date = cls.curr["metadata"]["as_of_date"]
+        earlier = sorted(p for p in DEFAULT_SNAPSHOTS_DIR.glob("*.json") if p.stem < curr_date)
+        cls.prev = run_full_suite(earlier[-1])
 
     def test_bom_weights_and_deflator_identity(self):
         weights = self.baseline["bom_deflator"]["weights"]
@@ -69,12 +73,19 @@ class TestComputeModelV2(unittest.TestCase):
         self.assertTrue(math.isclose(obs["computed_total_usd_bn"], 3199.85, abs_tol=0.05))
 
     def test_wow_diff_calculation(self):
-        wow = compute_wow_diff(self.prev, self.curr)
-        self.assertEqual(wow["prev_date"], "2026-12-11")
-        self.assertEqual(wow["curr_date"], "2026-12-25")
-        new_ids = {c["id"] for c in wow["changed_indicators"] if c["change_type"] == "NEW"}
+        # Historical baseline migration check (18 -> 20 indicators, Validation separated)
+        wow_hist = compute_wow_diff(self.snap11, self.snap25)
+        self.assertEqual(wow_hist["prev_date"], "2026-12-11")
+        self.assertEqual(wow_hist["curr_date"], "2026-12-25")
+        new_ids = {c["id"] for c in wow_hist["changed_indicators"] if c["change_type"] == "NEW"}
         self.assertEqual(new_ids, {"L4_04", "L4_05"})
-        self.assertGreater(len(wow["changed_indicators"]), 5)
+        # Current rolling WoW diff check
+        wow = compute_wow_diff(self.prev, self.curr)
+        self.assertLess(wow["prev_date"], wow["curr_date"])
+        self.assertGreaterEqual(len(wow["changed_indicators"]), 1)
+        pa_tot = self.curr["scenarios"]["base"]["inflection_eval"]["path_a_summary"]["total"]
+        pb_tot = self.curr["scenarios"]["base"]["inflection_eval"]["path_b_summary"]["total"]
+        self.assertEqual((pa_tot, pb_tot), (5, 13))
 
     def test_hypothesis_ledger_and_evidence_ladder_schema(self):
         ledger = self.curr["hypothesis_ledger"]

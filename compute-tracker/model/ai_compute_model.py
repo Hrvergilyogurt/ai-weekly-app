@@ -352,6 +352,12 @@ def compute_wow_diff(prev_results: Dict[str, Any], curr_results: Dict[str, Any])
     p_map = {x["id"]: x for x in p_ie["indicators"]}
     c_map = {x["id"]: x for x in c_ie["indicators"]}
 
+    def _latest_note(ind: Dict[str, Any]) -> str:
+        note_keys = sorted(k for k in ind.keys() if k.startswith("note_"))
+        if note_keys:
+            return str(ind[note_keys[-1]])
+        return str(ind.get("weekly_note") or ind["current_reading"])
+
     changes = []
     for iid, c_ind in c_map.items():
         if iid not in p_map:
@@ -364,7 +370,7 @@ def compute_wow_diff(prev_results: Dict[str, Any], curr_results: Dict[str, Any])
                 "curr_value": c_ind["evaluated_value"],
                 "prev_status": None,
                 "curr_status": c_ind["evaluated_status"],
-                "summary": c_ind.get("note_20261225") or c_ind["current_reading"],
+                "summary": _latest_note(c_ind),
             })
         else:
             p_ind = p_map[iid]
@@ -381,7 +387,7 @@ def compute_wow_diff(prev_results: Dict[str, Any], curr_results: Dict[str, Any])
                     "curr_value": c_ind["evaluated_value"],
                     "prev_status": p_ind["evaluated_status"],
                     "curr_status": c_ind["evaluated_status"],
-                    "summary": c_ind.get("note_20261225") or c_ind["current_reading"],
+                    "summary": _latest_note(c_ind),
                 })
 
     return {
@@ -483,6 +489,7 @@ def export_all(
     dashboard_data = {
         "as_of_date": curr_date,
         "headline": curr["metadata"].get("headline", ""),
+        "metadata": curr["metadata"],
         "history": history,
         "wow": wow,
         "scenarios": curr["scenarios"],
