@@ -18,6 +18,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
+from . import reading_class
 from .audit_issue import (
     BANNED_HOSTS,
     BARE_HOMEPAGE_HOSTS,
@@ -1906,6 +1907,8 @@ def generate_issue(
                 default_column=exp_col,
                 dry_run=dry_run,
             )
+            if sanitized.get("section") == "读图课":
+                sanitized["section"], sanitized["column"] = exp_sec, exp_col
             # 优先补充周五提前画好的验收图表
             pool_charts = precharts_by_sec.get(sanitized["section"]) or []
             if pool_charts:
@@ -2013,6 +2016,19 @@ def generate_issue(
         dry_run=dry_run,
     )
 
+    # A verified lesson has its own independent review. Do not rewrite its audited text.
+    published = content_doc["articles"]
+    report = reading_class.saturday(editorial_plan, no, day_iso, precharts_path, published, materials, dry_run)
+    if report:
+        lesson = next((a for a in published if a["section"] == "读图课"), None)
+        if lesson:
+            proofread_md = proofread_md.replace(f"总篇数**：{len(published)-1} 篇", f"总篇数**：{len(published)} 篇")
+            for name, amount in (("内嵌 SVG 图表", 1),("引用来源", len(lesson["sources"])),
+                                 ("正文总字数", _article_body_chars(lesson))):
+                pattern = rf"({re.escape(name)}\*\*：(?:约 )?)([0-9,]+)"
+                proofread_md = re.sub(pattern, lambda m: m[1]+format(int(m[2].replace(",",""))+amount,","), proofread_md)
+        proofread_md = "## 读图课 · 出刊复核\n\n" + report + "\n\n" + proofread_md
+        print("[issue]",report)
     conflicts = materials.errors(content_doc)
     if conflicts:
         raise RuntimeError("正刊排期冲突 " + " / ".join(conflicts))

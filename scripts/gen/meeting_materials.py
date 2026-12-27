@@ -134,7 +134,7 @@ class Materials:
                     yield from items(item)
             elif isinstance(value, dict):
                 keys = ("workingTitle", "title", "angle", "deck", "hypothesis", "suggestedSlug", "slug",
-                        "focus", "topic", "chart_ideas")
+                        "focus", "topic", "chart_ideas", "concept")
                 yield " ".join(str(value[k]) for k in keys if value.get(k))
             elif isinstance(value, str):
                 yield value
@@ -142,7 +142,7 @@ class Materials:
         special = doc.get("special") or {}
         weekly = doc.get("weeklyGuidance") or {}
         fields = {key: doc.get(key) for key in (
-            "theme", "coverStory", "columns", "articles", "nextPreviewIdeas", "editorialNotes")}
+            "theme", "coverStory", "columns", "articles", "nextPreviewIdeas", "editorialNotes", "readingClass")}
         if isinstance(special, dict):
             fields.update(primary=special.get("primary"), backups=special.get("backups"))
         if isinstance(weekly, dict):

@@ -17,6 +17,17 @@
     "columns"
   ],
   "properties": {
+    "readingClass": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["concept", "angle", "method", "module"],
+      "properties": {
+        "concept": {"type":"string", "minLength":2, "maxLength":18},
+        "angle": {"type":"string", "minLength":12, "maxLength":100},
+        "method": {"enum":["ratio","cost","bottleneck","net"]},
+        "module": {"type":"string", "minLength":2, "maxLength":80}
+      }
+    },
     "issueDay": {
       "type": "string",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$",

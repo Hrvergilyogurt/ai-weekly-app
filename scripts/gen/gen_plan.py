@@ -41,7 +41,7 @@ from .common import (
 )
 from .gemini import format_sources_for_prompt, generate_json, research_with_search
 from .meeting_materials import load_materials
-from . import plan_evidence
+from . import plan_evidence, reading_class
 
 
 # 与 gen_issue.py ARTICLE_BATCHES 精确一致的 20 个固定栏目（按 4 个批次分组，含「每周要闻」与「AI算力产业链投资观察」）
@@ -328,7 +328,7 @@ def _collect_monday_signals(meeting_day: dt.date, target_saturday: dt.date) -> t
 
 def _validate_plan_doc(doc: dict[str, Any]) -> list[str]:
     """执行 Schema 校验 + 来源校验 + 20 栏目全覆盖校验 + 全刊 workingTitle 去重校验。"""
-    errs = validate_against_schema("plan", doc)
+    errs = validate_against_schema("plan", doc) + reading_class.problems(doc)
     if isinstance(doc.get("sources"), list):
         errs.extend(check_sources(doc["sources"]))
 
@@ -576,6 +576,7 @@ def render_plan_markdown(plan_doc: dict[str, Any], *, repo: str = "Hrvergilyogur
             lines.append(f"- {idea}")
         lines.append("")
 
+    lines.extend(reading_class.plan_lines(plan_doc))
     report = (plan_doc.get("inputsSummary") or {}).get("candidateAudit")
     if report:
         lines.extend(["## 检索候选核查", "",
@@ -931,7 +932,7 @@ def generate_plan(
         doc: dict[str, Any] = {}
         last_errs: list[str] = []
         for attempt in range(3):
-            p_try = revise_prompt + (
+            p_try = revise_prompt + reading_class.instruction(issue_no, sat_iso) + (
                 "\n\n【上次修订校验失败，请修正】\n" + "\n".join(f"- {e}" for e in last_errs) if attempt > 0 else ""
             )
             doc = generate_json(
@@ -952,6 +953,7 @@ def generate_plan(
                 doc["reviewedAt"] = doc["updatedAt"]
             doc["inputsSummary"] = preserved_inputs
             _normalize_plan_doc(doc)
+            reading_class.prepare(doc, existing_doc)
 
             last_errs = _validate_plan_doc(doc) + materials.errors(doc)
             if not last_errs:
@@ -1070,7 +1072,7 @@ def generate_plan(
     doc: dict[str, Any] = {}
     last_errs: list[str] = []
     for attempt in range(3):
-        p_try = synth_prompt + (
+        p_try = synth_prompt + reading_class.instruction(issue_no, sat_iso) + (
             "\n\n【上次输出校验失败，请逐项修正】\n" + "\n".join(f"- {e}" for e in last_errs) if attempt > 0 else ""
         )
         doc = generate_json(
@@ -1097,6 +1099,7 @@ def generate_plan(
         print(f"[plan] draft attempt={attempt+1} theme_origin={origin} length={len(doc.get('theme',''))}")
         plan_evidence.bind(doc, primary, research.sources)
         _normalize_plan_doc(doc)
+        reading_class.prepare(doc)
 
         last_errs = _validate_plan_doc(doc) + materials.errors(doc)
         if not last_errs:

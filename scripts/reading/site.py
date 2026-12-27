@@ -156,6 +156,9 @@ def released(root):
         doc=json.loads((root/'assets/blob'/f'{key}.json').read_text("utf8"))
         for a in doc.get('articles',[]):
             if a.get('section')!='读图课':continue
+            raw=json.dumps({k:v for k,v in a.items() if k!='readingProof'},ensure_ascii=False,sort_keys=True,separators=(',',':'))
+            if (m['day'],m['no'])!=(doc['day'],doc['no']) or a['readingProof']['article']!=sha256(raw.encode()).hexdigest():
+                raise ValueError("已刊讲解与核验记录不符")
             f=a['figures'][0]
             file=f["url"].split("/")[-1]
             if not re.fullmatch('[0-9a-f]{32}',file):raise ValueError("图表编号无效")

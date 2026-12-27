@@ -1,0 +1,38 @@
+name: 读图课 · 栏目与样刊验收
+on:
+  push:
+    paths:
+      - '.github/workflows/reading-check.yml'
+      - 'scripts/reading/**'
+      - 'data/reading/**'
+      - 'scripts/gen/reading_class.py'
+      - 'scripts/gen/gen_plan.py'
+      - 'scripts/gen/gen_precharts.py'
+      - 'scripts/gen/gen_issue.py'
+      - 'scripts/gen/render/tests/*reading*.py'
+      - 'scripts/gen/render/svgchart.py'
+      - 'scripts/gen/render/issue_pdf.py'
+      - 'scripts/gen/schemas/issue.json'
+      - 'scripts/gen/schemas/plan.json'
+      - 'scripts/app/extras.*'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install test dependencies
+        run: python -m pip install --quiet jsonschema openpyxl beautifulsoup4 pypdf
+      - name: Rehearse the meeting and independently verify publication gates
+        run: python -m unittest scripts.gen.render.tests.test_reading_class scripts.gen.render.tests.test_meeting_materials scripts.gen.render.tests.test_plan
+      - name: Validate repository and rebuild the public site locally
+        run: python -m scripts.gen.run build-check
+      - name: Print an isolated sample issue and exercise lessons in Chrome
+        run: python -m scripts.gen.render.tests.reading_smoke

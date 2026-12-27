@@ -94,6 +94,9 @@ jobs:
 
       - name: Install Python dependencies
         run: pip install --quiet jsonschema openpyxl
+      - name: Full text extractors for the reading column
+        if: steps.pick.outputs.task == 'precharts' || steps.pick.outputs.task == 'issue'
+        run: pip install --quiet beautifulsoup4 pypdf
 
       - name: Install CJK fonts for PDF rendering
         if: steps.pick.outputs.task == 'issue'

@@ -20,6 +20,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
+from . import reading_class
 from .common import (
     DATA_DIR,
     EDITORIAL_SYSTEM_PROMPT,
@@ -144,6 +145,7 @@ def render_precharts_markdown(pack: dict[str, Any]) -> str:
             md_lines.append("")
         md_lines.append("</details>")
 
+    md_lines[2:2] = reading_class.checklist(pack)
     return "\n".join(md_lines) + "\n"
 
 
@@ -228,6 +230,8 @@ def generate_precharts(
             if not isinstance(item, dict) or not isinstance(item.get("spec"), dict):
                 continue
             sec = str(item.get("section") or "").strip()
+            if sec == "读图课":
+                continue  # Reserved for the independently verified lesson only.
             spec = item["spec"]
             spec.setdefault("width", "wide")
             fname = f"pre-{sat_iso.replace('-', '')}-{chart_seq:02d}.svg"
@@ -269,6 +273,7 @@ def generate_precharts(
         "weekDchartsCount": len(week_dcharts),
     }
 
+    reading_class.friday(editorial_plan, sat_iso, pack, dry_run)
     md_text = render_precharts_markdown(pack)
 
     if dry_run:
