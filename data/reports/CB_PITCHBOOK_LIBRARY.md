@@ -1,6 +1,6 @@
 # CB Insights & PitchBook AI 研报资料库
 
-> **数据截点**：2026-12-26｜**总收录**：15 份（CB Insights 7 份、PitchBook 8 份）｜**已入选题池/成稿**：5 份
+> **数据截点**：2026-12-28｜**总收录**：17 份（CB Insights 9 份、PitchBook 8 份）｜**已入选题池/成稿**：7 份
 > **在线交互检索看板**：https://hrvergilyogurt.github.io/ai-weekly-app/research-library/
 > **单一事实源**：`data/reports/cb_pitchbook.json`（每周三 08:30 与每周日 20:30 北京时间自动巡检；禁止绕过订阅墙，未读全文一律标注「仅录公开摘要」）。
 
@@ -10,6 +10,8 @@
 |---|---|---|---|---|---|---:|---|
 | 2026-12-21 | CB Insights | 季度/年度旗舰 | 2026 全球前 25 大药企 AI 就绪度指数：高投入与 9% 回报落差 | 公开摘要 | 已入选题池 #26 | 4/5 | [链接](https://www.cbinsights.com/research/report/ai-readiness-index-pharma-2026/) |
 | 2026-12-18 | CB Insights | 分析师札记/简报 | YC 2026 秋季批次拆解：物理 AI 工具链与长程智能体升温 | 公开摘要 | 仅存档 | 4/5 | [链接](https://www.cbinsights.com/research/y-combinator-fall-2026/) |
+| 2026-12-18 | CB Insights | 细分赛道研报 | 赛富时年内十二次扫货后：AI安全独角兽整合与独立标的盘点 | 公开摘要 | 已入选题池 #34 | 4/5 | [链接](https://www.cbinsights.com/research/salesforce-shopping-spree-acquisition-predictions/) |
+| 2026-12-14 | CB Insights | 季度/年度旗舰 | 2026年全球风险投资盘点：资金规模创纪录与获投企业断层 | 公开摘要 | 已入选题池 #33 | 5/5 | [链接](https://www.cbinsights.com/research/briefing/webinar-venture-trends-q4-2026/) |
 | 2026-12-11 | PitchBook | 细分赛道研报 | AI 个人助手赛道：平台自带免费智能体下的独立幸存空间 | 公开摘要 | 已入选题池 #25 | 4/5 | [链接](https://pitchbook.com/news/reports/q4-2026-ai-personal-assistants-who-wins-when-the-platforms-build-their-own) |
 | 2026-12-02 | PitchBook | 细分赛道研报 | 2026Q3 机器人与物理 AI 报告：融资向软件与零部件扩散 | 需机构订阅（仅录公开摘要） | 仅存档 | 4/5 | [链接](https://pitchbook.com/news/reports/q3-2026-robotics-physical-ai-report-welcome-to-wall-e-street) |
 | 2026-11-23 | PitchBook | 季度/年度旗舰 | 2027 AI 年度展望：12 项核心赛道与过热出清预警 | 需机构订阅（仅录公开摘要） | 仅存档 | 4/5 | [链接](https://pitchbook.com/news/reports/2027-artificial-intelligence-outlook-generational-opportunities-emerge-our-top-12-investment-ideas) |
@@ -40,6 +42,22 @@
 - **关键数字**：**239 家** YC 2026 秋季批次覆盖企业数（2026 Fall｜8 大类 / 19 子类全样本）；**约 1/6** 涉足物理世界产品企业占比（2026 Fall｜对比 2026 Winter 约 1/8）
 - **提及公司/独角兽**：Asim, Outworld Labs, Axonnic, Hemlock, Preload
 - **建议周刊切入点**：跟踪「造机器人背后的工具」（仿真平台与稀缺力觉/触觉演示数据）能否比整机厂商更早形成重复采购收入，对比英伟达已有仿真底座的竞争挤压。
+
+### [2026-12-18] 赛富时年内十二次扫货后：AI安全独角兽整合与独立标的盘点
+- **英文原题**：*After Salesforce's shopping spree, who's left to acquire?*（细分赛道研报｜第三方可核实｜公开摘要· `已入选题池 #34`）
+- **原文链接**：https://www.cbinsights.com/research/salesforce-shopping-spree-acquisition-predictions/
+- **摘要**：CB Insights 研报披露，软件巨头正加速收购垂直AI安全与智能体资产。赛富时（Salesforce）正就以最高17亿美元估值收购AI智能体安全初创企业Noma展开谈判，此为其年内第12笔资产并购。同业交易中，F5以约7亿美元收购Zenity，ServiceNow则于2026年春季以77.5亿美元完成对Armis的收购并吃进Veza。尚未被并购的独立标的中，Straiker运行年化收入在一年内增长逾15倍，HiddenLayer录得10倍以上经常性收入增长并锁定美国能源部采购订单。
+- **关键数字**：**最高17亿美元** 赛富时拟收购Noma估值（2026年12月｜AI智能体安全初创标的潜在收购对价）；**77.5亿美元** ServiceNow收购Armis对价（2026年春季｜企业网络与资产安全标的收购交割规模）；**约7亿美元** F5收购Zenity估值（2026年｜AI治理与安全标的收购金额）；**超15倍** Straiker运行年化收入增速（2026年｜独立AI安全企业run-rate revenue同比变动）
+- **提及公司/独角兽**：Salesforce, Noma, Zenity, ServiceNow, Armis, Veza, Straiker, HiddenLayer
+- **建议周刊切入点**：审视企业级AI落地中的合规与智能体安全溢价：检验巨头高估值并购能否与现有工作流实质整合，以及高倍数ARR增幅能否转化为正向营运现金流。
+
+### [2026-12-14] 2026年全球风险投资盘点：资金规模创纪录与获投企业断层
+- **英文原题**：*The State of Venture 2026: A Record Boom That Reached Fewer Startups*（季度/年度旗舰｜第三方估算｜公开摘要· `已入选题池 #33`）
+- **原文链接**：https://www.cbinsights.com/research/briefing/webinar-venture-trends-q4-2026/
+- **摘要**：CB Insights 统计显示，2026年全球风险投资总额预计达到9100亿美元创历史新高，但交易笔数降至2017年以来最低水平。AI企业吸纳了全年风险投资总额的72%；即使剔除OpenAI、Anthropic等7家前沿模型实验室，全球其余风投资金仍同比增长43%。硬科技赛道吸金加速，机器人、芯片与国防科技领域超1亿美元的大额融资轮次数量均达到2025年同期的约2倍。首次获得机构投资的初创公司数量降至2017年以来低位，IPO市场除SpaceX与Anthropic外未全面放开，兼并收购成为主要退出通道。
+- **关键数字**：**9100亿美元** 全球风险投资总额（2026全年｜全球风险投资年度预测总值）；**72%** AI赛道融资占比（2026全年｜全球VC资金流向AI企业占比）；**43%** 非头部实验室风投同比增幅（2026全年较2025年｜剔除7家核心模型实验室后的全球其余VC资金增长率）；**约2倍** 硬科技亿元级融资轮次增速（2026全年｜机器人、芯片及国防领域单笔1亿美元以上融资轮次与2025年比值）
+- **提及公司/独角兽**：OpenAI, Anthropic, SpaceX
+- **建议周刊切入点**：解析AI资本极化背后的资金孤岛效应：关注2027年首次获投企业断层是否引发中早期项目估值出清，以及大额并购能否承接二级市场流动性缺口。
 
 ### [2026-11-02] 纽约 AI 生态与 74 家独角兽分布：金融与安全居首
 - **英文原题**：*The Emerging AI 50 in NYC*（独角兽追踪｜第三方估算｜公开摘要· `仅存档 `）
@@ -155,16 +173,17 @@
 
 | 公司 | 提及报告 |
 |---|---|
-| Anthropic | PitchBook(2026-11)、CB Insights(2026-10)、CB Insights(2026-07)、CB Insights(2026-04) |
-| SpaceX | PitchBook(2026-11)、PitchBook(2026-08) |
+| Anthropic | CB Insights(2026-12)、PitchBook(2026-11)、CB Insights(2026-10)、CB Insights(2026-07)、CB Insights(2026-04) |
+| SpaceX | CB Insights(2026-12)、PitchBook(2026-11)、PitchBook(2026-08) |
+| OpenAI | CB Insights(2026-12)、PitchBook(2026-11)、CB Insights(2026-04) |
 | Anysphere (Cursor) | PitchBook(2026-11) |
 | Databricks | PitchBook(2026-11) |
 | Groq | PitchBook(2026-11)、PitchBook(2026-10) |
-| OpenAI | PitchBook(2026-11)、CB Insights(2026-04) |
 | xAI | PitchBook(2026-11)、CB Insights(2026-04) |
 | Addepar | CB Insights(2026-11) |
 | AlphaSense | CB Insights(2026-11) |
 | Anduril Industries | PitchBook(2026-12) |
+| Armis | CB Insights(2026-12) |
 | Asim | CB Insights(2026-12) |
 | Axonnic | CB Insights(2026-12) |
 | Boston Dynamics | CB Insights(2026-04) |
@@ -174,11 +193,18 @@
 | d-Matrix | PitchBook(2026-10) |
 | DeepSeek | CB Insights(2026-07) |
 | Hemlock | CB Insights(2026-12) |
+| HiddenLayer | CB Insights(2026-12) |
 | Hugging Face | PitchBook(2026-11) |
 | MemryX | PitchBook(2026-10) |
+| Noma | CB Insights(2026-12) |
 | Outworld Labs | CB Insights(2026-12) |
 | Preload | CB Insights(2026-12) |
 | Project Prometheus | CB Insights(2026-07) |
 | Ramp | CB Insights(2026-11) |
+| Salesforce | CB Insights(2026-12) |
+| ServiceNow | CB Insights(2026-12) |
+| Straiker | CB Insights(2026-12) |
 | Tensordyne | PitchBook(2026-10) |
 | UBTECH | CB Insights(2026-04) |
+| Veza | CB Insights(2026-12) |
+| Zenity | CB Insights(2026-12) |

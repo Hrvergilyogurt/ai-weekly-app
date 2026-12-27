@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 26 日 00:46",
+  "asOf": "北京时间 2026 年 12 月 28 日 02:09",
   "groups": [
     {
       "id": "events",
@@ -269,6 +269,10 @@
   ],
   "log": [
     {
+      "at": "12 月 28 日 02:09",
+      "text": "新增收录 2 份机构报告：《2026年全球风险投资盘点：资金规模创纪录与获投企业断层》、《赛富时年内十二次扫货后：AI安全独角兽整合与独立标的盘点》。已同步至机构研报资料库并刷新选题候选。"
+    },
+    {
       "at": "12 月 26 日 00:46",
       "text": "初始化 CB Insights 与 PitchBook 研报追踪面板，回填 2026 年共 15 份已核实公开报告摘要与核心指标，完整检索见在线资料库。"
     }
@@ -276,5 +280,5 @@
   "note": "每周三 08:30 与每周日 20:30（北京时间）由 scripts/gen/gen_reports.py 例行更新，已纳入 WEEKLY_MANAGED_WATCHES。完整检索与指标筛选请访问 https://hrvergilyogurt.github.io/ai-weekly-app/research-library/",
   "special": "vc-ai-reports-tracker",
   "title": "关键节点监测：CB Insights 与 PitchBook AI 研报",
-  "updatedAt": "2026-12-26T00:46:37+08:00"
+  "updatedAt": "2026-12-28T02:09:45+08:00"
 }
