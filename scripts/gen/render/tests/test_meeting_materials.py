@@ -158,7 +158,7 @@ class TestClaimAudit(unittest.TestCase):
         judge(r,{"checks":[entry]},statements)
         self.assertEqual(r["status"],"支持")
         judge(r,{"checks":[dict(entry,quote="revenue was 52 million")]},statements)
-        self.assertEqual(r["status"],"不足")
+        self.assertEqual(r["status"],"引文未定位")
         judge(r,{"checks":[dict(entry,claim="另一笔收入")]},statements)
         self.assertEqual(r["status"],"未对齐原句")
         judge(r,{"checks":[entry],"status":"材料不全"},statements)
@@ -173,3 +173,20 @@ class TestClaimAudit(unittest.TestCase):
             self.assertEqual(len(raw["rows"]),2)
             self.assertEqual(raw["statements"]["theme"],doc["theme"])
             self.assertEqual(doc["sources"],[])
+
+    def test_null_quote_and_invalid_batch_member(self):
+        from scripts.gen import meeting_audit as a
+        rows=[dict(id=i,final="https://example.org",refs=[],text="revenue was 42 million",status="待复核") for i in range(3)]
+        check=dict(field="theme",claim="收入",verdict="支持",quote=rows[0]["text"])
+        data={"rows":[None,dict(id=0,checks=[dict(check,quote=None)]),
+                      dict(id=1,checks=[None,dict(check,field=[]),check]),dict(id=2,checks=[check])]}
+        with patch.object(a,"generate_json",return_value=data):
+            a.review(rows,{"theme":"收入"})
+        self.assertEqual([r["status"] for r in rows],["引文未定位","未对齐原句","支持"])
+
+    def test_missing_checks(self):
+        from scripts.gen.meeting_audit import judge
+        for res in (None,[],{"checks":None},{"checks":"bad"}):
+            row={}
+            judge(row,res,{})
+            self.assertEqual(row["status"],"核查未完成")
