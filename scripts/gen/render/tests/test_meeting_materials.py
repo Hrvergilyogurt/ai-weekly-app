@@ -33,6 +33,17 @@ class TestMeetingMaterials(unittest.TestCase):
         self.assertIn("locked_for_issue_11", m.context)
         self.assertNotIn("_for_issue_12", m.context)
 
+    def test_research_reference(self):
+        m = self.materials
+        brief = next(b for b in m.summary["briefs"] if b["number"] == 30)
+        if brief["status"] != "research_reference":
+            self.skipTest("研究题已变更排期状态")
+        self.assertIn("6.1.1 企业内部的纵向与横向劳动分工", m.context)
+        self.assertIn("重新分配任务与审核责任", m.context)
+        self.assertIn("专家审核工时和招聘流量", m.context)
+        self.assertEqual(len(brief["planSha256"]), 64)
+        self.assertTrue(m.errors({"theme": "谁拿走了新人的第一稿"}))
+
     def test_broken_index_or_missing_brief_stops_meeting(self):
         with self.assertRaises(ValueError):
             load_materials(11, "无来源的索引")

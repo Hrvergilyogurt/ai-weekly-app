@@ -59,6 +59,10 @@ def _course(root: Path, index: str) -> tuple[dict, list[str]]:
             section = number[1]
         if re.match(r"^(教学案例|融资辨析|估值练习)\s", s) and len(s) <= 70:
             cases.append(f"{section} {s}")
+    for s in paras:
+        if re.match(r"^\d+\.\d+\.\d+\s|^管理练习\s", s) and len(s) <= 70 and not s[-1].isdigit():
+            cases.append(s)
+    cases = list(dict.fromkeys(cases))
     summary["caseCount"] = len(cases)
     return summary, cases
 
@@ -153,6 +157,7 @@ def load_materials(issue_no: int, index: str, root: Path = ROOT) -> Materials:
     pool = (root / "data/plans/TOPIC_POOL.md").read_bytes()
     entries = re.split(r"(?m)^##\s+(\d+)\.\s+", pool.decode("utf-8"))[1:]
     seen, briefs, holds, current = set(), [], [], []
+    references = []
     for number, entry in zip(entries[::2], entries[1::2]):
         heading = re.match(r"《(.+?)》", entry)
         status = re.search(r"(?m)^- \*\*当前状态\*\*：`([a-z0-9_]+)`", entry)
@@ -168,6 +173,20 @@ def load_materials(issue_no: int, index: str, root: Path = ROOT) -> Materials:
             names = tuple(t.strip() for t in aliases[1].split("｜") if t.strip()) if aliases else ()
             brief = _brief(root, link[1], title, names)
             briefs.append(dict(brief, number=int(number), status=state))
+            if state == "research_reference":
+                plan = "data/plans/research-" + Path(link[1]).name
+                raw = (root / plan).read_bytes()
+                full = raw.decode("utf-8")
+                excerpt = re.search(r"(?ms)^## 选题会提要\s+(.+?)(?=^## |\Z)", full)
+                if (f"工作题《{title}》" not in full or not excerpt
+                        or not 0 < len(excerpt[1].strip()) <= 500
+                        or excerpt[1].strip() not in (root / link[1]).read_text("utf-8")
+                        or Path(plan).name not in entry):
+                    raise ValueError(f"完整策划书与摘要不一致 #{number}")
+                briefs[-1].update(planPath=plan, planSha256=sha256(raw).hexdigest())
+                holds.append(Hold(int(number), title, Path(link[1]).stem, names))
+                print(f"[plan] 研究储备 #{number} {plan} 核对通过，课件 SHA256={course['sha256']}")
+                references.append(f"《{title}》 " + excerpt[1].strip())
             if state == "manual_hold":
                 holds.append(Hold(int(number), title, Path(link[1]).stem, names))
         if state in {f"{s}_for_issue_{issue_no}" for s in ("candidate", "queued", "locked")}:
@@ -182,6 +201,8 @@ def load_materials(issue_no: int, index: str, root: Path = ROOT) -> Materials:
     context = "【本期选题池记录】locked 已确定，queued 已排队，candidate 仅供比较。不得自动提升优先级。\n"
     context += "\n".join(current) or "无指定条目"
     context += "\n【课件正文案例索引，仅供定位章节】\n" + "\n".join(cases)
+    if references:
+        context += "\n【未排期研究材料，仅供背景核对】\n" + "\n".join(references)
     materials = Materials(summary, context, holds)
     print(f"[plan] 课件 {Path(course['path']).name} {course['paragraphs']} 段 {course['tables']} 表，"
           f"选题池 {len(seen)} 条，公开策划摘要 {len(briefs)} 份，暂停 {summary['held']}")
