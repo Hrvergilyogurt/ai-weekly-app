@@ -76,10 +76,10 @@ def _resolve_redirect(url: str, timeout: int = 4) -> str:
 
 
 def _extract_grounding(candidate: dict[str, Any], resolve_redirects: bool = True) -> tuple[list[SourceLink], list[str]]:
-    gm = candidate.get("groundingMetadata") or {}
-    queries = list(gm.get("webSearchQueries") or [])
+    gm = candidate.get("groundingMetadata") or candidate.get("grounding_metadata") or {}
+    queries = list(gm.get("webSearchQueries") or gm.get("web_search_queries") or [])
     raw_items: list[tuple[str, str]] = []
-    for chunk in gm.get("groundingChunks") or []:
+    for chunk in gm.get("groundingChunks") or gm.get("grounding_chunks") or []:
         web = chunk.get("web") or {}
         uri = (web.get("uri") or "").strip()
         title = (web.get("title") or "").strip()

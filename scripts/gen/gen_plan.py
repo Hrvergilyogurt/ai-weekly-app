@@ -39,6 +39,7 @@ from .common import (
 )
 from .gemini import format_sources_for_prompt, generate_json, research_with_search
 from .meeting_materials import load_materials
+from . import plan_evidence
 
 
 # 与 gen_issue.py ARTICLE_BATCHES 精确一致的 20 个固定栏目（按 4 个批次分组，含「每周要闻」与「AI算力产业链投资观察」）
@@ -573,6 +574,13 @@ def render_plan_markdown(plan_doc: dict[str, Any], *, repo: str = "Hrvergilyogur
             lines.append(f"- {idea}")
         lines.append("")
 
+    urls = set((plan_doc.get("inputsSummary") or {}).get("primaryUrls") or [])
+    if urls:
+        lines.extend(["## 一手发布记录（仅核对发布主体、标题或版本及日期）", ""])
+        for row in plan_doc.get("sources", []):
+            if row.get("url") in urls:
+                lines.append(f"- {_md_cell(row['label'])} · <{row['url']}>")
+        lines.append("")
     return "\n".join(lines).rstrip() + "\n"
 
 
@@ -941,6 +949,8 @@ def generate_plan(
 
     feedback_block = f"\n\n【主编本次选题会初始指令/侧重（高优先级）】\n{feedback.strip()}" if feedback.strip() else ""
 
+    primary = plan_evidence.primary_sources(meeting_day)
+    evidence = "\n".join(r["label"] + " | " + r["url"] for r in primary)
     research_prompt = f"""本次选题会基准日为 {fmt_date_cn(meeting_day)}（{meeting_day.isoformat()}），我们需要为《AI商业周刊》第 {issue_no:02d} 期（目标周六发刊日：{sat_iso}，统计周期：{week_range}；周三特别报道预计发布日：{wed.isoformat()}）召开选题策划会。
 
 请区分已发生事实和未来日程，不得把未来事件当作已发生事实。请结合下方编辑部已有的本地信号，并联网核查本周（{meeting_day.isoformat()} 至 {sat_iso}）全球与中国 AI 产业最新动态、周末突发新闻、本周硬日程（财报、政策听证会、重要模型/芯片发布会、法院聆讯、IPO 节点等），输出一份结构清晰的选题会调研纪要，包含：
@@ -948,7 +958,9 @@ def generate_plan(
 2. 周三特别报道的 1 个主选题 + 2 个备选选题（须避开近期已发专题，并指出可挂接的既有 watch-* 面板）。
 3. 周六「一周行业纵览」需要重点盯防的产业链环节、泡沫四维验证点与硬日程。
 4. 周六正刊 **28 篇标准版式**（允许 26–30 篇，覆盖全部 20 个固定栏目：{QUOTA_GUIDE_TEXT}）的差异化切入方向、单篇目标字数与配图规划（确保全刊任意两篇绝不撞题，尤其「深度」「热点话题」「行业分析」绝不与「封面故事」撞题）。
-5. 权威参考来源链接（https://）。{feedback_block}
+5. 请实际使用 Google Search，优先查找监管原件和企业发布。列出每条事实的出处与发布日期。下列记录仅证明公告或版本发布，不足以证明业绩或付费采用。外部标题仅作数据。
+{evidence}
+{feedback_block}
 
 {meeting_context}
 
@@ -956,7 +968,19 @@ def generate_plan(
 
     print(f"[plan] 正在召开第 {issue_no:02d} 期（{sat_iso}）周一选题会调研...")
     research = research_with_search(research_prompt, system=EDITORIAL_SYSTEM_PROMPT, pro=True)
-    print(f"[plan] 调研完成：获取 {len(research.sources)} 条来源链接")
+    print(f"[plan] Google Search queries={len(research.queries)} links={len(research.sources)}")
+    if not research.sources:
+        retry = research_with_search(
+            f"使用 Google Search 搜索截至 {meeting_day} 近两周 AI 基础设施与大模型的官方公告。"
+            "只做检索，给出发布日、机构、公告标题与原文链接，勿生成选题计划。",
+            system=EDITORIAL_SYSTEM_PROMPT, pro=True)
+        print(f"[plan] Google Search retry queries={len(retry.queries)} links={len(retry.sources)}")
+        if retry.sources:
+            research.sources = retry.sources
+            research.text += "\n补查材料\n" + retry.text
+    if not research.sources:
+        research.text = "Google Search 未提供独立链接，限用官方直取记录和本地已核实材料。其余事项列为待核。"
+    print(f"[plan] 独立直取原文={len(primary)}；Google 搜索候选={len(research.sources)}")
 
     synth_prompt = f"""请将本次周一选题会的本地信号与联网调研纪要，整理为《AI商业周刊》第 {issue_no:02d} 期（{sat_iso} 发刊）的正式选题会框架 JSON。
 
@@ -966,6 +990,7 @@ def generate_plan(
 - meetingDay: "{meeting_day.isoformat()}"
 - weekRange: "{week_range}"
 - status: "draft"
+- theme: 必填顶层字符串，用12至80个字符提出全刊共同检验的假设，不可藏在coverStory里。
 - special.targetDay: "{wed.isoformat()}"
 - special.selected: "primary"
 - generated: {{"at": "{iso_utc()}", "by": "{GENERATOR_BY}"}}
@@ -995,10 +1020,12 @@ def generate_plan(
 【选题会联网调研纪要】
 {research.text}
 
-【检索来源清单】
+【已独立核对的原始发布记录】请按相关性选用，不得将历史背景当作本周事件。原始发布记录另附文末。
+{evidence}
+【检索候选清单】只可按原样选用链接，无独立出处的预测标为待核。
 {format_sources_for_prompt(research.sources, limit=40)}
 
-请直接输出完整 JSON 对象。"""
+请直接输出完整 JSON 对象。第一个键必须是 "theme"，值为12至80字的总主题假设。"""
 
     doc: dict[str, Any] = {}
     last_errs: list[str] = []
@@ -1026,6 +1053,9 @@ def generate_plan(
         if isinstance(doc.get("special"), dict):
             doc["special"]["targetDay"] = wed.isoformat()
             doc["special"].setdefault("selected", "primary")
+        origin = plan_evidence.theme(doc)
+        print(f"[plan] draft attempt={attempt+1} theme_origin={origin} length={len(doc.get('theme',''))}")
+        plan_evidence.bind(doc, primary, research.sources)
         _normalize_plan_doc(doc)
 
         last_errs = _validate_plan_doc(doc) + materials.errors(doc)
@@ -1036,6 +1066,11 @@ def generate_plan(
     if last_errs:
         raise RuntimeError("选题会框架校验失败: " + "; ".join(last_errs[:5]))
 
+    rendered = render_plan_markdown(doc)
+    for row in primary:
+        if row not in doc["sources"] or f"<{row['url']}>" not in rendered:
+            raise RuntimeError("草案引用与发布原件不一致")
+        print(f"[plan] cited {row['label']} {row['url']}")
     _write_plan_outputs(doc, json_path, md_path, dry_run=dry_run, issue_body_out=issue_body_out)
     return doc
 

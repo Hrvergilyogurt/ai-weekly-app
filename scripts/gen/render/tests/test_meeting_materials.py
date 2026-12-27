@@ -84,6 +84,7 @@ class TestMeetingMaterials(unittest.TestCase):
         with (
             tempfile.TemporaryDirectory() as td,
             patch.object(gen_plan, "next_issue_no", return_value=11) as issue,
+            patch.object(gen_plan.plan_evidence, "primary_sources", return_value=[{"url":"https://example.org/news","level":"企业披露","label":"模拟公告"},{"url":"https://example.net/news","level":"企业披露","label":"模拟公告二"}]),
             patch.object(gen_plan, "research_with_search", return_value=ResearchResult("离线回放")) as research,
             patch.object(gen_plan, "generate_json", side_effect=[conflict, prior]) as gen,
             patch.object(gen_plan, "save_json", side_effect=AssertionError("dry-run 写入 JSON")),
@@ -95,10 +96,47 @@ class TestMeetingMaterials(unittest.TestCase):
         self.assertEqual(result["special"]["targetDay"], "2026-12-30")
         self.assertEqual(gen.call_count, 2)
         self.assertIn("储备题 #28", gen.call_args.args[0])
-        for prompt in (research.call_args.args[0], gen.call_args.args[0]):
+        self.assertEqual(research.call_count, 2)
+        self.assertIn("只做检索", research.call_args.args[0])
+        for prompt in (research.call_args_list[0].args[0], gen.call_args.args[0]):
             self.assertIn(self.materials.restriction, prompt)
             self.assertIn(self.materials.context, prompt)
         self.assertIn(self.index, gen.call_args.args[0])
         self.assertEqual(result["inputsSummary"]["materials"], self.materials.summary)
         self.assertEqual(self.materials.errors(result), [])
         self.assertEqual(len(set(c["section"] for c in result["columns"])), 20)
+
+class TestEditorialEvidence(unittest.TestCase):
+    def test_empty_and_fabricated(self):
+        import datetime
+        from scripts.gen import plan_evidence as ev
+        with patch.object(ev, "fetch", return_value=None):
+            with self.assertRaises(RuntimeError):
+                ev.primary_sources(datetime.date(2026,12,27))
+        doc = {"sources":[{"url":"https://example.invalid/false"}], "inputsSummary":{}}
+        rows = [{"url":"https://example.org/report","label":"测试记录","level":"企业披露"}]
+        ev.bind(doc, rows, [])
+        self.assertEqual(doc["sources"],rows)
+
+    def test_theme(self):
+        from scripts.gen.plan_evidence import theme
+        doc = {"theme":" ", "coverStory":{"hypothesis":"算力扩张能否在本季度转化为真实回款？"}}
+        self.assertEqual(theme(doc),"coverStory.hypothesis")
+        self.assertEqual(doc["theme"],doc["coverStory"]["hypothesis"])
+        self.assertEqual(theme(doc),"theme")
+        self.assertEqual(theme({"theme":"太短"}),"missing")
+
+    def test_search_formats(self):
+        from scripts.gen.gemini import _extract_grounding
+        for a,b in [("grounding_metadata","grounding_chunks"),("groundingMetadata","groundingChunks")]:
+            rows,_ = _extract_grounding({a:{b:[{"web":{"uri":"https://example.org/news"}}]}},False)
+            self.assertEqual(rows[0].url,"https://example.org/news")
+
+    def test_feed_requires_matching_title_and_date(self):
+        import datetime
+        from scripts.gen import plan_evidence as ev
+        feed = b"<rss><channel><item><title>Model announcement</title><link>https://openai.com/index/example/</link><pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate></item></channel></rss>"
+        with patch.object(ev, "read", side_effect=[feed,feed,b"<title>Forbidden</title>",feed,b"<h1>Model announcement</h1>"]):
+            self.assertIsNone(ev.fetch("OpenAI",datetime.date(2026,12,26)))
+            self.assertIsNone(ev.fetch("OpenAI",datetime.date(2026,12,27)))
+            self.assertEqual(ev.fetch("OpenAI",datetime.date(2026,12,27))["url"],"https://openai.com/index/example/")

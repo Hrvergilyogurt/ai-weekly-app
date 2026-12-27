@@ -272,6 +272,7 @@ class TestGenPlanModesAndValidation(unittest.TestCase):
             with (
                 mock.patch.object(common, "DATA_DIR", td_path),
                 mock.patch.object(gen_plan, "DATA_DIR", td_path),
+                mock.patch.object(gen_plan.plan_evidence, "primary_sources", return_value=[{"url": "https://example.org/news", "level": "企业披露", "label": "离线测试公告"}, {"url":"https://example.net/release","level":"第三方可核实","label":"测试版本发布"}]),
                 mock.patch.object(gen_plan, "research_with_search", return_value=fake_research) as m_res,
                 mock.patch.object(gen_plan, "generate_json", return_value=copy.deepcopy(sample)) as m_gen,
             ):
@@ -829,6 +830,7 @@ class TestHardeningAndWorkflowSafety(unittest.TestCase):
             with (
                 mock.patch.object(common, "DATA_DIR", td_path),
                 mock.patch.object(gen_plan, "DATA_DIR", td_path),
+                mock.patch.object(gen_plan.plan_evidence, "primary_sources", return_value=[{"url": "https://example.org/news", "level": "企业披露", "label": "离线测试公告"}, {"url":"https://example.net/release","level":"第三方可核实","label":"测试版本发布"}]),
                 mock.patch.object(gen_plan, "research_with_search", return_value=fake_research),
                 mock.patch.object(gen_plan, "generate_json", return_value=_make_sample_plan()) as m_plan,
             ):
