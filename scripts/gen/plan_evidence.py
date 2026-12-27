@@ -37,6 +37,18 @@ def norm(s):
     return re.sub(r"[\W_]", "", html.unescape(s).casefold())
 
 
+def publication_date(name, page, feed_date):
+    # AWS renders its editorial publication date in the post byline.
+    if name == "AWS ML":
+        for tag in re.findall(r'<(?:time|span)\b[^>]*>[^<]*', page, re.I):
+            if "datepublished" not in tag.lower():
+                continue
+            match = re.search(r'>(?:\s*)(\d{1,2} [A-Z]{3} 20\d{2})', tag, re.I)
+            if match:
+                return dt.datetime.strptime(match[1], "%d %b %Y").date(), "正文日期"
+    return feed_date, "RSS日期"
+
+
 def fetch(name, day):
     if name in FEEDS:
         feed = FEEDS[name]
@@ -53,7 +65,9 @@ def fetch(name, day):
                 page = read(url).decode("utf-8", "replace")
                 heads = re.findall(r"<(?:title|h1)\b[^>]*>(.*?)</(?:title|h1)>", page, re.I|re.S)
                 if any(norm(title) in norm(re.sub("<[^>]+>", "", h)) for h in heads):
-                    return dict(label=f"{date} {name} 发布《{title[:145]}》", url=url, level="企业披露")
+                    stamp, basis = publication_date(name, page, date)
+                    if 0 <= (day-stamp).days <= 60:
+                        return dict(label=f"{name}《{title[:145]}》（{basis} {stamp}）", url=url, level="企业披露")
             except (ValueError, TypeError, AttributeError):
                 continue
     else:

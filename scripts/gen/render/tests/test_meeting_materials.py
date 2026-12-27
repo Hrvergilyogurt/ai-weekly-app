@@ -140,3 +140,11 @@ class TestEditorialEvidence(unittest.TestCase):
             self.assertIsNone(ev.fetch("OpenAI",datetime.date(2026,12,26)))
             self.assertIsNone(ev.fetch("OpenAI",datetime.date(2026,12,27)))
             self.assertEqual(ev.fetch("OpenAI",datetime.date(2026,12,27))["url"],"https://openai.com/index/example/")
+
+    def test_byline_and_feed_dates(self):
+        import datetime as dt
+        from scripts.gen.plan_evidence import publication_date
+        day = dt.date(2026,12,24)
+        page = '<time property="datePublished" datetime="2026-12-24T01:00:00Z">23 DEC 2026</time>'
+        self.assertEqual(publication_date("AWS ML",page,day),(dt.date(2026,12,23),"正文日期"))
+        self.assertEqual(publication_date("AWS ML","",day),(day,"RSS日期"))
