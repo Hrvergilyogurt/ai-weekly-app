@@ -108,3 +108,32 @@ section.cover>.tocbox .cgroup-name{margin-bottom:4px}
 }
 
 @media print{.aiw-dock,.aiw-fab-install,.aiw-modal-bg{display:none!important}}
+
+/* Charts stay at reading width in the article. The dialog owns both scroll axes. */
+.liv-chart .liv-chart-n, .fig .fig-n{font-size:14px;line-height:1.75;overflow-wrap:anywhere;color:var(--muted)}
+.liv-chart:has(.aiw-expand) img,.fig:has(.aiw-expand) .fig-box svg,.ccard:has(.aiw-expand) .cbody svg,.ch-box:has(.aiw-expand)>svg{cursor:zoom-in}
+.aiw-expand,.aiw-view button{appearance:none;font:inherit;font-size:14px;font-weight:600;min-height:44px;min-width:44px;padding:0 12px;line-height:1.3;border:1px solid currentColor;border-radius:5px;cursor:pointer;touch-action:manipulation}
+.aiw-expand{display:block;background:transparent;color:var(--accent);margin:10px 0 0 auto}
+.aiw-view{--ink:#142c30;--muted:#495b61;--accent:#08634d;--rule:#cddad5;position:fixed;inset:0;margin:auto;box-sizing:border-box;width:min(1320px,97vw);max-width:97vw;height:92vh;height:92dvh;max-height:96dvh;background:#fff;color:#142c30;border:0;border-radius:9px;box-shadow:0 15px 80px #0003;padding:0;overflow:hidden}
+.aiw-view[open]{display:flex;flex-direction:column}
+.aiw-view::backdrop{background:rgba(10,25,29,.76)}
+body:has(dialog.aiw-view[open]){overflow:hidden}
+.aiw-view header.aiw-tools{position:static;display:flex;flex:0 0 auto;justify-content:space-between;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 15px;border-bottom:1px solid #d3dedb;background:white;color:#142c30}
+.aiw-tools div{display:flex;align-items:center;gap:6px}
+.aiw-tools button{background:#f5faf8;color:#075842;border-color:#b8d0c7}
+.aiw-tools button:disabled{opacity:.42;cursor:default}
+.aiw-tools output{font-size:14px;min-width:4em;text-align:center;font-variant-numeric:tabular-nums}
+.aiw-tools button:last-child[data-exit]{background:#07634d;color:#fff}
+.aiw-expand:focus-visible,.aiw-view :focus-visible{outline:3px solid #da8035;outline-offset:2px}
+.aiw-view .aiw-scroll{min-height:0;flex:1;overflow:auto;overscroll-behavior:contain;padding:14px 18px 28px;line-height:1.6}
+.aiw-view .aiw-scroll h2{font-size:clamp(18px,2vw,24px);letter-spacing:0;line-height:1.5;color:#142c30;margin:0 0 12px}
+.aiw-view .aiw-scroll p{font-size:15px;line-height:1.75;color:#354b52;overflow-wrap:anywhere;margin:14px 0 0}
+.aiw-view .aiw-frame{margin:auto;background:#f6f8f6;max-width:none}
+.aiw-view .aiw-frame>img,.aiw-view .aiw-frame>svg{display:block;width:100%!important;max-width:none!important;height:auto!important;max-height:none!important;box-shadow:none}
+.aiw-view .aiw-scroll summary{cursor:pointer;font-size:15px;font-weight:bold;margin-top:12px;color:#075842}
+@media(max-width:540px){
+ .aiw-view{height:100vh;height:100dvh;max-height:100dvh;width:100vw;max-width:100vw;border-radius:0}
+ .aiw-view header.aiw-tools{padding:calc(8px + env(safe-area-inset-top)) 8px 8px;gap:2px}
+ .aiw-tools div{gap:3px}.aiw-tools button{padding:0 8px}.aiw-view .aiw-scroll{padding:12px 12px calc(24px + env(safe-area-inset-bottom))}
+}
+@media print{.aiw-expand,dialog.aiw-view[open]{display:none!important}body:has(dialog.aiw-view[open]){overflow:visible}.liv-chart,.fig,.ccard{break-inside:avoid}}

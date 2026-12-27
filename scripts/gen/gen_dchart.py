@@ -104,6 +104,7 @@ def _build_synthesis_prompt(
 - url 先填占位 `"/_blob/00000000000000000000000000000000"`（程序渲染 SVG 后会自动替换为真实 MD5 blob 地址）。
 
 【spec 规则】
+- 同一图只比较单位和时间口径一致的量。spec.unit 写清单位与统计对象，预测、公司指引、教学假设要在标签中明示。分类名较长用横条图。图注给来源与报告期，alt 说明结论和例外。
 - spec.type 必须是 `hbar`、`column` 或 `line` 之一，spec.width 固定为 `"wide"`。
 - 若 type == "hbar"：提供 `rows`（每项含 `label`、`value`，可选 `note`）；
 - 若 type == "column"：提供 `x`（字符串数组）与 `series`（每项含 `name`、`values` 数字数组，长度与 `x` 一致）；或 `rows`；

@@ -1,0 +1,25 @@
+name: Chart layout checks
+on:
+  push:
+    paths:
+      - 'scripts/gen/render/svgchart.py'
+      - 'scripts/gen/render/issue_pdf.py'
+      - 'scripts/gen/render/tests/*chart*.py'
+      - 'scripts/app/extras.js'
+      - 'scripts/app/extras.css'
+      - 'assets/chart-layouts.json'
+      - '.github/workflows/chart-check.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Replay daily charts and verify archive files
+        run: python3 -m unittest scripts.gen.render.tests.test_chart_layouts
+      - name: Test mobile and desktop controls and print a temporary magazine
+        run: python3 -m scripts.gen.render.tests.chart_smoke

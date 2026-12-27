@@ -28,6 +28,7 @@ import hashlib
 import html
 import json
 import math
+import re
 import sys
 import threading
 from pathlib import Path
@@ -50,7 +51,7 @@ PALETTE = {
     "ink": "#36434c",
     "text": "#121b22",
     "sub": "#36434c",
-    "muted_text": "#64717a",
+    "muted_text": "#475863",
     "muted": "#9aa6ad",
     "light": "#8fb8a8",
     "grid": "#d2d9d3",
@@ -66,7 +67,7 @@ THEMES: dict[str, dict[str, str]] = {
         "ink": "#2a6f68",
         "text": "#1a1a1a",
         "sub": "#4a453e",
-        "muted_text": "#7a7267",
+        "muted_text": "#60584e",
         "muted": "#a69c8e",
         "light": "#d48c29",
         "grid": "#e3dacb",
@@ -79,7 +80,7 @@ THEMES: dict[str, dict[str, str]] = {
         "ink": "#1e3a5f",
         "text": "#0f172a",
         "sub": "#334155",
-        "muted_text": "#64748b",
+        "muted_text": "#47566d",
         "muted": "#94a3b8",
         "light": "#2d8a8a",
         "grid": "#d8e1eb",
@@ -92,7 +93,7 @@ THEMES: dict[str, dict[str, str]] = {
         "ink": "#0f766e",
         "text": "#111827",
         "sub": "#374151",
-        "muted_text": "#6b7280",
+        "muted_text": "#4c5665",
         "muted": "#9ca3af",
         "light": "#b45309",
         "grid": "#d1d5db",
@@ -112,8 +113,8 @@ DEFAULT_SERIES_COLORS = ["accent", "alert", "ink", "muted", "light"]
 PAD_X = 32.0
 TOP_BAR_W = 72.0
 TOP_BAR_H = 9.0
-NOTE_FS = 17
-NOTE_LINE_H = 26.0
+NOTE_FS = 20
+NOTE_LINE_H = 30.0
 
 
 def resolve_color(name: str | None, default: str = "accent") -> str:
@@ -130,51 +131,42 @@ def resolve_color(name: str | None, default: str = "accent") -> str:
 # ---------------------------------------------------------------------------
 
 def _char_width_factor(ch: str) -> float:
-    o = ord(ch)
+    """Conservative advances for Noto CJK, with fallback font headroom."""
     if ch in " \t":
-        return 0.30
-    if ch in ".,:;!|'\"`ilI1·":
-        return 0.32
-    if ch in "()-[]/\\+-–—−%":
-        return 0.44
-    if o < 128:
-        if ch.isupper():
-            return 0.64
-        return 0.55
-    # Fullwidth punctuation slightly narrower visually, CJK ideographs ~1.0
-    if ch in "，。、；：！？（）《》「」『』【】“”‘’":
-        return 0.92
-    return 1.0
+        return 0.34
+    if ch in ".,:;!|'\"`ilI":
+        return 0.36
+    if ch in "WMmw@%":
+        return 0.98
+    if ch in "()-[]/":
+        return 0.48
+    if ord(ch) < 128:
+        return 0.77 if ch.isupper() else 0.62
+    return 1.02
 
 
 def text_width(s: str, font_size: float) -> float:
-    if not s:
-        return 0.0
-    return sum(_char_width_factor(ch) for ch in str(s)) * font_size
+    return sum(_char_width_factor(ch) for ch in str(s)) * font_size if s else 0.0
 
 
 def wrap_text(s: str, max_width: float, font_size: float) -> list[str]:
-    """Greedy line wrapper tuned for mixed CJK + ASCII footnotes."""
-    if not s:
-        return []
-    lines: list[str] = []
-    for para in str(s).splitlines():
-        para = para.strip()
-        if not para:
-            continue
+    """Keep words and decimals together when possible. Never truncate a label."""
+    lines = []
+    for para in str(s or "").splitlines():
+        tokens = re.findall(r"（[^（）]{1,10}）|[A-Za-z0-9]+(?:[.,/-][A-Za-z0-9]+)*%?|.", para.strip())
         cur = ""
-        cur_w = 0.0
-        for ch in para:
-            cw = _char_width_factor(ch) * font_size
-            if cur and cur_w + cw > max_width:
-                lines.append(cur)
-                cur = ch
-                cur_w = cw
-            else:
-                cur += ch
-                cur_w += cw
-        if cur:
-            lines.append(cur)
+        for tok in tokens:
+            for part in ([tok] if text_width(tok, font_size) <= max_width else tok):
+                if cur and text_width(cur + part, font_size) > max_width:
+                    if len(cur) > 1 and (part in "。，；：、！）》】%,." or cur[-1] in "（《【("):
+                        lines.append(cur[:-1].rstrip())
+                        cur = cur[-1]
+                    else:
+                        lines.append(cur.rstrip())
+                        cur = ""
+                cur += part if cur else part.lstrip()
+        if cur.strip():
+            lines.append(cur.strip())
     return lines
 
 
@@ -310,8 +302,16 @@ def _render_footer(note: str | None, divider_y: float, width: float) -> tuple[li
     els: list[str] = []
     if note:
         els.append(_line(PAD_X, divider_y, width - PAD_X, divider_y, pal["grid"], 1.2))
-        lines = wrap_text(note, width - 2 * PAD_X, NOTE_FS)
-        y = divider_y + 30.0
+        available = width - 2 * PAD_X - 24
+        lines = wrap_text(note, available, NOTE_FS)
+        # Balance the final two lines instead of leaving one or two characters.
+        if len(lines) > 1 and text_width(lines[-1], NOTE_FS) < available * .28:
+            for ratio in (.65, .75, .85, .95):
+                balanced = wrap_text(note, available * ratio, NOTE_FS)
+                if len(balanced) == len(lines):
+                    lines = balanced
+                    break
+        y = divider_y + 34.0
         for line in lines:
             els.append(_text(PAD_X, y, line, size=NOTE_FS, fill=pal["muted_text"]))
             y += NOTE_LINE_H
@@ -326,6 +326,7 @@ def _wrap_svg(width: int, height: int, alt: str, body: list[str]) -> str:
     head = (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '
         f'width="{width}" height="{height}" role="img" aria-label="{_esc(alt)}">'
+        f'<title>{_esc(alt)}</title>'
         f'<rect width="{width}" height="{height}" fill="{pal["bg"]}"></rect>'
         f'<rect x="0" y="0" width="{int(TOP_BAR_W)}" height="{int(TOP_BAR_H)}" fill="{pal["accent"]}"></rect>'
     )
@@ -368,14 +369,15 @@ def _render_hbar(spec: dict[str, Any]) -> str:
         raise ValueError("hbar spec has no data rows")
 
     els: list[str] = []
-    if unit:
-        els.append(_text(PAD_X, 44.0, unit, size=19, fill=PALETTE["muted_text"]))
+    header_lines = wrap_text(unit, W - 2 * PAD_X, 21)
+    for j, label in enumerate(header_lines):
+        els.append(_text(PAD_X, 44 + j * 29, label, size=21, fill=_pal()["muted_text"], weight=600))
 
-    label_fs = 21
-    val_fs = 21
-    row_step = 50.0
+    label_fs = 23
+    val_fs = 24
+    note_fs = 19
     bar_h = 34.0
-    top_y = 74.0
+    top_y = 66 + 29 * (len(header_lines) - 1)
 
     # Format value text for each row
     val_texts = [
@@ -385,26 +387,29 @@ def _render_hbar(spec: dict[str, Any]) -> str:
     vals = [float(r["value"]) for r in rows]
 
     # Measure label column width
-    max_label_w = max(text_width(r["label"], label_fs) for r in rows)
+    max_label_w = max(max(text_width(r["label"], label_fs), text_width(r.get("note"), note_fs)) for r in rows)
     label_x = min(max(PAD_X + max_label_w + 6.0, 140.0), W * 0.36)
     plot_left = label_x + 18.0
     plot_right = W - PAD_X
 
     # Determine domain
-    has_pos = any(v > 0 for v in vals)
     has_neg = any(v < 0 for v in vals)
+    if not all(math.isfinite(v) for v in vals):
+        raise ValueError("Non-finite bar value")
     vmin = spec.get("min")
     vmax = spec.get("max")
     if vmin is None:
         vmin = min(0.0, min(vals))
     if vmax is None:
         vmax = max(0.0, max(vals))
+    # Length encodes magnitude. Never let an explicit crop remove the zero baseline.
+    vmin, vmax = min(0, min(vals), vmin), max(0, max(vals), vmax)
     if vmax <= vmin:
         vmax = vmin + 1.0
 
     # Reserve space for value labels on positive (right) and negative (left) sides
     pos_label_pad = 0.0
-    if has_pos or not has_neg:
+    if any(v >= 0 for v in vals):
         pos_texts = [t for v, t in zip(vals, val_texts) if v >= 0]
         if pos_texts:
             pos_label_pad = max(text_width(t, val_fs) for t in pos_texts) + 18.0
@@ -426,14 +431,28 @@ def _render_hbar(spec: dict[str, Any]) -> str:
 
     zero_x = x_of(0.0)
 
-    for i, (r, v, vt) in enumerate(zip(rows, vals, val_texts)):
-        y = top_y + i * row_step
-        text_y = y + 24.0
+    cursor = top_y
+    label_width = label_x - PAD_X
+    for r, v, vt in zip(rows, vals, val_texts):
+        labels = wrap_text(str(r["label"]), label_width, label_fs)
+        notes = wrap_text(r.get("note"), label_width, note_fs)
+        row_height = max(58, 29 * len(labels) + 25 * len(notes) + 18)
+        y = cursor + (row_height - bar_h) / 2
+        text_y = y + 25
         hl = _is_highlighted(r["label"], highlight) or bool(r.get("highlight"))
-        color = PALETTE["alert"] if hl else resolve_color(r.get("color"), "accent")
-        lweight = 700 if hl else 400
-
-        els.append(_text(label_x, text_y, r["label"], size=label_fs, fill=PALETTE["text"], anchor="end", weight=lweight))
+        color = _pal()["alert"] if hl else resolve_color(r.get("color"), "accent")
+        if cursor > top_y:
+            els.append(_line(PAD_X, cursor, W - PAD_X, cursor, _pal()["grid"], 1))
+        baseline = cursor + (row_height - 29 * len(labels) - 25 * len(notes)) / 2 + 23
+        for label in labels:
+            els.append(_text(label_x, baseline, label, size=label_fs, fill=_pal()["text"],
+                             anchor="end", weight=700 if hl else 500))
+            baseline += 29
+        for note_line in notes:
+            els.append(_text(label_x, baseline - 4, note_line, size=note_fs,
+                             fill=_pal()["muted_text"], anchor="end"))
+            baseline += 25
+        cursor += row_height
 
         xv = x_of(v)
         bx = min(zero_x, xv)
@@ -442,13 +461,13 @@ def _render_hbar(spec: dict[str, Any]) -> str:
             els.append(_rect(bx, y, bw, bar_h, color))
 
         if v < 0:
-            els.append(_text(bx - 9.0, text_y, vt, size=val_fs, fill=PALETTE["text"], anchor="end", weight=700))
+            els.append(_text(bx - 9.0, text_y, vt, size=val_fs, fill=_pal()["text"], anchor="end", weight=700))
         else:
-            els.append(_text(bx + bw + 9.0, text_y, vt, size=val_fs, fill=PALETTE["text"], anchor="start", weight=700))
+            els.append(_text(bx + bw + 9.0, text_y, vt, size=val_fs, fill=_pal()["text"], anchor="start", weight=700))
 
     axis_y1 = top_y - 8.0
-    axis_y2 = top_y + (len(rows) - 1) * row_step + bar_h + 8.0
-    els.append(_line(zero_x, axis_y1, zero_x, axis_y2, PALETTE["text"], 2.0))
+    axis_y2 = cursor
+    els.append(_line(zero_x, axis_y1, zero_x, axis_y2, _pal()["text"], 2.0))
 
     foot_els, H = _render_footer(note, axis_y2 + 16.0, W)
     return _wrap_svg(W, H, alt, els + foot_els)
@@ -457,6 +476,44 @@ def _render_hbar(spec: dict[str, Any]) -> str:
 # ---------------------------------------------------------------------------
 # 2. COLUMN renderer (single-series or grouped multi-series)
 # ---------------------------------------------------------------------------
+
+def _series_key(series, width, top, lines=False):
+    """Allow multi-line legends and use matching dash keys for print."""
+    els = []
+    x = PAD_X
+    if len(series) <= 1:
+        return els, top
+    for i, item in enumerate(series):
+        color = resolve_color(item.get("color"), DEFAULT_SERIES_COLORS[i % len(DEFAULT_SERIES_COLORS)])
+        name = item.get("name") or f"系列{i+1}"
+        for part in wrap_text(name, width - 2 * PAD_X - 76, 20):
+            span = text_width(part, 20) + 76
+            if x > PAD_X and x + span > width - PAD_X:
+                top += 32
+                x = PAD_X
+            if lines:
+                els.append(f'<path d="M{x} {top-7}h42" fill="none" stroke="{color}" stroke-width="4"{_dash(i)}/>')
+            else:
+                els.append(_rect(x, top - 15, 36, 15, color))
+            els.append(_text(x+50, top, part, size=20, fill=_pal()["text"]))
+            x += span
+    return els, top + 32
+
+
+def _dash(i: int) -> str:
+    pattern = ("", "13 6", "3 6", "14 5 3 5", "6 5")[i % 5]
+    return f' stroke-dasharray="{pattern}"' if pattern else ""
+
+
+def _axis_labels(xs, centers, step, y, els):
+    depth = 0
+    for label, cx in zip(xs, centers):
+        parts = wrap_text(str(label), max(step - 12, 36), 20)
+        depth = max(depth, len(parts))
+        for row, part in enumerate(parts):
+            els.append(_text(cx, y + row * 26, part, size=20, fill=_pal()["text"], anchor="middle"))
+    return y + max(depth-1, 0) * 26 + 22
+
 
 def _render_column(spec: dict[str, Any]) -> str:
     W = _resolve_width(spec)
@@ -471,20 +528,20 @@ def _render_column(spec: dict[str, Any]) -> str:
     plot_h = float(spec.get("plotHeight", 380))
 
     els: list[str] = []
-    if unit:
-        els.append(_text(PAD_X, 44.0, unit, size=19, fill=PALETTE["muted_text"]))
+    header_lines = wrap_text(unit, W - 2 * PAD_X, 21)
+    for j, label in enumerate(header_lines):
+        els.append(_text(PAD_X, 44 + j * 29, label, size=21, fill=_pal()["muted_text"], weight=600))
 
-    if not xs or not series:
-        foot_els, H = _render_footer(note, 96.0, W)
-        return _wrap_svg(W, H, alt, els + foot_els)
+    if not xs or not series or any(len(s.get("values", [])) != len(xs) for s in series):
+        raise ValueError("Each series must have one value per category (use null for missing values)")
+    if any(v is not None and not math.isfinite(float(v)) for s in series for v in s["values"]):
+        raise ValueError("Non-finite chart value")
+    if not any(v is not None for s in series for v in s["values"]):
+        raise ValueError("Chart must contain at least one numeric value")
 
     # Legend for multi-series
-    if len(series) > 1:
-        leg_items = [
-            (s.get("name", f"系列{i+1}"), resolve_color(s.get("color"), DEFAULT_SERIES_COLORS[i % len(DEFAULT_SERIES_COLORS)]))
-            for i, s in enumerate(series)
-        ]
-        els.extend(_render_legend(leg_items, W - PAD_X))
+    key, key_bottom = _series_key(series, W, 45 + 29 * len(header_lines), lines=False)
+    els.extend(key)
 
     all_vals = [float(v) for s in series for v in s.get("values", []) if v is not None]
     vmin_data = min(0.0, min(all_vals)) if all_vals else 0.0
@@ -493,43 +550,43 @@ def _render_column(spec: dict[str, Any]) -> str:
         vmin_data,
         vmax_data,
         target_ticks=5,
-        force_min=spec.get("ymin", 0.0 if vmin_data >= 0 else None),
-        force_max=spec.get("ymax"),
+        force_min=min(vmin_data, float(spec["ymin"])) if spec.get("ymin") is not None else (0.0 if vmin_data >= 0 else None),
+        force_max=max(vmax_data, float(spec["ymax"])) if spec.get("ymax") is not None else None,
     )
 
     if tick_decimals is None:
         # Infer tick decimals from step
         step = ticks[1] - ticks[0] if len(ticks) > 1 else 1.0
-        if abs(step - round(step)) < 1e-9:
-            tick_decimals = 0
-        else:
-            tick_decimals = 1
+        tick_decimals = next((i for i in range(10) if abs(round(step, i)-step) < 1e-10), 10)
 
-    plot_top = 88.0
+    plot_top = key_bottom + 30
     plot_bot = plot_top + plot_h
 
     def y_of(v: float) -> float:
         return plot_bot - (v - ymin) / (ymax - ymin) * plot_h
 
+    ticks_w = max(text_width(fmt_tick(v, decimals=tick_decimals), 19) for v in ticks)
+    plot_left = PAD_X + ticks_w + 16
     # Gridlines & tick labels
     for tv in ticks:
         gy = y_of(tv)
         is_zero = abs(tv) < 1e-9
-        els.append(_line(PAD_X, gy, W - PAD_X, gy, PALETTE["text"] if is_zero else PALETTE["grid"], 2.0 if is_zero else 1.2))
-        els.append(_text(PAD_X, gy - 7.0, fmt_tick(tv, decimals=tick_decimals), size=17, fill=PALETTE["muted_text"]))
+        els.append(_line(plot_left, gy, W - PAD_X, gy, _pal()["text"] if is_zero else _pal()["grid"], 2.0 if is_zero else 1.2))
+        els.append(_text(plot_left - 12, gy + 6, fmt_tick(tv, decimals=tick_decimals), size=19, anchor="end", fill=_pal()["muted_text"]))
 
     # Bars
     nx = len(xs)
     ns = len(series)
-    area_left = PAD_X + 30.0
-    area_right = W - PAD_X - 30.0
+    area_left = plot_left
+    area_right = W - PAD_X
     group_w = (area_right - area_left) / nx
     inner_gap = 4.0 if ns > 1 else 0.0
     cluster_ratio = 0.60 if ns == 1 else 0.78
     cluster_w = group_w * cluster_ratio
     bar_w = (cluster_w - inner_gap * (ns - 1)) / ns
-    val_fs = 18 if ns == 1 else 17
+    val_fs = 21 if ns == 1 else 19
     zero_y = y_of(0.0)
+    label_boxes = []
 
     for xi, xlabel in enumerate(xs):
         cx = area_left + (xi + 0.5) * group_w
@@ -546,7 +603,7 @@ def _render_column(spec: dict[str, Any]) -> str:
 
             hl = (ns == 1) and _is_highlighted(xlabel, highlight)
             default_c = DEFAULT_SERIES_COLORS[si % len(DEFAULT_SERIES_COLORS)]
-            color = PALETTE["alert"] if hl else resolve_color(s.get("color"), default_c)
+            color = _pal()["alert"] if hl else resolve_color(s.get("color"), default_c)
             els.append(_rect(bx, by, bar_w, bh, color))
 
             labels_arr = s.get("labels")
@@ -555,15 +612,18 @@ def _render_column(spec: dict[str, Any]) -> str:
             else:
                 vtxt = fmt_num(v, decimals=decimals)
             vy = (by - 9.0) if v >= 0 else (by + bh + 20.0)
-            els.append(_text(bx + bar_w / 2.0, vy, vtxt, size=val_fs, fill=PALETTE["text"], anchor="middle", weight=700))
+            # Keep neighboring values apart when grouped bars are nearly equal.
+            cxv = bx + bar_w / 2
+            half = text_width(vtxt, val_fs) / 2 + 3
+            while any(abs(vy-py) < val_fs+2 and abs(cxv-px) < half+ph for px,py,ph in label_boxes):
+                vy += (-1 if v >= 0 else 1) * (val_fs + 3)
+            label_boxes.append((cxv, vy, half))
+            els.append(_text(cxv, vy, vtxt, size=val_fs, fill=_pal()["text"], anchor="middle", weight=700))
 
-    # X-axis labels
-    x_label_y = plot_bot + 30.0
-    for xi, xlabel in enumerate(xs):
-        cx = area_left + (xi + 0.5) * group_w
-        els.append(_text(cx, x_label_y, str(xlabel), size=18, fill=PALETTE["sub"], anchor="middle"))
-
-    foot_els, H = _render_footer(note, plot_bot + 54.0, W)
+    centers = [area_left + (i + .5) * group_w for i in range(nx)]
+    bottom = max([plot_bot] + [r[1] for r in label_boxes])
+    footer_y = _axis_labels(xs, centers, group_w, bottom + 34, els)
+    foot_els, H = _render_footer(note, footer_y, W)
     return _wrap_svg(W, H, alt, els + foot_els)
 
 
@@ -584,19 +644,19 @@ def _render_line(spec: dict[str, Any]) -> str:
     plot_h = float(spec.get("plotHeight", 380))
 
     els: list[str] = []
-    if unit:
-        els.append(_text(PAD_X, 44.0, unit, size=19, fill=PALETTE["muted_text"]))
+    header_lines = wrap_text(unit, W - 2 * PAD_X, 21)
+    for j, label in enumerate(header_lines):
+        els.append(_text(PAD_X, 44 + j * 29, label, size=21, fill=_pal()["muted_text"], weight=600))
 
-    if not xs or not series:
-        foot_els, H = _render_footer(note, 96.0, W)
-        return _wrap_svg(W, H, alt, els + foot_els)
+    if not xs or not series or any(len(s.get("values", [])) != len(xs) for s in series):
+        raise ValueError("Each series must have one value per category (use null for missing values)")
+    if any(v is not None and not math.isfinite(float(v)) for s in series for v in s["values"]):
+        raise ValueError("Non-finite chart value")
+    if not any(v is not None for s in series for v in s["values"]):
+        raise ValueError("Chart must contain at least one numeric value")
 
-    if len(series) > 1:
-        leg_items = [
-            (s.get("name", f"系列{i+1}"), resolve_color(s.get("color"), DEFAULT_SERIES_COLORS[i % len(DEFAULT_SERIES_COLORS)]))
-            for i, s in enumerate(series)
-        ]
-        els.extend(_render_legend(leg_items, W - PAD_X))
+    key, key_bottom = _series_key(series, W, 45 + 29 * len(header_lines), lines=True)
+    els.extend(key)
 
     all_vals = [float(v) for s in series for v in s.get("values", []) if v is not None]
     vmin_data = min(all_vals) if all_vals else 0.0
@@ -605,29 +665,28 @@ def _render_line(spec: dict[str, Any]) -> str:
         vmin_data,
         vmax_data,
         target_ticks=5,
-        force_min=spec.get("ymin"),
-        force_max=spec.get("ymax"),
+        force_min=min(vmin_data, float(spec["ymin"])) if spec.get("ymin") is not None else None,
+        force_max=max(vmax_data, float(spec["ymax"])) if spec.get("ymax") is not None else None,
     )
 
     if tick_decimals is None:
         step = ticks[1] - ticks[0] if len(ticks) > 1 else 1.0
-        if abs(step - round(step)) < 1e-9:
-            tick_decimals = 0
-        else:
-            tick_decimals = 1
+        tick_decimals = next((i for i in range(10) if abs(round(step, i)-step) < 1e-10), 10)
 
-    plot_top = 88.0
+    plot_top = key_bottom + 30
     plot_bot = plot_top + plot_h
 
     def y_of(v: float) -> float:
         return plot_bot - (v - ymin) / (ymax - ymin) * plot_h
 
+    ticks_w = max(text_width(fmt_tick(v, decimals=tick_decimals), 19) for v in ticks)
+    plot_left = PAD_X + ticks_w + 16
     # Gridlines & tick labels
     for tv in ticks:
         gy = y_of(tv)
         is_zero = abs(tv) < 1e-9 and ymin < 0
-        els.append(_line(PAD_X, gy, W - PAD_X, gy, PALETTE["text"] if is_zero else PALETTE["grid"], 2.0 if is_zero else 1.2))
-        els.append(_text(PAD_X, gy - 7.0, fmt_tick(tv, decimals=tick_decimals), size=17, fill=PALETTE["muted_text"]))
+        els.append(_line(plot_left, gy, W - PAD_X, gy, _pal()["text"] if is_zero else _pal()["grid"], 2.0 if is_zero else 1.2))
+        els.append(_text(plot_left - 12, gy + 6, fmt_tick(tv, decimals=tick_decimals), size=19, anchor="end", fill=_pal()["muted_text"]))
 
     # Compute end-of-line label width to reserve right space
     end_labels: list[tuple[int, int, float, str, str]] = []
@@ -646,8 +705,8 @@ def _render_line(spec: dict[str, Any]) -> str:
             end_labels.append((si, last_idx, v, txt, color))
             max_end_w = max(max_end_w, text_width(txt, 19))
 
-    x_left = PAD_X + 10.0
-    x_right = W - PAD_X - max(max_end_w + 22.0, 50.0)
+    x_left = max(plot_left + 8, min(W * .16, PAD_X + text_width(xs[0],20) / 2))
+    x_right = W - PAD_X - max(max_end_w + 22.0, min(W * .16, text_width(xs[-1],20) / 2), 50.0)
     nx = len(xs)
 
     def x_of(i: int) -> float:
@@ -675,6 +734,9 @@ def _render_line(spec: dict[str, Any]) -> str:
             segs.append(seg)
 
         for sg in segs:
+            if len(sg) == 1:
+                px, py = sg[0]
+                els.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="5" fill="{color}"></circle>')
             if len(sg) >= 2:
                 d_str = " ".join(
                     (f"M{px:.1f},{py:.1f}" if idx == 0 else f"L{px:.1f},{py:.1f}")
@@ -682,7 +744,7 @@ def _render_line(spec: dict[str, Any]) -> str:
                 )
                 els.append(
                     f'<path d="{d_str}" fill="none" stroke="{color}" stroke-width="{sw}" '
-                    f'stroke-linejoin="round" stroke-linecap="round"></path>'
+                    f'stroke-linejoin="round" stroke-linecap="round"{_dash(si)}></path>'
                 )
 
     for si, last_idx, v, txt, color in end_labels:
@@ -710,7 +772,7 @@ def _render_line(spec: dict[str, Any]) -> str:
             py = y_of(float(v))
             els.append(
                 f'<circle cx="{px:.1f}" cy="{py:.1f}" r="7" fill="none" '
-                f'stroke="{PALETTE["text"]}" stroke-width="2"></circle>'
+                f'stroke="{_pal()["text"]}" stroke-width="2"></circle>'
             )
             bw = text_width(ntxt, 17) + 16.0
             bh = 30.0
@@ -718,15 +780,14 @@ def _render_line(spec: dict[str, Any]) -> str:
             by = py - 52.0
             if by < plot_top - 10.0:
                 by = py + 18.0
-            els.append(_rect(bx, by, bw, bh, PALETTE["callout"]))
-            els.append(_text(bx + 8.0, by + 21.0, ntxt, size=17, fill=PALETTE["text"]))
+            els.append(_rect(bx, by, bw, bh, _pal()["callout"]))
+            els.append(_text(bx + 8.0, by + 21.0, ntxt, size=17, fill=_pal()["text"]))
 
-    # X-axis labels
-    x_label_y = plot_bot + 30.0
-    for xi, xlabel in enumerate(xs):
-        els.append(_text(x_of(xi), x_label_y, str(xlabel), size=18, fill=PALETTE["sub"], anchor="middle"))
-
-    foot_els, H = _render_footer(note, plot_bot + 54.0, W)
+    step = (x_right - x_left) / max(1, nx - 1)
+    room = min(step, 2 * (x_left - PAD_X), 2 * (W - PAD_X - x_right))
+    footer_y = _axis_labels(xs, [x_of(i) for i in range(nx)], room,
+                            max([plot_bot] + end_y_used) + 34, els)
+    foot_els, H = _render_footer(note, footer_y, W)
     return _wrap_svg(W, H, alt, els + foot_els)
 
 
@@ -880,9 +941,12 @@ def _render_stacked_column(spec: dict[str, Any]) -> str:
     if unit:
         els.append(_text(PAD_X, 44.0, unit, size=19, fill=PALETTE["muted_text"]))
 
-    if not xs or not series:
-        foot_els, H = _render_footer(note, 96.0, W)
-        return _wrap_svg(W, H, alt, els + foot_els)
+    if not xs or not series or any(len(s.get("values", [])) != len(xs) for s in series):
+        raise ValueError("Each series must have one value per category (use null for missing values)")
+    if any(v is not None and not math.isfinite(float(v)) for s in series for v in s["values"]):
+        raise ValueError("Non-finite chart value")
+    if not any(v is not None for s in series for v in s["values"]):
+        raise ValueError("Chart must contain at least one numeric value")
 
     leg_items = [
         (s.get("name", f"系列{i+1}"), resolve_color(s.get("color"), DEFAULT_SERIES_COLORS[i % len(DEFAULT_SERIES_COLORS)]))
@@ -1851,6 +1915,11 @@ def render(spec: dict[str, Any]) -> str:
     if not isinstance(spec, dict):
         raise ValueError("Chart spec must be a dict")
     ctype = spec.get("type")
+    if ctype == "column" and spec.get("rows") and not spec.get("series"):
+        rows = spec["rows"]
+        spec = {**spec, "x": [r["label"] for r in rows],
+                "series": [{"values": [r["value"] for r in rows],
+                            "labels": [r.get("text") for r in rows]}]}
     if ctype not in RENDERERS:
         raise ValueError(f"Unsupported chart type: {ctype!r} (supported: {', '.join(RENDERERS)})")
     default_theme = "ft_warm" if ctype in INFOGRAPHIC_DEFAULT_FT_WARM else "house"

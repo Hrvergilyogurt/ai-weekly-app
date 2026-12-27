@@ -76,7 +76,15 @@ def script_json(obj):
 
 def blob_map():
     """网站里的 /_blob/<编号> 没有扩展名；GitHub Pages 按扩展名决定文件类型（SVG 图片必须是 .svg），所以要一张对照表。"""
-    return {p.stem: p.name for p in sorted((ASSETS / "blob").glob("*.*"))}
+    files = {p.stem: p.name for p in sorted((ASSETS / "blob").glob("*.*"))}
+    # Web-only typography fixes: preserve archive IDs, immutable originals and PDFs.
+    overrides = ASSETS / "chart-layouts.json"
+    if overrides.exists():
+        for source, variant in json.loads(overrides.read_text("utf-8")).items():
+            if any(files.get(i) != i + ".svg" for i in (source, variant)):
+                raise ValueError(f"Missing SVG layout variant: {source} -> {variant}")
+            files[source] = files[variant]
+    return files
 
 
 def referenced_blobs(html, feed):

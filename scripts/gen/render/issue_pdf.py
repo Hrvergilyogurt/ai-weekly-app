@@ -1268,6 +1268,7 @@ def build_html(
     /* Embedded figures */
     .art-figure {{
       column-span: all;
+      page-break-inside: avoid;
       margin: 4.5mm 0;
       padding: 2.5mm 3mm;
       background: #fbfcfb;
@@ -1276,7 +1277,9 @@ def build_html(
       break-inside: avoid;
     }}
     .fig-title {{
-      font-size: 9pt;
+      font-size: 10.5pt;
+      line-height: 1.35;
+      overflow-wrap: anywhere;
       font-weight: 700;
       color: #121b22;
       margin-bottom: 1.5mm;
@@ -1284,12 +1287,13 @@ def build_html(
     .fig-img-wrap img {{
       display: block;
       width: 100%;
-      max-height: 105mm;
+      max-height: 133mm;
       object-fit: contain;
     }}
     .fig-cap {{
-      font-size: 7pt;
-      color: #64717a;
+      font-size: 8.5pt;
+      overflow-wrap: anywhere;
+      color: #384b51;
       margin-top: 1.4mm;
       line-height: 1.45;
     }}

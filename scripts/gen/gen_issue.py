@@ -184,6 +184,7 @@ FLAGSHIP_SECTIONS = {"封面故事", "深度", "辩论", "行业分析", "资本
 ALLOWED_BLOCKS = {"h", "p", "list", "table", "note", "ask", "quote", "formula", "steps"}
 
 CHART_SPEC_GUIDE = """【内嵌数据图表与机制信息图 chart_specs 规范（由 svgchart.py 自动渲染为多主题高清 SVG）】
+读者首次看到的专业概念，优先用工序图、证据对照或带单位的算例解释。每张图只讲一个关系。图片标题与说明写出结论及适用范围。所有测算在图内标明教学假设或情景估算，预测及指引在横轴标签标出，与已实现数据分开。标签力求简洁，单位、统计期、范围和可核对来源写进图注。缺失用 null，不能填零。
 当本篇要求配图时，请在文章对象里返回 `chart_specs` 数组（程序会自动渲染为 SVG 写入 `assets/blob/` 并挂载到 `figures`）：
 每项结构：
 {
