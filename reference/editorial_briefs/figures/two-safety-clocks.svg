@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980" role="img" aria-labelledby="t d"><title id="t">延后六周和等待十四天，管的是两件事</title><desc id="d">公司认为人机协作已显著加快研发，触发内部风险审查。其报告仍明确否认已能全面自动化研发。</desc>
+<rect x="0" y="0" width="1440" height="980" fill="#FAFAF6" rx="0"/>
+<rect x="0" y="0" width="1440" height="12" fill="#006D66" rx="0"/>
+<text x="55" y="68" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="28" text-anchor="start" font-weight="700" fill="#006D66">AI 商业周刊   /   读图课     +     研发治理   /   Anthropic</text>
+<text x="1384" y="68" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" text-anchor="end" font-weight="700" fill="#425F6B">2026.12.28     /     03   OF   05</text>
+<text x="51" y="158" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="60" text-anchor="start" font-weight="700" fill="#102F41">延后六周和等待十四天，管的是两件事</text>
+<text x="55" y="220" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" text-anchor="start" font-weight="400" fill="#425F6B">公司认为人机协作已显著加快研发，触发内部风险审查。其报告仍明确否认已能全面自动化研发。</text>
+<path d="M55 256L1385 256" stroke="#CDDCD9" stroke-width="3"/>
+<text x="64" y="333" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="33" text-anchor="start" font-weight="700" fill="#102F41">下一次重大预训练</text>
+<text x="58" y="434" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="54" text-anchor="start" font-weight="700" fill="#006D66">至少 6 周</text>
+<path d="M449 380L1322 380" stroke="#006D66" stroke-width="5"/>
+<circle cx="482" cy="380" r="13" fill="#006D66"/>
+<circle cx="482" cy="380" r="5" fill="#FFFFFF"/>
+<text x="482" y="339" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" text-anchor="middle" font-weight="700" fill="#006D66">原定启动</text>
+<circle cx="890" cy="380" r="13" fill="#006D66"/>
+<circle cx="890" cy="380" r="5" fill="#FFFFFF"/>
+<text x="890" y="339" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" text-anchor="middle" font-weight="700" fill="#006D66">安全加固与复核</text>
+<circle cx="1255" cy="380" r="13" fill="#006D66"/>
+<circle cx="1255" cy="380" r="5" fill="#FFFFFF"/>
+<text x="1255" y="339" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" text-anchor="middle" font-weight="700" fill="#006D66">重新确定启动日</text>
+<text x="389" y="452" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="31" text-anchor="start" font-weight="400" fill="#425F6B">延后开始训练，留出时间加固模型权重安全和改进对齐。</text>
+<path d="M55 510L1385 510" stroke="#CDDCD9" stroke-width="3"/>
+<text x="64" y="581" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="33" text-anchor="start" font-weight="700" fill="#102F41">新前沿模型的内部使用</text>
+<text x="58" y="682" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="54" text-anchor="start" font-weight="700" fill="#315C82">试行 14 天</text>
+<path d="M449 628L1322 628" stroke="#315C82" stroke-width="5"/>
+<circle cx="482" cy="628" r="13" fill="#315C82"/>
+<circle cx="482" cy="628" r="5" fill="#FFFFFF"/>
+<text x="482" y="587" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" text-anchor="middle" font-weight="700" fill="#315C82">新模型可用</text>
+<circle cx="890" cy="628" r="13" fill="#315C82"/>
+<circle cx="890" cy="628" r="5" fill="#FFFFFF"/>
+<text x="890" y="587" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" text-anchor="middle" font-weight="700" fill="#315C82">等待期</text>
+<circle cx="1255" cy="628" r="13" fill="#315C82"/>
+<circle cx="1255" cy="628" r="5" fill="#FFFFFF"/>
+<text x="1255" y="587" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" text-anchor="middle" font-weight="700" fill="#315C82">用于能力研究</text>
+<text x="389" y="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="31" text-anchor="start" font-weight="400" fill="#425F6B">模型可用后，暂缓把它用于提升下一代模型能力的研究。</text>
+<rect x="54" y="789" width="1332" height="96" fill="#102F41" rx="5"/>
+<text x="81" y="850" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="34" text-anchor="start" font-weight="700" fill="#FFFFFF">两段时间不能相加。小规模实验与已有模型的后训练继续，14 天规则也未追溯适用。</text>
+<text x="55" y="942" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" text-anchor="start" font-weight="400" fill="#425F6B">资料来源　Anthropic《AI 研发风险更新》2026 年 12 月 10 日，第 3—5 页。流程仅表示先后顺序。</text>
+</svg>

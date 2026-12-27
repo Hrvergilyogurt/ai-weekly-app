@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980" role="img" aria-labelledby="t d"><title id="t">从一片晶圆到一颗加速器</title><desc id="d">同一片晶圆能切出多颗裸片。只有测试合格、存储配齐，封装厂才能装出成品。</desc>
+<rect x="0" y="0" width="1440" height="980" fill="#FAFAF6" rx="0"/>
+<rect x="0" y="0" width="1440" height="12" fill="#006D66" rx="0"/>
+<text x="55" y="68" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="28" text-anchor="start" font-weight="700" fill="#006D66">AI 商业周刊   /   读图课     +     先进制造</text>
+<text x="1384" y="68" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" text-anchor="end" font-weight="700" fill="#425F6B">2026.12.28     /     01   OF   05</text>
+<text x="51" y="158" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="60" text-anchor="start" font-weight="700" fill="#102F41">从一片晶圆到一颗加速器</text>
+<text x="55" y="220" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="34" text-anchor="start" font-weight="400" fill="#425F6B">同一片晶圆能切出多颗裸片。只有测试合格、存储配齐，封装厂才能装出成品。</text>
+<path d="M55 256L1385 256" stroke="#CDDCD9" stroke-width="3"/>
+<text x="200" y="326" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="36" text-anchor="middle" font-weight="700" fill="#006D66">01   晶圆</text>
+<text x="200" y="697" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="32" text-anchor="middle" font-weight="700" fill="#102F41">整片加工</text>
+<path d="M333 504L397 504" stroke="#425F6B" stroke-width="4"/>
+<path d="M389 494 l18 10 -18 10z" fill="#425F6B"/>
+<text x="545" y="326" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="36" text-anchor="middle" font-weight="700" fill="#006D66">02   裸片</text>
+<text x="545" y="697" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="32" text-anchor="middle" font-weight="700" fill="#102F41">切割与筛选</text>
+<path d="M678 504L742 504" stroke="#425F6B" stroke-width="4"/>
+<path d="M734 494 l18 10 -18 10z" fill="#425F6B"/>
+<text x="890" y="326" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="36" text-anchor="middle" font-weight="700" fill="#006D66">03   组合封装</text>
+<text x="890" y="697" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="32" text-anchor="middle" font-weight="700" fill="#102F41">配齐逻辑与存储</text>
+<path d="M1023 504L1087 504" stroke="#425F6B" stroke-width="4"/>
+<path d="M1079 494 l18 10 -18 10z" fill="#425F6B"/>
+<text x="1235" y="326" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="36" text-anchor="middle" font-weight="700" fill="#006D66">04   合格成品</text>
+<text x="1235" y="697" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="32" text-anchor="middle" font-weight="700" fill="#102F41">通过最终测试</text>
+<circle cx="200" cy="500" r="128" fill="#102F41"/>
+<circle cx="200" cy="500" r="122" fill="#E0F1EC"/>
+<rect x="85" y="469" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="85" y="490" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="85" y="511" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="106" y="427" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="106" y="448" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="106" y="469" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="106" y="490" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="106" y="511" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="106" y="532" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="106" y="553" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="127" y="406" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="127" y="427" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="127" y="448" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="127" y="469" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="127" y="490" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="127" y="511" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="127" y="532" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="127" y="553" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="127" y="574" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="148" y="406" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="148" y="427" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="148" y="448" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="148" y="469" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="148" y="490" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="148" y="511" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="148" y="532" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="148" y="553" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="148" y="574" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="169" y="385" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="169" y="406" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="169" y="427" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="169" y="448" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="169" y="469" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="169" y="490" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="169" y="511" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="169" y="532" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="169" y="553" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="169" y="574" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="169" y="595" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="190" y="385" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="190" y="406" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="190" y="427" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="190" y="448" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="190" y="469" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="190" y="490" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="190" y="511" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="190" y="532" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="190" y="553" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="190" y="574" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="190" y="595" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="211" y="385" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="211" y="406" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="211" y="427" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="211" y="448" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="211" y="469" width="19" height="19" fill="#A43C1F" rx="2"/>
+<rect x="211" y="490" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="211" y="511" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="211" y="532" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="211" y="553" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="211" y="574" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="211" y="595" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="232" y="406" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="232" y="427" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="232" y="448" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="232" y="469" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="232" y="490" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="232" y="511" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="232" y="532" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="232" y="553" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="232" y="574" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="253" y="406" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="253" y="427" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="253" y="448" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="253" y="469" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="253" y="490" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="253" y="511" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="253" y="532" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="253" y="553" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="253" y="574" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="274" y="427" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="274" y="448" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="274" y="469" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="274" y="490" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="274" y="511" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="274" y="532" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="274" y="553" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="295" y="469" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="295" y="490" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="295" y="511" width="19" height="19" fill="#006D66" rx="2"/>
+<rect x="422" y="376" width="73" height="73" fill="#006D66" rx="5"/>
+<rect x="432" y="386" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="460" y="386" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="432" y="414" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="460" y="414" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="422" y="462" width="73" height="73" fill="#F9E5D9" rx="5"/>
+<path d="M440 480L477 517" stroke="#A43C1F" stroke-width="6"/>
+<path d="M440 517L477 480" stroke="#A43C1F" stroke-width="6"/>
+<rect x="422" y="548" width="73" height="73" fill="#006D66" rx="5"/>
+<rect x="432" y="558" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="460" y="558" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="432" y="586" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="460" y="586" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="508" y="376" width="73" height="73" fill="#006D66" rx="5"/>
+<rect x="518" y="386" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="546" y="386" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="518" y="414" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="546" y="414" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="508" y="462" width="73" height="73" fill="#006D66" rx="5"/>
+<rect x="518" y="472" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="546" y="472" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="518" y="500" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="546" y="500" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="508" y="548" width="73" height="73" fill="#006D66" rx="5"/>
+<rect x="518" y="558" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="546" y="558" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="518" y="586" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="546" y="586" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="594" y="376" width="73" height="73" fill="#F9E5D9" rx="5"/>
+<path d="M612 394L649 431" stroke="#A43C1F" stroke-width="6"/>
+<path d="M612 431L649 394" stroke="#A43C1F" stroke-width="6"/>
+<rect x="594" y="462" width="73" height="73" fill="#006D66" rx="5"/>
+<rect x="604" y="472" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="632" y="472" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="604" y="500" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="632" y="500" width="24" height="24" fill="#E0F1EC" rx="2"/>
+<rect x="594" y="548" width="73" height="73" fill="#F9E5D9" rx="5"/>
+<path d="M612 566L649 603" stroke="#A43C1F" stroke-width="6"/>
+<path d="M612 603L649 566" stroke="#A43C1F" stroke-width="6"/>
+<rect x="752" y="421" width="276" height="167" fill="#102F41" rx="9"/>
+<rect x="821" y="451" width="65" height="108" fill="#006D66" rx="6"/>
+<rect x="766" y="452" width="47" height="36" fill="#A43C1F" rx="3"/>
+<rect x="766" y="447" width="47" height="36" fill="#FFFFFF" rx="3"/>
+<rect x="766" y="442" width="47" height="36" fill="#A43C1F" rx="3"/>
+<rect x="766" y="437" width="47" height="36" fill="#F7B690" rx="3"/>
+<rect x="766" y="524" width="47" height="36" fill="#A43C1F" rx="3"/>
+<rect x="766" y="519" width="47" height="36" fill="#FFFFFF" rx="3"/>
+<rect x="766" y="514" width="47" height="36" fill="#A43C1F" rx="3"/>
+<rect x="766" y="509" width="47" height="36" fill="#F7B690" rx="3"/>
+<rect x="893" y="451" width="65" height="108" fill="#006D66" rx="6"/>
+<rect x="966" y="452" width="47" height="36" fill="#A43C1F" rx="3"/>
+<rect x="966" y="447" width="47" height="36" fill="#FFFFFF" rx="3"/>
+<rect x="966" y="442" width="47" height="36" fill="#A43C1F" rx="3"/>
+<rect x="966" y="437" width="47" height="36" fill="#F7B690" rx="3"/>
+<rect x="966" y="524" width="47" height="36" fill="#A43C1F" rx="3"/>
+<rect x="966" y="519" width="47" height="36" fill="#FFFFFF" rx="3"/>
+<rect x="966" y="514" width="47" height="36" fill="#A43C1F" rx="3"/>
+<rect x="966" y="509" width="47" height="36" fill="#F7B690" rx="3"/>
+<text x="890" y="402" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" text-anchor="middle" font-weight="700" fill="#A43C1F">HBM</text>
+<path d="M841 398L786 430" stroke="#A43C1F" stroke-width="2"/>
+<text x="890" y="632" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" text-anchor="middle" font-weight="700" fill="#006D66">逻辑裸片</text>
+<path d="M890 596L890 564" stroke="#006D66" stroke-width="3"/>
+<rect x="1112" y="391" width="248" height="226" fill="#102F41" rx="15"/>
+<rect x="1127" y="406" width="218" height="196" fill="#006D66" rx="8"/>
+<circle cx="1143" cy="423" r="4" fill="#E0F1EC"/>
+<circle cx="1143" cy="446" r="4" fill="#E0F1EC"/>
+<circle cx="1143" cy="469" r="4" fill="#E0F1EC"/>
+<circle cx="1143" cy="492" r="4" fill="#E0F1EC"/>
+<circle cx="1143" cy="515" r="4" fill="#E0F1EC"/>
+<circle cx="1143" cy="538" r="4" fill="#E0F1EC"/>
+<circle cx="1143" cy="561" r="4" fill="#E0F1EC"/>
+<circle cx="1143" cy="584" r="4" fill="#E0F1EC"/>
+<circle cx="1166" cy="423" r="4" fill="#E0F1EC"/>
+<circle cx="1166" cy="446" r="4" fill="#E0F1EC"/>
+<circle cx="1166" cy="469" r="4" fill="#E0F1EC"/>
+<circle cx="1166" cy="492" r="4" fill="#E0F1EC"/>
+<circle cx="1166" cy="515" r="4" fill="#E0F1EC"/>
+<circle cx="1166" cy="538" r="4" fill="#E0F1EC"/>
+<circle cx="1166" cy="561" r="4" fill="#E0F1EC"/>
+<circle cx="1166" cy="584" r="4" fill="#E0F1EC"/>
+<circle cx="1189" cy="423" r="4" fill="#E0F1EC"/>
+<circle cx="1189" cy="446" r="4" fill="#E0F1EC"/>
+<circle cx="1189" cy="469" r="4" fill="#E0F1EC"/>
+<circle cx="1189" cy="492" r="4" fill="#E0F1EC"/>
+<circle cx="1189" cy="515" r="4" fill="#E0F1EC"/>
+<circle cx="1189" cy="538" r="4" fill="#E0F1EC"/>
+<circle cx="1189" cy="561" r="4" fill="#E0F1EC"/>
+<circle cx="1189" cy="584" r="4" fill="#E0F1EC"/>
+<circle cx="1212" cy="423" r="4" fill="#E0F1EC"/>
+<circle cx="1212" cy="446" r="4" fill="#E0F1EC"/>
+<circle cx="1212" cy="469" r="4" fill="#E0F1EC"/>
+<circle cx="1212" cy="492" r="4" fill="#E0F1EC"/>
+<circle cx="1212" cy="515" r="4" fill="#E0F1EC"/>
+<circle cx="1212" cy="538" r="4" fill="#E0F1EC"/>
+<circle cx="1212" cy="561" r="4" fill="#E0F1EC"/>
+<circle cx="1212" cy="584" r="4" fill="#E0F1EC"/>
+<circle cx="1235" cy="423" r="4" fill="#E0F1EC"/>
+<circle cx="1235" cy="446" r="4" fill="#E0F1EC"/>
+<circle cx="1235" cy="469" r="4" fill="#E0F1EC"/>
+<circle cx="1235" cy="492" r="4" fill="#E0F1EC"/>
+<circle cx="1235" cy="515" r="4" fill="#E0F1EC"/>
+<circle cx="1235" cy="538" r="4" fill="#E0F1EC"/>
+<circle cx="1235" cy="561" r="4" fill="#E0F1EC"/>
+<circle cx="1235" cy="584" r="4" fill="#E0F1EC"/>
+<circle cx="1258" cy="423" r="4" fill="#E0F1EC"/>
+<circle cx="1258" cy="446" r="4" fill="#E0F1EC"/>
+<circle cx="1258" cy="469" r="4" fill="#E0F1EC"/>
+<circle cx="1258" cy="492" r="4" fill="#E0F1EC"/>
+<circle cx="1258" cy="515" r="4" fill="#E0F1EC"/>
+<circle cx="1258" cy="538" r="4" fill="#E0F1EC"/>
+<circle cx="1258" cy="561" r="4" fill="#E0F1EC"/>
+<circle cx="1258" cy="584" r="4" fill="#E0F1EC"/>
+<circle cx="1281" cy="423" r="4" fill="#E0F1EC"/>
+<circle cx="1281" cy="446" r="4" fill="#E0F1EC"/>
+<circle cx="1281" cy="469" r="4" fill="#E0F1EC"/>
+<circle cx="1281" cy="492" r="4" fill="#E0F1EC"/>
+<circle cx="1281" cy="515" r="4" fill="#E0F1EC"/>
+<circle cx="1281" cy="538" r="4" fill="#E0F1EC"/>
+<circle cx="1281" cy="561" r="4" fill="#E0F1EC"/>
+<circle cx="1281" cy="584" r="4" fill="#E0F1EC"/>
+<circle cx="1304" cy="423" r="4" fill="#E0F1EC"/>
+<circle cx="1304" cy="446" r="4" fill="#E0F1EC"/>
+<circle cx="1304" cy="469" r="4" fill="#E0F1EC"/>
+<circle cx="1304" cy="492" r="4" fill="#E0F1EC"/>
+<circle cx="1304" cy="515" r="4" fill="#E0F1EC"/>
+<circle cx="1304" cy="538" r="4" fill="#E0F1EC"/>
+<circle cx="1304" cy="561" r="4" fill="#E0F1EC"/>
+<circle cx="1304" cy="584" r="4" fill="#E0F1EC"/>
+<circle cx="1327" cy="423" r="4" fill="#E0F1EC"/>
+<circle cx="1327" cy="446" r="4" fill="#E0F1EC"/>
+<circle cx="1327" cy="469" r="4" fill="#E0F1EC"/>
+<circle cx="1327" cy="492" r="4" fill="#E0F1EC"/>
+<circle cx="1327" cy="515" r="4" fill="#E0F1EC"/>
+<circle cx="1327" cy="538" r="4" fill="#E0F1EC"/>
+<circle cx="1327" cy="561" r="4" fill="#E0F1EC"/>
+<circle cx="1327" cy="584" r="4" fill="#E0F1EC"/>
+<circle cx="1236" cy="504" r="62" fill="#FFFFFF"/>
+<path d="M1203 505L1227 529" stroke="#006D66" stroke-width="13"/>
+<path d="M1222 529L1270 475" stroke="#006D66" stroke-width="13"/>
+<text x="200" y="746" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" text-anchor="middle" font-weight="400" fill="#425F6B">按片计投产</text>
+<text x="545" y="746" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" text-anchor="middle" font-weight="400" fill="#425F6B">划叉的裸片剔除</text>
+<text x="890" y="746" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" text-anchor="middle" font-weight="400" fill="#425F6B">HBM 即高带宽存储器</text>
+<text x="1235" y="746" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" text-anchor="middle" font-weight="400" fill="#425F6B">仍待上机验收</text>
+<rect x="54" y="789" width="1332" height="96" fill="#102F41" rx="5"/>
+<text x="81" y="850" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="35" text-anchor="start" font-weight="700" fill="#FFFFFF">读数先看单位。晶圆按片，合格裸片按颗，封装按套，集群还要看可用卡时。</text>
+<text x="55" y="942" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" text-anchor="start" font-weight="400" fill="#425F6B">工艺简图，数量与尺寸不按比例。资料依据为中芯国际三季报、TechInsights 拆解与 Epoch AI 研究。</text>
+</svg>
