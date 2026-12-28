@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 安全与监管跟踪 · AI 商业周刊</title>
+<meta name="description" content="比对模型发布、远程算力和产品责任的适用条件。检索法规原文、企业披露与中美模型交易案例。">
+<style>
+:root{--ink:#143631;--green:#00695d;--red:#ab4325;--line:#c3d2cb;--paper:#fbfbf7;--ser:Georgia,'Songti SC','Noto Serif CJK SC',serif}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.78 system-ui,'Microsoft YaHei',sans-serif;overflow-wrap:anywhere}a{color:var(--green);text-underline-offset:4px}a:hover{color:var(--red)}header,main,footer{width:min(1080px,91%);margin:auto}header,nav,.row,.meta,.bar,.sources,footer{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px}header,footer{justify-content:space-between;min-height:76px;border-bottom:2px solid;padding:12px 0}header a,nav a{text-decoration:none;font-weight:650}header>a{font:bold 25px var(--ser);color:var(--ink)}header b{color:var(--green);font:900 31px Arial}
+.hero{display:grid;grid-template-columns:1.36fr 1fr;gap:5%;padding:42px 0 38px;align-items:center}.kicker,.side b{color:var(--green);font-size:14px;letter-spacing:.08em;font-weight:700}h1,h2,h3,p{margin:0}h1{font:900 clamp(34px,4.4vw,58px)/1.3 var(--ser);letter-spacing:-.045em;margin:.2em 0}p{color:#334d46}h2{font:800 26px/1.43 var(--ser);margin:.3em 0}.hero p{font-size:18px;margin:0 0 14px}.hero a{font-weight:700}.graphic{padding:22px 25px;border-left:4px solid var(--green);background:#e6f0ea}.graphic h2{font-size:21px;margin:0 0 12px}.graphic div{display:grid;grid-template-columns:100px 1fr;border-top:1px solid var(--line);padding:8px 0;font-size:14px}.graphic b{color:var(--green)}.graphic small{display:block;line-height:1.5;margin-top:7px}.bar{border-top:2px solid;border-bottom:1px solid var(--line);padding:15px 0;justify-content:space-between}.row{gap:7px}button,input{font:inherit;color:inherit;line-height:1.5;padding:8px 13px;background:transparent;border:1px solid var(--line);border-radius:5px}button{cursor:pointer;font-size:14px;font-weight:650}button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}input{max-width:100%;min-width:0;background:white;flex:1;max-width:355px}button:hover,summary:hover{border-color:var(--green)}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+article{display:grid;grid-template-columns:21% 1fr;padding:28px 0;border-bottom:1px solid var(--line);scroll-margin:15px}article[hidden],.bar[hidden]{display:none}.copy{max-width:810px}.side{font-size:14px;padding-right:22px}.side span,.side b{display:block}.side span,small,.meta{font-size:13px;color:#50655f}.meta{justify-content:space-between;gap:4px}.meta strong{color:var(--red)}summary{font-size:15px;cursor:pointer;color:var(--green);font-weight:650;margin:12px 0}dl{display:grid;grid-template-columns:88px 1fr;padding:18px;background:#edf3ee;gap:10px;margin:0 0 14px;font-size:15px}dt{font-weight:650}dd{margin:0}.sources{font-size:14px;gap:4px 16px;margin-bottom:9px}.end{padding:24px 0;font-size:14px}footer{border-top:2px solid;border-bottom:0;margin-bottom:16px}#count{font-weight:700;font-size:14px}#empty{padding:35px 0}
+@media(max-width:790px){.hero,article{display:block}.hero{padding:22px 0}.hero p{font-size:16px}.graphic{margin-top:21px;padding:17px 15px}.graphic div{grid-template-columns:92px 1fr}h2{font-size:22px}.side{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 15px}.meta{margin-top:6px}article{padding:22px 0}.bar{gap:12px}.row{width:100%}input{width:100%}button{padding:7px 9px}dl{grid-template-columns:68px 1fr;padding:12px}header{font-size:14px;gap:5px}nav{gap:12px}header>a{font-size:21px}header b{font-size:24px}}
+</style></head><body>
+<header><a href="../"><b>AI</b> 商业周刊</a><nav><a href="../#ai-regulation">特别报道</a><a href="../reading/">读图课</a></nav></header>
+<main><section class="hero"><div><div class="kicker">政策与产业　/　核查于 {{DATE}}</div>
+<h1>AI 安全与监管跟踪</h1><p>把一笔订单放进规则里，先查谁受约束、哪一天触发、谁能决定放行。按文件状态核对，再算延迟和替换的成本。</p><a href="../#ai-regulation">阅读特别报道　前沿模型上线的三个“30天” →</a></div>
+<div class="graphic"><h2>同样的30天，三个参照点</h2>
+<div><b>伙伴访问前</b><span>行政令 · 自愿提前开放，最长30天</span></div>
+<div><b>特定部署前</b><span>SAFE AI 讨论稿 · 默认提前30天通知</span></div>
+<div><b>公开提供前</b><span>H.R.11497 提出稿 · 拟至少提前30天登记</span></div>
+<small>三项安排独立比较。应分别核对适用对象和法律状态。</small></div></section>
+<div class="bar" hidden><div class="row" aria-label="按主题筛选">{{FILTERS}}</div><input type="search" aria-label="检索记录" placeholder="查主体、条款、决定权或关键词"><span id="count" aria-live="polite">{{N}} 条</span></div>
+<section id="records" aria-label="文件和案例">{{ITEMS}}</section><p id="empty" hidden>未找到匹配的记录。可清空搜索词或切换到全部主题。</p>
+<p class="end">核查日与文件节点分列。立法进度以新公布的官方文本为准。国会换届后，保留前一届文本，新提案按其编号另列。对企业指控和媒体调查，保留披露者与回应方各自的说法。</p></main>
+<footer><a href="../reading/service-recovery/">读图课　客服早停用一条错误规则，能省多少钱？ →</a><a href="../">周刊首页</a></footer>
+<script>
+const bar=document.querySelector('.bar'),search=bar.querySelector('input'),buttons=[...bar.querySelectorAll('button')],cards=[...document.querySelectorAll('article')];
+let group='';
+const norm=s=>s.toLowerCase().normalize('NFKC').replace(/[\s.,，。]/g,'');
+function refresh(){
+ let n=0,term=norm(search.value);
+ for(const card of cards){
+  card.hidden=!!((group&&card.dataset.kind!==group)||!norm(card.textContent).includes(term));
+  if(!card.hidden)n++;
+  card.querySelector('details').open=!!term&&!card.hidden;
+ }
+ document.querySelector('#count').textContent=n+' 条';document.querySelector('#empty').hidden=n!==0;
+}
+for(const b of buttons)b.onclick=()=>{group=b.dataset.group;for(const other of buttons)other.setAttribute('aria-pressed',String(other===b));refresh()};
+search.oninput=refresh;bar.hidden=false;refresh();
+</script></body></html>

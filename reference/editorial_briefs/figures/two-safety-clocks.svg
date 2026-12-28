@@ -25,15 +25,15 @@
 <path d="M449 628L1322 628" stroke="#315C82" stroke-width="5"/>
 <circle cx="482" cy="628" r="13" fill="#315C82"/>
 <circle cx="482" cy="628" r="5" fill="#FFFFFF"/>
-<text x="482" y="587" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" text-anchor="middle" font-weight="700" fill="#315C82">新模型可用</text>
+<text x="482" y="587" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" text-anchor="middle" font-weight="700" fill="#315C82">训练完成</text>
 <circle cx="890" cy="628" r="13" fill="#315C82"/>
 <circle cx="890" cy="628" r="5" fill="#FFFFFF"/>
 <text x="890" y="587" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" text-anchor="middle" font-weight="700" fill="#315C82">等待期</text>
 <circle cx="1255" cy="628" r="13" fill="#315C82"/>
 <circle cx="1255" cy="628" r="5" fill="#FFFFFF"/>
 <text x="1255" y="587" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" text-anchor="middle" font-weight="700" fill="#315C82">用于能力研究</text>
-<text x="389" y="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="31" text-anchor="start" font-weight="400" fill="#425F6B">模型可用后，暂缓把它用于提升下一代模型能力的研究。</text>
+<text x="389" y="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="31" text-anchor="start" font-weight="400" fill="#425F6B">训练完成后，暂缓把它用于提升下一代模型能力的研究。</text>
 <rect x="54" y="789" width="1332" height="96" fill="#102F41" rx="5"/>
 <text x="81" y="850" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="34" text-anchor="start" font-weight="700" fill="#FFFFFF">两段时间不能相加。小规模实验与已有模型的后训练继续，14 天规则也未追溯适用。</text>
-<text x="55" y="942" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" text-anchor="start" font-weight="400" fill="#425F6B">资料来源　Anthropic《AI 研发风险更新》2026 年 12 月 10 日，第 3—5 页。流程仅表示先后顺序。</text>
+<text x="55" y="942" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" text-anchor="start" font-weight="400" fill="#425F6B">资料来源　Anthropic《AI 研发风险更新》2026 年 12 月 10 日，第 3、20–21 页。流程仅表示先后顺序。</text>
 </svg>

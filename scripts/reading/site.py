@@ -1,4 +1,4 @@
-"""Compile the public reading desk from five launch lessons and released issue articles."""
+"""Compile the public reading desk from launch lessons, web exclusives and released issues."""
 from html import escape as esc
 from pathlib import Path
 import json
@@ -43,6 +43,11 @@ def miniature(slug):
         for j in range(2):
             art+=bar(218+21*j,42,19,54,green)
             for k in range(3):art+=bar(193+j*73,37+k*23,17,18,red)
+    elif slug=='service-recovery':
+        for i,(mins,c) in enumerate([(45,red),(20,ink),(5,green)]):
+            y=18+39*i
+            art+=bar(46,y,225,22,'#d5e6de')+bar(46,y,5*mins,22,c)
+            art+=f'<text x="37" y="{y+17}" text-anchor="end" font-size="17" fill="{ink}" font-weight="650">{mins}</text>'
     elif slug=='two-safety-clocks':
         for j,c in enumerate([green,ink]):
             y=36+64*j
@@ -85,14 +90,15 @@ def end(base):
 
 def index(lessons):
     # Keep the paired semiconductor lessons consecutive in the directory.
-    first=lessons[0] if lessons[0].get('no') else lessons[1]
+    first=lessons[0] if lessons[0].get('no') else lessons[-1]
+    issued=sum(bool(x.get('no')) for x in lessons)
     categories=list(dict.fromkeys(x['category'] for x in lessons))
     filters=''.join(f'<button data-topic="{esc(c)}" aria-pressed="{str(not c).lower()}">{esc(c or "全部")}</button>' for c in ['',*categories])
     listing=''
     for n,x in enumerate(lessons):
         slug=x['slug']
         listing+=f'''<a class="entry" data-topic="{esc(x["category"])}" href="./{slug}/">
-<span class="number">{len(lessons)-n if x.get("no") else 1+n-(len(lessons)-5):02d}</span><div class="thumb">{miniature(slug)}</div>
+<span class="number">{len(lessons)-n if x.get("no") else 1+n-issued:02d}</span><div class="thumb">{miniature(slug)}</div>
 <div class="info"><span class="eyebrow">{esc(x["category"])}　/　{esc(x["kind"])}</span>
 <h3>{esc(x["title"])}</h3><p>{esc(x["deck"])}</p></div><span class="arrow" aria-hidden="true">↗</span></a>'''
     title="从一张图读懂一个产业概念。沿着图中的数字、箭头和单位，找出影响商业判断的关键条件。"
@@ -176,7 +182,8 @@ def released(root):
 def build(out,root=ROOT):
     launch=json.loads((root/'data/reading/launch.json').read_text("utf8"))
     if len(launch)!=5:raise ValueError("创刊五课不完整")
-    lessons=list(released(root))+launch
+    web=json.loads((root/'data/reading/web.json').read_text('utf8'))
+    lessons=list(released(root))+launch+web
     out.mkdir(parents=True,exist_ok=True)
     app=root/'scripts/app'
     css=(app/'extras.css').read_text('utf8')
@@ -191,6 +198,11 @@ def build(out,root=ROOT):
         slug=lesson['slug']
         if not re.fullmatch('[a-z0-9-]+',slug) or slug in seen:raise ValueError("重复或无效的课名")
         seen.add(slug)
+        if lesson in web:
+            folder=out/slug
+            folder.mkdir(exist_ok=True)
+            write(folder/'index.html',(SRC/(slug+'.html')).read_text('utf8'))
+            continue
         svg=lesson.get('svg') or (root/'reference/editorial_briefs/figures'/f'{slug}.svg').read_text("utf8")
         if slug=='two-safety-clocks':
             svg=svg.replace('新模型可用','训练完成').replace('模型可用后','训练完成后').replace('第 3—5 页','第 3、20–21 页')
@@ -200,3 +212,6 @@ def build(out,root=ROOT):
         write(folder/'figure.svg',svg)
         write(folder/'index.html',detail(lesson,lessons[i-1] if i else None,lessons[i+1] if i+1<len(lessons) else None))
     write(out/'index.html',index(lessons))
+    if (root/'data/sitedata/watch-ai-regulation.json').is_file():
+        from . import regulation
+        regulation.build(root,out.parent/'regulation')

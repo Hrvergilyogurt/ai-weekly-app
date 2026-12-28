@@ -1,0 +1,292 @@
+{
+  "title": "前沿模型上线的三个“30天”",
+  "section": "特别报道 · 网站先发",
+  "column": "特别报道",
+  "issueLabel": "AI 安全与监管专题",
+  "day": "2026-12-29",
+  "asOf": "2026-12-29",
+  "updatedAt": "2026-12-29T04:36:31+08:00",
+  "minutes": 6,
+  "module": "模型治理与企业成本",
+  "deck": "同样写着30天，政府提前访问、实验室部署前通知和公开提供前登记对应三种决定。用一份交付合同拆开这三段时间，再看跨境算力、模型授权和客服责任。",
+  "tracker": "watch-ai-regulation",
+  "body": [
+    {
+      "t": "p",
+      "text": "一家企业准备用同一款模型做三件事。实验室先用它辅助研发，再交给几位合作伙伴试用，最后让公众付费使用。如果销售负责人把三份文件里的30天相加，给客户报出90天的等待期，交付日从第一步就算错了。"
+    },
+    {
+      "t": "h",
+      "text": "三个30天，指向三个不同的日期"
+    },
+    {
+      "t": "table",
+      "head": [
+        "文件与状态",
+        "起算参照",
+        "决定权"
+      ],
+      "rows": [
+        [
+          "第14409号行政令 · 自愿",
+          "拟向其他可信伙伴提供前，联邦政府可提前访问最长30天。",
+          "开发者自愿参与。"
+        ],
+        [
+          "SAFE AI Act · 讨论稿",
+          "对特定内外部部署或自主研发活动拟默认提前30天通知。",
+          "评估机构无一般许可权，商务部长紧急令另有条件。"
+        ],
+        [
+          "H.R.11497 · 提出稿",
+          "向公众提供通用模型至少30天前拟须登记。",
+          "具有系统性风险的通用模型另涉及许可。"
+        ]
+      ],
+      "note": "美国联邦文件，后两项按第119届国会期间公开的文本比较。"
+    },
+    {
+      "t": "p",
+      "text": "伙伴试用的日期先由商业计划决定。第14409号行政令允许开发者自愿给政府一段提前访问期。即使留足30天，只要原本就打算在那天才让合作伙伴试用，合同交付日也可以完全不变。"
+    },
+    {
+      "t": "p",
+      "text": "再看内部研究。SAFE AI 讨论稿把部分内部使用也放进事前通知程序，评估与许可有不同法律效果。拟议默认通知期为30天，另有调整和延长条件。第303条限制将评估结果变成一般许可的做法。第706条所列紧急令另有适用条件和法院复核。"
+    },
+    {
+      "t": "p",
+      "text": "等到对公众开放，H.R.11497 才给出另一套安排。假设一款模型符合通用模型定义，开发者应在拟公开提供至少30天前登记。具有系统性风险的通用模型另查许可。同一法案第6条谈到的30天，则是特定事故之后的通知问题。这里的演练只说明拟议文本怎样运转。"
+    },
+    {
+      "t": "h",
+      "text": "算交付损失，要找真正推迟的那一天"
+    },
+    {
+      "t": "p",
+      "text": "假设一项计划需要20天客户验收，拟议的30天通知期与验收同一天开始，两项工作可以并行，且不存在其他延迟。交付等待由20天变为30天，增加10天。合同只是顺延、客户仍然付款时，先算资金占用和额外人力。客户撤单时，才估算无法收回的订单贡献。"
+    },
+    {
+      "t": "p",
+      "text": "公司内部的安全安排还有自己的起点。Anthropic 披露下一次重大预训练至少延后六周。另一项试行措施从符合条件的新模型训练完成时起算，最初14天暂缓用于能力研究。两个区间可能重叠。采购方应向供应商索取实际交付日与延期处置约定。"
+    },
+    {
+      "t": "h",
+      "text": "美国买中国模型，中国团队用美国模型"
+    },
+    {
+      "t": "p",
+      "text": "美国众议院两委员会11月披露，Airbnb 与 DoorDash 称它们在美国运行中国开发的模型，且未直接向中国开发者付款。需要核算的是托管费、推理成本以及更换模型要花的时间。DoorDash 称多数用途几乎可以立即切换，一项嵌入较大系统的用途可能要六个月。将这一项推成全公司的更换周期，会高估风险。"
+    },
+    {
+      "t": "p",
+      "text": "反方向的争议集中在输出被怎样使用。Anthropic 2月称约2.4万个账号产生逾1,600万次交互，9月另指部分用户请求被转交。中国商务部反对美方有关指控。交互次数可以提示调查方向，无法单独证明某条输出进入了训练集，更不能量出对模型能力的贡献。"
+    },
+    {
+      "t": "p",
+      "text": "训练数据服务还包含模拟任务、工具和评分环境。媒体调查的上游原文补记 Invisible 否认有关说法。判断交易性质须核对授权内容、交付清单和数据来源。采购一套模拟工作环境与转移真实客户记录需要不同证据。"
+    },
+    {
+      "t": "p",
+      "text": "美国11月19日生效的远程访问规则又是另一类约束。特定芯片交易须核对最终母公司、数据中心连接关系、可提供的聚合处理性能和用途。要从规定推到实际损失，还需要客户的许可进度、替代容量与延期账单。"
+    },
+    {
+      "t": "h",
+      "text": "客服答错一次，先留三份记录"
+    },
+    {
+      "t": "p",
+      "text": "加航票价案里，乘客依赖官网聊天机器人提供的错误指引而受损。对企业有用的证据是当时有效的票规、实际答复和顾客据此完成的交易。把客服从解释政策升级到代办退款，要增加授权范围和撤销记录。引入持续情感陪伴时，还要单独核对产品与所在地规则的适用范围。"
+    },
+    {
+      "t": "p",
+      "text": "本期读图课将这些记录变成一道经营测算。假设每分钟有20次相关答复，15%需要补救，每件净处置费200元。错误规则从生效到真正停用，若由45分钟降至5分钟，每次可少支出2.4万元。每月多花1.2万元监测，全年需要发生6次同等规模的事故才持平。课堂数值均为假设。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "监管跟踪专题 · 按主体、触发条件及决定权检索",
+      "url": "https://hrvergilyogurt.github.io/ai-weekly-app/regulation/",
+      "level": "本刊推算"
+    },
+    {
+      "label": "读图课 · 动手重算错误规则停用成本",
+      "url": "https://hrvergilyogurt.github.io/ai-weekly-app/reading/service-recovery/",
+      "level": "本刊推算"
+    },
+    {
+      "label": "行政令原文",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "讨论稿全文",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "提案人说明",
+      "url": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "美国政府出版局提出稿",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11497ih/xhtml/BILLS-119hr11497ih.html",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "白宫备忘录",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "FTC 最终命令说明",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "州报告入口",
+      "url": "https://www.caloes.ca.gov/office-of-the-director/operations/homeland-security/california-cybersecurity-integration-center/transparency-in-frontier-ai-act-reporting/",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "州司法部门说明",
+      "url": "https://oag.ca.gov/sb53",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "公司报告第3、20—21页",
+      "url": "https://www.anthropic.com/dec-2026-aird-risk-update",
+      "level": "企业披露"
+    },
+    {
+      "label": "OpenAI 个案复盘",
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+      "level": "企业披露"
+    },
+    {
+      "label": "METR 外部调查",
+      "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "联邦公报",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "微软倡议",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "level": "企业披露"
+    },
+    {
+      "label": "产业报道",
+      "url": "https://www.wsj.com/tech/a-game-changing-move-just-gave-america-the-edge-over-china-in-ai-53492e2c",
+      "level": "媒体转述"
+    },
+    {
+      "label": "国会通过文本",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "路透社报道",
+      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "level": "媒体转述"
+    },
+    {
+      "label": "2月企业披露",
+      "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+      "level": "企业披露"
+    },
+    {
+      "label": "9月企业披露",
+      "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+      "level": "企业披露"
+    },
+    {
+      "label": "美国联合公告说明",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4592113/nsa-and-others-warn-china-based-ai-companies-are-distilling-us-frontier-ai-mode/",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "中国商务部回应",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_1439afbf24d941bfaefba078aacf340c.html",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "报道及当次回应",
+      "url": "https://www.wsj.com/tech/ai/chinese-ai-giants-accused-of-sending-millions-of-user-queries-to-u-s-models-768c9d26",
+      "level": "媒体转述"
+    },
+    {
+      "label": "路透调查",
+      "url": "https://bdnews24.com/technology/1cvvjvxd8c",
+      "level": "媒体转述"
+    },
+    {
+      "label": "ChinaTalk 调查与更新",
+      "url": "https://www.chinatalk.media/p/the-us-is-selling-rl-environments",
+      "level": "媒体转述"
+    },
+    {
+      "label": "heise 报道",
+      "url": "https://www.heise.de/en/news/US-firms-reportedly-sell-AI-training-data-to-China-11522464.html",
+      "level": "媒体转述"
+    },
+    {
+      "label": "两委员会报告",
+      "url": "https://homeland.house.gov/wp-content/uploads/2026/11/2026.11.20-Joint-Report-PRC-AI-Models.pdf",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "发布说明",
+      "url": "https://chinaselectcommittee.house.gov/media/reports/joint-investigation-report-china-is-trying-to-get-us-companies-addicted-to-chinese-ai-models",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "五部门办法",
+      "url": "https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "智能体实施意见",
+      "url": "https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "裁决入口",
+      "url": "https://canlii.ca/t/k2spq",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "裁决副本",
+      "url": "https://longangz.com/ai/case-documents/canada-moffatt-air-canada/source-1.pdf",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "教学算例",
+      "url": "https://hrvergilyogurt.github.io/ai-weekly-app/reading/service-recovery/",
+      "level": "本刊推算"
+    },
+    {
+      "label": "法案提出稿",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10044ih/xhtml/BILLS-119hr10044ih.html",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "政策框架",
+      "url": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "参议院提出稿",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5962is/xhtml/BILLS-119s5962is.html",
+      "level": "第三方可核实"
+    },
+    {
+      "label": "众议院提出稿",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11462ih/xhtml/BILLS-119hr11462ih.html",
+      "level": "第三方可核实"
+    }
+  ]
+}

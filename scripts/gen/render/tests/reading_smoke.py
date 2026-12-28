@@ -23,6 +23,23 @@ def browser(out,tmp):
         check(document.querySelectorAll('.entry:not([hidden])').length===2,'filter');
         $('.filters button[data-topic=""]').click();
         check(document.querySelectorAll('.entry:not([hidden])').length>=5,'reset');
+      } else if($('#model')){
+        check($('#saving').textContent==='24,000','default saving');
+        $('#minutes').value=30;
+        $('#minutes').dispatchEvent(new Event('input',{bubbles:true}));
+        check($('#saving').textContent==='9,000','partial delay');
+        $('#reset').click();
+        check($('#saving').textContent==='24,000' && $('#decision').textContent.includes('6'),'reset');
+      } else if($('#records')){
+        const query=$('input[type=search]');
+        query.value='DoorDash';
+        query.dispatchEvent(new Event('input'));
+        check(document.querySelectorAll('article:not([hidden])').length>=1 && !$('#weights').hidden,'watch search');
+        $('button[data-group="税费提案"]').click();
+        check(!$('#empty').hidden,'combine filters');
+        query.value='';
+        query.dispatchEvent(new Event('input'));
+        check(!$('#token').hidden && $('#weights').hidden,'watch reset');
       } else {
         check($('figure img').naturalWidth>0 && $('.refs a') && $('.text section'),'graphic');
         if($('.lab')){
@@ -77,7 +94,9 @@ def magazine(tmp):
         (tmp/name).symlink_to(ROOT/name)
     out=tmp/'reading'
     site.build(out,tmp)
-    assert len(list(out.glob('*/index.html')))==6
+    web=json.loads((ROOT/'data/reading/web.json').read_text('utf8'))
+    assert len(list(out.glob('*/index.html')))==6+len(web)
+    assert (out/'service-recovery/index.html').is_file()
     assert lesson['title'] in (out/'index.html').read_text('utf8')
     browser(out,tmp)
 
@@ -87,3 +106,7 @@ if __name__=='__main__':
         tmp=Path(d)
         assert len(list((ROOT/'docs/reading').glob('*/index.html')))>=5
         magazine(tmp)
+        watch=tmp/'check-watch'
+        from scripts.reading import regulation
+        regulation.build(ROOT,watch)
+        browser(watch,tmp)

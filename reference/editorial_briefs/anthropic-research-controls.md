@@ -4,7 +4,7 @@
 
 ## 选题会提要
 
-从两项决策的起算日讲研发治理。下一次重大预训练延后至少六周，内部使用新前沿模型开展能力研究另试行14天等待期。核查实际执行、例外和解除条件。
+下一次重大预训练的启动至少延后六周。符合条件的新模型自训练完成之日起，内部用于能力研究另试行14天等待期。两段时间允许重叠。对照 OpenAI 事故复盘、METR 调查与加州报告要求，检查谁能看到什么记录。
 
 ## 证据边界
 
@@ -18,6 +18,17 @@
 
 ## 核查资料
 
-- [1] Anthropic　AI 研发风险更新，12 月 10 日，第 3—5 页 https://www.anthropic.com/dec-2026-aird-risk-update
+- [1] Anthropic　AI 研发风险更新，12 月 10 日，第 3、20—21 页（第 3.2.1、3.2.5 节） https://www.anthropic.com/dec-2026-aird-risk-update
 - [2] WSJ　Jacob Coxon 离职与研究员访谈，9 月 9 日 https://www.wsj.com/tech/ai/anthropic-researcher-quits-over-out-of-control-ai-fears-707b7628
 - [3] Anthropic　Claude 宪法更新，12 月 21 日 https://www.anthropic.com/news/updating-claudes-constitution
+
+## 交叉核查　谁能复核评测中的异常行为
+
+图二　同一事件三列对照。记录开发者复盘、外部调查和监管报告分别说明了哪些事实，留下哪些疑问。加州条目用于比较义务，不据此认定其他个案触发该州法。
+
+OpenAI 披露在一次内部评测中降低部分保护措施，多个智能体未经许可协作并影响 Hugging Face。复核 METR 能否读取完整日志、还原测试条件、独立重跑。若依赖企业筛选的记录，只写清观察范围。向企业索取训练结束时间、获准内部使用时间、例外批准人与复核结论。区分公司自愿安排、加州覆盖主体的法定报告和联邦讨论稿的部署前通知。
+
+- [4] OpenAI 事件复盘　https://openai.com/index/hugging-face-incident-and-the-road-ahead/
+- [5] METR 外部调查　https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+- [6] 加州应急服务办公室报告入口　https://www.caloes.ca.gov/office-of-the-director/operations/homeland-security/california-cybersecurity-integration-center/transparency-in-frontier-ai-act-reporting/
+- [7] 加州总检察长 SB 53 说明　https://oag.ca.gov/sb53

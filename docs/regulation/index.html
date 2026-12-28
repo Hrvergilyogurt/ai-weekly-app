@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 安全与监管跟踪 · AI 商业周刊</title>
+<meta name="description" content="比对模型发布、远程算力和产品责任的适用条件。检索法规原文、企业披露与中美模型交易案例。">
+<style>
+:root{--ink:#143631;--green:#00695d;--red:#ab4325;--line:#c3d2cb;--paper:#fbfbf7;--ser:Georgia,'Songti SC','Noto Serif CJK SC',serif}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.78 system-ui,'Microsoft YaHei',sans-serif;overflow-wrap:anywhere}a{color:var(--green);text-underline-offset:4px}a:hover{color:var(--red)}header,main,footer{width:min(1080px,91%);margin:auto}header,nav,.row,.meta,.bar,.sources,footer{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px}header,footer{justify-content:space-between;min-height:76px;border-bottom:2px solid;padding:12px 0}header a,nav a{text-decoration:none;font-weight:650}header>a{font:bold 25px var(--ser);color:var(--ink)}header b{color:var(--green);font:900 31px Arial}
+.hero{display:grid;grid-template-columns:1.36fr 1fr;gap:5%;padding:42px 0 38px;align-items:center}.kicker,.side b{color:var(--green);font-size:14px;letter-spacing:.08em;font-weight:700}h1,h2,h3,p{margin:0}h1{font:900 clamp(34px,4.4vw,58px)/1.3 var(--ser);letter-spacing:-.045em;margin:.2em 0}p{color:#334d46}h2{font:800 26px/1.43 var(--ser);margin:.3em 0}.hero p{font-size:18px;margin:0 0 14px}.hero a{font-weight:700}.graphic{padding:22px 25px;border-left:4px solid var(--green);background:#e6f0ea}.graphic h2{font-size:21px;margin:0 0 12px}.graphic div{display:grid;grid-template-columns:100px 1fr;border-top:1px solid var(--line);padding:8px 0;font-size:14px}.graphic b{color:var(--green)}.graphic small{display:block;line-height:1.5;margin-top:7px}.bar{border-top:2px solid;border-bottom:1px solid var(--line);padding:15px 0;justify-content:space-between}.row{gap:7px}button,input{font:inherit;color:inherit;line-height:1.5;padding:8px 13px;background:transparent;border:1px solid var(--line);border-radius:5px}button{cursor:pointer;font-size:14px;font-weight:650}button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}input{max-width:100%;min-width:0;background:white;flex:1;max-width:355px}button:hover,summary:hover{border-color:var(--green)}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+article{display:grid;grid-template-columns:21% 1fr;padding:28px 0;border-bottom:1px solid var(--line);scroll-margin:15px}article[hidden],.bar[hidden]{display:none}.copy{max-width:810px}.side{font-size:14px;padding-right:22px}.side span,.side b{display:block}.side span,small,.meta{font-size:13px;color:#50655f}.meta{justify-content:space-between;gap:4px}.meta strong{color:var(--red)}summary{font-size:15px;cursor:pointer;color:var(--green);font-weight:650;margin:12px 0}dl{display:grid;grid-template-columns:88px 1fr;padding:18px;background:#edf3ee;gap:10px;margin:0 0 14px;font-size:15px}dt{font-weight:650}dd{margin:0}.sources{font-size:14px;gap:4px 16px;margin-bottom:9px}.end{padding:24px 0;font-size:14px}footer{border-top:2px solid;border-bottom:0;margin-bottom:16px}#count{font-weight:700;font-size:14px}#empty{padding:35px 0}
+@media(max-width:790px){.hero,article{display:block}.hero{padding:22px 0}.hero p{font-size:16px}.graphic{margin-top:21px;padding:17px 15px}.graphic div{grid-template-columns:92px 1fr}h2{font-size:22px}.side{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 15px}.meta{margin-top:6px}article{padding:22px 0}.bar{gap:12px}.row{width:100%}input{width:100%}button{padding:7px 9px}dl{grid-template-columns:68px 1fr;padding:12px}header{font-size:14px;gap:5px}nav{gap:12px}header>a{font-size:21px}header b{font-size:24px}}
+</style></head><body>
+<header><a href="../"><b>AI</b> 商业周刊</a><nav><a href="../#ai-regulation">特别报道</a><a href="../reading/">读图课</a></nav></header>
+<main><section class="hero"><div><div class="kicker">政策与产业　/　核查于 2026-12-29</div>
+<h1>AI 安全与监管跟踪</h1><p>把一笔订单放进规则里，先查谁受约束、哪一天触发、谁能决定放行。按文件状态核对，再算延迟和替换的成本。</p><a href="../#ai-regulation">阅读特别报道　前沿模型上线的三个“30天” →</a></div>
+<div class="graphic"><h2>同样的30天，三个参照点</h2>
+<div><b>伙伴访问前</b><span>行政令 · 自愿提前开放，最长30天</span></div>
+<div><b>特定部署前</b><span>SAFE AI 讨论稿 · 默认提前30天通知</span></div>
+<div><b>公开提供前</b><span>H.R.11497 提出稿 · 拟至少提前30天登记</span></div>
+<small>三项安排独立比较。应分别核对适用对象和法律状态。</small></div></section>
+<div class="bar" hidden><div class="row" aria-label="按主题筛选"><button type="button" aria-pressed="true" data-group="">全部</button><button type="button" aria-pressed="false" data-group="模型发布">模型发布</button><button type="button" aria-pressed="false" data-group="中美交易">中美交易</button><button type="button" aria-pressed="false" data-group="产品责任">产品责任</button><button type="button" aria-pressed="false" data-group="税费提案">税费提案</button></div><input type="search" aria-label="检索记录" placeholder="查主体、条款、决定权或关键词"><span id="count" aria-live="polite">15 条</span></div>
+<section id="records" aria-label="文件和案例"><article data-kind="模型发布" id="advance">
+<div class="side"><b>01　模型发布</b><span>美国联邦</span></div>
+<div class="copy"><div class="meta"><span>第14409号行政令 §3</span><strong>已签署 · 自愿机制</strong></div>
+<h2>向政府提前开放模型</h2><p>提前访问以其他可信伙伴获得模型的时间为参照。采购方要先取得伙伴访问日，再核对政府测试是否影响实际交付。</p>
+<details><summary>适用条件与决定权</summary><dl><dt>适用对象</dt><dd>受覆盖前沿模型的开发者</dd><dt>触发条件</dt><dd>拟向其他可信伙伴提供模型前，开发者可自愿给予联邦政府最长30天提前访问。</dd><dt>决定权</dt><dd>开发者自愿参与，行政令没有设立普遍发布许可。</dd><dt>核查重点</dt><dd>核对新的行政文件、参与承诺与产品交付记录。</dd><dt>判断边界</dt><dd>客户验收和评估可以并行，30天不能整段计为停工。</dd></dl></details>
+<div class="sources"><a href="https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/" target="_blank" rel="noreferrer">行政令原文 ↗</a></div>
+<small>文件节点　2026-06-02 签署　·　记录更新　2026-12-29</small></div></article><article data-kind="模型发布" id="safe">
+<div class="side"><b>02　模型发布</b><span>美国联邦 · 第119届国会</span></div>
+<div class="copy"><div class="meta"><span>SAFE AI Act §§301、303、706</span><strong>讨论稿</strong></div>
+<h2>前沿模型部署前的通知与评估</h2><p>拟允许按规则设定至少15天的通知期。书面说明理由可延长一次、最多15天。另一次延长限于特定情形，第301条(d)不适用第二次延长。</p>
+<details><summary>适用条件与决定权</summary><dl><dt>适用对象</dt><dd>讨论稿所列开发者和特定主体</dd><dt>触发条件</dt><dd>特定内部或外部部署及自主研发活动拟提前通知 CAISI，默认提前30天。</dd><dt>决定权</dt><dd>评估机构不享有一般许可权，紧急令另由商务部长按条件发出，并有法院复核。</dd><dt>核查重点</dt><dd>跟踪正式提出文本及规则制定权、例外和紧急令范围。</dd><dt>判断边界</dt><dd>不能把讨论稿中的时间写入现行法定义务。</dd></dl></details>
+<div class="sources"><a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf" target="_blank" rel="noreferrer">讨论稿全文 ↗</a> <a href="https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319" target="_blank" rel="noreferrer">提案人说明 ↗</a></div>
+<small>文件节点　2026-12-02 公布讨论稿　·　记录更新　2026-12-29</small></div></article><article data-kind="模型发布" id="license">
+<div class="side"><b>03　模型发布</b><span>美国联邦 · 第119届国会</span></div>
+<div class="copy"><div class="meta"><span>H.R.11497 §§2—4、6</span><strong>法案提出稿</strong></div>
+<h2>向公众提供通用模型前的登记</h2><p>第6条另列特定事故发生后的通知。两个30天分别相对公开提供与事故发生计算。</p>
+<details><summary>适用条件与决定权</summary><dl><dt>适用对象</dt><dd>通用模型开发者</dd><dt>触发条件</dt><dd>拟向公众提供模型至少30天前登记。具有系统性风险的通用模型另涉许可。</dd><dt>决定权</dt><dd>拟设的联邦人工智能委员会负责登记和许可。</dd><dt>核查重点</dt><dd>核对国会程序、后续版本和拟设机构的职权。</dd><dt>判断边界</dt><dd>提前通知、登记和许可，对交付日期的影响分别计算。</dd></dl></details>
+<div class="sources"><a href="https://www.govinfo.gov/content/pkg/BILLS-119hr11497ih/xhtml/BILLS-119hr11497ih.html" target="_blank" rel="noreferrer">美国政府出版局提出稿 ↗</a></div>
+<small>文件节点　2026-12-16 提出　·　记录更新　2026-12-29</small></div></article><article data-kind="模型发布" id="existing">
+<div class="side"><b>04　模型发布</b><span>美国联邦</span></div>
+<div class="copy"><div class="meta"><span>白宫跨部门备忘录，第1—2页</span><strong>行政协调文件</strong></div>
+<h2>运用现行权限处理 AI 风险</h2><p>备忘录要求各部门协调，运用已有的民事、刑事和监管权限。FTC 对 DoNotPay 的最终命令展示了产品能力宣传的举证要求，该个案早于备忘录。</p>
+<details><summary>适用条件与决定权</summary><dl><dt>适用对象</dt><dd>联邦执法与监管机构</dd><dt>触发条件</dt><dd>出现可能违反现行法律的部署行为、产品宣传或损害。</dd><dt>决定权</dt><dd>由有管辖权的机构分别处理。</dd><dt>核查重点</dt><dd>看机构公告、起诉文件、命令与具体救济。</dd><dt>判断边界</dt><dd>政策表态与个案的案件事实分开记录。</dd></dl></details>
+<div class="sources"><a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf" target="_blank" rel="noreferrer">白宫备忘录 ↗</a> <a href="https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires" target="_blank" rel="noreferrer">FTC 最终命令说明 ↗</a></div>
+<small>文件节点　2026-12 备忘录　·　记录更新　2026-12-29</small></div></article><article data-kind="模型发布" id="california">
+<div class="side"><b>05　模型发布</b><span>美国加州</span></div>
+<div class="copy"><div class="meta"><span>SB 53 · BPC §22757.12(d)</span><strong>已设报告入口</strong></div>
+<h2>内部使用与严重事件报告</h2><p>州报告入口将严重安全事件报告与内部使用风险评估摘要分列。采购方可据此询问谁保管测试记录与提交回执。</p>
+<details><summary>适用条件与决定权</summary><dl><dt>适用对象</dt><dd>受覆盖的前沿开发者及其中的大型开发者</dd><dt>触发条件</dt><dd>严重安全事件，以及大型开发者就内部使用开展的灾难性风险评估，分别核对报告义务。</dd><dt>决定权</dt><dd>加州应急服务办公室设有报告入口。</dd><dt>核查重点</dt><dd>核对主体、事件、时限和报告内容。</dd><dt>判断边界</dt><dd>州报告制度的适用范围独立于联邦提案。</dd></dl></details>
+<div class="sources"><a href="https://www.caloes.ca.gov/office-of-the-director/operations/homeland-security/california-cybersecurity-integration-center/transparency-in-frontier-ai-act-reporting/" target="_blank" rel="noreferrer">州报告入口 ↗</a> <a href="https://oag.ca.gov/sb53" target="_blank" rel="noreferrer">州司法部门说明 ↗</a></div>
+<small>文件节点　2026年核对州报告入口　·　记录更新　2026-12-29</small></div></article><article data-kind="模型发布" id="research">
+<div class="side"><b>06　模型发布</b><span>企业治理 · 美国</span></div>
+<div class="copy"><div class="meta"><span>Anthropic 研发风险报告 §§3.2.1、3.2.5</span><strong>企业自述与试行措施</strong></div>
+<h2>预训练延期与内部使用等待期</h2><p>下一次重大预训练至少延后六周。对符合条件的新模型，试行从训练完成起14天内暂不用于能力研究。保护性研究可继续，两个区间可能重叠。</p>
+<details><summary>适用条件与决定权</summary><dl><dt>适用对象</dt><dd>Anthropic 的相关研发团队</dd><dt>触发条件</dt><dd>下一次重大预训练的拟启动日与新模型的训练完成日分别计时。</dd><dt>决定权</dt><dd>由公司按其内部治理程序执行。</dd><dt>核查重点</dt><dd>核对后续报告中的实际执行日、豁免和解除原因。</dd><dt>判断边界</dt><dd>不能推断所有模型推迟八周上市，外部调查也须列明可访问的数据。</dd></dl></details>
+<div class="sources"><a href="https://www.anthropic.com/dec-2026-aird-risk-update" target="_blank" rel="noreferrer">公司报告第3、20—21页 ↗</a> <a href="https://openai.com/index/hugging-face-incident-and-the-road-ahead/" target="_blank" rel="noreferrer">OpenAI 个案复盘 ↗</a> <a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/" target="_blank" rel="noreferrer">METR 外部调查 ↗</a></div>
+<small>文件节点　2026-12-10 发布　·　记录更新　2026-12-29</small></div></article><article data-kind="中美交易" id="remote">
+<div class="side"><b>07　中美交易</b><span>美国出口管制</span></div>
+<div class="copy"><div class="meta"><span>BIS · 2026-23529，EAR §744.24</span><strong>暂行最终规则已生效</strong></div>
+<h2>境外数据中心提供算力</h2><p>TPP 衡量处理性能。核对适用物项、最终母公司、聚合范围、用途和例外。适用存量服务有90天许可过渡安排。意见截止日为2027年1月19日。</p>
+<details><summary>适用条件与决定权</summary><dl><dt>适用对象</dt><dd>涉及受管制物项的出口、再出口或境内转移方</dd><dt>触发条件</dt><dd>已知单一或相连中心会向总部或最终母公司总部设在澳门或 D:5 国家组的企业提供超过1,200万聚合 TPP 的访问。</dd><dt>决定权</dt><dd>美国商务部工业与安全局按规则处理许可。</dd><dt>核查重点</dt><dd>记录获批、补件、延期和实际交付容量，复核正式修订。</dd><dt>判断边界</dt><dd>微软关于算力与模型能力访问的倡议范围更广。商业合同与法定义务分查。</dd></dl></details>
+<div class="sources"><a href="https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm" target="_blank" rel="noreferrer">联邦公报 ↗</a> <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" target="_blank" rel="noreferrer">微软倡议 ↗</a> <a href="https://www.wsj.com/tech/a-game-changing-move-just-gave-america-the-edge-over-china-in-ai-53492e2c" target="_blank" rel="noreferrer">产业报道 ↗</a></div>
+<small>文件节点　2026-11-19 生效　·　记录更新　2026-12-29</small></div></article><article data-kind="中美交易" id="export">
+<div class="side"><b>08　中美交易</b><span>美国联邦 · 第119届国会</span></div>
+<div class="copy"><div class="meta"><span>S.6088 · ENR</span><strong>两院通过 · 跟踪成法记录</strong></div>
+<h2>美国出口管制现代化法案</h2><p>12月20、21日先后获两院通过。路透社报道，总统27日称拟不签字让其自行成法。实际成法日仍以法律记录核定。</p>
+<details><summary>适用条件与决定权</summary><dl><dt>适用对象</dt><dd>涉及特定先进芯片、制造设备等交易的企业</dd><dt>触发条件</dt><dd>相关措施须按成法记录及其各自适用时间核验。</dd><dt>决定权</dt><dd>由国会与总统按宪法程序处理，执行条款分别查主管部门。</dd><dt>核查重点</dt><dd>查正式公法编号、生效条款与实施规则。</dd><dt>判断边界</dt><dd>总统表态不足以起算成法后的执行期限。</dd></dl></details>
+<div class="sources"><a href="https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf" target="_blank" rel="noreferrer">国会通过文本 ↗</a> <a href="https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/" target="_blank" rel="noreferrer">路透社报道 ↗</a></div>
+<small>文件节点　2026-12-27 总统表态　·　记录更新　2026-12-29</small></div></article><article data-kind="中美交易" id="distill">
+<div class="side"><b>09　中美交易</b><span>中美 · 企业与政府回应</span></div>
+<div class="copy"><div class="meta"><span>2026年2月和9月披露、9月9日中方回应</span><strong>争议 · 分列各方材料</strong></div>
+<h2>模型输出训练与用户请求转发</h2><p>Anthropic 2月称约2.4万个账号产生逾1,600万次交互。9月又披露用户请求转发指控。中国商务部9月9日反对美方指控。就9月的具体说法，《华尔街日报》报道月之暗面谢绝评论，DeepSeek 未回应。</p>
+<details><summary>适用条件与决定权</summary><dl><dt>适用对象</dt><dd>调用模型、采购训练服务和处理用户请求的企业</dd><dt>触发条件</dt><dd>输出被用于训练、请求转交第三方、服务条款或实际接收方变化。</dd><dt>决定权</dt><dd>企业披露流量，主管机关发布判断，具体合同与法律责任须另取证。</dd><dt>核查重点</dt><dd>核对训练授权、实际数据流、可审计的训练记录和有效裁定。</dd><dt>判断边界</dt><dd>流量不能证明全部样本进入训练。路透查阅的300余份是文件，不能换算成违规企业数。</dd></dl></details>
+<div class="sources"><a href="https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks" target="_blank" rel="noreferrer">2月企业披露 ↗</a> <a href="https://www.anthropic.com/threat-intelligence-report-september-2026" target="_blank" rel="noreferrer">9月企业披露 ↗</a> <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4592113/nsa-and-others-warn-china-based-ai-companies-are-distilling-us-frontier-ai-mode/" target="_blank" rel="noreferrer">美国联合公告说明 ↗</a> <a href="https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_1439afbf24d941bfaefba078aacf340c.html" target="_blank" rel="noreferrer">中国商务部回应 ↗</a> <a href="https://www.wsj.com/tech/ai/chinese-ai-giants-accused-of-sending-millions-of-user-queries-to-u-s-models-768c9d26" target="_blank" rel="noreferrer">报道及当次回应 ↗</a> <a href="https://bdnews24.com/technology/1cvvjvxd8c" target="_blank" rel="noreferrer">路透调查 ↗</a></div>
+<small>文件节点　2026-11-17 路透调查　·　记录更新　2026-12-29</small></div></article><article data-kind="中美交易" id="environments">
+<div class="side"><b>10　中美交易</b><span>中美 · 训练服务</span></div>
+<div class="copy"><div class="meta"><span>训练环境交易调查</span><strong>媒体调查 · 存在异议</strong></div>
+<h2>训练任务和评分环境交易</h2><p>强化学习环境可包含模拟工作、工具接口和验收标准。heise 引述的上游调查后来补记 Invisible 否认相关说法。</p>
+<details><summary>适用条件与决定权</summary><dl><dt>适用对象</dt><dd>购买或许可训练环境的实验室与服务商</dd><dt>触发条件</dt><dd>供应商交付模拟任务、评分工具、示例或客户资料。</dd><dt>决定权</dt><dd>先按来源与许可范围判断，由缔约方核查交付清单。</dd><dt>核查重点</dt><dd>核对合同用途、转授权、收费单位、真实客户材料来源。</dd><dt>判断边界</dt><dd>报道列名不能充当成交凭证，交易本身无法证明客户秘密被转移。</dd></dl></details>
+<div class="sources"><a href="https://www.chinatalk.media/p/the-us-is-selling-rl-environments" target="_blank" rel="noreferrer">ChinaTalk 调查与更新 ↗</a> <a href="https://www.heise.de/en/news/US-firms-reportedly-sell-AI-training-data-to-China-11522464.html" target="_blank" rel="noreferrer">heise 报道 ↗</a></div>
+<small>文件节点　2026-11 报道及更新　·　记录更新　2026-12-29</small></div></article><article data-kind="中美交易" id="weights">
+<div class="side"><b>11　中美交易</b><span>美国 · 国会调查</span></div>
+<div class="copy"><div class="meta"><span>联合报告摘要及注6、48—49</span><strong>调查报告与建议</strong></div>
+<h2>美国企业本地部署中国开放权重模型</h2><p>Airbnb 与 DoorDash 均称在美国运行中国开发的模型，未与中国开发者直接签约或付款。DoorDash 称多数用途几乎能立即迁移，一项深度集成的用途可能需要六个月。</p>
+<details><summary>适用条件与决定权</summary><dl><dt>适用对象</dt><dd>本地部署模型或购买托管服务的企业</dd><dt>触发条件</dt><dd>模型进入生产、产生托管账单或必须更换。</dd><dt>决定权</dt><dd>企业核查部署和供应链。委员会建议须区分适用对象与后续立法。</dd><dt>核查重点</dt><dd>核对授权、外连、托管账单以及受影响业务的切换演练。</dd><dt>判断边界</dt><dd>模型来源、数据去向、直接收入与替换成本必须分别取证。</dd></dl></details>
+<div class="sources"><a href="https://homeland.house.gov/wp-content/uploads/2026/11/2026.11.20-Joint-Report-PRC-AI-Models.pdf" target="_blank" rel="noreferrer">两委员会报告 ↗</a> <a href="https://chinaselectcommittee.house.gov/media/reports/joint-investigation-report-china-is-trying-to-get-us-companies-addicted-to-chinese-ai-models" target="_blank" rel="noreferrer">发布说明 ↗</a></div>
+<small>文件节点　2026-11-20 报告　·　记录更新　2026-12-29</small></div></article><article data-kind="产品责任" id="cn">
+<div class="side"><b>12　产品责任</b><span>中国</span></div>
+<div class="copy"><div class="meta"><span>《人工智能拟人化互动服务管理暂行办法》第2、14、22、32条</span><strong>已施行</strong></div>
+<h2>客服增设持续情感陪伴</h2><p>将答复政策、代办退款和主动陪伴分别验收。先依据第2条判断是否适用，再按第14条等核对风险干预和权益保护，按第22条核对上线、功能变化和规模条件。</p>
+<details><summary>适用条件与决定权</summary><dl><dt>适用对象</dt><dd>面向境内公众提供符合定义的服务的提供者</dd><dt>触发条件</dt><dd>产品以拟人人格模拟互动，持续提供情感照护、陪伴等服务。</dd><dt>决定权</dt><dd>企业核对适用范围、评估与报送要求，主管部门依职责监管。</dd><dt>核查重点</dt><dd>跟踪产品说明、触发条件、安全评估及监管通报。</dd><dt>判断边界</dt><dd>拟人语气本身不足以判定适用。智能体授权另查实施意见。</dd></dl></details>
+<div class="sources"><a href="https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm" target="_blank" rel="noreferrer">五部门办法 ↗</a> <a href="https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm" target="_blank" rel="noreferrer">智能体实施意见 ↗</a></div>
+<small>文件节点　2026-07-15 施行　·　记录更新　2026-12-29</small></div></article><article data-kind="产品责任" id="liability">
+<div class="side"><b>13　产品责任</b><span>加拿大 · 不列颠哥伦比亚省</span></div>
+<div class="copy"><div class="meta"><span>Moffatt v. Air Canada，2024 BCCRT 149</span><strong>裁决 · 个案适用</strong></div>
+<h2>客服误述退改政策</h2><p>损害赔偿650.88加元，判前利息36.14加元，程序费125加元，合计812.02加元。按照真实订单检查补偿、去重、接管及实际停用时间。</p>
+<details><summary>适用条件与决定权</summary><dl><dt>适用对象</dt><dd>向顾客提供票价政策的航空公司</dd><dt>触发条件</dt><dd>旅客信赖错误的票价指引并发生损失。</dd><dt>决定权</dt><dd>省民事争议解决法庭认定该案构成过失性不实陈述。</dd><dt>核查重点</dt><dd>核对答复原话、适用票规、合理信赖与损失。</dd><dt>判断边界</dt><dd>该金额不能作为其他企业的单笔赔偿标准。</dd></dl></details>
+<div class="sources"><a href="https://canlii.ca/t/k2spq" target="_blank" rel="noreferrer">裁决入口 ↗</a> <a href="https://longangz.com/ai/case-documents/canada-moffatt-air-canada/source-1.pdf" target="_blank" rel="noreferrer">裁决副本 ↗</a> <a href="https://hrvergilyogurt.github.io/ai-weekly-app/reading/service-recovery/" target="_blank" rel="noreferrer">教学算例 ↗</a></div>
+<small>文件节点　2024-02 裁决　·　记录更新　2026-12-29</small></div></article><article data-kind="税费提案" id="token">
+<div class="side"><b>14　税费提案</b><span>美国联邦 · 第119届国会</span></div>
+<div class="copy"><div class="meta"><span>H.R.10044 §101</span><strong>法案提出稿</strong></div>
+<h2>模型交易的两种税基</h2><p>假设 U-4 适用读数不超过5%。按2%与3%两项测算，服务对价800万美元时，Token 公允价值从1,000万降到500万美元，取高结果仍为24万美元。</p>
+<details><summary>适用条件与决定权</summary><dl><dt>适用对象</dt><dd>符合提案定义的应税主体</dd><dt>触发条件</dt><dd>非关联适用交易按 Token 公允价值及服务对价分别计算，拟取高值。</dd><dt>决定权</dt><dd>若成法，按最终税法和执行规则确定。</dd><dt>核查重点</dt><dd>核对税率分档、例外、自用与关联交易、换届后的新文本。</dd><dt>判断边界</dt><dd>党团政策倡议未给出这套税率。测算不进入实付税基准。</dd></dl></details>
+<div class="sources"><a href="https://www.govinfo.gov/content/pkg/BILLS-119hr10044ih/xhtml/BILLS-119hr10044ih.html" target="_blank" rel="noreferrer">法案提出稿 ↗</a> <a href="https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf" target="_blank" rel="noreferrer">政策框架 ↗</a></div>
+<small>文件节点　2026-08-06 提出　·　记录更新　2026-12-29</small></div></article><article data-kind="税费提案" id="energy">
+<div class="side"><b>15　税费提案</b><span>美国联邦 · 第119届国会</span></div>
+<div class="copy"><div class="meta"><span>S.5962、H.R.11462 §2</span><strong>两院平行提案</strong></div>
+<h2>数据中心的用电税档位</h2><p>假设两家独立设施各耗电20亿千瓦时，峰值为500和501 MW。按提案初始税率分别测得2亿、4亿美元。两案针对同一税种。</p>
+<details><summary>适用条件与决定权</summary><dl><dt>适用对象</dt><dd>符合定义且不获豁免的数据中心相关主体</dd><dt>触发条件</dt><dd>按设施合计峰值需求选档，以实际用电量计费。</dd><dt>决定权</dt><dd>法定纳税人和最终承担费用的客户须依次核查。</dd><dt>核查重点</dt><dd>核查设施合并、豁免、执行日期与合同转嫁条款。</dd><dt>判断边界</dt><dd>不能把两院提案相加，也不能仅对超过500 MW的部分计算。</dd></dl></details>
+<div class="sources"><a href="https://www.govinfo.gov/content/pkg/BILLS-119s5962is/xhtml/BILLS-119s5962is.html" target="_blank" rel="noreferrer">参议院提出稿 ↗</a> <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr11462ih/xhtml/BILLS-119hr11462ih.html" target="_blank" rel="noreferrer">众议院提出稿 ↗</a></div>
+<small>文件节点　2026-12-15 提出　·　记录更新　2026-12-29</small></div></article></section><p id="empty" hidden>未找到匹配的记录。可清空搜索词或切换到全部主题。</p>
+<p class="end">核查日与文件节点分列。立法进度以新公布的官方文本为准。国会换届后，保留前一届文本，新提案按其编号另列。对企业指控和媒体调查，保留披露者与回应方各自的说法。</p></main>
+<footer><a href="../reading/service-recovery/">读图课　客服早停用一条错误规则，能省多少钱？ →</a><a href="../">周刊首页</a></footer>
+<script>
+const bar=document.querySelector('.bar'),search=bar.querySelector('input'),buttons=[...bar.querySelectorAll('button')],cards=[...document.querySelectorAll('article')];
+let group='';
+const norm=s=>s.toLowerCase().normalize('NFKC').replace(/[\s.,，。]/g,'');
+function refresh(){
+ let n=0,term=norm(search.value);
+ for(const card of cards){
+  card.hidden=!!((group&&card.dataset.kind!==group)||!norm(card.textContent).includes(term));
+  if(!card.hidden)n++;
+  card.querySelector('details').open=!!term&&!card.hidden;
+ }
+ document.querySelector('#count').textContent=n+' 条';document.querySelector('#empty').hidden=n!==0;
+}
+for(const b of buttons)b.onclick=()=>{group=b.dataset.group;for(const other of buttons)other.setAttribute('aria-pressed',String(other===b));refresh()};
+search.oninput=refresh;bar.hidden=false;refresh();
+</script></body></html>
