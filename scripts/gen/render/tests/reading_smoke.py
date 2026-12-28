@@ -32,8 +32,12 @@ def browser(out,tmp):
         check($('#interpret').textContent.includes('新增缺口 1 亿'),'counterfactual');
         change('#budget',0);gap(1.5);change('#held',4);
         check($('#readout').textContent.includes('超限'),'limit');
-        $('figure .aiw-expand').click();
-        check($('dialog[open] img').alt,'zoom');$('dialog [data-exit]').click();
+        check(document.querySelectorAll('figure .aiw-expand').length===2,'zoom controls');
+        for(const button of document.querySelectorAll('figure .aiw-expand')){
+          button.click();
+          check($('dialog[open] img').alt===button.closest('figure').querySelector('img').alt,'zoom');
+          $('dialog[open] [data-exit]').click();
+        }
       } else if($('#model')){
         check($('#saving').textContent==='24,000','default saving');
         $('#minutes').value=30;
