@@ -23,6 +23,17 @@ def browser(out,tmp):
         check(document.querySelectorAll('.entry:not([hidden])').length===2,'filter');
         $('.filters button[data-topic=""]').click();
         check(document.querySelectorAll('.entry:not([hidden])').length>=5,'reset');
+      } else if($('#swiss')){
+        const change=(id,v)=>{let el=$(id);el.value=v;el.dispatchEvent(new Event('input',{bubbles:true}));};
+        const gap=v=>check($('#gap').textContent==='本地订单缺口 '+v+' 亿瑞郎','allocation '+v);
+        check([...document.querySelectorAll('figure img')].filter(x=>x.naturalWidth===720).length===2,'two figures');
+        gap(0.5);change('#ceiling',2);gap(0);$('#restart').click();gap(0.5);
+        change('#budget',3.5);gap(0);change('#budget',1);gap(1.5);
+        check($('#interpret').textContent.includes('新增缺口 1 亿'),'counterfactual');
+        change('#budget',0);gap(1.5);change('#held',4);
+        check($('#readout').textContent.includes('超限'),'limit');
+        $('figure .aiw-expand').click();
+        check($('dialog[open] img').alt,'zoom');$('dialog [data-exit]').click();
       } else if($('#model')){
         check($('#saving').textContent==='24,000','default saving');
         $('#minutes').value=30;

@@ -33,7 +33,11 @@ def miniature(slug):
     def bar(x,y,w,h,color):return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="2" fill="{color}"/>'
     def dot(x,y,r,c):return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}"/>'
     art=''
-    if slug=='wafer-to-package':
+    if slug=='swiss-credit':
+        for i,(w,c) in enumerate([(258,red),(223,green),(179,green),(85,green),(81,green),(49,green),(40,green)]):
+            art+=bar(26,9+18*i,w,12,c)
+        art+=bar(22,4,2,130,ink)
+    elif slug=='wafer-to-package':
         art+=f'<circle cx="72" cy="69" r="64" stroke="{ink}" stroke-width="3"/>'
         for i in range(-6,7):
             for j in range(-6,7):
