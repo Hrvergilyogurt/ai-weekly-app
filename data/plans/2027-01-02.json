@@ -118,21 +118,41 @@
       "workingTitle": "软件资产估值终须回归现金流"
     },
     {
-      "angle": "聚焦PJM拍卖缺口后的大负荷电价争议。正方主张推行非坚强接入并强制算力自建调峰电源；反方强调大负荷促进电网长期资本开支，行政干预将破坏电力现货市场定价效率。",
+      "angle": "聚焦Token单价下行究竟触发杰文斯悖论增收还是压缩收入利润。正方：OpenRouter年内均价降84%、付费量增至52倍、周支出增至8.4倍；智能体蜂群、多模态与训练升级具跨量级消耗，微软2025初退租2GW后补租证伪线性外推。反方：秋季弹性趋近1；Anthropic招股书披露Q3降价致计算毛利率52%降至42%，未来基建承诺约8,954亿美元；METR（12/22）警示人类难以监控蜂群且企业改造摩擦高企。只呈论据不站队。",
       "chart_ideas": [],
       "flexibility": "adaptable",
-      "module": "课程模块二 · 2.2；模块六 · 6.3、6.10",
-      "notes": "暂保留本辩题（咬合本期PJM 16.3GW缺口）；锁稿前可与 #16 衍生题《开源大模型该设登记门槛吗？》二选一。只呈论据不站队。",
+      "module": "课程模块二 · 2.6；模块三 · 3.3；模块四 · 4.5、4.6",
+      "notes": "据陈龙/为溪《Token通缩的商业经济学》提炼，严守factcheck§5四条红线：①二级观点严标〔媒体转述/第三方估算〕；②Anthropic市值区分基础2.10万亿与完全稀释；③OpenRouter秋季4/6周窗核原图，Vera Rubin 5.4x/MW标DeepSeek R1测算；④METR正反并用（含监控盲区）。严禁投票按钮/站队。",
       "section": "辩论",
       "sources": [
         {
-          "label": "T&D World：PJM容量拍卖与数据中心负荷激增（2026-12-22）",
+          "label": "OpenRouter：State of AI 2026 年度调用报告（2026-12-08）",
+          "level": "第三方可核实",
+          "url": "https://openrouter.ai/state-of-ai/2026"
+        },
+        {
+          "label": "METR：Anthropic 内部对齐评估报告（2026-12-22）",
+          "level": "第三方可核实",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+        },
+        {
+          "label": "SemiAnalysis：Vera Rubin NVL72 vs GB200 推理 TCO 与性能测算（2026-07-23）",
+          "level": "第三方估算",
+          "url": "https://newsletter.semianalysis.com/p/vera-rubin-nvl72-vs-gb200-nvl72-inference"
+        },
+        {
+          "label": "Anthropic PBC：IPO 最终招股书 Form 424(b)(4)（SEC CIK 2130357，2026-11-18）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+        },
+        {
+          "label": "FinancialSense：Cheaper Tokens, Thinner Moats（2026-12-11）",
           "level": "媒体转述",
-          "url": "https://www.tdworld.com/reliability-and-resiliency/news/55427092/pjm-hits-record-163-gw-capacity-shortfall-against-reliability-target-in-2029-2030-wholesale-auction-as-prices-hit-federal-cap"
+          "url": "https://www.financialsense.com/blog/21892/cheaper-tokens-thinner-moats-jevons-paradox-and-ai-concerns"
         }
       ],
       "target_chars": 3500,
-      "workingTitle": "算力并网成本该由谁出资？"
+      "workingTitle": "Token通缩：增收还是压低账本？"
     },
     {
       "angle": "对照S. 6088终稿（参院一致同意、众院331–0且101未投票；12/27特朗普不签字待约1/1自然生效），拆解21,000 TPP禁售与1,200万 TPP远程访问许可边界，严分即行条款、待定规则与待生效状态。",
@@ -563,7 +583,7 @@
     "target_chars": 7500,
     "workingTitle": "芯片出口管制与算力融资风险"
   },
-  "editorialNotes": "【第11期（2027-01-02）周一初审修订｜状态保持 draft，暂不锁稿】1. 四项口径隔离门禁：① S. 6088 截至 12/27 系参院一致同意、众院 331–0（101 未投票）通过，特朗普公开表态不签字但让其满 10 日（约 2027-01-01，不含周日）自动生效；严分国会通过、不签字待自然生效、已生效（核实公法编号）与规则制定；中美 12/23–24 确认休战拟延至 2027-07-10，但 1/10 到期原公告的续期法律文件待发，勿写已生效。② Databricks（2,360 亿美元）与 OpenAI（传 1.25 万亿美元）须注明投前/投后未确认，且 Databricks 80 亿美元为 revenue run-rate（非 ARR）；OpenAI 全年烧钱 450 亿美元标〔媒体转述〕。③ Aivres 48.7 亿美元严标〔媒体转述〕（底单未取得），与纽约时报 56 亿美元区间重叠禁止相加；司法部起诉仅针对三名个人。④ #11/#12 严禁重复第 10 期已写的投票梗概与英伟达「三桶钱」总账；#15 与拟排第 12 期 #29 保持隔离。2. 标题与栏目修正：全刊 28 篇主标题统一收紧至 20 字符以内（汉字 ≤16）；#10《谁买走了程序员的下一步？》回归 TOPIC_POOL #11 并购与生态控制权锁定内容；#14 修正为试运行第 2 期；#18 独角兽由 Databricks 替换为 Physical Intelligence（避开第 10 期撞题）；#19 人物修正为真实 PJM COO 斯图·布雷斯勒（Stu Bresler）；#22 企业案例由 Nscale 替换为《管制下的亚洲算力账》（#14 摩根士丹利东盟调研）。3. 每周要闻快讯：#01 直接采纳 data/plans/2027-01-02.briefs.md 两条 150 字资本市场快讯（Anthropic 上市满月无三大主体评级与 170 亿芯片债早期谈判、OpenAI 保密递表与芯片贷压至 3 年）。4. 辩论备选：#07 暂保留《算力并网成本该由谁出资？》，锁稿前可与 #16 衍生题《开源大模型该设登记门槛吗？》二选一。",
+  "editorialNotes": "【第11期（2027-01-02）周一初审修订｜状态保持 draft，暂不锁稿】1. 四项口径隔离门禁：① S. 6088 截至 12/27 系参院一致同意、众院 331–0（101 未投票）通过，特朗普公开表态不签字但让其满 10 日（约 2027-01-01，不含周日）自动生效；严分国会通过、不签字待自然生效、已生效（核实公法编号）与规则制定；中美 12/23–24 确认休战拟延至 2027-07-10，但 1/10 到期原公告的续期法律文件待发，勿写已生效。② Databricks（2,360 亿美元）与 OpenAI（传 1.25 万亿美元）须注明投前/投后未确认，且 Databricks 80 亿美元为 revenue run-rate（非 ARR）；OpenAI 全年烧钱 450 亿美元标〔媒体转述〕。③ Aivres 48.7 亿美元严标〔媒体转述〕（底单未取得），与纽约时报 56 亿美元区间重叠禁止相加；司法部起诉仅针对三名个人。④ #11/#12 严禁重复第 10 期已写的投票梗概与英伟达「三桶钱」总账；#15 与拟排第 12 期 #29 保持隔离。2. 标题与栏目修正：全刊 28 篇主标题统一收紧至 20 字符以内（汉字 ≤16）；#10《谁买走了程序员的下一步？》回归 TOPIC_POOL #11 并购与生态控制权锁定内容；#14 修正为试运行第 2 期；#18 独角兽由 Databricks 替换为 Physical Intelligence（避开第 10 期撞题）；#19 人物修正为真实 PJM COO 斯图·布雷斯勒（Stu Bresler）；#22 企业案例由 Nscale 替换为《管制下的亚洲算力账》（#14 摩根士丹利东盟调研）。3. 每周要闻快讯：#01 直接采纳 data/plans/2027-01-02.briefs.md 两条 150 字资本市场快讯（Anthropic 上市满月无三大主体评级与 170 亿芯片债早期谈判、OpenAI 保密递表与芯片贷压至 3 年）。4. 辩论定题：#07 已按主编确认更新为《Token通缩：增收还是压低账本？》（据陈龙/为溪长文提炼，严守 factcheck §5 四条红线，只呈论据不站队），当前继续保持 draft 不锁稿。",
   "generated": {
     "at": "2026-12-28T08:10:27Z",
     "by": "AI商业周刊（自动采编）"
@@ -627,7 +647,7 @@
     "chartsAsOf": "2026年12月28日",
     "factcheck": {
       "path": "data/plans/2027-01-02.factcheck.md",
-      "sha256": "3204f16ab31d5e1d1204a95600603523afb1cf79ac7a28d538d996d3c9312c83"
+      "sha256": "9b7c7e6070d816c99736ff919a995ab655f22791d057f465ddb33b732ff15bfa"
     },
     "materials": {
       "briefs": [
@@ -906,7 +926,7 @@
   },
   "status": "draft",
   "theme": "出口管制法案待自然生效与英伟达评级下调交织，算力链迎跨境合规与融资利差双重考验",
-  "updatedAt": "2026-12-28T21:09:32+08:00",
+  "updatedAt": "2026-12-28T23:14:57+08:00",
   "weekRange": "12月26日—1月1日",
   "weeklyGuidance": {
     "aheadSchedule": [
