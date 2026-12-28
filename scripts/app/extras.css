@@ -45,7 +45,8 @@ section.cover#lv-top{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-
 section.cover#lv-top>div{grid-column:1;grid-row:1;min-width:0}
 section.cover#lv-top>.liv-cvart{grid-column:2;grid-row:1;margin:0}
 section.cover#lv-top>.liv-cvart img{padding:0;width:100%;max-height:440px;object-fit:contain;background:#f9f4ec;border:1px solid rgba(18,27,34,.12);border-radius:4px;box-shadow:0 12px 30px rgba(18,27,34,.08),0 2px 6px rgba(18,27,34,.04)}
-section.cover h1{font-size:clamp(30px,3.8vw,48px);line-height:1.18;margin:10px 0 14px}
+section.cover h1{font-size:clamp(30px,3.8vw,48px);line-height:1.18;margin:10px 0 14px;text-wrap:auto}
+section.cover h1 .cv-lead,section.cover h1 .cv-sub{display:block}
 section.cover .deck{font-size:17px;line-height:1.8;margin:0 0 18px}
 section.cover .cover-meta{margin-bottom:18px}
 section.cover .cover-note{margin-top:16px}
