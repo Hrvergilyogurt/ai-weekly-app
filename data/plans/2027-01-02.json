@@ -1,0 +1,969 @@
+{
+  "columns": [
+    {
+      "angle": "对标《经济学人》This Week，按产品与模型、产业动态、资本市场、监管政策四大板块，梳理8至12条高密度一手事实，严格标注发布版本事实，不推断未证实性能。",
+      "chart_ideas": [],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.5、2.6；模块三 · 3.3",
+      "section": "每周要闻",
+      "sources": [
+        {
+          "label": "OpenAI：可编辑三维动画研究预览发布（2026-12-23）",
+          "level": "企业披露",
+          "url": "https://openai.com/index/animating-worlds/"
+        },
+        {
+          "label": "AWS：Bedrock AgentCore接入第三方安全护栏（2026-12-23）",
+          "level": "企业披露",
+          "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+        },
+        {
+          "label": "GitHub：vLLM发布v0.36.0版本（2026-12-25）",
+          "level": "第三方可核实",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+        }
+      ],
+      "target_chars": 3000,
+      "workingTitle": "本周全球 AI 产业全景速览"
+    },
+    {
+      "angle": "主标题凝练平实。深度交叉分析美S. 6088法案法定化进程与标普降级英伟达长期评级至AA-事件，分拆1,180亿美元担保结构，推演二线算力租赁与跨境机房融资成本变化。",
+      "chart_ideas": [
+        "S. 6088立法流程与MATCH条款150天行政磋商机制表",
+        "英伟达1,180亿美元表外对外担保结构穿透分拆图",
+        "标普评级调整与主要AI概念债券利差变动趋势图",
+        "全球主要二线云算力项目融资与抵押率分布图"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.8、2.11；模块四 · 4.6、4.10",
+      "section": "封面故事",
+      "sources": [
+        {
+          "label": "美国国会：S. 6088出口管制法案送签原件（2026-12-22）",
+          "level": "第三方可核实",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+        },
+        {
+          "label": "财富杂志：英伟达1180亿美元担保与标普评级下调（2026-12-24）",
+          "level": "媒体转述",
+          "url": "https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/"
+        }
+      ],
+      "target_chars": 7200,
+      "workingTitle": "芯片出口管制与算力融资风险"
+    },
+    {
+      "angle": "评述标普下调英伟达评级至AA-的审计逻辑。指出工业级企业的信用评级最终锚定内控流程、董事会治理与监管合规风险，而非账面利润与单季出货规模。",
+      "chart_ideas": [],
+      "flexibility": "fixed",
+      "module": "课程模块四 · 4.6、4.10",
+      "section": "社论",
+      "sources": [
+        {
+          "label": "财富杂志：标普下调英伟达评级核心原因解析（2026-12-24）",
+          "level": "媒体转述",
+          "url": "https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/"
+        }
+      ],
+      "target_chars": 1500,
+      "workingTitle": "信用评级不问信仰只看控制"
+    },
+    {
+      "angle": "从S. 6088法案MATCH条款切入，论证将长臂管辖推至极限后，在光刻机零备件与跨境机房审计上必然面临盟友磋商博弈与高额执行成本。",
+      "chart_ideas": [],
+      "flexibility": "adaptable",
+      "module": "课程模块二 · 2.11；模块六 · 6.8",
+      "section": "社论",
+      "sources": [
+        {
+          "label": "Baker McKenzie：出口管制法案全球影响分析（2026-12-22）",
+          "level": "第三方可核实",
+          "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/"
+        }
+      ],
+      "target_chars": 1400,
+      "workingTitle": "域外管制不可替代盟友协同"
+    },
+    {
+      "angle": "针对PJM拍卖出现的16.3吉瓦缺口与触顶限价，指出数据中心基建必须承担电网坚强性对价，不能将基础负荷扩张的外部性单向甩给居民电网。",
+      "chart_ideas": [],
+      "flexibility": "adaptable",
+      "module": "课程模块二 · 2.2；模块六 · 6.10",
+      "section": "社论",
+      "sources": [
+        {
+          "label": "T&D World：PJM容量拍卖价格触顶与供电缺口（2026-12-22）",
+          "level": "媒体转述",
+          "url": "https://www.tdworld.com/reliability-and-resiliency/news/55427092/pjm-hits-record-163-gw-capacity-shortfall-against-reliability-target-in-2029-2030-wholesale-auction-as-prices-hit-federal-cap"
+        }
+      ],
+      "target_chars": 1600,
+      "workingTitle": "容量拍卖警示算力供电现实"
+    },
+    {
+      "angle": "针对企业级AI采购由席位买断转向调用量考核的趋势，指出依靠免费智能体捆绑的软件商业模式难以长期维持高倍数ARR估值溢价。",
+      "chart_ideas": [],
+      "flexibility": "adaptable",
+      "module": "课程模块三 · 3.6；模块四 · 4.3",
+      "section": "社论",
+      "sources": [
+        {
+          "label": "PitchBook：AI个人助手与平台捆绑竞争研报（2026-12-11）",
+          "level": "第三方估算",
+          "url": "https://pitchbook.com/news/reports/q4-2026-ai-personal-assistants-who-wins-when-the-platforms-build-their-own"
+        }
+      ],
+      "target_chars": 1300,
+      "workingTitle": "软件资产估值终须回归现金流"
+    },
+    {
+      "angle": "聚焦PJM拍卖缺口后的大负荷电价争议。正方主张推行非坚强接入并强制算力自建调峰电源；反方强调大负荷促进电网长期资本开支，行政干预将破坏电力现货市场定价效率。",
+      "chart_ideas": [],
+      "flexibility": "adaptable",
+      "module": "课程模块二 · 2.2；模块六 · 6.3、6.10",
+      "section": "辩论",
+      "sources": [
+        {
+          "label": "T&D World：PJM容量拍卖与数据中心负荷激增（2026-12-22）",
+          "level": "媒体转述",
+          "url": "https://www.tdworld.com/reliability-and-resiliency/news/55427092/pjm-hits-record-163-gw-capacity-shortfall-against-reliability-target-in-2029-2030-wholesale-auction-as-prices-hit-federal-cap"
+        }
+      ],
+      "target_chars": 3500,
+      "workingTitle": "算力并网成本该由谁出资？"
+    },
+    {
+      "angle": "对照法案条文，拆解ECRA新增条款中关于21,000 TPP算力门槛禁售与1,200万 TPP远程机房访问许可的条文边界，分清即行条款与行政规则制定授权范围。",
+      "chart_ideas": [],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.8、2.11；模块六 · 6.8",
+      "section": "热点话题",
+      "sources": [
+        {
+          "label": "美国国会：S. 6088法案官方送签文本（2026-12-22）",
+          "level": "第三方可核实",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+        },
+        {
+          "label": "Kelley Drye：出口管制现代化法案对企业合规要求（2026-12-23）",
+          "level": "第三方可核实",
+          "url": "https://www.kelleydrye.com/viewpoints/client-advisories/congress-sends-ai-chip-export-control-package-to-the-president-what-the-export-controls-modernization-act-means-for-your-business"
+        }
+      ],
+      "target_chars": 2600,
+      "workingTitle": "S. 6088 文本拆解：从直接出口到远程租用"
+    },
+    {
+      "angle": "深入分析PJM官方披露的131,466兆瓦实际采购量与16,313兆瓦可靠性缺口，梳理337.83美元/MW·日的联邦核准价格上限机制，厘清负荷预测模型与极端天气预留裕度。",
+      "chart_ideas": [],
+      "flexibility": "adaptable",
+      "module": "课程模块二 · 2.2；模块四 · 4.5",
+      "section": "热点话题",
+      "sources": [
+        {
+          "label": "T&D World：PJM容量拍卖出清价触及联邦上限（2026-12-22）",
+          "level": "媒体转述",
+          "url": "https://www.tdworld.com/reliability-and-resiliency/news/55427092/pjm-hits-record-163-gw-capacity-shortfall-against-reliability-target-in-2029-2030-wholesale-auction-as-prices-hit-federal-cap"
+        }
+      ],
+      "target_chars": 2500,
+      "workingTitle": "PJM 2029/2030 容量拍卖：缺口与限价"
+    },
+    {
+      "angle": "承接选题池#11锁定深度。追踪软件工程中从需求文档到单元测试的代码智能体采购现状。以企业IT研发账本中的外包支出、初级工程师招聘流量、代码审查工时与缺陷返工率为抓手，算清真实ROI。",
+      "chart_ideas": [
+        "企业软件工程人均研发与复核工时分配变迁图",
+        "代码智能体采纳率与后续缺陷修复成本变动曲线"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块三 · 3.5；模块六 · 6.1；模块七 · 7.4",
+      "section": "深度",
+      "sources": [
+        {
+          "label": "PitchBook：2026年开发者生产力与个人助手商业模式研报（2026-12-11）",
+          "level": "第三方估算",
+          "url": "https://pitchbook.com/news/reports/q4-2026-ai-personal-assistants-who-wins-when-the-platforms-build-their-own"
+        }
+      ],
+      "target_chars": 5200,
+      "workingTitle": "谁买走了程序员的下一步？"
+    },
+    {
+      "angle": "承接选题池#13锁定深度。严守司法起诉针对三名个人而非公司的证据边界，比对贸易监测数据，杜绝区间重叠数据相加；拆解东南亚机房在S. 6088送签后的KYC穿透、硬件溯源与租赁资质审计账本。",
+      "chart_ideas": [
+        "东南亚先进算力进口与中转机房审计路径图",
+        "跨境算力租赁穿透合规与硬件溯源流程图"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.8、2.11；模块四 · 4.6",
+      "section": "深度",
+      "sources": [
+        {
+          "label": "Baker McKenzie：出口管制现代化法案针对中转机房的穿透监管（2026-12-22）",
+          "level": "第三方可核实",
+          "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/"
+        }
+      ],
+      "target_chars": 5500,
+      "workingTitle": "从 Aivres 到东南亚机房：芯片灰区合规审计"
+    },
+    {
+      "angle": "承接选题池#12。聚焦光刻机存量维护账本。严守23%仅为ASML三季度系统销售额中国占比的口径约束，将瑞穗估算的约345台在华浸没式DUV严格标为情景推算；按MATCH法案150天磋商期展开四类情景压力测试。",
+      "chart_ideas": [
+        "ASML历季对华销售分类结构变化图（系统 vs 维保）",
+        "MATCH条款下四类情景在华存量光刻设备备件保障推演表"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.3、2.11",
+      "section": "行业分析",
+      "sources": [
+        {
+          "label": "Kelley Drye：国会AI芯片出口管制法案对外国设备商影响（2026-12-23）",
+          "level": "第三方可核实",
+          "url": "https://www.kelleydrye.com/viewpoints/client-advisories/congress-sends-ai-chip-export-control-package-to-the-president-what-the-export-controls-modernization-act-means-for-your-business"
+        }
+      ],
+      "target_chars": 4200,
+      "workingTitle": "DUV 在华装机维护与供应链四情景测试"
+    },
+    {
+      "angle": "以博通披露的单季223亿美元AI业务收入及最新指引为线索，拆解北美超大规模云厂商在标准GPU与自研ASIC之间的资本开支分配，对比通用芯片高溢价与定制芯片长周期的资金回报率。",
+      "chart_ideas": [
+        "北美头部云厂商定制ASIC与标准GPU资本开支结构图",
+        "标准GPU与定制ASIC全生命周期单Token推理成本对比表"
+      ],
+      "flexibility": "adaptable",
+      "module": "课程模块二 · 2.3；模块四 · 4.5、4.9",
+      "section": "资本市场",
+      "sources": [
+        {
+          "label": "PitchBook：2027年AI年度展望与芯片多元化投资逻辑（2026-11-23）",
+          "level": "第三方估算",
+          "url": "https://pitchbook.com/news/reports/2027-artificial-intelligence-outlook-generational-opportunities-emerge-our-top-12-investment-ideas"
+        }
+      ],
+      "target_chars": 3400,
+      "workingTitle": "科技巨头自研芯片的财务分拆：博通与定制 ASIC"
+    },
+    {
+      "angle": "试运行第4期。分本周结论、Capex追踪、光互连验证、业绩与定价、判断修订、下期验证6大模块。追踪单季2000亿资本开支匹配度，修订HYP-2026-CLOUD-04关于二线新云跨境无限制转租获取套利空间的假设。",
+      "chart_ideas": [],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.1、2.3；模块四 · 4.5、4.6",
+      "section": "AI算力产业链投资观察",
+      "sources": [
+        {
+          "label": "财富杂志：标普下调英伟达评级对AI产业链融资利差影响（2026-12-24）",
+          "level": "媒体转述",
+          "url": "https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/"
+        }
+      ],
+      "target_chars": 3800,
+      "workingTitle": "AI算力产业链投资观察（第11期）：交付兑现、合规审查与利差分化"
+    },
+    {
+      "angle": "基于美光FY27 Q1财报披露的636.1亿美元营收与250亿美元纽约封装基地投资，审视存储厂商如何通过锁定头部科技客户长期长约平衡资本开支，核对常规DRAM与HBM的产能挤压。",
+      "chart_ideas": [
+        "美光资本开支与合同负债变动趋势图"
+      ],
+      "flexibility": "adaptable",
+      "module": "课程模块二 · 2.3；模块四 · 4.5",
+      "section": "公司观察",
+      "sources": [
+        {
+          "label": "PitchBook：2027年AI产业链硬件资本开支展望（2026-11-23）",
+          "level": "第三方估算",
+          "url": "https://pitchbook.com/news/reports/2027-artificial-intelligence-outlook-generational-opportunities-emerge-our-top-12-investment-ideas"
+        }
+      ],
+      "target_chars": 2600,
+      "workingTitle": "美光科技：HBM 长期照付不议合同的资产负债表边界"
+    },
+    {
+      "angle": "以AWS Bedrock AgentCore正式集成Check Point、Netskope、SentinelOne等多方护栏为抓手，拆解大型云服务商如何通过构建安全网关抽取调度服务费，以及企业在模型调用中的合规防御开销。",
+      "chart_ideas": [
+        "AgentCore智能体流量路由与多层安全护栏架构图"
+      ],
+      "flexibility": "adaptable",
+      "module": "课程模块二 · 2.5；模块七 · 7.4；模块八 · 8.5",
+      "section": "公司观察",
+      "sources": [
+        {
+          "label": "AWS：在Bedrock AgentCore中引入第三方护栏（2026-12-23）",
+          "level": "企业披露",
+          "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+        }
+      ],
+      "target_chars": 2500,
+      "workingTitle": "亚马逊云科技：AgentCore 与多方合规护栏的商业抽成"
+    },
+    {
+      "angle": "承接选题池#34。梳理赛富时拟收购Noma、ServiceNow收购Armis及F5收购Zenity等并购案，核算企业级软件巨头收购AI安全与智能体护栏后的营收协同，检验高ARR增幅能否转化为经营性现金流。",
+      "chart_ideas": [
+        "头部企业软件巨头AI安全并购估值倍数与整合周期对照表"
+      ],
+      "flexibility": "adaptable",
+      "module": "课程模块四 · 4.3、4.8；模块八 · 8.5",
+      "section": "公司观察",
+      "sources": [
+        {
+          "label": "CB Insights：赛富时并购潮与AI安全独角兽整合分析（2026-12-18）",
+          "level": "第三方估算",
+          "url": "https://www.cbinsights.com/research/salesforce-shopping-spree-acquisition-predictions/"
+        }
+      ],
+      "target_chars": 2700,
+      "workingTitle": "赛富时：AI 安全并购标的整合与现金流复核"
+    },
+    {
+      "angle": "拆解Databricks突破80亿美元年化经常性收入的业务构成，对比Snowflake，分析企业客户在清洗自建模型训练数据与运行湖仓一体计算时的实际单位存储与计算成本账本。",
+      "chart_ideas": [],
+      "flexibility": "fixed",
+      "module": "课程模块三 · 3.4；模块四 · 4.8、4.12",
+      "section": "本周独角兽",
+      "sources": [
+        {
+          "label": "CB Insights：2026年全球风险投资盘点与AI软件独角兽格局（2026-12-14）",
+          "level": "第三方估算",
+          "url": "https://www.cbinsights.com/research/briefing/webinar-venture-trends-q4-2026/"
+        }
+      ],
+      "target_chars": 3100,
+      "workingTitle": "Databricks：80 亿美元 ARR 背后的统一数据湖仓成本"
+    },
+    {
+      "angle": "围绕PJM运行主管与市场监管层在面对16.3吉瓦可靠性缺口时的机制设计抉择，拆解其在平衡传统煤电退役节奏、新能源并网滞后与数据中心新增负荷之间的博弈历史。",
+      "chart_ideas": [],
+      "flexibility": "adaptable",
+      "module": "课程模块二 · 2.2；模块六 · 6.10",
+      "section": "人物",
+      "sources": [
+        {
+          "label": "T&D World：PJM容量拍卖严重缺口引发监管层反思（2026-12-22）",
+          "level": "媒体转述",
+          "url": "https://www.tdworld.com/reliability-and-resiliency/news/55427092/pjm-hits-record-163-gw-capacity-shortfall-against-reliability-target-in-2029-2030-wholesale-auction-as-prices-hit-federal-cap"
+        }
+      ],
+      "target_chars": 4200,
+      "workingTitle": "乔恩·考奇：PJM 电力市场设计者的容量博弈"
+    },
+    {
+      "angle": "客观记录年末核心产业读数：全国日均词元消耗量逼近1200万亿枚、PJM容量拍卖出清价触及337.83美元/MW·日、主要云厂商RPO履约周期、先进制程投片周期与二线机房交付账期。",
+      "chart_ideas": [],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.1；模块四 · 4.11",
+      "section": "AI 进程",
+      "sources": [
+        {
+          "label": "T&D World：PJM容量拍卖价格走势（2026-12-22）",
+          "level": "媒体转述",
+          "url": "https://www.tdworld.com/reliability-and-resiliency/news/55427092/pjm-hits-record-163-gw-capacity-shortfall-against-reliability-target-in-2029-2030-wholesale-auction-as-prices-hit-federal-cap"
+        }
+      ],
+      "target_chars": 2400,
+      "workingTitle": "2026 岁末硬件与算力五环读数"
+    },
+    {
+      "angle": "基于CB Insights研报，分析YC 2026秋季批次239家入选企业中涉足物理世界产品占比约六分之一的商业逻辑；对比整机制造的高Capex，拆解仿真平台与触觉数据集初创的早期现金流模型。",
+      "chart_ideas": [],
+      "flexibility": "adaptable",
+      "module": "课程模块五 · 5.5；模块四 · 4.8",
+      "section": "创业观察",
+      "sources": [
+        {
+          "label": "CB Insights：YC 2026秋季批次拆解与物理AI升温（2026-12-18）",
+          "level": "第三方估算",
+          "url": "https://www.cbinsights.com/research/y-combinator-fall-2026/"
+        }
+      ],
+      "target_chars": 2600,
+      "workingTitle": "YC 秋季批次的硬件转向：物理 AI 工具链的变现账本"
+    },
+    {
+      "angle": "海外案例。彻底纠正此前关于地理位置的传闻，明确园区位于美国西弗吉尼亚州梅森县；依据其S-1申报文件，分拆350亿美元估值背后的设备抵押、银团提款条件与园区实际施工交付节点。",
+      "chart_ideas": [],
+      "flexibility": "adaptable",
+      "module": "课程模块二 · 2.2；模块四 · 4.6、4.7",
+      "section": "企业案例",
+      "sources": [
+        {
+          "label": "财富杂志：AI算力基础设施债务抵押与项目融资分析（2026-12-24）",
+          "level": "媒体转述",
+          "url": "https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/"
+        }
+      ],
+      "target_chars": 3000,
+      "workingTitle": "Nscale 莫纳克园区核验：西弗吉尼亚项目进度与融资架构"
+    },
+    {
+      "angle": "中国案例。依据中国移动采购与招标网公示的中标候选人及投标报价，明确总金额266.56亿元系候选份额静态测算，拆解异构GPU兼容、网络协议互通与国产芯片首期入网验收条款。",
+      "chart_ideas": [],
+      "flexibility": "adaptable",
+      "module": "课程模块二 · 2.10；模块七 · 7.3、7.4",
+      "section": "企业案例",
+      "sources": [
+        {
+          "label": "中国移动采购与招标网：超节点算力设备中标候选人公示（2026-12-23）",
+          "level": "第三方可核实",
+          "url": "https://b2b.10086.cn"
+        }
+      ],
+      "target_chars": 3200,
+      "workingTitle": "中国移动 266 亿元超节点集采：中标结构与真实交付检验"
+    },
+    {
+      "angle": "承接选题池#26。从一线跨国药企研发立项评估员视角切入，对照新药平均27亿美元研发成本与仅9%药企报告显著回报的公开数据，记录评估员在核验AI生成靶点假阳性率时的逐项工时分配。",
+      "chart_ideas": [],
+      "flexibility": "adaptable",
+      "module": "课程模块五 · 5.6；模块六 · 6.1",
+      "section": "用 AI 的人",
+      "sources": [
+        {
+          "label": "CB Insights：2026全球前25大药企AI就绪度指数（2026-12-21）",
+          "level": "第三方估算",
+          "url": "https://www.cbinsights.com/research/report/ai-readiness-index-pharma-2026/"
+        }
+      ],
+      "target_chars": 2500,
+      "workingTitle": "药物研发管线评估员的一周：AI 就绪度与 27 亿美元账簿"
+    },
+    {
+      "angle": "承接选题池#25。对照PitchBook关于独立个人助手初创获投40亿美元的行业统计，以实测角度核算调用成本，拆解在操作系统全面内嵌免费智能体后，第三方工具通过垂直工作流提高留存率的打平点。",
+      "chart_ideas": [],
+      "flexibility": "adaptable",
+      "module": "课程模块三 · 3.5；模块七 · 7.4",
+      "section": "AI 实操",
+      "sources": [
+        {
+          "label": "PitchBook：独立个人助手的留存与平台竞争（2026-12-11）",
+          "level": "第三方估算",
+          "url": "https://pitchbook.com/news/reports/q4-2026-ai-personal-assistants-who-wins-when-the-platforms-build-their-own"
+        }
+      ],
+      "target_chars": 2800,
+      "workingTitle": "独立个人助手与操作系统内嵌：留存率测算与 API 账单"
+    },
+    {
+      "angle": "以OpenAI研究博客《Animating worlds》为分析对象，厘清其作为基于代码生成可编辑三维场景的研究预览定位，对比传统Maya/Unreal动画管线，核算后期修改权、材质精度与渲染算力账本。",
+      "chart_ideas": [],
+      "flexibility": "adaptable",
+      "module": "课程模块五 · 5.4；模块六 · 6.7",
+      "section": "文艺与传媒",
+      "sources": [
+        {
+          "label": "OpenAI：可编辑世界动画研究预览技术详解（2026-12-23）",
+          "level": "企业披露",
+          "url": "https://openai.com/index/animating-worlds/"
+        }
+      ],
+      "target_chars": 2700,
+      "workingTitle": "从一键生成到可编辑动画：OpenAI 预览与三维资产管线"
+    },
+    {
+      "angle": "选用4张高标准图表，客观呈现核心财务与物理数据：北美四巨头单季物业设备Capex现金出资、PJM拍卖采购量与缺口走势、博通AI芯片业务结构走势、全国日均词元消耗量监测。",
+      "chart_ideas": [
+        "北美四巨头单季物业与设备资本开支一手出资趋势图",
+        "PJM基础残差拍卖容量采购量与可靠性缺口对比图",
+        "博通AI半导体收入结构（定制ASIC vs 交换网络）分类图",
+        "全国主要平台日均Token消耗量及推理/训练占比趋势图"
+      ],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.1、2.2；模块四 · 4.5",
+      "section": "图表精选",
+      "sources": [
+        {
+          "label": "T&D World：PJM容量拍卖出清结果分析（2026-12-22）",
+          "level": "媒体转述",
+          "url": "https://www.tdworld.com/reliability-and-resiliency/news/55427092/pjm-hits-record-163-gw-capacity-shortfall-against-reliability-target-in-2029-2030-wholesale-auction-as-prices-hit-federal-cap"
+        }
+      ],
+      "target_chars": 2400,
+      "workingTitle": "数据拆解岁末 AI 产业链：管制边界、电网缺口与资本支出"
+    },
+    {
+      "angle": "逐条以一手原件和准确口径纠偏：指出Nscale莫纳克园区位于美国西弗吉尼亚州梅森县而非挪威；澄清S. 6088众院投票实为331赞成、0反对、101未投票并非全体一致且含150天协调期；分拆英伟达1,180亿美元担保明细，澄清并非已违约债务。",
+      "chart_ideas": [],
+      "flexibility": "fixed",
+      "module": "课程模块二 · 2.2、2.11；模块四 · 4.6",
+      "section": "本周辟误",
+      "sources": [
+        {
+          "label": "美国国会：S. 6088法案投票记录（2026-12-22）",
+          "level": "第三方可核实",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+        },
+        {
+          "label": "财富杂志：英伟达1180亿美元担保条款性质说明（2026-12-24）",
+          "level": "媒体转述",
+          "url": "https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/"
+        }
+      ],
+      "target_chars": 2600,
+      "workingTitle": "廓清本周三大 AI 产业误传与概念混淆"
+    }
+  ],
+  "coverStory": {
+    "angle": "严格区分立法进程、规则制定与实际生效，交叉核查S. 6088法案对顶尖芯片禁售与远程机房算力访问的约束；对照英伟达10-Q原件分拆1,180亿美元对外担保结构，推演二线算力租赁与跨境机房融资成本变化。",
+    "chart_ideas": [
+      "S. 6088法案立法节点与MATCH条款150天行政磋商流程图",
+      "英伟达FY27 Q3表外担保结构分拆图（厂房35亿/SB Energy 1050亿/系统电力95亿）",
+      "标普评级调整与主要AI概念债券信用利差走势对比图",
+      "全球主要二线GPU新云机房融资结构与资产负债表负荷图"
+    ],
+    "deck": "美国国会通过S. 6088法案并送签，标普因治理风险下调英伟达长期评级至AA-。设备合规与担保融资交织，算力供应链面临双重压力测试。",
+    "falsificationCriteria": "若周中核心公司财报或官方数据显著逆转主线假设，则切换备选封面。",
+    "hypothesis": "严格区分立法进程、规则制定与实际生效，交叉核查S. 6088法案对顶尖芯片禁售与远程机房算力访问的约束；对照英伟达10-Q原件分拆1,180亿美元对外担保结构，推演二线算力租赁与跨境机房融资成本变化。",
+    "keyDataToVerify": [
+      "核心公司最新季报资本开支与利润率明细",
+      "第三方行业调研与官方统计局一手数据"
+    ],
+    "module": "课程模块二 · 2.8、2.11；模块四 · 4.6、4.10",
+    "sources": [
+      {
+        "label": "美国国会：S. 6088出口管制现代化法案送签文本（2026-12-22）",
+        "level": "第三方可核实",
+        "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+      },
+      {
+        "label": "Kelley Drye：国会将AI芯片出口管制法案送交总统（2026-12-23）",
+        "level": "第三方可核实",
+        "url": "https://www.kelleydrye.com/viewpoints/client-advisories/congress-sends-ai-chip-export-control-package-to-the-president-what-the-export-controls-modernization-act-means-for-your-business"
+      },
+      {
+        "label": "财富杂志：英伟达1180亿美元AI担保背后的评级下调（2026-12-24）",
+        "level": "媒体转述",
+        "url": "https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/"
+      }
+    ],
+    "target_chars": 7500,
+    "workingTitle": "芯片出口管制与算力融资风险"
+  },
+  "generated": {
+    "at": "2026-12-28T08:10:27Z",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "inputsSummary": {
+    "activeWatchers": [
+      "watch-ai-capex",
+      "watch-anthropic-ipo",
+      "watch-bull-case",
+      "watch-compute-supply",
+      "watch-midterms-ai",
+      "watch-us-china-llm",
+      "watch-vc-reports"
+    ],
+    "briefDays": [
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28"
+    ],
+    "candidateAudit": {
+      "candidates": 22,
+      "counts": {
+        "冲突": 2,
+        "引文未定位": 8,
+        "支持": 2,
+        "无对应主张": 1,
+        "无法核验": 7,
+        "部分支持": 4
+      },
+      "followups": 2,
+      "run": "52253699933"
+    },
+    "candidateUrls": [
+      "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/",
+      "https://sigmalawgroup.com/blog/2026-12-22-congress-passes-chip-export-controls-modernization-act/",
+      "https://www.globalpolicywatch.com/2026/12/congress-passes-tighter-chip-export-controls-in-final-hours-of-119th-congress/",
+      "https://www.kelleydrye.com/viewpoints/client-advisories/congress-sends-ai-chip-export-control-package-to-the-president-what-the-export-controls-modernization-act-means-for-your-business",
+      "https://chipsact.com/export-controls-modernization-act/",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdSxBpdAnyeewMfuUXXaE8KLUOeBVF7m-_VhPdUcg3MSv6advbWnzMriD7sL_aYGWvX1k8DUTwcrl-y4_7j_9MqQDYVKkdVodeqvhTxkyUIW3B5zP6RMpfWKo59OmwLcJ3fcoMmYS_Bj8LyUj3EoP1CVIR7QxwPOG-wjYKc1GKPjHDs5i1PC-r",
+      "https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/",
+      "https://investinglive.com/stocks/icymi-s-p-cuts-nvidia-s-credit-rating-why-it-matters-for-118-billion-of-ai-guarantees/",
+      "https://www.european-chips-act.com/USA_Semiconductor_Legislation.html",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe6TBEGYAB3QfodNsv3r1X5h5NH3M85TOzuO8uhBs1WVseOM0ZJ00upK4akJo1dUPB5JOYMieDeVXESRJHSeFI-QYcZExAZ5uOr8FjjW4Ohk7KZJNPvdegUG6-9_rUu0WhvSDUGeWeUFohmsVZbYf7IGTgk0EY9ZgIqgnLaLIJUa26UYP4O8zyr5FUltXzAhzscAxRgzCVSX14",
+      "https://build.inc/insights/pjm-2029-2030-auction-shortfall-data-centers",
+      "https://www.tdworld.com/reliability-and-resiliency/news/55427092/pjm-hits-record-163-gw-capacity-shortfall-against-reliability-target-in-2029-2030-wholesale-auction-as-prices-hit-federal-cap",
+      "https://keentelengineering.com/pjm-2029-2030-capacity-auction",
+      "https://explore.n1n.ai/blog/third-party-guardrails-amazon-bedrock-agentcore-2026-12-27",
+      "https://en.wikipedia.org/wiki/Export_Controls_Modernization_Act_of_2026",
+      "https://openai.com/index/animating-worlds/",
+      "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "https://aws-news.com/article/2026-12-24-bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "https://www.youtube.com/shorts/i3ymVfy4O3A",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGMgUOqPkyxBxy-guPEQYJIKTd-IfElMEaIoJ3oyie9AtBfypIR0KM3iiJdBoCi1rJqz8IwxmZon6zcuowabLiWzB1PqEsBWpV7haOPV8mRPrPoJr94BhueqSgzdkocczyIxQxRSWkCA23TuYEyczw2m60RFNEps2c5V_DmoeWmnbVVZDQjAmtpSWceGNYkQ==",
+      "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    ],
+    "chartsAsOf": "2026年12月28日",
+    "factcheck": {
+      "path": "data/plans/2027-01-02.factcheck.md",
+      "sha256": "9b1a435ef2cc39bd9b9598ebace2d55fc15f131043f0668e444871b9e293a983"
+    },
+    "materials": {
+      "briefs": [
+        {
+          "figures": [
+            "图一",
+            "图二"
+          ],
+          "number": 28,
+          "path": "reference/editorial_briefs/optical-order-cash.md",
+          "sha256": "8d73e004cb5267a87a6a0ef553def43e657d4b39ae7d10d7fbcce6df6a1ef446",
+          "sourceCount": 5,
+          "status": "manual_hold"
+        },
+        {
+          "figures": [
+            "图一",
+            "图三",
+            "图二"
+          ],
+          "number": 29,
+          "path": "reference/editorial_briefs/nvidia-trust-discount.md",
+          "sha256": "6e8dc93cc3fe4b6bed367765dd772b800aeb0d4f41aad78609990f72845cf17e",
+          "sourceCount": 8,
+          "status": "candidate_for_issue_12"
+        },
+        {
+          "figures": [
+            "图一",
+            "图二"
+          ],
+          "number": 30,
+          "path": "reference/editorial_briefs/ai-work-division.md",
+          "planPath": "data/plans/research-ai-work-division.md",
+          "planSha256": "f4e7e287fcff55738538771366c77efaef2685f4ad5fb35d170353e1f5a74b02",
+          "sha256": "326c667dc50369a09ebe2fc6e1ebf5761d6e1ebdf582e3cd4f6e997c6f0db6db",
+          "sourceCount": 8,
+          "status": "research_reference"
+        },
+        {
+          "figures": [
+            "图一",
+            "图三",
+            "图二"
+          ],
+          "number": 31,
+          "path": "reference/editorial_briefs/china-ai-exports.md",
+          "sha256": "35f28d25bfaa52e4e54ae0a58dec1b7c7d4f22295ed983cb7b1405a15922e3ee",
+          "sourceCount": 11,
+          "status": "candidate_for_issue_13"
+        },
+        {
+          "figures": [
+            "图一",
+            "图二"
+          ],
+          "number": 32,
+          "path": "reference/editorial_briefs/ai-lab-credit-ladder.md",
+          "sha256": "836596f4802e776c7aad4140a7069b838f614660af191faf5e8159abee5edeca",
+          "sourceCount": 10,
+          "status": "waiting_for_trigger"
+        },
+        {
+          "figures": [
+            "图一",
+            "图二"
+          ],
+          "number": 35,
+          "path": "reference/editorial_briefs/china-chip-delivery.md",
+          "planPath": "data/plans/research-china-chip-delivery.md",
+          "planSha256": "74bb7ec7524cfa0a9e5fd28b2a923ce2850d4b8a5ddfbdd7fc3bcb24e8123793",
+          "sha256": "081c0ea974a9ba83d76f1fe3de7931133f5f44832b287e4600a1bca9fd36e04e",
+          "sourceCount": 10,
+          "status": "research_reference"
+        },
+        {
+          "figures": [
+            "图一"
+          ],
+          "number": 36,
+          "path": "reference/editorial_briefs/anthropic-research-controls.md",
+          "planPath": "data/plans/research-anthropic-research-controls.md",
+          "planSha256": "dba4c192426b274eb1b042f31c4677ef80c5a2d9ec00c957280c97aebf0e1c9e",
+          "sha256": "4b01171596d3cc622d3102c28b625991db53e86330feea0dd9c33c7270a48230",
+          "sourceCount": 3,
+          "status": "research_reference"
+        },
+        {
+          "figures": [
+            "图一"
+          ],
+          "number": 37,
+          "path": "reference/editorial_briefs/ai-proof-verification.md",
+          "planPath": "data/plans/research-ai-proof-verification.md",
+          "planSha256": "b44e567cd5195ff073efd1617be3171b5b8b0adc01e0b9815f8901221f26b75f",
+          "sha256": "e40baecf6109c2e554887617c1147a30b6ce0aac66d6c3b4e2ef0220da285904",
+          "sourceCount": 6,
+          "status": "research_reference"
+        },
+        {
+          "figures": [
+            "图一"
+          ],
+          "number": 38,
+          "path": "reference/editorial_briefs/deepseek-spv-returns.md",
+          "planPath": "data/plans/research-deepseek-spv-returns.md",
+          "planSha256": "e1cbf21e1f2c0851e7e6ec98cf3287415a93c1f61fdf757d0e2759e1481e87ae",
+          "sha256": "313dcd5f315c8c0cd9c30e76b8f5159ebe4dfadd0b4c2ebba8a869db14834cd0",
+          "sourceCount": 6,
+          "status": "research_reference"
+        }
+      ],
+      "course": {
+        "caseCount": 50,
+        "paragraphs": 1935,
+        "path": "reference/course_outline/AI赋能产业跃迁-课程提纲-20261228.docx",
+        "sha256": "f61de16eee6fa23c461ea349cfbf76822158ca99d6a3236698d61a492a2e4617",
+        "tables": 121
+      },
+      "held": [
+        28,
+        30,
+        35,
+        36,
+        37,
+        38
+      ],
+      "poolCount": 38,
+      "poolSha256": "c7b02e4ccb0d31676d7851eb99c52ee743f8d662c799e70d6ea10c6826796fa3"
+    },
+    "prevIssueDay": "2026-12-26",
+    "prevIssueNo": 10,
+    "prevTheme": "物理交付断点与绕道折衷：2026年AI算力资本开支的资产负债表清算",
+    "primaryUrls": [
+      "https://openai.com/index/animating-worlds",
+      "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+      "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+      "https://github.com/pytorch/pytorch/releases/tag/v2.16.0"
+    ],
+    "recentSpecials": [
+      "meta-ai-dating",
+      "optical-order-cash",
+      "nvidia-trust-discount",
+      "china-ai-exports",
+      "ai-lab-credit-ladder",
+      "vc-ai-reports-tracker",
+      "us-china-llm-benchmark-audit",
+      "cross-border-compute-rules",
+      "gpu-debt-clearing",
+      "ai-compute-inflection"
+    ]
+  },
+  "issueDay": "2027-01-02",
+  "issueNo": 11,
+  "meetingDay": "2026-12-28",
+  "sources": [
+    {
+      "label": "OpenAI《Animating worlds》（RSS日期 2026-12-23）",
+      "level": "企业披露",
+      "url": "https://openai.com/index/animating-worlds"
+    },
+    {
+      "label": "Google AI《70 of our most helpful tips and prompts of 2026》（RSS日期 2026-12-21）",
+      "level": "企业披露",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    },
+    {
+      "label": "AWS ML《Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore》（正文日期 2026-12-23）",
+      "level": "企业披露",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+    },
+    {
+      "label": "2026-12-25 vllm-project/vllm 发布 v0.36.0（UTC）",
+      "level": "第三方可核实",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+    },
+    {
+      "label": "2026-12-11 huggingface/transformers 发布 v5.27.1（UTC）",
+      "level": "第三方可核实",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1"
+    },
+    {
+      "label": "2026-12-22 sgl-project/sglang 发布 v1.0.1（UTC）",
+      "level": "第三方可核实",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1"
+    },
+    {
+      "label": "2026-12-17 pytorch/pytorch 发布 v2.16.0（UTC）",
+      "level": "第三方可核实",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0"
+    }
+  ],
+  "special": {
+    "backups": [
+      {
+        "angle": "从PJM 2029/2030容量拍卖出现16.3吉瓦缺口及触顶价格切入，拆解大负荷非坚强接入与表后自备电源的真实用电成本核算。",
+        "keyQuestions": [
+          "该变化如何反映在企业资本开支与单位成本账本上？",
+          "未来两个季度有哪些可核实的数据节点？"
+        ],
+        "module": "课程模块二 · 2.2；模块四 · 4.5",
+        "mustCheckData": [
+          "上市公司财报及SEC披露口径",
+          "第三方行业产能与价格追踪数据"
+        ],
+        "sources": [
+          {
+            "label": "T&D World：PJM 2029/2030年度批发拍卖容量缺口达16.3吉瓦（2026-12-22）",
+            "level": "媒体转述",
+            "url": "https://www.tdworld.com/reliability-and-resiliency/news/55427092/pjm-hits-record-163-gw-capacity-shortfall-against-reliability-target-in-2029-2030-wholesale-auction-as-prices-hit-federal-cap"
+          }
+        ],
+        "suggestedSlug": "pjm-auction-shortfall-data-centers",
+        "target_chars": 6500,
+        "tracker": "watch-ai-capex",
+        "workingTitle": "PJM 拍卖缺口与数据中心表后账"
+      },
+      {
+        "angle": "承接选题池#11调研，审视代码智能体由席位订阅向调用量计费转型中的开发与复核工时，核验IT研发外包与程序员薪酬变动。",
+        "keyQuestions": [
+          "该变化如何反映在企业资本开支与单位成本账本上？",
+          "未来两个季度有哪些可核实的数据节点？"
+        ],
+        "module": "课程模块三 · 3.5；模块六 · 6.1",
+        "mustCheckData": [
+          "上市公司财报及SEC披露口径",
+          "第三方行业产能与价格追踪数据"
+        ],
+        "sources": [
+          {
+            "label": "PitchBook：2026年第四季度AI个人助手与代码工具变现研报（2026-12-11）",
+            "level": "第三方估算",
+            "url": "https://pitchbook.com/news/reports/q4-2026-ai-personal-assistants-who-wins-when-the-platforms-build-their-own"
+          }
+        ],
+        "suggestedSlug": "code-agent-enterprise-roi",
+        "target_chars": 6200,
+        "tracker": "watch-bull-case",
+        "workingTitle": "大模型代码资产变现的真实账本"
+      }
+    ],
+    "primary": {
+      "angle": "深入法案条文与财报附注，拆解S. 6088针对21,000 TPP算力门槛与1,200万 TPP远程访问许可规则，核对英伟达AA-评级下1,180亿美元担保条款对海外机房融资条件的实质影响。",
+      "keyQuestions": [
+        "该变化如何反映在企业资本开支与单位成本账本上？",
+        "未来两个季度有哪些可核实的数据节点？"
+      ],
+      "module": "课程模块二 · 2.11；模块四 · 4.6",
+      "mustCheckData": [
+        "上市公司财报及SEC披露口径",
+        "第三方行业产能与价格追踪数据"
+      ],
+      "sources": [
+        {
+          "label": "美国国会：S. 6088法案最终文本（2026-12-22）",
+          "level": "第三方可核实",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+        },
+        {
+          "label": "Baker McKenzie：出口管制现代化法案通过国会评析（2026-12-22）",
+          "level": "第三方可核实",
+          "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/"
+        }
+      ],
+      "suggestedSlug": "export-controls-and-compute-debt",
+      "target_chars": 6800,
+      "tracker": "watch-compute-supply",
+      "workingTitle": "芯片出口管制与算力融资风险"
+    },
+    "selected": "primary",
+    "targetDay": "2026-12-30"
+  },
+  "status": "draft",
+  "theme": "出口管制法案送签与头部芯片商评级调降交织，算力产业链面临跨境合规审查与债务利差重定价双重检验",
+  "updatedAt": "2026-12-28T16:10:27+08:00",
+  "weekRange": "12月26日—1月1日",
+  "weeklyGuidance": {
+    "aheadSchedule": [
+      {
+        "date": "2026-12-28",
+        "event": "Anthropic纳入纳斯达克100指数后首个完整交易周换手率追踪（美东时间）",
+        "focus": "核查指数被动买盘调仓完毕后，二级市场真实流动性与解禁承接意愿。"
+      },
+      {
+        "date": "2026-12-30",
+        "event": "美国白宫处理S. 6088出口管制法案宪政倒计时节点核查（美东时间）",
+        "focus": "核实总统签署、否决或依据宪法条款10日不签署自动生效的法律状态。"
+      },
+      {
+        "date": "2026-12-31",
+        "event": "欧洲半导体设备商关于MATCH条款在荷德企业适用性协调首期反馈（布鲁塞尔时间）",
+        "focus": "检验150天盟友协调期内浸没式DUV售后维护与备件许可的具体政策取向。"
+      },
+      {
+        "date": "2027-01-01",
+        "event": "S. 6088法案若生效后的首阶段行政规则起草窗口启动（美东时间）",
+        "focus": "关注美商务部BIS针对1,200万TPP远程算力访问许可细则的制定排期。"
+      },
+      {
+        "date": "2027-01-02",
+        "event": "壁仞科技限售股解禁首日二级市场定价与供应链履约跟踪（北京时间）",
+        "focus": "观察国产算力芯片厂商在运营商异构算力集群中的实际交付与估值支撑。"
+      }
+    ],
+    "bubbleWatch": [
+      {
+        "checkpoint": "核对本周资本开支与现金流最新披露",
+        "dim": "val"
+      },
+      {
+        "checkpoint": "核对本周资本开支与现金流最新披露",
+        "dim": "debt"
+      },
+      {
+        "checkpoint": "核对本周资本开支与现金流最新披露",
+        "dim": "crowd"
+      },
+      {
+        "checkpoint": "核对本周资本开支与现金流最新披露",
+        "dim": "cash"
+      }
+    ],
+    "calendarEvents": [
+      {
+        "date": "本周",
+        "event": "北美 AI 基建与芯片产业链周度跟踪",
+        "watch": "关注核心上市公司财报、监管披露与园区交付动态"
+      },
+      {
+        "date": "本周",
+        "event": "北美 AI 基建与芯片产业链周度跟踪",
+        "watch": "关注核心上市公司财报、监管披露与园区交付动态"
+      }
+    ],
+    "focusThemes": [
+      "北美算力基建交付与人工/电力约束进展",
+      "核心 AI 上市公司财报与资本开支兑现度"
+    ],
+    "watchSegments": [
+      {
+        "reason": "美国国会通过S. 6088出口管制法案送签白宫，进入签署与行政生效倒计时；工信部出台稀土物项追溯管理细则。",
+        "seg": "宏观与政策"
+      },
+      {
+        "reason": "英伟达长期评级被下调至AA-并调整合规架构，博通单季AI芯片营收达223亿美元，定制ASIC加速放量。",
+        "seg": "计算芯片与制造"
+      },
+      {
+        "reason": "PJM 2029/2030容量拍卖采购量缺口达16,313兆瓦，出清价格触及337.83美元/MW·日价格上限，电网扩容面临紧平衡。",
+        "seg": "能源与数据中心"
+      },
+      {
+        "reason": "二线GPU新云海外机房租赁面临跨境穿透核验，卖方信贷与高息债融资审批周期延长。",
+        "seg": "云与新云"
+      },
+      {
+        "reason": "全国日均词元消耗量逼近1200万亿枚，推理负载占比升至七成，但单位调用单价持续低位震荡。",
+        "seg": "模型与 Token 经济"
+      }
+    ]
+  }
+}
