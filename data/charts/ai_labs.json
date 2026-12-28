@@ -1,6 +1,6 @@
 {
-  "asOf": "2026年12月21日",
-  "report": "数据周报 2026-12-21",
+  "asOf": "2026年12月28日",
+  "report": "数据周报 2026-12-28",
   "rows": [
     {
       "company": "Anthropic",
@@ -331,47 +331,7 @@
       "source_url": "https://www.investing.com/news/company-news/openai-raises-just-11bn-of-30bn-target-as-ai-investor-appetite-cools--wsj-4989165",
       "unit": "亿美元",
       "value": 100
-    },
-    {
-      "company": "OpenAI",
-      "evidence": "媒体转述",
-      "item": "OpenAI 2026 年度现金消耗（Cash Burn）最新预测",
-      "period": "2026 全年（较 2 月初估的 250 亿美元上调 80%）",
-      "report": "数据周报 2026-12-21",
-      "source_url": "https://www.theinformation.com",
-      "unit": "亿美元",
-      "value": 450
-    },
-    {
-      "company": "OpenAI",
-      "evidence": "媒体转述",
-      "item": "OpenAI 2027 年度现金消耗（Cash Burn）内部预测",
-      "period": "2027 财年预测",
-      "report": "数据周报 2026-12-21",
-      "source_url": "https://www.reuters.com",
-      "unit": "亿美元",
-      "value": 400
-    },
-    {
-      "company": "OpenAI",
-      "evidence": "媒体转述",
-      "item": "OpenAI 2027 年度营业收入目标",
-      "period": "2027 财年预测",
-      "report": "数据周报 2026-12-21",
-      "source_url": "https://www.reuters.com",
-      "unit": "亿美元",
-      "value": 1050
-    },
-    {
-      "company": "Anthropic",
-      "evidence": "企业披露",
-      "item": "Claude Conjectures 科学研究资助金上限",
-      "period": "2026-12-17 发布",
-      "report": "数据周报 2026-12-21",
-      "source_url": "https://www.anthropic.com/research",
-      "unit": "亿美元",
-      "value": 1
     }
   ],
-  "updatedAt": "2026-12-21T03:15:53Z"
+  "updatedAt": "2026-12-28T03:59:14Z"
 }
