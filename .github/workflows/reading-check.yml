@@ -2,7 +2,7 @@ name: 读图课 · 栏目与样刊验收
 on:
   push:
     paths:
-      - '.github/workflows/reading-check.yml'
+      - '.github/workflows/**'
       - 'scripts/reading/**'
       - 'data/reading/**'
       - 'scripts/gen/reading_class.py'
@@ -22,17 +22,42 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
       - name: Install test dependencies
-        run: python -m pip install --quiet jsonschema openpyxl beautifulsoup4 pypdf
+        run: python -m pip install --quiet --upgrade jsonschema openpyxl beautifulsoup4 pypdf
       - name: Rehearse the meeting and independently verify publication gates
         run: python -m unittest scripts.gen.render.tests.test_reading_class scripts.gen.render.tests.test_meeting_materials scripts.gen.render.tests.test_plan
       - name: Validate repository and rebuild the public site locally
         run: python -m scripts.gen.run build-check
       - name: Print an isolated sample issue and exercise lessons in Chrome
         run: python -m scripts.gen.render.tests.reading_smoke
+      - name: Check editorial dependencies and read-only inputs
+        run: |
+          python -m pip check
+          python -m unittest discover -s tests -p 'test_*.py'
+          python -m unittest scripts.gen.render.tests.test_pipeline_context scripts.gen.render.tests.test_audit_guards
+          test -z "$(git status --porcelain --untracked-files=all -- data/plans data/issues)"
+          python - <<'PY' > "$RUNNER_TEMP/weekly-ci.txt"
+          from importlib.metadata import version
+          from pathlib import Path
+          import re, sys
+          print("Python", sys.version.split()[0])
+          for package in ["jsonschema", "openpyxl", "beautifulsoup4", "pypdf"]:
+              print(package, version(package))
+          for path in sorted(Path(".github/workflows").glob("*.y*ml")):
+              for action in re.findall(r"^\s*(?:-\s*)?uses:\s*(\S+)", path.read_text(), re.M):
+                  print(path.name, action)
+          PY
+          cat "$RUNNER_TEMP/weekly-ci.txt"
+      - name: Archive dependency check
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: weekly-ci-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/weekly-ci.txt
+          if-no-files-found: error
+          retention-days: 7
