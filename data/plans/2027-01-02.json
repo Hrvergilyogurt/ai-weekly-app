@@ -1,7 +1,7 @@
 {
   "columns": [
     {
-      "angle": "对标《经济学人》This Week，按产品与模型、产业动态、资本市场、监管政策四大板块梳理8至12条高密度事实；同步12/27特朗普不签字放行S. 6088（约1/1待自然生效）与12/23–24中美确认休战拟延至2027-07-10（续期公告待发）。",
+      "angle": "对标《经济学人》This Week，按产品与模型、产业动态、资本市场、监管政策梳理8至12条高密度事实；纳入12/27特朗普不签字放行S. 6088（约1/1待自然生效）、12/23–24中美休战拟延至2027-07-10（续期公告待发）、12/25传软银暂停SB Energy IPO〔媒体转述〕及亚马逊发行28.20亿瑞郎债挤出瑞士本地发债（联动网站swiss-credit读图课）。",
       "chart_ideas": [],
       "flexibility": "fixed",
       "module": "课程模块二 · 2.5、2.6；模块三 · 3.3",
@@ -28,7 +28,7 @@
       "workingTitle": "本周全球AI产业全景速览"
     },
     {
-      "angle": "主标题凝练平实。严分S. 6088立法通过与12/27不签字待自然生效阶段；对照12/22标普降级英伟达至AA−（展望负面）与10-Q担保拆项（35亿/1,050亿/95亿，实付0美元），推演二线算力租赁与跨境机房融资成本变化，不重复第10期三桶钱总账。",
+      "angle": "主标题凝练平实。严分S. 6088立法通过与12/27不签字待自然生效；对照12/22标普降级英伟达至AA−（负面）与10-Q担保拆项（35亿/1,050亿/95亿，实付0美元），重点纳入12/25传软银暂停SB Energy IPO〔媒体转述〕对英伟达15亿挂钩私募、1,050亿完工后担保及环评延期免租条款的考验，不重复第10期三桶钱总账。",
       "chart_ideas": [
         "S. 6088 立法通过—1/1自然生效节点—MATCH 150天磋商流程图",
         "英伟达 FY27 Q3 最大名义担保 1,180 亿美元拆项图（不含采购承诺）",
@@ -273,7 +273,7 @@
       "workingTitle": "博通与自研ASIC的回报账"
     },
     {
-      "angle": "试运行第2期（第10期已首发第1期）。按6大模块与五级证据阶梯追踪交付兑现与信用利差；四巨头单季2,000亿美元资本开支须逐家对齐财季、现金购建与租赁口径，修订HYP-2026-CLOUD-04跨境转租套利假设。",
+      "angle": "试运行第2期（第10期已首发第1期）。按6大模块与五级证据阶梯追踪交付兑现与信用利差；四巨头单季2,000亿美元资本开支须逐家对齐财季、现金购建与租赁口径，跟踪SB Energy IPO暂停对园区建设期融资传导、亚马逊28.20亿瑞郎债跨币种挤出效应，并修订HYP-2026-CLOUD-04跨境转租套利假设。",
       "chart_ideas": [
         "Capex执行与光互连五级证据阶梯对照表",
         "跨期假设验证状态追踪表（含唯一ID与下期核验日）"
@@ -310,30 +310,47 @@
       "workingTitle": "美光扩产与长约账本"
     },
     {
-      "angle": "以AWS Bedrock AgentCore官方博客集成第三方护栏为事实起点；严守会前核查边界，该公告仅证产品集成发布事实，不证客户投资回报或抽成费率，重点梳理企业部署智能体安全网关的潜在运维成本项。",
+      "angle": "承接选题池#45，聚焦云厂商如何查明算力租户、模型调用方与数据流向，以中美蒸馏争议、BIS 暂行规则 §744.24 与美企本地部署中国模型披露，比较合同、合规与迁移成本；与#11走私及#12设备出口严分边界，不把国会建议或企业指控写成生效禁令。",
       "chart_ideas": [
-        "AgentCore智能体流量路由与多层安全护栏架构图"
+        "同类客户从申请、补件、核验、获得权限到申诉恢复的流程时长与审核成本对比（须注明样本口径）"
       ],
       "flexibility": "adaptable",
-      "module": "课程模块二 · 2.5；模块七 · 7.4；模块八 · 8.5",
+      "module": "课程模块二 · 2.5、2.6、2.11；模块六 · 6.8；模块八 · 8.5",
+      "notes": "核查门禁：规则与争议可先核查；量化误拒率与交付损失须待取得两家云厂同类条款、可比较申请总量与申诉记录。如新增核验仅影响极少数高风险账户，须缩小标题和结论范围。",
       "section": "公司观察",
       "sources": [
         {
-          "label": "AWS：在Bedrock AgentCore中引入第三方护栏（2026-12-23）",
+          "label": "微软倡议第3项：AI安全与云端客户核验（2026-12-08）",
           "level": "企业披露",
-          "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+        },
+        {
+          "label": "BIS暂行最终规则 §744.24（Federal Register，2026-11-19）",
+          "level": "第三方可核实",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+        },
+        {
+          "label": "中国商务部新闻发言人就AI模型蒸馏争议答问（2026）",
+          "level": "第三方可核实",
+          "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_1439afbf24d941bfaefba078aacf340c.html"
+        },
+        {
+          "label": "美国众议院两委员会关于中国AI模型联合调查报告（2026-11-20）",
+          "level": "第三方可核实",
+          "url": "https://homeland.house.gov/wp-content/uploads/2026/11/2026.11.20-Joint-Report-PRC-AI-Models.pdf"
         }
       ],
-      "target_chars": 2500,
-      "workingTitle": "AWS护栏集成的合规账"
+      "target_chars": 2600,
+      "workingTitle": "云厂商要核验哪些客户"
     },
     {
-      "angle": "承接选题池#34。梳理赛富时拟收购Noma、ServiceNow收购Armis及F5收购Zenity等交易，严分“拟收购/待交割”与“已完成交割”，检验安全与智能体护栏整合后的现金流兑现情况。",
+      "angle": "承接选题池#34。梳理赛富时拟收购Noma、ServiceNow收购Armis及F5收购Zenity等交易，按合同或公告严分洽谈、签约、交割与产品实际整合，补问客户是否仍需额外采购外部合规复核、能否导出审计记录，检验智能体安全并购后的现金流兑现情况。",
       "chart_ideas": [
         "头部企业软件巨头AI安全并购估值倍数与整合周期对照表"
       ],
       "flexibility": "adaptable",
       "module": "课程模块四 · 4.3、4.8；模块八 · 8.5",
+      "notes": "12/29 补核：严分洽谈/签约/交割/整合四状态；重点核查既有安全组件是否免除客户二次合规复核及日志导出能力；制度性收费争议留给后续专题，不另列同类收购盘点。",
       "section": "公司观察",
       "sources": [
         {
@@ -471,20 +488,28 @@
       "workingTitle": "药企研发评估员的AI账"
     },
     {
-      "angle": "承接选题池#25。严格区分PitchBook行业融资统计（截至12/04为40亿美元，前4家占累计52亿的63%，〔第三方估算〕）与编辑部自建情景调用成本测算，分析平台内嵌免费智能体后的留存打平点。",
-      "chart_ideas": [],
+      "angle": "承接选题池#42，将售后助手拆解为记住维修单（数据）、替客退款（权限）与特定人格主动陪聊（服务性质）三档，对照五部门暂行办法第22条等条款与智能体实施意见输出产品上线自检表；规则解释可先写，个案判断须待功能说明与产品方回应。",
+      "chart_ideas": [
+        "普通问答、执行退款、持续情感互动三档功能的权限、触发条款、责任人与留存证据矩阵"
+      ],
       "flexibility": "adaptable",
-      "module": "课程模块三 · 3.5；模块七 · 7.4",
+      "module": "课程模块二 · 2.11；模块五 · 5.1；模块六 · 6.10；模块八 · 8.5；附录四",
+      "notes": "严守红线：若仅有拟人化语气而无持续情感互动，不得断言必然适用暂行办法；须分别核对第22条的上线、增设功能与规模条件；不接触未成年人私聊内容，联动网站AI监管专题与#28 Character.AI辟误。",
       "section": "AI 实操",
       "sources": [
         {
-          "label": "PitchBook：独立个人助手的留存与平台竞争（2026-12-11）",
-          "level": "第三方估算",
-          "url": "https://pitchbook.com/news/reports/q4-2026-ai-personal-assistants-who-wins-when-the-platforms-build-their-own"
+          "label": "五部门《人工智能拟人化互动服务管理暂行办法》第2、14、16、18、19、22、25、32条（2026-04-10）",
+          "level": "第三方可核实",
+          "url": "https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm"
+        },
+        {
+          "label": "网信办《人工智能智能体安全管理实施意见》第6、7、10项（2026-05-08）",
+          "level": "第三方可核实",
+          "url": "https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm"
         }
       ],
-      "target_chars": 2800,
-      "workingTitle": "个人AI助手的留存与账单"
+      "target_chars": 2400,
+      "workingTitle": "客服加上陪伴功能之后"
     },
     {
       "angle": "以OpenAI研究博客《Animating worlds》（2026-12-23）为分析对象，严标其研究预览定位（非Animate正式产品发布），对比传统Maya/Unreal动画管线，分析修改权、精度与算力开销边界。",
@@ -546,7 +571,7 @@
     }
   ],
   "coverStory": {
-    "angle": "严格区分立法通过、不签字待自然生效、已生效与规则制定四阶段，交叉核查S. 6088对芯片出口与远程算力访问的约束；按FY27 Q3 10-Q分拆英伟达1,180亿美元担保（厂房35亿、SB Energy 1,050亿、系统电力95亿，实付0美元，不与3,900亿采购/5,180亿总承诺相加），推演海外机房融资条件变化，不重复第10期三桶钱总账。",
+    "angle": "严格区分立法通过、不签字待自然生效、已生效与规则制定四阶段，交叉核查S. 6088对芯片出口与远程算力访问的约束；按FY27 Q3 10-Q分拆英伟达1,180亿美元担保（厂房35亿、SB Energy 1,050亿、系统电力95亿，实付0美元，不与3,900亿采购/5,180亿总承诺相加），并纳入12/25彭博传软银暂停SB Energy美股IPO〔媒体转述〕：卡住英伟达15亿美元挂钩私募，且1,050亿担保仅覆完工后租约不供建设期现金、环评延期触发免租条款。",
     "chart_ideas": [
       "S. 6088 立法通过—1/1自然生效节点—MATCH 150天磋商流程图",
       "英伟达 FY27 Q3 最大名义担保 1,180 亿美元拆项图（不含采购承诺）",
@@ -555,7 +580,7 @@
     ],
     "deck": "12月27日特朗普表态不签字放行S. 6088（约2027年1月1日满10日待自然生效），同期标普于12月22日因治理风险将英伟达长期评级从AA调至AA−（展望负面）。合规与融资双线承压，检验节点落在公法生效、债市利差与担保履约。",
     "falsificationCriteria": "若 2027-01-01 前 S. 6088 遇否决或休会口袋否决，或中美同步发布超预期放松细则、英伟达利差显著收窄，则切换备选封面。",
-    "hypothesis": "严格区分立法通过、不签字待自然生效、已生效与规则制定四阶段，交叉核查S. 6088对芯片出口与远程算力访问的约束；按FY27 Q3 10-Q分拆英伟达1,180亿美元担保（厂房35亿、SB Energy 1,050亿、系统电力95亿，实付0美元，不与3,900亿采购/5,180亿总承诺相加），推演海外机房融资条件变化，不重复第10期三桶钱总账。",
+    "hypothesis": "严格区分立法通过、不签字待自然生效、已生效与规则制定四阶段，交叉核查S. 6088对芯片出口与远程算力访问的约束；按FY27 Q3 10-Q分拆英伟达1,180亿美元担保（厂房35亿、SB Energy 1,050亿、系统电力95亿，实付0美元，不与3,900亿采购/5,180亿总承诺相加），并纳入12/25彭博传软银暂停SB Energy美股IPO〔媒体转述〕：卡住英伟达15亿美元挂钩私募，且1,050亿担保仅覆完工后租约不供建设期现金、环评延期触发免租条款。",
     "keyDataToVerify": [
       "S. 6088 于 2027-01-01 满 10 日节点是否自动生效、是否获公法编号及国会休会口袋否决程序核验",
       "标普 12/22 降级英伟达至 AA− 后的存续美元债利差走势与 1,180 亿美元担保触发/履约条款",
@@ -584,7 +609,7 @@
     "target_chars": 7500,
     "workingTitle": "芯片出口管制与算力融资风险"
   },
-  "editorialNotes": "【第11期（2027-01-02）周一初审修订｜状态保持 draft，暂不锁稿】1. 四项口径隔离门禁：① S. 6088 截至 12/27 系参院一致同意、众院 331–0（101 未投票）通过，特朗普公开表态不签字但让其满 10 日（约 2027-01-01，不含周日）自动生效；严分国会通过、不签字待自然生效、已生效（核实公法编号）与规则制定；中美 12/23–24 确认休战拟延至 2027-07-10，但 1/10 到期原公告的续期法律文件待发，勿写已生效。② Databricks（2,360 亿美元）与 OpenAI（传 1.25 万亿美元）须注明投前/投后未确认，且 Databricks 80 亿美元为 revenue run-rate（非 ARR）；OpenAI 全年烧钱 450 亿美元标〔媒体转述〕。③ Aivres 48.7 亿美元严标〔媒体转述〕（底单未取得），与纽约时报 56 亿美元区间重叠禁止相加；司法部起诉仅针对三名个人。④ #11/#12 严禁重复第 10 期已写的投票梗概与英伟达「三桶钱」总账；#15 与拟排第 12 期 #29 保持隔离。2. 标题与栏目修正：全刊 28 篇主标题统一收紧至 20 字符以内（汉字 ≤16）；#10《谁买走了程序员的下一步？》回归 TOPIC_POOL #11 并购与生态控制权锁定内容；#14 修正为试运行第 2 期；#18 独角兽由 Databricks 替换为 Physical Intelligence（避开第 10 期撞题）；#19 人物修正为真实 PJM COO 斯图·布雷斯勒（Stu Bresler）；#22 企业案例由 Nscale 替换为《管制下的亚洲算力账》（#14 摩根士丹利东盟调研）。3. 每周要闻快讯：#01 直接采纳 data/plans/2027-01-02.briefs.md 两条 150 字资本市场快讯（Anthropic 上市满月无三大主体评级与 170 亿芯片债早期谈判、OpenAI 保密递表与芯片贷压至 3 年）。4. 辩论定题：#07 已按主编确认更新为《Token通缩：增收还是压低账本？》（据陈龙/为溪长文提炼，严守 factcheck §5 四条红线，只呈论据不站队），当前继续保持 draft 不锁稿。",
+  "editorialNotes": "【第11期（2027-01-02）周一初审修订｜状态保持 draft，暂不锁稿】1. 四项口径隔离门禁：① S. 6088 截至 12/27 系参院一致同意、众院 331–0（101 未投票）通过，特朗普公开表态不签字但让其满 10 日（约 2027-01-01，不含周日）自动生效；严分国会通过、不签字待自然生效、已生效（核实公法编号）与规则制定；中美 12/23–24 确认休战拟延至 2027-07-10，但 1/10 到期原公告的续期法律文件待发，勿写已生效。② Databricks（2,360 亿美元）与 OpenAI（传 1.25 万亿美元）须注明投前/投后未确认，且 Databricks 80 亿美元为 revenue run-rate（非 ARR）；OpenAI 全年烧钱 450 亿美元标〔媒体转述〕。③ Aivres 48.7 亿美元严标〔媒体转述〕（底单未取得），与纽约时报 56 亿美元区间重叠禁止相加；司法部起诉仅针对三名个人。④ #11/#12 严禁重复第 10 期已写的投票梗概与英伟达「三桶钱」总账；#15 与拟排第 12 期 #29 保持隔离。2. 标题与栏目修正：全刊 28 篇主标题统一收紧至 20 字符以内（汉字 ≤16）；#10《谁买走了程序员的下一步？》回归 TOPIC_POOL #11 并购与生态控制权锁定内容；#14 修正为试运行第 2 期；#18 独角兽由 Databricks 替换为 Physical Intelligence（避开第 10 期撞题）；#19 人物修正为真实 PJM COO 斯图·布雷斯勒（Stu Bresler）；#22 企业案例由 Nscale 替换为《管制下的亚洲算力账》（#14 摩根士丹利东盟调研）。3. 每周要闻快讯：#01 直接采纳 data/plans/2027-01-02.briefs.md 两条 150 字资本市场快讯（Anthropic 上市满月无三大主体评级与 170 亿芯片债早期谈判、OpenAI 保密递表与芯片贷压至 3 年）。4. 辩论定题：#07 已按主编确认更新为《Token通缩：增收还是压低账本？》（据陈龙/为溪长文提炼，严守 factcheck §5 四条红线，只呈论据不站队），当前继续保持 draft 不锁稿。5. 12/28–29 选题池复盘调整（仍保持 draft 不锁稿）：① 封面、特别报道、#01 要闻与 #14 算力观察正式织入 12/25 传软银暂停 SB Energy IPO〔媒体转述〕（卡住英伟达 15 亿挂钩私募、1,050 亿仅覆完工后租约）及亚马逊 28.20 亿瑞郎发债挤出效应（联动网站 swiss-credit）；② 提级 #45《云厂商要核验哪些客户》顶替原 AWS 护栏集成题（#16 公司观察）；③ 提级 #42《客服加上陪伴功能之后》顶替原个人助手题（#25 AI 实操）；④ #17 赛富时稿补入 #34 的 12/29 核查口径（严分洽谈/签约/交割/整合及外部合规复核、审计记录导出）；⑤ 池内去留：#39 Cognition 留第 12 期独角兽、#46 法律业 AI 留第 13–14 期，#40/#41/#43/#44 保持未排期研究储备；原遗留项 #15/#16 顺延为第 12 期候选，#7 转为 watching。",
   "generated": {
     "at": "2026-12-28T08:10:27Z",
     "by": "AI商业周刊（自动采编）"
@@ -726,14 +751,15 @@
         },
         {
           "figures": [
-            "图一"
+            "图一",
+            "图二"
           ],
           "number": 36,
           "path": "reference/editorial_briefs/anthropic-research-controls.md",
           "planPath": "data/plans/research-anthropic-research-controls.md",
-          "planSha256": "dba4c192426b274eb1b042f31c4677ef80c5a2d9ec00c957280c97aebf0e1c9e",
-          "sha256": "4b01171596d3cc622d3102c28b625991db53e86330feea0dd9c33c7270a48230",
-          "sourceCount": 3,
+          "planSha256": "d31ca1739e189dad18d94866f858fb367abb17f5186c31e3000723587e294068",
+          "sha256": "8b5a80b24e87878e6d31acaed4651d9a10b2b1f5411d079850e443e108ac72d1",
+          "sourceCount": 7,
           "status": "research_reference"
         },
         {
@@ -759,14 +785,82 @@
           "sha256": "313dcd5f315c8c0cd9c30e76b8f5159ebe4dfadd0b4c2ebba8a869db14834cd0",
           "sourceCount": 6,
           "status": "research_reference"
+        },
+        {
+          "figures": [
+            "图一"
+          ],
+          "number": 40,
+          "path": "reference/editorial_briefs/frontier-release.md",
+          "planPath": "data/plans/research-frontier-release.md",
+          "planSha256": "52ca2e2663364843a7ec2999b8e2d2dded55c7349b13881635983e6e6d1e1630",
+          "sha256": "11dd881acc89ab22f46284e3c170a5ad53bfc28edd117d8fccb4fb06909ddd8a",
+          "sourceCount": 6,
+          "status": "research_reference"
+        },
+        {
+          "figures": [
+            "图一"
+          ],
+          "number": 41,
+          "path": "reference/editorial_briefs/chatbot-liability.md",
+          "planPath": "data/plans/research-chatbot-liability.md",
+          "planSha256": "7feb68d49ed044430285736362f348009de1eb758ebe1cc63ed4fc302fddcdca",
+          "sha256": "ac0f75cea4399823ce879cab075ae52ba75d45dbc744158b8e7f47a182289369",
+          "sourceCount": 6,
+          "status": "research_reference"
+        },
+        {
+          "figures": [
+            "图一"
+          ],
+          "number": 42,
+          "path": "reference/editorial_briefs/companion-scope.md",
+          "sha256": "700838d6d870915b277ba2e8cb5f42c9360c65226d4ed9ed66f679afb8966099",
+          "sourceCount": 2,
+          "status": "queued_for_issue_11"
+        },
+        {
+          "figures": [
+            "图一"
+          ],
+          "number": 43,
+          "path": "reference/editorial_briefs/token-tax-bases.md",
+          "planPath": "data/plans/research-token-tax-bases.md",
+          "planSha256": "64f283f32f350ff129a90e244bd202fd3d20d8b58164d1f55b8d4b19268953ed",
+          "sha256": "d072b6dfbdd05ef6d27774089d3bca33c6a09549d9ebd9de290fae4bc8f35d58",
+          "sourceCount": 2,
+          "status": "research_reference"
+        },
+        {
+          "figures": [
+            "图一"
+          ],
+          "number": 44,
+          "path": "reference/editorial_briefs/model-assessment-cost.md",
+          "planPath": "data/plans/research-model-assessment-cost.md",
+          "planSha256": "30ce64bf1c60fed8ed655ac9a67718d58dd26a88f58e88a313bd53067b63e3a6",
+          "sha256": "bc1da5da876b4de76f34313156f3aa14d56d22dd786a142ee3257235857a2982",
+          "sourceCount": 5,
+          "status": "research_reference"
+        },
+        {
+          "figures": [
+            "图一"
+          ],
+          "number": 45,
+          "path": "reference/editorial_briefs/cloud-customer-review.md",
+          "sha256": "e0a713021c2ad7209ae6b8e7b0c929bb6ec7a20db4620b1e12837afc0c715d21",
+          "sourceCount": 14,
+          "status": "queued_for_issue_11"
         }
       ],
       "course": {
-        "caseCount": 50,
-        "paragraphs": 1935,
-        "path": "reference/course_outline/AI赋能产业跃迁-课程提纲-20261228.docx",
-        "sha256": "f61de16eee6fa23c461ea349cfbf76822158ca99d6a3236698d61a492a2e4617",
-        "tables": 121
+        "caseCount": 54,
+        "paragraphs": 2003,
+        "path": "reference/course_outline/AI赋能产业跃迁-课程提纲-20261229.docx",
+        "sha256": "79533cb900aad3124af1dd23dea987cb55ee61677fbdaf45afa57003337a9b39",
+        "tables": 127
       },
       "held": [
         28,
@@ -774,10 +868,14 @@
         35,
         36,
         37,
-        38
+        38,
+        40,
+        41,
+        43,
+        44
       ],
-      "poolCount": 38,
-      "poolSha256": "839d09162c2701e60e2796bb676ea7a9d3d1aa55fdc0b4d83eb0dceeced68eea"
+      "poolCount": 46,
+      "poolSha256": "34c3d4f39333b3ae53c594992d4e3f58a1056eca1c85eaec704b311c1f13151d"
     },
     "prevIssueDay": "2026-12-26",
     "prevIssueNo": 10,
@@ -894,7 +992,7 @@
       }
     ],
     "primary": {
-      "angle": "深入S. 6088最终文本与英伟达10-Q附注，严格区分国会通过与12/27不签字待自然生效状态，拆解21,000 TPP禁售与1,200万 TPP远程访问许可规则，核查AA−评级下1,180亿美元担保（实付0美元）对海外机房融资条件的实际影响。",
+      "angle": "深入S. 6088终稿与英伟达10-Q附注，严分立法通过与12/27不签字待自然生效状态，拆解21,000 TPP禁售与1,200万TPP远程访问规则；核查AA−评级下1,180亿担保（实付0美元）及12/25传软银暂停SB Energy IPO〔媒体转述〕对15亿挂钩私募与1,050亿完工后担保的影响。",
       "keyQuestions": [
         "该变化如何反映在企业资本开支与单位成本账本上？",
         "未来两个季度有哪些可核实的数据节点？"
@@ -927,7 +1025,7 @@
   },
   "status": "draft",
   "theme": "出口管制法案待自然生效与英伟达评级下调交织，算力链迎跨境合规与融资利差双重考验",
-  "updatedAt": "2026-12-28T23:14:57+08:00",
+  "updatedAt": "2026-12-29T05:34:59+08:00",
   "weekRange": "12月26日—1月1日",
   "weeklyGuidance": {
     "aheadSchedule": [
@@ -963,7 +1061,7 @@
         "dim": "cash"
       },
       {
-        "checkpoint": "标普降级英伟达至 AA− 后美元债利差、Anthropic 170 亿美元芯片债早期谈判及 OpenAI 芯片贷压至 3 年",
+        "checkpoint": "标普降级英伟达至 AA− 后利差、12/25 传 SB Energy IPO 暂停卡住英伟达 15 亿挂钩私募、亚马逊 28.20 亿瑞郎债跨币种挤出，及 Anthropic 170 亿芯片债与 OpenAI 3 年芯片贷",
         "dim": "debt"
       },
       {
