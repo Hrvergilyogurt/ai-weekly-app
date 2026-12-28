@@ -50,8 +50,8 @@ def _base_doc(day: str = "2026-12-12") -> dict:
                     {"t": "p", "text": "一切符合标准口径。"},
                 ],
                 "figures": [
-                    {"title": "图一", "caption": "柱状图", "url": "/_blob/a1.svg", "after": "核心数据"},
-                    {"title": "图二", "caption": "折线图", "url": "/_blob/a2.svg", "after": "核心数据"},
+                    {"title": "图一", "caption": "柱状图", "url": "/_blob/testfig1", "after": "核心数据"},
+                    {"title": "图二", "caption": "折线图", "url": "/_blob/testfig2", "after": "核心数据"},
                 ],
                 "related": [{"view": "ai-compute-inflection", "label": "算力拐点模型"}],
                 "sources": [
@@ -259,7 +259,7 @@ class TestFigureAndTextHygiene(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             blob_dir = Path(td) / "assets" / "blob"
             blob_dir.mkdir(parents=True)
-            (blob_dir / "a2.svg").write_text('<svg><polyline points="0,10 10,0"/></svg>', encoding="utf-8")
+            (blob_dir / "testfig2.svg").write_text('<svg><polyline points="0,10 10,0"/></svg>', encoding="utf-8")
             self.assertEqual(gen_issue.check_figure_and_text_hygiene(_base_doc(), repo_root=td), [])
 
     def test_flags_figure_count_mismatch(self):
@@ -284,10 +284,10 @@ class TestFigureAndTextHygiene(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             blob_dir = Path(td) / "assets" / "blob"
             blob_dir.mkdir(parents=True)
-            (blob_dir / "a2.svg").write_text('<svg><rect x="0" y="0" width="10" height="20"/></svg>', encoding="utf-8")
+            (blob_dir / "testfig2.svg").write_text('<svg><rect x="0" y="0" width="10" height="20"/></svg>', encoding="utf-8")
             warns = gen_issue.check_figure_and_text_hygiene(_base_doc(), repo_root=td)
             self.assertEqual(len(warns), 1, warns)
-            self.assertIn("a2.svg", warns[0])
+            self.assertIn("testfig2.svg", warns[0])
 
     def test_flags_post_cutoff_source_dates_and_ignores_invalid(self):
         doc = _base_doc(day="2026-12-11")
@@ -308,6 +308,7 @@ class TestProofreadIssueIntegration(unittest.TestCase):
         clean_doc = _base_doc()
         out_doc, clean_md = gen_issue.proofread_issue(clean_doc, run_llm_pass=False, dry_run=True)
         self.assertIs(out_doc, clean_doc)
+        self.assertEqual(len(out_doc["articles"][0]["figures"]), 2)
         self.assertIn("引文与来源完整性预警**：0 项（无异常）", clean_md)
         self.assertIn("图表与文本卫生预警**：0 项（无异常）", clean_md)
         self.assertNotIn("## 引文与来源完整性预警", clean_md)
@@ -337,12 +338,15 @@ class TestProofreadIssueIntegration(unittest.TestCase):
         for u in bad_urls:
             self.assertEqual(gen_issue._normalize_url_for_dedup(u), gen_issue.normalize_url_https(u).strip().lower())
             doc = _base_doc()
-            doc["articles"][0]["sources"] = [{"label": "坏链", "url": u, "level": "媒体转述"}]
+            valid = doc["articles"][0]["sources"][0]
+            doc["articles"][0]["sources"] = [{"label": "坏链", "url": u, "level": "媒体转述"}, valid]
             warns = gen_issue.check_citation_integrity(doc)
             self.assertEqual(len(warns), 1, (u, warns))
             self.assertIn("URL 格式无效", warns[0])
             _, md = gen_issue.proofread_issue(doc, run_llm_pass=False, dry_run=True)
             self.assertIn("URL 格式无效", md)
+            self.assertIn("已剔除", md)
+            self.assertEqual([s["url"] for s in doc["articles"][0]["sources"]], [valid["url"]])
 
     def test_non_dict_root_and_non_list_collections_do_not_crash(self):
         for bad_root in (None, [], "bad", 123):

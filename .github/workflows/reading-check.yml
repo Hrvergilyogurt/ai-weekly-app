@@ -10,6 +10,8 @@ on:
       - 'scripts/gen/gen_precharts.py'
       - 'scripts/gen/gen_issue.py'
       - 'scripts/gen/render/tests/*reading*.py'
+      - 'scripts/gen/render/tests/test_pipeline_context.py'
+      - 'scripts/gen/render/tests/test_audit_guards.py'
       - 'scripts/gen/render/svgchart.py'
       - 'scripts/gen/render/issue_pdf.py'
       - 'scripts/gen/schemas/issue.json'

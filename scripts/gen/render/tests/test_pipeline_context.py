@@ -162,7 +162,7 @@ class TestCollectWeekContextSpecials(unittest.TestCase):
                 gen_issue.generate_issue("2026-12-12", dry_run=True, skip_pdf=True)
 
             self.assertEqual(len(captured_research), 1)
-            self.assertEqual(len(captured_json_prompts), 5)  # 1 front + 4 batches
+            self.assertEqual(len(captured_json_prompts), 1 + len(gen_issue.ARTICLE_BATCHES))
 
             all_prompts = captured_research + captured_json_prompts
             for idx, prompt in enumerate(all_prompts):
@@ -179,12 +179,12 @@ class TestCollectWeekContextSpecials(unittest.TestCase):
                     self.assertIn("[2026-12-11]", prompt[briefs_pos:])
                     self.assertIn("【本周每日图表", prompt)
 
-            # Batch 4 (图表精选) prompt must include 2026-12-10 and 2026-12-11 dcharts in dchart_note
-            batch4_prompt = captured_json_prompts[-1]
-            dchart_note_start = batch4_prompt.find("本周已生成的每日图表")
-            self.assertNotEqual(dchart_note_start, -1)
-            dchart_note_end = batch4_prompt.find("【周刊规范摘录】", dchart_note_start)
-            dchart_note_section = batch4_prompt[dchart_note_start:dchart_note_end]
+            # Concurrent batches can finish in any order.
+            chart_prompts = [p for p in captured_json_prompts[1:] if "本周已生成的每日图表" in p]
+            self.assertEqual(len(chart_prompts), 1)
+            note = chart_prompts[0].split("本周已生成的每日图表", 1)[1]
+            dchart_note_section, separator, _ = note.partition("【周刊规范摘录】")
+            self.assertTrue(separator)
             self.assertIn("2026-12-10", dchart_note_section)
             self.assertIn("2026-12-11", dchart_note_section)
 

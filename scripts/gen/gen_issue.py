@@ -396,8 +396,10 @@ VALID_SOURCE_LEVELS = {"企业披露", "第三方可核实", "第三方估算", 
 def _is_valid_external_url(url: str) -> bool:
     if not re.match(r"^https?://", url):
         return False
-    parsed = urlparse(url)
-    host = (parsed.hostname or "").strip()
+    try:
+        host = (urlparse(url).hostname or "").strip()
+    except ValueError:
+        return False
     return bool(host and "." in host)
 
 
@@ -1381,6 +1383,7 @@ def proofread_issue(
     auto_ask_fixes = 0
     auto_title_fixes = 0
     auto_missing_fig_fixes = 0
+    rejected_articles = []
     for art in articles:
         # 1) 内部标签 / slug 二次剥离（覆盖 LLM 终校新产生的文本）+ 校验 art 合法性
         art_obj = art.get("art")
@@ -1447,11 +1450,16 @@ def proofread_issue(
         if isinstance(art.get("sources"), list):
             clean_srcs: list[dict[str, str]] = []
             seen_surls: set[str] = set()
-            for s in art["sources"]:
+            rejected = [None] * len(art["sources"])
+            for index, s in enumerate(art["sources"]):
                 cs = _sanitize_source(s)
+                if cs is None and isinstance(s, dict):
+                    rejected[index] = s
                 if cs and cs["url"] not in seen_surls:
                     clean_srcs.append(cs)
                     seen_surls.add(cs["url"])
+            if any(rejected):
+                rejected_articles.append({"id": art.get("id"), "sources": rejected})
             art["sources"] = clean_srcs[:80]
         # 5) 过滤磁盘缺失的 SVG 图表（非 dry_run）并精确重锚 figures[].after（确保 body 必有 h 标题）
         body_hs = [str(b.get("text") or "") for b in (art.get("body") or []) if isinstance(b, dict) and b.get("t") == "h" and b.get("text")]
@@ -1514,6 +1522,11 @@ def proofread_issue(
 
     citation_warnings = check_citation_integrity(content_doc)
     hygiene_warnings = check_figure_and_text_hygiene(content_doc, repo_root=ROOT)
+    # 保留被过滤引文的原始位置和预警，避免清洗后在报告中失去线索。
+    if rejected_articles:
+        removed = {"day": content_doc.get("day"), "articles": rejected_articles}
+        citation_warnings.extend("清洗前（已剔除）：" + w for w in check_citation_integrity(removed))
+        hygiene_warnings.extend("清洗前（已剔除）：" + w for w in check_figure_and_text_hygiene(removed))
     if citation_warnings or hygiene_warnings:
         print(
             f"[proofread] 确定性审计预警：引文完整性 {len(citation_warnings)} 项，图表与文本卫生 {len(hygiene_warnings)} 项",
