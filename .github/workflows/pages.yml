@@ -1,0 +1,149 @@
+name: 周刊网站 · GitHub Pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - '.github/workflows/pages.yml'
+  # GITHUB_TOKEN pushes do not start another push workflow. Check main again
+  # after each site writer, and after the independent reading-class smoke test.
+  workflow_run:
+    workflows:
+      - 'Daily Content (简报 / 监测 / 今日图表)'
+      - 'Weekly Content (周纵览 / 周五制图 / 独角兽与课件同步 / 周刊PDF / 数据周报)'
+      - 'Special Report (特别报道 · 网站先发)'
+      - 'VC Reports Monitor (CB Insights & PitchBook 研报监控)'
+      - '读图课 · 栏目与样刊验收'
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: weekly-pages-production
+  cancel-in-progress: false
+
+jobs:
+  package:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_run' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_repository.full_name == github.repository &&
+        contains(fromJSON('["push","schedule","workflow_dispatch"]'), github.event.workflow_run.event)))
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: read
+    outputs:
+      publish: ${{ steps.site.outputs.publish }}
+      checks: ${{ steps.site.outputs.checks }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: refs/heads/main
+          persist-credentials: false
+          sparse-checkout: docs
+      - name: Check public assets and identify this site version
+        id: site
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, subprocess, time, urllib.request
+          from pathlib import Path
+          site = Path("docs")
+          if site.is_symlink() or any(p.is_symlink() for p in site.rglob("*")):
+              raise SystemExit("Refusing symlinks in the Pages artifact")
+          feed = json.loads((site / "feed.json").read_bytes())
+          if not feed.get("rev") or not feed.get("files"):
+              raise SystemExit("Incomplete feed.json")
+          for item in feed["files"].values():
+              file = (site / item).resolve()
+              if not file.is_relative_to(site.resolve()) or not file.is_file() or not file.stat().st_size:
+                  raise SystemExit("Invalid feed file: " + item)
+          paths = ["index.html", "feed.json", "sw.js", "reading/index.html",
+                   "reading/swiss-credit/index.html", "reading/reading.js"]
+          checks = {}
+          for name in paths:
+              data = (site / name).read_bytes()
+              if not data:
+                  raise SystemExit("Empty public file: " + name)
+              checks[name] = hashlib.sha256(data).hexdigest()
+          tree = subprocess.check_output(["git", "rev-parse", "HEAD:docs"], text=True).strip()
+          marker = "pages-version.json"
+          version = {"docs_tree": tree, "feed_rev": feed["rev"]}
+          data = (json.dumps(version, sort_keys=True) + "\n").encode()
+          (site / marker).write_bytes(data)
+          checks[marker] = hashlib.sha256(data).hexdigest()
+          publish = True
+          if os.environ["GITHUB_EVENT_NAME"] == "workflow_run":
+              try:
+                  url = "https://hrvergilyogurt.github.io/ai-weekly-app/" + marker
+                  with urllib.request.urlopen(url + "?check=" + str(time.time_ns()), timeout=12) as r:
+                      publish = r.read() != data
+              except OSError as exc:
+                  print("Version unavailable, publish current main:", exc)
+          print("docs", tree, "feed", feed["rev"], "publish", publish)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              print("publish=" + str(publish).lower(), file=out)
+              print("checks=" + json.dumps(checks), file=out)
+          PY
+      - name: Upload only the static website
+        if: steps.site.outputs.publish == 'true'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: docs
+          retention-days: 1
+
+  deploy:
+    needs: package
+    if: needs.package.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  verify:
+    needs: [package, deploy]
+    if: >-
+      !cancelled() && needs.package.result == 'success' &&
+      (needs.deploy.result == 'success' ||
+       (needs.package.outputs.publish == 'false' && needs.deploy.result == 'skipped'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions: {}
+    steps:
+      - name: Compare live files with the packaged site
+        env:
+          EXPECTED: ${{ needs.package.outputs.checks }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, time, urllib.request
+          base = "https://hrvergilyogurt.github.io/ai-weekly-app/"
+          pending = json.loads(os.environ["EXPECTED"])
+          if not pending:
+              raise SystemExit("Missing site checks")
+          deadline = time.monotonic() + 220
+          while pending and time.monotonic() < deadline:
+              for name in list(pending):
+                  try:
+                      with urllib.request.urlopen(base + name + "?verify=" + str(time.time_ns()), timeout=10) as r:
+                          if r.status == 200 and hashlib.sha256(r.read()).hexdigest() == pending[name]:
+                              print("Live SHA-256 OK:", name)
+                              del pending[name]
+                  except OSError as exc:
+                      print(name, exc)
+              if pending:
+                  print("Waiting for Pages:", list(pending), flush=True)
+                  time.sleep(10)
+          if pending:
+              raise SystemExit("Live files differ: " + ", ".join(pending))
+          PY
