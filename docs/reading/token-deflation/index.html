@@ -1,0 +1,189 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#00685c">
+<title>Token通缩：增收还是压低账本？ · 读图课 · AI商业周刊</title><meta name="description" content="用量涨到五倍，收入翻番，模型商却刚好保本。调一调价格、用量和成本，找出模型商的盈利拐点，再算一笔电商退款账。">
+<link rel="stylesheet" href="../reading.css"><link rel="icon" href="../../icons/favicon-48.png">
+<script defer src="../reading.js"></script><style>
+#token{max-width:960px;margin:auto;font-variant-numeric:tabular-nums}
+#token .intro{margin-top:36px}#token .intro p{max-width:45em}
+#token h1{font-size:clamp(32px,4vw,52px)}
+#token .lede{color:var(--accent);font-weight:bold}
+#token figure,#token .panel{padding:25px clamp(14px,3vw,34px);background:#e5efe9;border-top:4px solid var(--accent);margin:20px auto}
+#token figcaption,#token .panel h3{font:bold 21px/1.55 var(--serif);margin-bottom:12px}
+#token .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+#token button{padding:9px 13px;border:1px solid #667e76;border-radius:3px;color:#183c37;background:#fff;font-size:15px}
+#token button[aria-pressed=true],#token button:hover{background:#005e53;color:white}
+#token .pair{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+#token label{display:block;font-weight:600;font-size:15px;line-height:1.5}
+#token output{float:right;color:var(--accent);font-weight:700}
+#token input{display:block;accent-color:var(--accent);width:100%;height:26px;margin:6px 0 0}
+#token .measure{display:grid;grid-template-columns:1fr 1fr 1fr;margin:18px 0 10px;border-top:1px solid #9fbeb3;border-bottom:1px solid #9fbeb3;padding:16px 0;gap:10px}
+#token .measure span{font-size:14px}#token .measure strong{font:700 clamp(20px,3vw,32px)/1.65 Georgia,serif;display:block;color:var(--accent)}
+#token .measure .neg,#token .neg{color:var(--rust)}
+#token .rack{display:grid;grid-template-columns:108px minmax(0,1fr) 90px;gap:8px;align-items:center;font-size:15px;margin:13px 0}
+#token .rack b{text-align:right;font-size:16px}
+#token .track{height:14px;background:#d1dfd8;position:relative}
+#token .track i{background:var(--accent);display:block;height:100%}
+#token .track i.neg{background:var(--rust)}
+#bars .track:after{content:'';position:absolute;top:-3px;height:20px;left:var(--mark,0);width:2px;background:#153431}
+#token .note,#token .refs p{font-size:14px;line-height:1.8;color:var(--muted);margin:10px 0}
+#token .refs a,#token .text a{text-decoration:underline;text-underline-offset:4px;color:var(--accent)}
+#token .result{font-size:17px;line-height:1.8;margin:14px 0 6px}
+#token table{width:100%;border-collapse:collapse;font-size:15px;margin:15px 0}
+#token th,#token td{padding:10px 6px;text-align:right;border-bottom:1px solid #b6c9c2}
+#token th{background:#153d3a;color:white}#token th:first-child,#token td:first-child{text-align:left}
+#token .hot{background:#d6ebe2}#token .cold{background:#f7e4da}
+#token details{margin:18px 0;font-size:15px;line-height:1.9}#token summary{color:var(--accent);font-weight:bold}
+#token .bench{padding:15px 18px;border-left:3px solid var(--rust);background:#f7eee6;font-size:16px;line-height:1.8}
+#token .wide{margin:20px 0 32px}#token .wide a{color:var(--accent);font-weight:bold;border-bottom:1px solid currentColor}
+@media(max-width:600px){
+#token .pair{grid-template-columns:1fr;gap:12px}#token .rack{grid-template-columns:78px minmax(0,1fr) 69px;gap:5px;font-size:13px}
+#token .rack b{font-size:13px}#token .measure span{font-size:12px}#token .measure{gap:5px}
+#token .measure strong{font-size:clamp(16px,5vw,22px);overflow-wrap:anywhere}
+#token th,#token td{font-size:12.5px;padding:9px 3px}#token .intro{margin-top:20px}#token .intro p{font-size:17px}
+#token button{font-size:14px;padding:9px}#token .tabs{gap:6px}#token figcaption{font-size:18px}}
+@media print{#token .toc,#token .tabs,#token input,#token .wide{display:none}#token .bodygrid{display:block}#token figure,#token table{break-inside:avoid}}
+@media(max-width:620px){#token h1 span{display:block;font-size:min(9vw,36px)}}
+</style></head><body><div class="wrap">
+<header class="mast"><a class="brand" href="../../"><b>AI</b>商业周刊</a><nav aria-label="周刊导航">
+<a href="../../">本期周刊</a><a href="../../#today">今日</a><a class="current" href="../">读图课</a></nav></header><main id="token">
+<div class="crumb"><a href="../">← 读图课目录</a><time datetime="2026-12-29">2026.12.29</time></div>
+<div class="intro"><div class="eyebrow">模型经济　 /　 互动专题</div>
+<h1>Token通缩：<span>增收还是压低账本？</span></h1>
+<p>同一家平台，付费 Token 用量升至年初的52倍，周支出升至8.4倍。把时间缩短到秋季六周，用量增加约42%，用户却少付了约7%。<span class="lede">多卖多少才能增收，又要卖多少才能赚钱？</span></p></div>
+<figure aria-labelledby="f1"><figcaption id="f1">图 1　同一平台，两个时间窗口</figcaption>
+<div class="tabs" id="periods"><button aria-pressed="true">秋季六周</button><button aria-pressed="false">年初至11月下旬</button></div>
+<div class="note" id="interval">10月5日当周至11月16日当周 · 起点为100，黑色竖线为起点</div>
+<div id="bars">
+<div class="rack">付费量<div class="track" style="--mark:66.67%"><i style="width:94.62%"></i></div><b>141.9</b></div>
+<div class="rack">混合均价<div class="track" style="--mark:66.67%"><i class="neg" style="width:43.53%"></i></div><b>65.3</b></div>
+<div class="rack">用户周支出<div class="track" style="--mark:66.67%"><i class="neg" style="width:61.79%"></i></div><b>92.7</b></div>
+</div>
+<div class="result" id="insight" aria-live="polite">均价下降34.7%，付费量需增加53.1%才能维持支出。实际增幅约41.9%，表观弹性为0.82。</div>
+<p class="note">来源　OpenRouter《State of AI 2026》图 V.11。按公开的取整指数复算。仅统计平台付费流量，剔除免费模型、自带密钥等。切换窗口时横轴范围随之变化。</p>
+</figure>
+<div class="wide"><a href="#model">直接试算模型商的盈亏 ↓</a>　　 <a href="#refund">试算客户的退款账单 ↓</a></div>
+<div class="bodygrid"><nav class="toc" aria-label="专题导航"><b>本篇目录</b><a href="#price">01　降价的来源</a><a href="#model">02　模型商的盈亏</a><a href="#refund">03　客户的退款账单</a><a href="#accounts">04　公司财报</a><a href="#references">资料与口径</a></nav>
+<div class="text">
+<section id="price"><h2>01　便宜了84%，谁降了价？</h2>
+<p>陈龙、郑凯文和吕珏玉在为溪的《Token通缩的商业经济学》中提出，像带宽一样，智能服务的单位价格下降，会让过去太贵的用途变得可行。企业需要时间把新用途接进工作流程，卖算力的一方却可能已经签好了多年合同。</p>
+<p>先看平均价格的分母。开发者把同一份长文档反复交给模型，第二次读到相同内容时，服务商可以复用部分计算结果，按较低的缓存价格计费。即使价目表一字未改，每百万 Token 的平均账单也能大幅下降。</p>
+<figure><figcaption>图 2　影响混合均价的三项主要因素</figcaption>
+<div class="rack">缓存命中<div class="track"><i style="width:94.286%"></i></div><b>33 个百分点</b></div>
+<div class="rack">转向开放权重<div class="track"><i style="width:80%"></i></div><b>28 个百分点</b></div>
+<div class="rack">输入占比提高<div class="track"><i style="width:45.714%"></i></div><b>16 个百分点</b></div>
+<p class="note">来源　OpenRouter 图 V.2，按年初均价计，横轴上限35个百分点。三项合计约77个百分点。分解只覆盖有标价的文本模型，与全平台期末均价的统计范围有别。</p></figure>
+<p>年初至11月23日当周，平台每百万付费 Token 的混合均价从0.88美元降到0.14美元。为溪图1中的0.17美元截至11月9日。只看单个模型厂商，应另查相同模型、相同输入输出比例和缓存条件下的结算价格。</p>
+<details><summary>复算六周弹性，辨别客户增长与降价效应</summary>
+<p class="note">以1月5日当周为1，付费量从31到44，周支出从8.2到7.6。均价倍数 = (7.6 / 8.2) ÷ (44 / 31)。表观弹性 = ln(44 / 31) ÷ ln(1 / 均价倍数)。年初至11月下旬用52与8.4同法计算。</p>
+<p class="note">OpenRouter 11月专文以起止时点之前各四周比较，得到四季度截至11月16日约1.2的弹性。Demirer 等对同一模型不同供应商的短期自价格弹性估计约为 −1.11，包含路由和客户转移。三者衡量的对象不同。</p>
+<p class="note">要估计降价本身带来的需求，可跟踪分批调价的同类客户，检查调价前趋势，用尚未调价的客户作对照，固定版本、服务质量和缓存结构，分开观察新增任务与迁移用量。</p></details></section>
+<section id="model"><h2>02　用量五倍，收入翻番，利润归零</h2>
+<p>假设一家按量收费的模型商原来收入100，变动成本60，固定费用30，赚10。现在每份用量只卖42，变动成本降到36，每份剩6。卖到原来的五倍，收入有210，剩下的30刚够付固定费用。</p>
+<div class="panel"><h3>模型商的盈利拐点</h3>
+<p class="note">基期收入 = 100。选择情景或拖动滑块，观察收入、盈亏和恢复原利润所需的用量。金额均为同一期间的相对数。</p>
+<div class="tabs" id="presets"><button>恢复示例</button><button>成本降一半</button><button>扩容后</button><button>单位贡献归零</button></div>
+<div class="pair" id="knobs"></div>
+<div class="measure" id="amounts"><span>实际用量<strong>5.00×</strong></span><span>收入<strong>210</strong></span><span>经营利润<strong>0</strong></span></div>
+<div class="result" id="state" aria-live="polite"></div>
+<table><thead><tr><th>达到目标</th><th>所需用量</th><th>对应弹性</th></tr></thead><tbody id="gates"></tbody></table>
+<p class="note" id="margin"></p>
+<details><summary>计算方法与适用条件</summary>
+<p class="note">价格倍数 p = 1 − 降价幅度，单位贡献 m = 100p − 基期变动成本 × (1 − 单位成本降幅)。若用量增至 q 倍，收入 = 100pq，经营利润 = mq − 新固定费用。所需弹性 = ln(q) / ln(1/p)，取降价时的正向响应口径。若目标所需用量低于基期，维持原量就够。</p>
+<p class="note">基期变动成本可调整，基期固定费用由基期利润10倒推。每个情景假设产能足够、单价不分档、单位成本在区间内不变。固定算力保底款与增量费用不要重复记账。该模型不预测日期、自由现金流或投资回收期。</p></details></div>
+<p>为溪第17条讨论了收入达到四倍的假设。若用量只有五倍，单价最多降20%。若单价下跌58%，达到四倍收入就需要9.52倍用量。这里的58%来自 OpenRouter 闭源模型混合均价的历史变化，四倍收入是第三方推演。计算器用它们做压力测试，未采用任何公司的业绩指引。</p>
+<div class="bench"><b>正方的条件</b>　便宜的推理催生新业务，且单位成本能随之下降。<br><b>反方的条件</b>　客户只迁移已有流量，或扩容费用快于单位贡献的增长。即便用量上升，利润也会承压。</div></section>
+<section id="refund"><h2>03　退款工单的预算何时花回来？</h2>
+<p>沿用为溪第38条的例子。电商每天处理一万张退款工单，原来每单调用一次模型起草回复，假设一次1元。现在让智能体接手部分工单，查订单、核物流、判断规则，最后完成退款。</p>
+<div class="panel"><h3>客户的模型账单</h3><div id="buyer" class="pair"></div>
+<div class="result" id="bill" aria-live="polite"></div>
+<p class="note">假设各次调用的 Token 用量相同，其他工单仍只调用一次。人工节省应先扣掉复核、改造分摊和错退款损失。</p><button id="resetBuyer">恢复退款示例</button></div>
+<p>如果每次调用便宜一半，每张全流程工单用四次，三分之一的工单改造后，模型账单就回到原点。若改造比例超过三分之一，模型商会增收。对商家来说，只要每张工单的净节省超过新增模型费，提高预算仍然划算。</p>
+<p>更多调用未必意味着更多任务。METR 在 Anthropic 的调查使用1,007个智能体集群，整个调查按公开 API 报价折算约1亿美元，并非外部客户实付。同期另一项控制评估中，首轮861次模拟注入约15%被主动拦截，异步监控向人工呈现17次，无一被标记。第二轮异常更明显，781次有5次被人工标记。测试有特定条件，企业仍需自己核算监督成本。</p></section>
+<section id="accounts"><h2>04　增收54亿美元之后</h2>
+<p>Anthropic 的最终招股书把两种结果放在同一张报表里。第三季度，收入扣除算力和基础设施费用后的余额增加10.96亿美元，其余营业费用却增加26.37亿美元。</p>
+<p class="note">Anthropic　/　2026年，单位为亿美元，比例除外</p><table><tr><th>项目</th><th>二季度</th><th>三季度</th><th>环比变化</th></tr>
+<tr><td>收入</td><td>115.55</td><td>169.56</td><td>+54.01</td></tr>
+<tr><td>算力及基础设施费用</td><td>55.58</td><td>98.63</td><td>+43.05</td></tr>
+<tr class="hot"><td>扣除上述费用的余额</td><td>59.97</td><td>70.93</td><td>+10.96</td></tr>
+<tr><td>余额占收入比重</td><td>51.9%</td><td>41.8%</td><td>−10.1 个百分点</td></tr>
+<tr><td>其余营业费用合计</td><td>50.23</td><td>76.60</td><td>+26.37</td></tr>
+<tr class="cold"><td>营业利润（GAAP）</td><td>9.74</td><td>−5.67</td><td>−15.41</td></tr>
+<tr><td>调整后营业利润</td><td>22.35</td><td>24.63</td><td>+2.28</td></tr>
+<tr><td>调整后营业利润率</td><td>19.3%</td><td>14.5%</td><td>−4.8 个百分点</td></tr></table>
+<p class="note">来源　SEC 424B4 季度经营表与调整后利润调节表。比率按原始金额重算，算力包含训练等用途，余额率不能等同于推理毛利率。</p>
+<p>公司估算，新模型定价和合同折扣抵消了约6亿美元的环比收入增量。与此同时，新增算力陆续交付，当季短期承诺下的算力费用达到50亿美元，非现金慈善捐赠支出为19.60亿美元。调整后营业利润增加，利润率仍回落。</p>
+<p>计入短约、期后承诺和未起租协议，公司列示采购与租赁承诺约9,009亿美元，绝大部分涉及算力和基础设施。约1,862亿美元涉及终止权或生效条件。自9月底起的十二个月预计到期约707亿美元，不能把多年总额全扣在当季。</p>
+<div class="quiz"><b>读图自测</b><h2>假设单价降58%，单位成本降40%，固定费用从30升到45。用量五倍，还能保本吗？</h2><details><summary>查看计算</summary>每份贡献6，五倍用量合计贡献30，扣除45后亏损15。保本需要7.5倍。若要恢复原利润10，用量至少要达到约9.17倍。</details></div>
+<p>下一季可以对照两张表。一张跟踪老客户新增的付费任务、每项任务耗用的 Token 和续约支出，另一张跟踪单位贡献、已交付算力利用率与新增固定费用。前者检验客户愿不愿多买，后者检验供应商能不能多赚。</p></section>
+<div class="refs" id="references"><h2>原始资料与计算依据</h2>
+<p>01　<a href="https://mp.weixin.qq.com/s/gkTrS1qvaBpkVbvRxWP4WQ">陈龙、郑凯文、吕珏玉《Token通缩的商业经济学》</a>　为溪进化派，12月28日，第3–4、7、12–13页。</p>
+<p>02　<a href="https://openrouter.ai/state-of-ai/2026/">OpenRouter · State of AI 2026</a>　图 V.1、V.2、V.4、V.11，限平台付费口径。</p>
+<p>03　<a href="https://openrouter.ai/blog/insights/is-jevons-paradox-holding/">OpenRouter · Is Jevons Paradox holding?</a>　11月26日，季度弹性与月度增速。</p>
+<p>04　<a href="https://www.mertdemirer.com/Papers/Demirer_LLM_demand.pdf">Demirer 等 · The Emerging Market for Intelligence</a>　2025年12月版，表2第3列与脚注19。</p>
+<p>05　<a href="https://metr.org/anthropic-alignment-assessment-dec-2026.pdf">METR · Anthropic 对齐评估</a>　调查范围、公开价格折算与智能体集群关系图。</p>
+<p>06　<a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">METR · Anthropic 控制与监控评估</a>　12月22日，异步监控两轮测试。</p>
+<p>07　<a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm">Anthropic · SEC 424B4 最终招股书</a>　季度经营、调整后利润调节表及合同义务，第165–169、178–179页。</p></div>
+</div></div></main>
+<script>
+(()=>{
+'use strict';
+const el=id=>document.getElementById(id);
+const fmt=(x,n=2)=>Number(x.toFixed(n)).toLocaleString('zh-CN',{maximumFractionDigits:n});
+const near=x=>Math.abs(x)<1e-8;
+const periods=el('periods').querySelectorAll('button');
+function period(j){
+  periods.forEach((b,i)=>b.setAttribute('aria-pressed',String(j===i)));
+  const q=j?52:44/31,r=j?8.4:7.6/8.2,p=r/q,max=j?54:1.5;
+  el('interval').textContent=(j?'1月5日':'10月5日')+'当周至11月'+(j?'23':'16')+'日当周 · 起点为100，黑色竖线为起点';
+  el('bars').querySelectorAll('.rack').forEach((row,i)=>{
+    const x=[q,p,r][i],bar=row.querySelector('i');
+    row.querySelector('.track').style.setProperty('--mark',100/max+'%');
+    bar.style.width=100*x/max+'%';bar.classList.toggle('neg',x<1);row.querySelector('b').textContent=fmt(x*100,1);
+  });
+  el('insight').textContent='均价下降'+fmt(100-100*p,1)+'%，付费量需增至'+(1/p).toFixed(2)+'倍才能维持支出。实际为'+fmt(q)+'倍，表观弹性为'+(Math.log(q)/-Math.log(p)).toFixed(2)+'。';
+}
+periods.forEach((b,i)=>b.onclick=()=>period(i));period(0);
+function sliders(name,items,update){
+  const controls=items.map(([title,min,max,step,value,unit])=>{
+    const label=document.createElement('label'),input=document.createElement('input'),output=document.createElement('output');
+    Object.assign(input,{type:'range',min,max,step,value});input.setAttribute('aria-label',title);
+    label.append(output,title,input);el(name).append(label);
+    const read=()=>{output.textContent=input.value+unit;return +input.value};
+    input.oninput=()=>apply();
+    return {input,read,value};
+  });
+  function apply(){update(...controls.map(c=>c.read()))}
+  apply();return (values=[])=>{controls.forEach((c,i)=>c.input.value=values[i]??c.value);apply()};
+}
+const reset=sliders('knobs',[
+  ['降价幅度',0,90,1,58,'%'],['付费用量倍数',1,15,.01,5,'×'],
+  ['单位变动成本降幅',0,95,1,40,'%'],['新固定费用',5,100,1,30,''],
+  ['基期变动成本',10,85,1,60,'']
+],(d,q,k,f,v)=>{
+  const p=1-d/100,m=100*p-v*(1-k/100),r=q*100*p,profit=q*m-f;
+  const out=el('amounts').querySelectorAll('strong');
+  out[0].textContent=q.toFixed(2)+'×';out[1].textContent=fmt(r);out[2].textContent=fmt(profit);
+  out[2].classList.toggle('neg',profit<0&&!near(profit));
+  const a=near(r-100)?'收入持平':r>100?'收入增加':'收入下降';
+  const b=near(profit)?'刚好保本':profit<0?'仍在亏损':near(profit-10)?'利润回到基期':profit<10?'盈利低于基期':'盈利高于基期';
+  el('state').textContent=a+'，'+b+'。每份用量贡献'+fmt(m)+'，经营利润率为'+fmt(100*profit/r,1)+'%。'+(m<1e-8?'单位贡献不足，销量再高也无法覆盖固定费用。':'');
+  el('gates').replaceChildren();
+  [['收入持平',1/p],['经营保本',f/m],['恢复原利润',(f+10)/m],['收入四倍',4/p]].forEach(([t,x],i)=>{
+    const valid=(i===0||i===3||m>1e-8),row=el('gates').insertRow();
+    if(valid&&q+1e-8>=x)row.className='hot';
+    const e=!valid?'—':x<1?'原量足够':d===0?'不适用':(Math.log(x)/-Math.log(p)).toFixed(2);
+    [t,valid?fmt(x,2)+'×':'无法达到',e].forEach(v=>row.insertCell().textContent=v);
+  });
+  el('margin').textContent='绿底为已达到的目标。基期固定费用为'+(90-v)+'，基期利润为10。'+(d?'本次用量对应的表观弹性为'+(Math.log(q)/-Math.log(p)).toFixed(2)+'。':'价格未变，不能计算价格弹性。');
+});
+el('presets').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>reset([[],[58,5,50],[58,5,40,45],[58,5,30]][i]));
+const restore=sliders('buyer',[['单次调用降幅',0,90,1,50,'%'],['全流程调用次数',2,10,1,4,'次'],['全流程工单占比',0,100,1,50,'%']],(d,n,s)=>{
+  const p=1-d/100,z=(1/p-1)/(n-1),bill=10000*p*(1+s/100*(n-1)),extra=bill-10000;
+  let note=z>1+1e-8?'即使全部改造也低于原预算。':'全流程占比达到'+fmt(z*100,2)+'%时，模型费回到原预算。';
+  if(s&&extra>1e-8)note+='每张全流程工单平均需净省'+fmt(extra/(s*100),3)+'元，才能抵消多付的模型费。';
+  el('bill').textContent='每日模型费 '+fmt(bill)+' 元，'+(near(extra)?'与原预算持平':(extra>0?'多付':'节省')+fmt(Math.abs(extra))+'元')+'。'+note;
+});
+el('resetBuyer').onclick=()=>restore();
+})();
+</script>
+<footer class="foot"><a href="../">AI商业周刊　/　读图课</a><a href="../../">返回周刊首页 ↗</a></footer></div></body></html>
