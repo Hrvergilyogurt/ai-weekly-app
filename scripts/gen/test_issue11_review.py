@@ -1,0 +1,90 @@
+"""Offline checks run with the read-only editorial plan validation job."""
+import contextlib
+import datetime as dt
+import hashlib
+import io
+import json
+import re
+import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
+
+from . import issue11_review as audit
+from .common import format_plan_summary, save_json
+from .gen_plan import _validate_plan_doc, render_plan_markdown
+from .gen_weekly import _format_weekly_plan_guidance
+from .meeting_materials import Materials
+
+
+class ReviewTests(unittest.TestCase):
+    def setUp(self):
+        self.plan = json.loads((audit.PLANS / (audit.DAY + ".json")).read_text("utf-8"))
+        self.checks = audit.read_checks()
+        for key, item in self.checks.items():
+            item.update(status="pending", checkedAt=None, evidence=[], wording=audit.LABEL[key])
+
+    def test_evidence_and_plan(self):
+        self.assertFalse(_validate_plan_doc(self.plan))
+        self.assertEqual(render_plan_markdown(self.plan), (audit.PLANS / (audit.DAY + ".md")).read_text("utf-8"))
+        fc = (audit.PLANS / (audit.DAY + ".factcheck.md")).read_bytes()
+        self.assertEqual(hashlib.sha256(fc).hexdigest(), self.plan["inputsSummary"]["factcheck"]["sha256"])
+        ids = re.findall(r"^([A-Z]\d\d) \|", fc.decode(), re.M)
+        self.assertEqual(len(set(ids)), 58)
+        audit.check_copy(self.plan)
+        audit.check_copy(audit.guidance())
+
+    def test_generation_context(self):
+        for prompt in (format_plan_summary(self.plan), format_plan_summary(self.plan, sections=[]),
+                       _format_weekly_plan_guidance(self.plan)):
+            for needle in ("§744.24", "Smirks and Pangs", "2,019.23", "266.56", "150亿美元担保循环授信"):
+                self.assertIn(needle, prompt)
+        other = dict(self.plan, issueDay="2027-01-09")
+        self.assertNotIn("【第11期复核", format_plan_summary(other))
+
+    def test_windows_independent_no_clock_promotion(self):
+        for now, count in [("2026-12-31T21:59:59Z", 0), ("2026-12-31T22:00:00Z", 1),
+                           ("2027-01-02T04:59:59Z", 1), ("2027-01-02T05:00:00Z", 2)]:
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                audit.review(self.checks, dt.datetime.fromisoformat(now.replace("Z", "+00:00")))
+            self.assertEqual(out.getvalue().count("::warning::"), count)
+            self.assertEqual([x["status"] for x in self.checks.values()], ["pending", "pending"])
+
+    def test_unsupported_claims(self):
+        for text in ["S. 6088已生效", "特朗普已签署 S. 6088", "Character.AI平台已完成交割",
+                     "消费平台自动终止", "平台仍待签书面令", "S. 6088规定1,200万TPP",
+                     "七年HBM照付不议长约", "合同总价为266.56亿元"]:
+            with self.subTest(text=text), self.assertRaises(ValueError):
+                audit.check_copy({"body": [{"text": text}]}, self.checks)
+        audit.check_copy("S. 6088已送交总统。法院已批准平台出售，尚无交割完成通知。", self.checks)
+
+    def test_no_evidence_or_old_documents(self):
+        for key, item in self.checks.items():
+            item.update(status="verified", checkedAt="2026-12-29T00:00:00+00:00", note="test")
+            for url in [None, *item["lookup"], "https://www.govinfo.gov.example.org/claim"]:
+                item["evidence"] = [dict(url=url, locator="p.1")] if url else []
+                with self.assertRaises(ValueError):
+                    audit.review(self.checks)
+            item.update(status="unresolved", note="no result")
+            audit.review(self.checks)
+
+    def test_verified_is_scoped_to_result(self):
+        # Synthetic metadata only. No network or writes.
+        self.checks["s6088"].update(status="verified", checkedAt="2026-12-29T00:00:00+00:00",
+            wording="S. 6088已被否决。", note="test", evidence=[dict(url="https://www.congress.gov/test-only", locator="test")])
+        audit.check_copy("S. 6088已被否决。", self.checks)
+        for text in ["S. 6088已生效", "Character.AI平台已交割"]:
+            with self.assertRaises(ValueError):
+                audit.check_copy(text, self.checks)
+
+    def test_before_render_and_chart_write(self):
+        bad = {"day": audit.DAY, "articles": [{"title": "S. 6088已生效"}]}
+        with patch.object(audit, "read_checks", return_value=self.checks), TemporaryDirectory() as tmp:
+            with self.assertRaises(ValueError):
+                Materials({}, "", []).errors(bad)
+            self.assertEqual(Materials({}, "", []).errors(dict(bad, day="2027-01-09")), [])
+            path = Path(tmp) / (audit.DAY + ".charts.json")
+            with self.assertRaises(ValueError):
+                save_json(path, bad)
+            self.assertFalse(path.exists())

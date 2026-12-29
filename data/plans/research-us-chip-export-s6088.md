@@ -1,6 +1,7 @@
 # 美国 S. 6088 与中美双向出口管制：法理对称、ASML 压力测试与灰区出清调研台账
 
 > **沉淀日期**：2026-12-23（2026-12-25 升级为中美双向管制与 ASML 压力测试版） · **对应期次**：第 11 期（2027-01-02 新年号，主落点 `TOPIC_POOL.md #12/#13/#14`）及第 10 期（2026-12-26）热点话题事实校准
+> 12月30日修订。送签文本仅证明拟议条款。第11期按[核查明细 L01–L08、R04–R06](2027-01-02.factcheck.md)及[复核记录](rechecks/2027-01-02.json)更新。
 > **对应研究方法基准**：`scripts/gen/specs/research_topics.json` → `policy`（政策改变的是可销售范围还是实际交付量？严分提案/通过/生效与过渡期）、`chips`、`delivery`
 > **核心素材来源（原始 6 份 PDF + 2026-12-25 独立核验一手信源）**：
 > 1. WSJ（2026-12-22，Gavin Bade / Reese Gorman）：*美众议院全票通过法案，要求收紧对华芯片管制*
@@ -20,7 +21,7 @@
 | **2024-09-30** | 国务院令第 792 号公布《中华人民共和国两用物项出口管制条例》（2024-12-01 施行），**第 49 条**建立中国版域外管辖（含中国原产特定两用物项或使用中国原产特定技术的境外制造物项） | 行政法规生效（上位法为《出口管制法》第 44 条） | 第三方可核实 |
 | **2025-04 / 10-09** | 商务部/海关总署 2025 年第 18 号（4 月，7 类中重稀土常规出口许可，**一直有效**）；商务部 **2025 年第 61 号**（10/09，境外稀土物项 0.1% 域外规则与稀土技术域外规则）及 **第 62 号**（稀土技术出口管制） | 第 18 号常态生效；第 61/62 号后随中美釜山休战暂缓 | 第三方可核实 |
 | **2026-11-09** | 商务部、海关总署发布 **2026 年第 58 号公告**：将 2025 年第 55/56/57/58/61/62 号六份出口管制公告继续暂停实施至 **2027-01-10** | 书面暂缓至 2027-01-10（拟随 12/24 共识展期） | 第三方可核实 |
-| **2026-11-19** | BIS 发布远程访问暂行最终规则（IFR，FR Doc. `2026-23529`）：封堵远程访问漏洞，并将马来西亚、新加坡、泰国、印尼、巴西列为需申领芯片出口许可的高转运风险目的地 | 行政规则；现有涉华远程算力集群合规死线 **2027-02-17** | 第三方可核实 |
+| **2026-11-19** | 现行EAR §744.24针对指定物项和已知用途。向指定对象提供超过1,200万汇总TPP的算力可能触发许可要求。 | 核对已知用途、总部及最终母公司、关联中心、例外及过渡条款。 | [联邦公报 · EAR §744.24](https://www.federalregister.gov/documents/full_text/html/2026/11/19/2026-23529.html) · [BIS问答](https://www.bis.gov/media/documents/faq-12.1.2026.pdf#page=2) |
 | **2026-11-23** | BIS 发布首轮实体清单扩容（FR Doc. `2026-23999`，11/25 公告）：将 Megaspeed、Speedmatrix、Swiftdata 等 7 家跨马/新/泰实体列入黑名单（打破近 20 年来最长超一年未扩容纪录） | 即时生效 | 第三方可核实 |
 | **2026-11-30** | 中国商务部、海关总署发布 2026 年第 63 号公告：对足式机器人、高扭矩一体化关节（>200 N·m 且 >100 N·m/kg）及相关软技术实施两用物项出口许可 | **2026-12-29** 起生效 | 第三方可核实 |
 | **2026-12-01 / 03 / 10** | 黄仁勋赴美众院外交/中国特设委闭门问询（12/1）、参院银行委公开听证（12/3）、众院情报委闭门听证（12/10）；总法律顾问 Tim Teter 12/2 接受闭门问询 | 国会听证记录 | 第三方可核实 |
@@ -28,22 +29,22 @@
 | **2026-12-17** | 商务部长卢特尼克出席参院银行委听证会，辩称因中美贸易休战未收紧管制、并称英伟达内部“禁售名单”等同实体清单，引发两党强烈反弹 | 国会听证记录 | 媒体转述 |
 | **2026-12-18** | BIS 扩容实体清单（FR Doc. `2026-26009`，12/22 正式刊登联邦公报）：新增 12 国 **47 家实体**，含东南亚新云 Aolani（马/新）、ZData（马/新）、Aperia、Novagate、Megaspeed 印尼及转运壳公司 | 12/18 即时生效；12/18 已在途货物须在 **2027-01-19** 前抵港 | 第三方可核实 |
 | **2026-12-20 04:15 ET** | 参议院 NDAA 终结辩论未过（56-42）后，将出口管制条款剥离为独立法案 **S. 6088**（*Export Controls Modernization Act of 2026*）并**一致同意通过** | 待众院表决 | 第三方可核实 |
-| **2026-12-21 16:33 ET** | 众议院以 **331 票赞成、0 票反对**（101 名议员未投票，Roll Call 382）通过 **S. 6088**，12/22 呈送白宫（票数远超推翻潜在否决所需 2/3 门槛） | **待总统正式签署**；先进芯片许可条款签署即生效；MATCH 盟友对齐窗口 **150 天**（可一次性豁免延后最多 90 天）；Super RASA 要求 BIS **60 天内**出台最终规则 | 第三方可核实 |
+| **2026-12-21** | 12月21日，众议院以331票赞成、0票反对通过S. 6088，101人未投票。同日送交总统。 | 不以投票推断成法。 | [众院第382号表决](https://clerk.house.gov/Votes/2026382) · [国会日历 · 12月21日送交](https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-28/html/CCAL-119hcal-2026-12-28-pt13.htm) |
 | **2026-12-21 / 22** | 中国外交部（12/21）与商务部新闻发言人（12/22 官网答问）表态若美方一意孤行必将采取坚决反制；荷兰首相 Rob Jetten 称收紧成熟制程设备管制“极其不明智，也没有必要” | 官方表态 | 第三方可核实/媒体转述 |
-| **2026-12-23 / 24** | 美财长贝森特与贸易代表格里尔（12/23 联合声明）及中国商务部（12/24 官网通报）确认将 2025 年釜山/吉隆坡经贸休战安排延长 6 个月至 **2027-07-10**；双方各自国内正式实施公告（涵盖 BIS 50% 关联方规则与中方 2025 年第 61/62 号稀土规则继续暂缓）待适时发布 | **官方确认展期、待具体公告落地** | 第三方可核实/媒体转述 |
-| **2026-12-24（美东）** | 特朗普接受 NBC News 电话采访表态称对 `S. 6088`「不否决、将会签署」（*I'm not going to do a veto... I'm going to sign it*）；同日（UTC 21:13 / 北京时间 12-25 05:13）Pekingnology 发文剖析中方依据条例第 49 条对等反制 ASML 对美交付的法理与路径 | 截至 2026-12-25 仍**尚未正式签字生效**（无 Public Law 编号） | 媒体转述 |
+| **2026-12-23 / 24** | 商务部称双方同意将相关安排延至2027年7月10日。各项措施的实施日期仍须逐份核对。 | 第58号公告列出六项暂停措施，原期限至2027年1月10日。 | [延期声明](https://www.mofcom.gov.cn/syxwfb/art/2026/art_53ed777ad568450b8ea17c31a795f9f1.html) · [第58号公告](https://www.mofcom.gov.cn/zfxxgk/fdzdgknr/ztfl/dwmygl/art/2026/art_312a647b76cb4eb1b98128c6d0e81ae5.html) |
+| **2026-12-24** | 据美联社报道，特朗普表示不会签署该案。国会已将法案送交总统。 | 无签字成法另核国会休会是否妨碍退回。 | [美联社](https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d) · [宪法I§7](https://constitution.congress.gov/static/files/Literal_Print_of_Constitution_MCT_1.9.26.pdf#page=4) |
 | **2027-01-29 前** | 参院银行委两党领袖（Tim Scott / Elizabeth Warren）要求 Teter、BIS 局长 Jeffrey Kessler、英伟达董事长 Harvey Jones 及 3 名国安委成员出席公开听证会 | 国会日程 | 媒体转述 |
-| **2027-02-17** | BIS 11/19 远程访问 IFR 合规截止日（东南亚等海外涉华算力集群须取得许可或停止服务） | 监管死线 | 第三方可核实 |
-| **2027-07-10** | **中美经贸休战展期到期日**（美方 BIS 50% 关联方规则暂缓与中方商务部 2025 年第 61 号 0.1% 稀土域外规则暂缓的新检验窗口，叠加 `S. 6088` 若于 12 月底签署后的 150 天 MATCH 对齐期限［约 2027 年 5 月底］） | 双边关键检验窗口 | 第三方可核实 |
+| **2027-02-17** | 现行规则过渡安排需按物项、主体及用途逐案审查 | 不得写成所有海外租户统一停服日期。 | [联邦公报 · EAR §744.24](https://www.federalregister.gov/documents/full_text/html/2026/11/19/2026-23529.html) |
+| **2027-07-10** | 双方声明涉及的日期 | 逐项核续期文件和适用范围。 | [延期声明](https://www.mofcom.gov.cn/syxwfb/art/2026/art_53ed777ad568450b8ea17c31a795f9f1.html) · [第58号公告](https://www.mofcom.gov.cn/zfxxgk/fdzdgknr/ztfl/dwmygl/art/2026/art_312a647b76cb4eb1b98128c6d0e81ae5.html) |
 
 ---
 
 ## 二、S. 6088 核心条款与执法账本（GovInfo 终稿 / 众院表决记录 / SemiAnalysis / WSJ）
 
 1. **法案架构（S. 6088 六大实质板块，已对照 GovInfo 终稿 `BILLS-119s6088enr.htm` 校准）**：
-   - **Sec. 2（AI OVERWATCH + Super RASA）**：将既有高端芯片 TPP 门槛出口限制法典化；对销往中国及澳门的较低性能 GPU 设上限（不得超过对美客户出货量的 50%）；例外出货须提前 15 天通报国会（国会无否决权）；`Super RASA` 将“通过网络连接访问（含云端）”写入法律，**无商业推荐系统豁免、无美国本土数据中心豁免、无存量祖父条款**，要求 BIS 60 天内出台最终规则。
+   - **Sec. 2**　送签稿对纳入范围的芯片设两项择一条件，TPP至少21,000，或总DRAM带宽至少6,500 GB/s。送签稿要求该条成法后60日内发布远程访问许可终规，汇总算力门槛由美商务部主管官员会商相关机构后确定。按拟增§1758A(f)(1)–(2)核对，不能把现行EAR门槛移入送签文本。[GovInfo · S. 6088 送签稿](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm) · [联邦公报 · EAR §744.24](https://www.federalregister.gov/documents/full_text/html/2026/11/19/2026-23529.html)
    - **Sec. 3（MATCH Act · 核心约束项，按终稿条文精准界定）**：
-     - **时间表与豁免权**：法案生效后 90 天内由 BIS 副部长会同国务卿审定并向国会提交「关键卡点半导体制造设备」与「受控设施」清单；**150 天内**认证荷、日等盟友是否实施协同管制，若未对齐则美方对盟友产设备单边延伸域外管辖（含 `>0%` 美源成分 `de minimis` 与 `FDPR`，Sec. 3(k)(3)）。条文赋予 BIS 副部长与国务卿**一次性最长 90 天的国家安全豁免延期权**（Sec. 3(c)(3)），并设 **5 年日落条款**（Sec. 3(j)）。
+     - **设备规则**　送签稿为部分设备管制规定150日的发规期限。符合条件时可联合批准一次延期，最多90日。核对设备及设施清单、盟友措施与许可例外，不一概推定存量设备禁修。[GovInfo · S. 6088 送签稿](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm)
      - **法定设备范围与豁免边界**：终稿**并未采用“7 类”编号**（媒体/研究机构所称“7 类”系对技术品类的归纳），法定直接列明三组核心对象：① **ECCN `3B993.f.1`（排除 `3B993.F.1.b2` 参数，按 2026-01-01 现行版）**项下全部浸没式 DUVi（实质收紧套刻精度漏洞，将老款 `NXT:1965i/1970i/1980i` 全部纳管）；② **ECCN `3B001` 与 `3B002`** 设备及零部件（涵盖先进外延/刻蚀/沉积/量测检测等）；③ 先进 TSV 沉积与刻蚀、先进混合键合与热压键合设备。条文**明确豁免干式 DUV**（Sec. 3(a)(2)(B)），并**明确豁免法案生效前已存在、且由非受关注国总部企业（如三星、SK 海力士）拥有和运营的既有在华晶圆厂**（Sec. 3(k)(7)–(8)）。
      - **新机与存量维护规则**：新机出口适用**推定拒绝（presumption of denial）**；存量设备在受控设施内的维护服务（`servicing`，含现场/远程安装、校准、维修、固件/软件更新、备件与技术支持，**明确不含整机更换**，Sec. 3(k)(12)）须申领**许可（license requirement）**（终稿全文未出现 “case-by-case” 字样）。去清单门槛极高：须受关注国本土实际持续产能满足 ≥75% 当前及可预见需求，且非受关注国先进晶圆厂视其性能与美/盟友产品无差异（Sec. 3(k)(5), (11)）。
    - **Sec. 4（Chip Security Act）**：要求一年内建立轻量化防转运核查（审计、声明或 ping 测试），**并未强制要求硬件 kill switch、物理传感器或固件级地理围栏**（SemiAnalysis 指出若走私方断网或屏蔽外发 ping，GPU 仍可照常运行）。
@@ -52,8 +53,8 @@
    - **Sec. 7**：《芬太尼制裁法》顺延至 2033-12-31。此外，参议员 Thom Tillis 推动放宽涉及**联想（Lenovo）**条款（总部在香港但运营在北卡/北京，境外实体由“强制拒绝”改为“推定拒绝”）。`GAIN AI` 优先购买权条款未纳入。
 2. **存量设备与抢购数据（CTS / TrendForce / SemiAnalysis）**：
    - 中国 2026 年 1–11 月晶圆厂设备（WFE）进口达创纪录 **315 亿美元**（其中光刻设备及零部件 76 亿美元，刻蚀+沉积合计 163 亿美元；自日本沉积设备采购自 2024 年增长 40%，2026 年将破 10 亿美元）〔第三方估算〕。
-   - **中国存量 ASML 浸没式 DUVi 规模（截至 2026 年 Q1 末）**：美国智库 Center for Technology & Statecraft（CTS，2026-09-26 报告，后被 TrendForce 与 SemiAnalysis 12/23 援引）估算中资晶圆厂累计进口约 **343 台** ASML 浸没式 DUVi（`NXT:1980i` 约 270 台、`1970i` ~36 台、`2050i` 22 台、`2100i` 6 台且全在长鑫存储 CXMT、`1965Ci` ~5 台、`1960Bi` ~4 台，加总精确为 343 台；属累计进口估算而非官方盘点库存）〔第三方估算〕。
-   - **国产 DUVi 替代天花板**：SemiAnalysis（2026-12-23）报道上海爱晟纳（Aishengna，整合 SMEE 与宇量昇光刻团队）受限于镜头与图像传感器短缺，2026 年预计仅产出约 **5 台**，2027 年内部年度目标上限约 **20 台**，首批预计流向 SMIC、CXMT、YMTC、上海工研院（ICRD）与鹏芯微（PXW），吞吐与套刻精度仍明显落后 ASML〔第三方估算〕。以 2027E 单年上限 20 台对照 343 台存量基数，年度替代天花板仅为 **5.83%（约 5.8%）**，对应存量缺口 **94.17%（约 94.2%）**〔本刊推算〕——这正是美方 `MATCH` 条款瞄准存量维护与备件的核心痛点。
+   - **设备口径**　ASML三季度系统净销售额中，中国占23%。见第9页及镜像。该分母不含服务，不能反推在华装机台数。[原稿第9页](https://www.investor.asml.com/static-files/44d4bee1-b2f9-41b7-b3f8-1bf28f993fe6#page=9) · [ASML业绩演示稿镜像](https://docs.publicnow.com/viewDoc?filename=38995%5CEXT%5CEBA74E35737F3F07F21A0B5943D48FFBB2040900_D945F661B39DF684946E2A52D7C328246E2F7CCD.PDF#page=9)
+   - **国产 DUVi 替代天花板**：SemiAnalysis（2026-12-23）报道上海爱晟纳（Aishengna，整合 SMEE 与宇量昇光刻团队）受限于镜头与图像传感器短缺，2026 年预计仅产出约 **5 台**，2027 年内部年度目标上限约 **20 台**，首批预计流向 SMIC、CXMT、YMTC、上海工研院（ICRD）与鹏芯微（PXW），吞吐与套刻精度仍明显落后 ASML〔第三方估算〕。 单年产量上限不能代替存量设备替代率。
    - **BIS 执法资源缺口**：FY26 预算仅 **2.35 亿美元**（申请 3.03 亿）、2026 年 6 月在编 **433 人**（编制 585）、每名外勤特工平均处理 **23 起案件**（FBI/HSI 为 6–10 起），而 SemiAnalysis 估算已流入中国的受限英伟达芯片超 **1.5 GW**（标价 400–600 亿美元，按中国黑市价 1,300–2,800 亿美元）〔第三方可核实/第三方估算〕。
 
 ---
@@ -85,12 +86,12 @@
 
 ### 3.4 ASML 四情景压力测试（FY2026E €44.5B 营收 / €24.92B 毛利年化基线 · 全部标 `本刊推算`）
 
-> **模型边界说明**：ASML Q3 2026 Form 6-K 指出 2027–2028 年计划产能仍无法完全满足全球需求，新机订单存在跨区转售缓冲，但中国 343 台存量 DUVi 的装机维护/升级（IBM）不可向海外转移。下表 S1/S2 主列采用 **62% / 60% 增量毛利率**（反映高毛利 DUVi 升级与维护权重），并同步列出按 **56% 综合毛利率**测算的保守对照下限。
+> **模型边界说明**：ASML Q3 2026 Form 6-K 指出 2027–2028 年计划产能仍无法完全满足全球需求，新机订单存在跨区转售缓冲，但中国存量 DUVi 的装机维护/升级（IBM）不可向海外转移。下表 S1/S2 主列采用 **62% / 60% 增量毛利率**（反映高毛利 DUVi 升级与维护权重），并同步列出按 **56% 综合毛利率**测算的保守对照下限。
 
 | 情景 | 触发假设 | 营收敞口（€B） | 占 €44.5B 比重 | 毛利冲击（主口径） | 毛利冲击（56% 综合 GM 保守对照） | 产业链外溢与供给联动 |
 |---|---|---:|---:|---:|---:|---|
 | **S0 · 休战延续** | 休战展期至 **2027-07-10** 落实公告，维持现有许可与 2025 第 61 号暂缓 | **€0** | **0.0%** | **€0** | **€0** | 维持既有 2026/27E 交付节奏，但政策悬剑未除 |
-| **S1 · 美方单向收紧** | `S. 6088` 签署并在 150 天后落地，禁中国浸没式 DUVi 新机 + 严限 343 台存量维护与升级（对照 UBS `$2.9B–$4.8B` ≈ `€2.6B–€4.5B`） | **€4.0–5.5B** | **9.0%–12.4%** | **-€2.48–3.41B**（-10.0% 至 -13.7%，隐含 62% GM） | -€2.24–3.08B（-9.0% 至 -12.4%） | 中国 343 台 DUVi 存量维护受阻 vs 国产 2027E 约 20 台上限（5.8% 替代率、94.2% 缺口） |
+| **S1 · 美方单向收紧** | `S. 6088` 若成法且细则限制相关新机与存量维护（对照 UBS `$2.9B–$4.8B` ≈ `€2.6B–€4.5B`） | **€4.0–5.5B** | **9.0%–12.4%** | **-€2.48–3.41B**（-10.0% 至 -13.7%，隐含 62% GM） | -€2.24–3.08B（-9.0% 至 -12.4%） | 情景假设，并无确定装机量或替代率 |
 | **S2 · 中美双向管制** | 叠加中方援引《条例》第 49 条将稀土永磁域外许可延伸至对美交付，卡住 ASML 美国区（€5.56–6.68B）50%–80% 交付（机械加总 €6.78–10.84B，计入部分非美重配收敛为 €6.8–10.5B） | **€6.8–10.5B** | **15.3%–23.6%** | **-€4.08–6.30B**（-16.4% 至 -25.3%，隐含 60% GM） | -€3.81–5.88B（-15.3% 至 -23.6%） | 欧洲/荷兰夹在中美两套域外管辖之间，合规排期与在手订单交付可见度显著下降 |
 | **S3 · 极端供应链外溢** | 稀土永磁审批摩擦外溢至 ASML 全球产线，扰动全球出货 15%–25% 并叠加中国受限 | **€10.5–15.0B** | **23.6%–33.7%** | **-€5.88–9.00B**（-23.6% 至 -36.1%，按 56%–60% GM） | -€5.88–8.40B（-23.6% 至 -33.7%） | **联动 `compute-tracker/data/supply_chain_state.json`**：低 NA EUV 年产能计划由 2026 年 **65 台**扩至 2027 年 **84.5 台**（+30%），若受 15%–25% 扰动将跌至 **63.4–71.8 台**，直接抹平 2027 年扩产增量并触发先进制程串联瓶颈 |
 
@@ -98,7 +99,7 @@
 
 - **美方立法**：GovInfo `S. 6088` 终稿 HTML（`https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm`，第三方可核实）；众院 Roll Call 382（`https://clerk.house.gov/Votes/2026382`，第三方可核实）；Baker McKenzie 12/24 法条解析（`https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/`，第三方可核实）；PBS/AP 12/24 特朗普表态（`https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china`，媒体转述）。
 - **中方官方法规与通告**：《出口管制法》（`https://exportcontrol.mofcom.gov.cn/article/zcfg/gnzcfg/flfg/202111/226.html`，第三方可核实）；《两用物项出口管制条例》国务院令第 792 号（`https://www.mofcom.gov.cn/zwgk/zcfb/art/2024/art_bf56a4c613eb47af85712117561d609e.html`，第三方可核实）；商务部 2025 年第 61 号公告（`https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_7fc9bff0fb4546ecb02f66ee77d0e5f6.html`，第三方可核实）；商务部/海关总署 2026 年第 58 号公告（`https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_91466027f465467985942a639a9485f4.html`，第三方可核实）；商务部 12/22 就 S. 6088 答问（`https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html`，第三方可核实）；商务部 12/24 休战延期至 2027-07-10 通报（`https://www.mofcom.gov.cn/xwfb/rcxwfb/art/2026/art_ad459360529c4a17ac03431e17383c3c.html`，第三方可核实）。
-- **ASML 与行业来源**：ASML FY2025 Form 20-F（`https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm`，企业披露）；ASML Q3 2026 Form 6-K 新闻稿与演示稿（`https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm`、`https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/a2026_10x14xpresentation.htm`，企业披露）；ASML 2023 供应链文章（`https://www.asml.com/en/company/stories/2023/6-ingredients-robust-supply-chain`，企业披露）；专利 `US6831285B2`（`https://patents.google.com/patent/US6831285B2/en`）与 `NL1036768A1`（`https://patents.google.com/patent/NL1036768A1/en`，第三方可核实）；CTS 343 台 DUVi 报告（`https://techstatecraft.org/duv/`，第三方估算）；TrendForce 12/23（`https://www.trendforce.com/news/2026/12/23/deep-dive-match-act-puts-chinas-duv-access-in-focus-how-well-stocked-are-cxmt-and-ymtc/`，第三方估算）；24/7 Wall St. 12/22 转述 UBS/JPMorgan（`https://247wallst.com/investing/2026/12/22/congress-just-put-4-8-billion-of-asmls-annual-revenue-at-risk-the-long-term-damage-could-be-even-worse/`，媒体转述）；Pekingnology 12/24（`https://www.pekingnology.com/p/what-if-asml-needed-beijings-permission`，媒体转述）。
+- **ASML 与行业来源**：ASML FY2025 Form 20-F（`https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm`，企业披露）；ASML Q3 2026 Form 6-K 新闻稿与演示稿（`https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm`、`https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/a2026_10x14xpresentation.htm`，企业披露）；ASML 2023 供应链文章（`https://www.asml.com/en/company/stories/2023/6-ingredients-robust-supply-chain`，企业披露）；专利 `US6831285B2`（`https://patents.google.com/patent/US6831285B2/en`）与 `NL1036768A1`（`https://patents.google.com/patent/NL1036768A1/en`，第三方可核实）；CTS DUVi 研究线索（`https://techstatecraft.org/duv/`，第三方估算）；TrendForce 12/23（`https://www.trendforce.com/news/2026/12/23/deep-dive-match-act-puts-chinas-duv-access-in-focus-how-well-stocked-are-cxmt-and-ymtc/`，第三方估算）；24/7 Wall St. 12/22 转述 UBS/JPMorgan（`https://247wallst.com/investing/2026/12/22/congress-just-put-4-8-billion-of-asmls-annual-revenue-at-risk-the-long-term-damage-could-be-even-worse/`，媒体转述）；Pekingnology 12/24（`https://www.pekingnology.com/p/what-if-asml-needed-beijings-permission`，媒体转述）。
 
 ---
 
@@ -106,7 +107,7 @@
 
 1. **Aivres Systems 浪潮美国壳链路（The Wire China 12/17）**：
    - **股权与制度漏洞**：浪潮集团（Inspur Group，2023 年 3 月入实体清单）通过深交所上市的浪潮信息（IEIT Systems，2025 年 3 月与另 5 家子公司入实体清单；美国商务部清单甚至误写了 2023 年已更名为 Kaytus 的香港子公司旧名）经 BVI/香港 Kaytus 间接持有加州注册的 **Aivres Systems**（原 Inspur Systems，2023 年 5 月更名，CEO Leon Zheng 仍为原浪潮体系高管）。因 `15 CFR § 744.11` 规定 BIS **无法将美国注册公司列入实体清单**，Aivres 成为合法采购节点。
-   - **贸易数据（TradeInt）**：2024 年 5 月至 2025 年 11 月，Aivres 向 Megaspeed 马来西亚子公司 **Speedmatrix** 出口近 **50 亿美元**设备（图表精确合计 **48.7 亿美元**，占 Aivres 2024–2026 出口总值近 **90%**；其他买家仅 6.1 亿美元），含数万颗 Blackwell；2025 年 4 月单月在拜登 AI 扩散规则原定生效前抢跑出口 **18 亿美元**；2025 年全年对马出口 32 亿美元（+70%）。对比英伟达 FY26 年报（截至 2026-01-25），英伟达对美/中/台以外地区总营收仅 43 亿美元，同期 Aivres 对 Speedmatrix 出货即达 30 亿美元。
+   - **贸易与司法范围**　据The Wire China，2024年5月至2025年11月Aivres向Megaspeed马来西亚子公司出口设备近50亿美元。美国司法部12月8日公告列出三名个人被告。新闻所述期间与另一路东南亚出口口径重叠，不相加。未取得底单，亦不得由个人被告推定公司被诉。[The Wire China · Aivres](https://www.thewirechina.com/2026/12/17/aivres-systems-the-ghost-at-the-lutnick-hearing/) · [CBS转引](https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/) · [司法部公告](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china)
    - **“禁售名单”罗生门与后续客户**：卢特尼克与黄仁勋称 2025 年 6 月将 Megaspeed 列入内部禁售名单，但 Teter 证词称实为 2025 年 10 月生效；贸易记录显示 Aivres 6 月后停发含 AI 芯片整机，但续发服务器组件至 11 月，并于 10 月向疑似关联方 Novagate 印尼出口 174 台 Blackwell（8,800 万美元），且向 Bitdeer 马来西亚（2,400 万）、Aolani 马来西亚（1,900 万）及英国 **Nscale**（经英国转售商，Nscale 招股书称字节跳动为其 2025 最大客户）供货。
    - **英伟达财报披露与法律风险**：FY27 Q3 Form 10-Q（截至 2026-10-25）附注承认美国区营收含“一家母公司受限的美国总部非前五大客户”，并披露 2025 年 12 月收到大陪审团传票（涉 Megaspeed）、正核查对一家台湾客户的受限产品出货（称潜在罚款“合理可能且可能重大”），且加州总检察长 Rob Bonta 等多州正展开调查〔企业披露〕。
 2. **英伟达东南亚渠道与商业模式转向（WSJ 12/21）**：
@@ -128,13 +129,13 @@
 
 ---
 
-## 六、硬口径红线与截稿前补核清单（2026-12-28 选题会前）
+## 六、截稿前核查（12月30日修订）
 
 1. **严禁混淆法律与条例的条款编号**：《出口管制法》末条仅是施行日期条款；中方域外管制法理须完整写作 **《出口管制法》第 44 条 + 《两用物项出口管制条例》（国务院令第 792 号）第 49 条 + 商务部公告 2025 年第 61 号（及第 62 号）**，并与常态有效的 **2025 年第 18 号公告**严加区分。
-2. **严分“国会通过待签”与“已生效”，严分“暂缓至 2027-07-10”与“当前已执行”**：截至 2026-12-25，特朗普虽于 12/24 向 NBC 表态不否决、将签署 `S. 6088`，但尚未正式签字生效；中美休战延至 `2027-07-10` 虽获双方官方确认，但中方延续 2025 第 61 号暂缓与美方延续 BIS 50% 关联方规则暂缓的具体实施公告尚待发布。
+2. 美国国会已于12月21日将 S. 6088 送交总统。商务部称双方同意将相关安排延至2027年7月10日。各项措施的实施日期仍须逐份核对。见第58号公告和后续实施文件。
 3. **严守 ASML 信息披露与货币归属边界**：必须写明 ASML 2025 年报**未公开单台设备中中国原产稀土价值占比**；`$2.9B–$4.8B` 须归属为**瑞银（UBS，经 24/7 Wall St. 转述）的美元口径估算**（约合 €2.6B–€4.5B），不可与本刊欧元情景混比；严禁再写“固件一毫秒硬地理围栏/kill switch”或把 Aivres 写成“已入实体清单”。
 4. **严分 `BIS Entity List` 与 `OFAC SDN`**：前者管制对实体出口美源物项与服务支持，不冻结资产，实体仍可运行或出售存量 GPU。
-5. **截稿前（2026-12-28–31）必查动态**：
-   - 特朗普对 `S. 6088` 的正式签署动作及 Public Law 编号（一旦签署即启动 150 天 MATCH 盟友对齐倒计时）；
+5. **发刊前查核**
+   - 北京时间1月2日13时后复核国会行动、公法、否决及能否退回。若提前有正式处置按文件记载，未证实时仅写已送交。[国会行动记录](https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions) · [国会日历 · 12月21日送交](https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-28/html/CCAL-119hcal-2026-12-28-pt13.htm) · [GovInfo · S. 6088 送签稿](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm)
    - 中美双方落实休战展期至 **2027-07-10** 的正式公报（中国商务部延期公告与美国联邦公报 BIS 通知），以及 **2026-12-29** 中国机器人/高扭矩关节出口许可生效动态；
-   - 荷兰、日本政府及 ASML 对 MATCH 150 天窗口与稀土双向约束的最新回应。
+   - 荷兰、日本政府及ASML对设备规则、许可适用范围与稀土措施的回应。

@@ -127,6 +127,10 @@ class Materials:
             f"#{h.number} 《{h.title}》 / {h.slug}" for h in self.holds)
 
     def errors(self, doc: dict) -> list[str]:
+        if doc.get("day") == "2027-01-02" and "articles" in doc:
+            # Called on the proofread issue before PDF rendering and blob storage.
+            from .issue11_review import check_copy
+            check_copy(doc)
         # Keep items separate. Do not match citations, reading receipts or unrelated articles together.
         def items(value):
             if isinstance(value, list):

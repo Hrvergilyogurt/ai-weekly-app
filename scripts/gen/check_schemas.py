@@ -78,6 +78,16 @@ def main() -> int:
     if (DATA / "reports").exists():
         targets.append(("reports", "reports", sorted((DATA / "reports").glob("*.json"))))
 
+    if (DATA / "plans/2027-01-02.json").is_file():
+        import unittest
+        sys.path.insert(0, str(ROOT))
+        from scripts.gen import test_issue11_review
+        suite = unittest.defaultTestLoader.loadTestsFromModule(test_issue11_review)
+        result = unittest.TextTestRunner(verbosity=2).run(suite)
+        if not result.wasSuccessful():
+            return 1
+        print(f"[PASS] issue 11 preflight {result.testsRun} checks (read-only)")
+
     # Also validate the non-JSON sources used to assemble the next meeting.
     if (DATA / "plans/TOPIC_POOL.md").is_file():
         sys.path.insert(0, str(ROOT))

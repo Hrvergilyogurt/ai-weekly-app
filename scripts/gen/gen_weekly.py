@@ -55,6 +55,9 @@ def _format_weekly_plan_guidance(plan: dict[str, Any] | None) -> str:
     theme = (plan.get("theme") or "").strip()
     if theme:
         lines.append(f"- 本期总主题：{theme}")
+    if plan.get("issueDay") == "2027-01-02":
+        from .issue11_review import guidance
+        lines.append(guidance())
     wg = plan.get("weeklyGuidance")
     if isinstance(wg, dict):
         ft = [str(x).strip() for x in (wg.get("focusThemes") or []) if str(x).strip()]
@@ -204,6 +207,9 @@ def generate_weekly(day_str: str | None = None, *, force: bool = False, dry_run:
                     if isinstance(s, dict) and s.get("url"):
                         s["url"] = normalize_url_https(s["url"])
 
+        if day_iso == "2027-01-02":
+            from .issue11_review import check_copy
+            check_copy(doc)
         last_errs = validate_against_schema("weekly", doc)
         if not last_errs:
             break

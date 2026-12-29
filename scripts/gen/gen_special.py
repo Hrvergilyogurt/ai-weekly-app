@@ -86,6 +86,10 @@ def generate_special(
     plan = load_editorial_plan(d)
     plan_selected_key, planned_cand = _select_planned_special(plan)
     plan_notes = (plan.get("editorialNotes") or "").strip() if isinstance(plan, dict) else ""
+    issue11 = isinstance(plan, dict) and plan.get("issueDay") == "2027-01-02"
+    if issue11:
+        from .issue11_review import check_copy, guidance
+        plan_notes += "\n" + guidance()
     plan_status = str(plan.get("status") or "draft") if isinstance(plan, dict) else ""
     plan_theme = (plan.get("theme") or "").strip() if isinstance(plan, dict) else ""
 
@@ -263,6 +267,8 @@ def generate_special(
             if isinstance(s, dict) and s.get("url"):
                 s["url"] = normalize_url_https(s["url"])
 
+        if issue11:
+            check_copy(doc)
         last_errs = validate_against_schema("specials", doc)
         last_errs.extend(check_sources(doc.get("sources") or []))
         if materials:
