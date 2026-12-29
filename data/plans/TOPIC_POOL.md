@@ -827,3 +827,27 @@
   - Latham & Watkins 官方 AI 战略页（`https://www.lw.com/en/about-us/ai-leadership`）〔企业披露〕；
   - eWeek（2026-12-11）：*What law firms keep in-house when they use cloud AI*（`https://www.eweek.com/news/latham-private-ai-nvidia/`）；
   - Harvey（2026-09-09）与 Legora（2026-10-21）融资公告及课程提纲 `2.12`、`6.7` 节原件（撰稿前补核 2027 年初最新律所费率调研）。
+
+---
+
+## 47. 《Glean：3亿ARR的围剿与重估》（本周独角兽 · 独角兽档案八问 · 2027年1月下旬/2月候选）
+
+- **当前状态**：`candidate_for_q1_2027`（2026-12-29 主编确认入池；建议排入 **2027 年 1 月下旬至 2 月 / 第 14–16 期** `本周独角兽` 槽位，承接第 11 期 `PI` 与第 12 期 `#39 Cognition`；若触发新融资、IPO 筹备或官方披露 4–5 亿美元 ARR，则提前提级）
+- **去重别名**：Glean｜Arvind Jain｜企业AI搜索｜上下文图谱｜72亿美元估值
+- **建议落地栏目**：`本周独角兽`（3,000 字，按本刊固定**独角兽档案八问**框架拆解）；发刊后同步在名录 `rosterAsset` 为 `Glean` 挂接 `profile` 档案入口；备选 `公司观察`（2,500 字）。
+- **关联课程模块**：课程模块二 · 2.7（企业搜索与垂直应用）、2.12（中间层议价权）；模块四 · 4.8、4.9、4.12（AI 独角兽图谱与估值倍数）；模块五 · 5.1—5.3（B 端智能体落地与治理）；模块八 · 8.5（权限控制与数据边界）。
+- **档案八问结构与硬口径红线**：
+  1. **它是谁**：2019 年由前谷歌搜索杰出工程师、Rubrik 联创 Arvind Jain 在帕洛阿尔托创立，面向大企业的跨系统 AI 搜索、权限感知上下文图谱与智能体平台（截至 2026-09 员工约 1,500 人；截至 2026-12-26 位列本刊 382 家 AI 独角兽名录第 56 名）。
+  2. **为什么是现在**：ARR 15 个月内由 1 亿美元增至 3 亿美元（2026-05 官宣），但自 2025-06 F 轮后已 18 个月未有新定价轮，且 2026 年 12 月私募二级市场参考价出现折价信号；与 `#39` Cognition（编码层）、`#46` Harvey/大律所（法律垂直层）、`#18` SaaS 半年复盘形成应用层生存路线对照。
+  3. **钱从哪来**：累计融资逾 7.65 亿美元；最近一次为 2025-06-10 F 轮 1.5 亿美元、估值 72 亿美元（Wellington Management 领投，Kleiner Perkins 连续六轮参投；**硬红线：官网公告未明示投前/投后口径须如实标注**；CEO 于 2026-09 称暂无新融资及明确 IPO 计划）。
+  4. **钱怎么赚**：面向大企业按席位与平台部署收年费，初始年单约 10–50 万美元，大型财富 500 强部署可超 500 万美元〔第三方估算〕；ARR 路径：2025 年初破 1 亿美元 → 2025-12 破 2 亿美元 → 2026-05 破 3 亿美元〔企业披露〕（称财富 500 强客户同比近翻倍、超 85% 跨 5 个以上部门使用）。**硬红线：2026-12 媒体传 ARR 接近 4 亿美元须严标〔媒体转述，公司未确认〕；Forge 2026-12 估算二级股价 34.05 美元（较 F 轮 49.02 美元低约 31%）须严标〔第三方估算，成交样本可能偏薄、不构成正式重定价〕；公司未披露毛利率、净留存率与模型 API 分成成本，严禁自行推算盈利。**
+  5. **站在哪**：处于**跨 SaaS 异构数据连接层 × 权限感知上下文图谱 × 模型中立企业助手/智能体编排层**（接入 100+ 办公与业务系统，不自研通用前沿底座模型）。
+  6. **凭什么**：实时继承源系统访问权限（ACL）防止越权泄密；跨 Slack/Jira/Salesforce/GitHub/Google Drive 等异构生态检索体验优于单一套件；模型中立定位帮助 CIO 整合重复 AI 工具采购预算。
+  7. **怕什么**：① **六大巨头围剿**——微软 M365 Copilot、谷歌 Gemini Enterprise、OpenAI ChatGPT Enterprise、Anthropic Claude Enterprise/Cowork（及 MCP 生态）、Salesforce、Atlassian 均内置原生企业搜索与连接器；② **协议标准化稀释连接器护城河**——MCP 等开放协议普及后，“数据连接”溢价可能收窄；③ **估值重定价压力**——72 亿美元从 70 倍 ARR 消化至约 24 倍 ARR，若增速放缓或续费承压，下一轮/上市面临平轮或折价检验。
+  8. **学什么**：当模型层与办公套件双面夹击时，独立企业 AI 软件如何靠“跨生态权限治理＋模型中立＋替 CIO 控费”守住预算；企业选型时如何在“全家桶免费/捆绑”与“异构跨系统精度”间算账。
+- **触发提前排期条件**：① 官方确认突破 4 亿/5 亿美元 ARR 或宣布新一轮定价融资；② 启动 IPO 筹备或递交 S-1；③ 与微软 Copilot / Anthropic MCP 在企业连接器、权限或定价上发生公开正面交锋。
+- **核心已核一手信源**：
+  - Glean 官方博客（2025-06-10）：*Glean raises $150M Series F at $7.2B valuation*（`https://www.glean.com/blog/glean-series-f-announcement`）〔企业披露〕；
+  - Glean 官方博客（2025-12-08）：*Glean surpasses $200M ARR as enterprises operationalize AI*（`https://www.glean.com/authors/arvind-jain` 索引页 / 撰稿前直核原文）〔企业披露〕；
+  - TechCrunch（2026-05-28）：*Glean's top line crosses $300M as AI budget cutting becomes its major selling point*（`https://techcrunch.com/2026/05/28/gleans-top-line-crosses-300m-as-ai-budget-cutting-becomes-its-major-selling-point/`）〔第三方可核实/媒体转述〕；
+  - RevenueMemo（2026-12-21）：*Glean funding: Every round, investor, and valuation (2026)*（`https://www.revenuememo.com/p/glean-funding`）与 Sacra 档案（`https://sacra.com/c/glean/`）〔第三方估算/汇总，撰稿前须直核一手公告与 Forge 原始口径〕。
