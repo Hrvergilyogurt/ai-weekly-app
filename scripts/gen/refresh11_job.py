@@ -19,8 +19,8 @@ STATE = TMP / 'issue11-state.json'
 OUTPUT = TMP / 'issue11-download'
 
 
-def git(*args, root=ROOT):
-    return subprocess.check_output(['git', *map(str,args)],cwd=root,text=True).strip()
+def git(*args, root=None):
+    return subprocess.check_output(['git', *map(str,args)],cwd=root or ROOT,text=True).strip()
 
 
 def api(path, body=None):
@@ -132,7 +132,7 @@ def deliver():
     f.require(f.verify(STAGE,record)[2]==state['sha'],'待提交版本核验失败')
     f.pr_body(pr['body'] or '',REPO,commit,pid,url,report)
     if commit!=state['before']:
-        git('push','origin',commit+':refs/heads/'+f.BRANCH,root=STAGE)
+        git('push','origin',commit+':refs/heads/'+f.BRANCH)
     # Re-read the description after push to retain editorial additions during rendering.
     path='pulls/'+str(pr['number'])
     current=open_pr()

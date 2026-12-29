@@ -73,6 +73,13 @@ def morning(root, checks):
     weekly['overview']=w['overview']+[dict(x,headline='对照行，检验非目标段落是否保留。',reading='保留原记录')
                                       for x in weekly['overview'] if x['seg'] not in ('宏观与政策','应用、软件与入口')]
     c.save_json(root/f.WEEK,weekly)
+    # Exercise an SVG label in addition to a text table. Reuse the original blob as history.
+    svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 90"><text x="32" y="55" font-size="28">上午图示待复核</text></svg>'
+    with patch.object(c,'BLOB_DIR',root/f.BLOBS):
+        _,uri=c.store_blob(svg.encode(),'svg')
+    d['articles'][26]['body'].insert(0,dict(t='h',text='对照图'))
+    d['articles'][26]['figures']=[dict(file='trial.svg',url=uri,title='复核图示',alt='用于对比两个时点的测试图示',
+        caption='模拟样稿仅供核对不同时间的变化。',after='对照图',kind='chart',span='wide')]
     src=root/'morning.json'
     c.save_json(src,d)
     tmp=root/'morning.pdf'
@@ -109,7 +116,9 @@ def edits(doc, weekly, before, after):
         walk(a['id'],a,[])
     walk('front',doc['front'],[])
     walk('weekly',weekly,[])
-    forbid=['法案待查','上午待查版本','模拟原阶段待核查']
+    bid=doc['articles'][26]['figures'][0]['url'].split('/')[-1]
+    changes.append(dict(scope='svg:'+bid,old='上午图示待复核',new='下午图示已复核'))
+    forbid=['上午图示待复核','法案待查','上午待查版本','模拟原阶段待核查']
     if marker(before,CA)!=marker(after,CA):
         forbid+=['平台未决','尚无平台交割凭证']
     return dict(edits=changes,forbid=forbid,head='a'*40)
@@ -144,6 +153,8 @@ class ReviewRefresh(unittest.TestCase):
                     hits,_,sha=f.verify(root,record)
                     new,doc,wk=f.load(root)
                     self.assertEqual(m,f.load(am)[0])
+                    chart=doc['articles'][26]['figures'][0]['url'].split('/')[-1]
+                    self.assertIn('下午图示已复核',(root/f.BLOBS/(chart+'.svg')).read_text())
                     self.assertNotEqual(m['pdf']['id'],meta['pdf']['id'])
                     self.assertNotEqual(m['contentAsset'],meta['contentAsset'])
                     self.assertEqual(d['articles'][6],doc['articles'][6])
@@ -175,3 +186,85 @@ class ReviewRefresh(unittest.TestCase):
                 f.plan_ok(dict(plan,status=status))
         with self.assertRaises(ValueError):
             f.ready(dict(issueDay=DAY,checks=base),date(AM))
+    def test_delivery_roundtrip(self):
+        """Use a real local bare origin, intercept only the PR API and production clock."""
+        from . import refresh11_job as job
+        import os
+        import types
+        git=job.git
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp=Path(tmp)
+            origin=tmp/'origin.git'
+            src=tmp/'source'
+            src.mkdir()
+            git('init','--bare',origin,root=tmp)
+            git('init','-b','main',root=src)
+            git('remote','add','origin',origin,root=src)
+            git('config','user.email','editor@example.invalid',root=src)
+            git('config','user.name','Test Editor',root=src)
+            def commit(message):
+                git('add','-A',root=src)
+                git('commit','-m',message,root=src)
+                return git('rev-parse','HEAD',root=src)
+            c.save_json(src/f.PLAN,dict(plan,status='draft',issueDay=DAY,issueNo=11))
+            commit('plan')
+            git('checkout','-b',f.BRANCH,root=src)
+            before=copy.deepcopy(base)
+            result(before,CA,False,EARLY)
+            doc,weekly=morning(src,before)
+            if (c.ROOT/'source/site.html').exists():
+                for folder in ('data/reading','assets/icons','assets/fonts','scripts/app','reference/editorial_briefs/figures'):
+                    shutil.copytree(c.ROOT/folder,src/folder)
+                (src/'source').mkdir()
+                for fn in ('source/site.html','assets/mast-subset.woff2'):
+                    shutil.copyfile(c.ROOT/fn,src/fn)
+            commit('morning')
+            (src/f.PROOF).write_text('人工保留的备注')
+            head=commit('editor notes')
+            git('push','origin',f.BRANCH,root=src)
+            git('checkout','main',root=src)
+            after=copy.deepcopy(before)
+            for k in f.KEYS:
+                result(after,k,False,PM)
+            record=dict(issueDay=DAY,checks=after,refresh=edits(doc,weekly,before,after))
+            record['refresh']['head']=head
+            c.save_json(src/f.RECORD,record)
+            baseline=commit('recheck')
+            git('push','origin','main',root=src)
+            desc=['编辑在 PR 中保留的段落']
+            def api(path,body=None):
+                if '?' in path:
+                    return [{'number':123}]
+                self.assertEqual(path,'pulls/123')
+                if body is not None:
+                    self.assertEqual(set(body),{'body'})
+                    desc[0]=body['body']
+                return dict(number=123,head=dict(repo=dict(full_name=job.REPO),ref=f.BRANCH,
+                    sha=git('rev-parse',f.BRANCH,root=origin)),base=dict(ref='main'),body=desc[0],
+                    state='open',auto_merge=None,merged=False,html_url='isolated-pr')
+            env=dict(GITHUB_REPOSITORY=job.REPO,GITHUB_REF='refs/heads/main',GITHUB_EVENT_NAME='push',
+                     ARTIFACT_URL='https://github.com/'+job.REPO+'/actions/runs/0/artifacts/0')
+            with patch.dict(os.environ,env),patch.multiple(job,ROOT=src,STATE=tmp/'s.json',
+                    STAGE=tmp/'stage',OUTPUT=tmp/'out',api=api,
+                    dt=types.SimpleNamespace(datetime=types.SimpleNamespace(now=lambda tz:date(PM)))),\
+                    patch.object(v,'review',lambda checks,now=None:REAL(checks,now or date(PM))):
+                if not (c.ROOT/'source/site.html').exists():
+                    with patch.object(job,'build_review_docs',side_effect=lambda p:(p/'docs').mkdir()):
+                        job.stage()
+                else:
+                    job.stage()
+                self.assertEqual(git('rev-parse',f.BRANCH,root=origin),head)
+                self.assertEqual(len(list(job.OUTPUT.iterdir())),3)
+                desc[0]+='，排版期间的人工修改'
+                job.deliver()
+                new=git('rev-parse',f.BRANCH,root=origin)
+                self.assertNotEqual(new,head)
+                self.assertEqual(git('rev-parse','main',root=origin),baseline)
+                self.assertEqual(git('rev-parse',new+'^',root=origin),head)
+                self.assertIn('编辑在 PR 中保留的段落，排版期间的人工修改',desc[0])
+                self.assertIn('人工保留的备注',(job.STAGE/f.PROOF).read_text())
+                self.assertIn('/raw/'+new+'/',desc[0])
+                self.assertIn(env['ARTIFACT_URL'],desc[0])
+                with self.assertRaisesRegex(ValueError,'人工更新'):
+                    job.deliver()
+                print('[PASS] isolated origin: review-only fast-forward, PR link, report, concurrent edit and stale-head block')
