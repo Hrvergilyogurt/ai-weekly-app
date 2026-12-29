@@ -118,37 +118,60 @@
       "workingTitle": "软件资产估值终须回归现金流"
     },
     {
-      "angle": "聚焦Token单价下行究竟触发杰文斯悖论增收还是压缩收入利润。正方：OpenRouter年内均价降84%、付费量增至52倍、周支出增至8.4倍；智能体蜂群、多模态与训练升级具跨量级消耗，微软2025初退租2GW后补租证伪线性外推。反方：秋季弹性趋近1；Anthropic招股书披露Q3降价致计算毛利率52%降至42%，未来基建承诺约8,954亿美元；METR（12/22）警示人类难以监控蜂群且企业改造摩擦高企。只呈论据不站队。",
-      "chart_ideas": [],
+      "angle": "以OpenRouter双窗切入：年初至11/23付费量52倍/支出8.4倍(弹性2.17)，秋季6周+41.9%/−7.3%(弹性0.82)，图V.2将77pp归因缓存与结构切换。正方：退款工单全流程拆账、降价58%四门槛模型、Anthropic Q3用量增量约60亿且算力后余额增10.96亿。反方：Demirer −1.11替代效应、单位变动成本约束、算力费用占比升与9,009亿总承诺及METR监控盲区。只呈论据不站队。",
+      "chart_ideas": [
+        "OpenRouter 付费流量双观察窗对数对比图（1/5–11/23 vs 10/5–11/16：混合均价、付费量与周支出）",
+        "均价降58%情景下增收、盈亏平衡与恢复原利润所需用量及弹性门槛图（含单位变动成本敏感性）"
+      ],
       "flexibility": "adaptable",
       "module": "课程模块二 · 2.6；模块三 · 3.3；模块四 · 4.5、4.6",
-      "notes": "据陈龙/为溪《Token通缩的商业经济学》提炼，严守factcheck§5四条红线：①二级观点严标〔媒体转述/第三方估算〕；②Anthropic市值区分基础2.10万亿与完全稀释；③OpenRouter秋季4/6周窗核原图，Vera Rubin 5.4x/MW标DeepSeek R1测算；④METR正反并用（含监控盲区）。严禁投票按钮/站队。",
+      "notes": "严守factcheck§5.1–§5.5：严分平台/模型商/应用商账单；Anthropic 51.9%→41.8%为扣算力后余额率(非毛利率)，GAAP亏5.67亿含50亿短约与19.6亿非现金捐赠；微软2GW与IREN 97亿不可并称补回同批容量；禁投票与站队。",
       "section": "辩论",
       "sources": [
         {
-          "label": "OpenRouter：State of AI 2026 年度调用报告（2026-12-08）",
+          "label": "OpenRouter：State of AI 2026 年度调用报告（图 V.1/V.2/V.4/V.11，2026-12-08）",
           "level": "第三方可核实",
-          "url": "https://openrouter.ai/state-of-ai/2026"
+          "url": "https://openrouter.ai/state-of-ai/2026/"
         },
         {
-          "label": "METR：Anthropic 内部对齐评估报告（2026-12-22）",
+          "label": "OpenRouter：Is Jevons Paradox holding? 季度弹性专文（2026-11-26）",
           "level": "第三方可核实",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+          "url": "https://openrouter.ai/blog/insights/is-jevons-paradox-holding/"
+        },
+        {
+          "label": "Demirer 等：The Emerging Market for Intelligence（NBER w34608，2025-12）",
+          "level": "第三方可核实",
+          "url": "https://www.mertdemirer.com/Papers/Demirer_LLM_demand.pdf"
+        },
+        {
+          "label": "METR：Anthropic 对齐评估报告（2026-12-22，1,007集群折算口径）",
+          "level": "第三方可核实",
+          "url": "https://metr.org/anthropic-alignment-assessment-dec-2026.pdf"
+        },
+        {
+          "label": "METR：Anthropic 控制与监控评估报告（2026-12-22，异步监控两轮测试）",
+          "level": "第三方可核实",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+        },
+        {
+          "label": "Anthropic PBC：IPO 最终招股书 Form 424(b)(4)（SEC CIK 2130357，2026-11-19 备案）",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+        },
+        {
+          "label": "Reuters：微软收缩部分美欧数据中心租约（援引 TD Cowen，2025-03-26）",
+          "level": "媒体转述",
+          "url": "https://www.reuters.com/technology/microsoft-pulls-back-more-data-center-leases-us-europe-analysts-say-2025-03-26/"
+        },
+        {
+          "label": "IREN：与微软签署 97 亿美元五年 AI 云基础设施合同公告（2025-11）",
+          "level": "企业披露",
+          "url": "https://iren.com/resources/blog/iren-signs97-billion-agreement-with-microsoft-to-deploy-ai-cloud-infrastructure"
         },
         {
           "label": "SemiAnalysis：Vera Rubin NVL72 vs GB200 推理 TCO 与性能测算（2026-07-23）",
           "level": "第三方估算",
           "url": "https://newsletter.semianalysis.com/p/vera-rubin-nvl72-vs-gb200-nvl72-inference"
-        },
-        {
-          "label": "Anthropic PBC：IPO 最终招股书 Form 424(b)(4)（SEC CIK 2130357，2026-11-18）",
-          "level": "企业披露",
-          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
-        },
-        {
-          "label": "FinancialSense：Cheaper Tokens, Thinner Moats（2026-12-11）",
-          "level": "媒体转述",
-          "url": "https://www.financialsense.com/blog/21892/cheaper-tokens-thinner-moats-jevons-paradox-and-ai-concerns"
         }
       ],
       "target_chars": 3500,
@@ -609,7 +632,7 @@
     "target_chars": 7500,
     "workingTitle": "芯片出口管制与算力融资风险"
   },
-  "editorialNotes": "【第11期（2027-01-02）周一初审修订｜状态保持 draft，暂不锁稿】1. 四项口径隔离门禁：① S. 6088 截至 12/27 系参院一致同意、众院 331–0（101 未投票）通过，特朗普公开表态不签字但让其满 10 日（约 2027-01-01，不含周日）自动生效；严分国会通过、不签字待自然生效、已生效（核实公法编号）与规则制定；中美 12/23–24 确认休战拟延至 2027-07-10，但 1/10 到期原公告的续期法律文件待发，勿写已生效。② Databricks（2,360 亿美元）与 OpenAI（传 1.25 万亿美元）须注明投前/投后未确认，且 Databricks 80 亿美元为 revenue run-rate（非 ARR）；OpenAI 全年烧钱 450 亿美元标〔媒体转述〕。③ Aivres 48.7 亿美元严标〔媒体转述〕（底单未取得），与纽约时报 56 亿美元区间重叠禁止相加；司法部起诉仅针对三名个人。④ #11/#12 严禁重复第 10 期已写的投票梗概与英伟达「三桶钱」总账；#15 与拟排第 12 期 #29 保持隔离。2. 标题与栏目修正：全刊 28 篇主标题统一收紧至 20 字符以内（汉字 ≤16）；#10《谁买走了程序员的下一步？》回归 TOPIC_POOL #11 并购与生态控制权锁定内容；#14 修正为试运行第 2 期；#18 独角兽由 Databricks 替换为 Physical Intelligence（避开第 10 期撞题）；#19 人物修正为真实 PJM COO 斯图·布雷斯勒（Stu Bresler）；#22 企业案例由 Nscale 替换为《管制下的亚洲算力账》（#14 摩根士丹利东盟调研）。3. 每周要闻快讯：#01 直接采纳 data/plans/2027-01-02.briefs.md 两条 150 字资本市场快讯（Anthropic 上市满月无三大主体评级与 170 亿芯片债早期谈判、OpenAI 保密递表与芯片贷压至 3 年）。4. 辩论定题：#07 已按主编确认更新为《Token通缩：增收还是压低账本？》（据陈龙/为溪长文提炼，严守 factcheck §5 四条红线，只呈论据不站队），当前继续保持 draft 不锁稿。5. 12/28–29 选题池复盘调整（仍保持 draft 不锁稿）：① 封面、特别报道、#01 要闻与 #14 算力观察正式织入 12/25 传软银暂停 SB Energy IPO〔媒体转述〕（卡住英伟达 15 亿挂钩私募、1,050 亿仅覆完工后租约）及亚马逊 28.20 亿瑞郎发债挤出效应（联动网站 swiss-credit）；② 提级 #45《云厂商要核验哪些客户》顶替原 AWS 护栏集成题（#16 公司观察）；③ 提级 #42《客服加上陪伴功能之后》顶替原个人助手题（#25 AI 实操）；④ #17 赛富时稿补入 #34 的 12/29 核查口径（严分洽谈/签约/交割/整合及外部合规复核、审计记录导出）；⑤ 池内去留：#39 Cognition 留第 12 期独角兽、#46 法律业 AI 留第 13–14 期，#40/#41/#43/#44 保持未排期研究储备；原遗留项 #15/#16 顺延为第 12 期候选，#7 转为 watching。",
+  "editorialNotes": "【第11期（2027-01-02）周一初审修订｜状态保持 draft，暂不锁稿】1. 四项口径隔离门禁：① S. 6088 截至 12/27 系参院一致同意、众院 331–0（101 未投票）通过，特朗普公开表态不签字但让其满 10 日（约 2027-01-01，不含周日）自动生效；严分国会通过、不签字待自然生效、已生效（核实公法编号）与规则制定；中美 12/23–24 确认休战拟延至 2027-07-10，但 1/10 到期原公告的续期法律文件待发，勿写已生效。② Databricks（2,360 亿美元）与 OpenAI（传 1.25 万亿美元）须注明投前/投后未确认，且 Databricks 80 亿美元为 revenue run-rate（非 ARR）；OpenAI 全年烧钱 450 亿美元标〔媒体转述〕。③ Aivres 48.7 亿美元严标〔媒体转述〕（底单未取得），与纽约时报 56 亿美元区间重叠禁止相加；司法部起诉仅针对三名个人。④ #11/#12 严禁重复第 10 期已写的投票梗概与英伟达「三桶钱」总账；#15 与拟排第 12 期 #29 保持隔离。2. 标题与栏目修正：全刊 28 篇主标题统一收紧至 20 字符以内（汉字 ≤16）；#10《谁买走了程序员的下一步？》回归 TOPIC_POOL #11 并购与生态控制权锁定内容；#14 修正为试运行第 2 期；#18 独角兽由 Databricks 替换为 Physical Intelligence（避开第 10 期撞题）；#19 人物修正为真实 PJM COO 斯图·布雷斯勒（Stu Bresler）；#22 企业案例由 Nscale 替换为《管制下的亚洲算力账》（#14 摩根士丹利东盟调研）。3. 每周要闻快讯：#01 直接采纳 data/plans/2027-01-02.briefs.md 两条 150 字资本市场快讯（Anthropic 上市满月无三大主体评级与 170 亿芯片债早期谈判、OpenAI 保密递表与芯片贷压至 3 年）。4. 辩论定题：#07 已按主编确认更新为《Token通缩：增收还是压低账本？》（据陈龙/为溪长文提炼，严守 factcheck §5 四条红线，只呈论据不站队），当前继续保持 draft 不锁稿。5. 12/28–29 选题池复盘调整（仍保持 draft 不锁稿）：① 封面、特别报道、#01 要闻与 #14 算力观察正式织入 12/25 传软银暂停 SB Energy IPO〔媒体转述〕（卡住英伟达 15 亿挂钩私募、1,050 亿仅覆完工后租约）及亚马逊 28.20 亿瑞郎发债挤出效应（联动网站 swiss-credit）；② 提级 #45《云厂商要核验哪些客户》顶替原 AWS 护栏集成题（#16 公司观察）；③ 提级 #42《客服加上陪伴功能之后》顶替原个人助手题（#25 AI 实操）；④ #17 赛富时稿补入 #34 的 12/29 核查口径（严分洽谈/签约/交割/整合及外部合规复核、审计记录导出）；⑤ 池内去留：#39 Cognition 留第 12 期独角兽、#46 法律业 AI 留第 13–14 期，#40/#41/#43/#44 保持未排期研究储备；原遗留项 #15/#16 顺延为第 12 期候选，#7 转为 watching。6. 12/29 辩论底稿核对升级（仍保持 draft 不锁稿）：#07 已吸收《Token通缩辩论稿》已核口径并补 2 张图表与 9 条来源——统一 OpenRouter 六周端点（10/5→11/16，弹性 0.82）与 77pp 归因、纠偏 Anthropic 51.9%→41.8% 为扣除算力后余额率（非毛利率）与 9,009 亿总承诺、纠偏微软 2GW 与 IREN 97 亿不可并称补回同批容量、补齐 Demirer −1.11 与 METR 双报告。",
   "generated": {
     "at": "2026-12-28T08:10:27Z",
     "by": "AI商业周刊（自动采编）"
@@ -673,7 +696,7 @@
     "chartsAsOf": "2026年12月28日",
     "factcheck": {
       "path": "data/plans/2027-01-02.factcheck.md",
-      "sha256": "96288d73406a58d9b24253baef1c9f447bb313f00718d72c73dcf7876f7cdc84"
+      "sha256": "5dc29f357df78978b9680d46ac48fa25ef131c851d4a5f619e9151418aba6b3d"
     },
     "materials": {
       "briefs": [
@@ -859,7 +882,7 @@
         "caseCount": 54,
         "paragraphs": 2003,
         "path": "reference/course_outline/AI赋能产业跃迁-课程提纲-20261229.docx",
-        "sha256": "79533cb900aad3124af1dd23dea987cb55ee61677fbdaf45afa57003337a9b39",
+        "sha256": "5096d43c86b2bd80a2d6281502bedeb89b4880ddcc8c2c349bf090b6d04a9c8f",
         "tables": 127
       },
       "held": [
@@ -1025,7 +1048,7 @@
   },
   "status": "draft",
   "theme": "出口管制法案待自然生效与英伟达评级下调交织，算力链迎跨境合规与融资利差双重考验",
-  "updatedAt": "2026-12-29T05:34:59+08:00",
+  "updatedAt": "2026-12-30T02:02:53+08:00",
   "weekRange": "12月26日—1月1日",
   "weeklyGuidance": {
     "aheadSchedule": [
