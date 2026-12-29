@@ -61,23 +61,21 @@
 <div class="result" id="insight" aria-live="polite">均价下降34.7%，付费量需增加53.1%才能维持支出。实际增幅约41.9%，表观弹性为0.82。</div>
 <p class="note">来源　OpenRouter《State of AI 2026》图 V.11。按公开的取整指数复算。仅统计平台付费流量，剔除免费模型、自带密钥等。切换窗口时横轴范围随之变化。</p>
 </figure>
-<div class="wide"><a href="#model">直接试算模型商的盈亏 ↓</a>　　 <a href="#refund">试算客户的退款账单 ↓</a></div>
-<div class="bodygrid"><nav class="toc" aria-label="专题导航"><b>本篇目录</b><a href="#price">01　降价的来源</a><a href="#model">02　模型商的盈亏</a><a href="#refund">03　客户的退款账单</a><a href="#accounts">04　公司财报</a><a href="#references">资料与口径</a></nav>
+<div class="wide"><a href="#token-profit">直接试算模型商的盈亏 ↓</a>　　 <a href="#refund">试算客户的退款账单 ↓</a></div>
+<div class="bodygrid"><nav class="toc" aria-label="专题导航"><b>本篇目录</b><a href="#price">01　降价的来源</a><a href="#token-profit">02　模型商的盈亏</a><a href="#refund">03　客户的退款账单</a><a href="#accounts">04　公司财报</a><a href="#references">资料与口径</a></nav>
 <div class="text">
 <section id="price"><h2>01　便宜了84%，谁降了价？</h2>
 <p>陈龙、郑凯文和吕珏玉在为溪的《Token通缩的商业经济学》中提出，像带宽一样，智能服务的单位价格下降，会让过去太贵的用途变得可行。企业需要时间把新用途接进工作流程，卖算力的一方却可能已经签好了多年合同。</p>
 <p>先看平均价格的分母。开发者把同一份长文档反复交给模型，第二次读到相同内容时，服务商可以复用部分计算结果，按较低的缓存价格计费。即使价目表一字未改，每百万 Token 的平均账单也能大幅下降。</p>
-<figure><figcaption>图 2　影响混合均价的三项主要因素</figcaption>
-<div class="rack">缓存命中<div class="track"><i style="width:94.286%"></i></div><b>33 个百分点</b></div>
-<div class="rack">转向开放权重<div class="track"><i style="width:80%"></i></div><b>28 个百分点</b></div>
-<div class="rack">输入占比提高<div class="track"><i style="width:45.714%"></i></div><b>16 个百分点</b></div>
-<p class="note">来源　OpenRouter 图 V.2，按年初均价计，横轴上限35个百分点。三项合计约77个百分点。分解只覆盖有标价的文本模型，与全平台期末均价的统计范围有别。</p></figure>
+<figure class="liv-chart"><figcaption>图 2　影响混合均价的三项主要因素</figcaption><span class="liv-chart-t">混合均价下行的三项主要因素</span>
+<img alt="缓存命中、转向开放权重模型和输入占比提高分别贡献约33、28、16个百分点的降幅。" width="720" height="300" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3MjAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgNzIwIDMwMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBOb3RvIFNhbnMgQ0pLIFNDLCBNaWNyb3NvZnQgWWFIZWksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IiMxNTM5MzYiPjxyZWN0IHdpZHRoPSI3MjAiIGhlaWdodD0iMzAwIiBmaWxsPSIjZjJmNmYwIi8+PHRleHQgeD0iMTkiIHk9IjYwIj7nvJPlrZjlkb3kuK08L3RleHQ+PHJlY3QgeD0iMTg0IiB5PSIzNSIgd2lkdGg9IjM4NSIgaGVpZ2h0PSIzNCIgZmlsbD0iI2QzZTNkYiIvPjxyZWN0IHg9IjE4NCIgeT0iMzUiIHdpZHRoPSIzNjMiIGhlaWdodD0iMzQiIGZpbGw9IiMwMDY4NWMiLz48dGV4dCB4PSI2OTYiIHk9IjYwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjIyIj4zMyDkuKrnmb7liIbngrk8L3RleHQ+PHRleHQgeD0iMTkiIHk9IjE1MCI+6L2s5ZCR5byA5pS+5p2D6YeNPC90ZXh0PjxyZWN0IHg9IjE4NCIgeT0iMTI1IiB3aWR0aD0iMzg1IiBoZWlnaHQ9IjM0IiBmaWxsPSIjZDNlM2RiIi8+PHJlY3QgeD0iMTg0IiB5PSIxMjUiIHdpZHRoPSIzMDgiIGhlaWdodD0iMzQiIGZpbGw9IiMwMDY4NWMiLz48dGV4dCB4PSI2OTYiIHk9IjE1MCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIyMiI+Mjgg5Liq55m+5YiG54K5PC90ZXh0Pjx0ZXh0IHg9IjE5IiB5PSIyNDAiPui+k+WFpeWNoOavlOaPkOmrmDwvdGV4dD48cmVjdCB4PSIxODQiIHk9IjIxNSIgd2lkdGg9IjM4NSIgaGVpZ2h0PSIzNCIgZmlsbD0iI2QzZTNkYiIvPjxyZWN0IHg9IjE4NCIgeT0iMjE1IiB3aWR0aD0iMTc2IiBoZWlnaHQ9IjM0IiBmaWxsPSIjMDA2ODVjIi8+PHRleHQgeD0iNjk2IiB5PSIyNDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMjIiPjE2IOS4queZvuWIhueCuTwvdGV4dD48cGF0aCBkPSJNMTgzIDE4VjI2OSIgc3Ryb2tlPSIjMTkzOTMyIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=">
+<p class="note liv-chart-n">来源　OpenRouter 图 V.2，按年初均价计，横轴上限35个百分点。三项合计约77个百分点。分解只覆盖有标价的文本模型，与全平台期末均价的统计范围有别。</p></figure>
 <p>年初至11月23日当周，平台每百万付费 Token 的混合均价从0.88美元降到0.14美元。为溪图1中的0.17美元截至11月9日。只看单个模型厂商，应另查相同模型、相同输入输出比例和缓存条件下的结算价格。</p>
 <details><summary>复算六周弹性，辨别客户增长与降价效应</summary>
 <p class="note">以1月5日当周为1，付费量从31到44，周支出从8.2到7.6。均价倍数 = (7.6 / 8.2) ÷ (44 / 31)。表观弹性 = ln(44 / 31) ÷ ln(1 / 均价倍数)。年初至11月下旬用52与8.4同法计算。</p>
 <p class="note">OpenRouter 11月专文以起止时点之前各四周比较，得到四季度截至11月16日约1.2的弹性。Demirer 等对同一模型不同供应商的短期自价格弹性估计约为 −1.11，包含路由和客户转移。三者衡量的对象不同。</p>
 <p class="note">要估计降价本身带来的需求，可跟踪分批调价的同类客户，检查调价前趋势，用尚未调价的客户作对照，固定版本、服务质量和缓存结构，分开观察新增任务与迁移用量。</p></details></section>
-<section id="model"><h2>02　用量五倍，收入翻番，利润归零</h2>
+<section id="token-profit"><h2>02　用量五倍，收入翻番，利润归零</h2>
 <p>假设一家按量收费的模型商原来收入100，变动成本60，固定费用30，赚10。现在每份用量只卖42，变动成本降到36，每份剩6。卖到原来的五倍，收入有210，剩下的30刚够付固定费用。</p>
 <div class="panel"><h3>模型商的盈利拐点</h3>
 <p class="note">基期收入 = 100。选择情景或拖动滑块，观察收入、盈亏和恢复原利润所需的用量。金额均为同一期间的相对数。</p>
