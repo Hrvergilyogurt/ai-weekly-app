@@ -34,3 +34,64 @@ jobs:
       - name: Validate original evidence gates
         run: python -m unittest scripts.gen.test_issue11_review
 
+      - name: Five outcomes with actual PDF rendering and stale document rejection
+        run: python -u -m unittest -v scripts.gen.refresh11_test
+      - name: Decide whether a dated evidence write is ready
+        id: decision
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          from scripts.gen import refresh11 as f
+          from scripts.gen.common import BJ_TZ
+          import datetime as dt
+          r = f.read(f.RECORD)
+          if 'refresh' in r:
+              f.plan_ok(f.read(f.PLAN))
+              f.ready(r, dt.datetime.now(BJ_TZ))
+              print('ready=yes')
+          else:
+              print('ready=no')
+          PY
+    outputs:
+      ready: ${{ steps.decision.outputs.ready }}
+
+  review:
+    needs: acceptance
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.acceptance.outputs.ready == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    permissions:
+      contents: write
+      pull-requests: write
+    concurrency:
+      group: review-only-20270102
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Install review dependencies
+        run: |
+          python -m pip install --quiet jsonschema
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk poppler-utils
+      - name: Prepare and verify isolated revision
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m scripts.gen.refresh11_job stage
+      - name: Upload verified PDF, report and review JSON
+        id: bundle
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: issue11-reviewed-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/issue11-download/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Update only the existing review branch and its PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ARTIFACT_URL: ${{ steps.bundle.outputs.artifact-url }}
+        run: python -m scripts.gen.refresh11_job deliver

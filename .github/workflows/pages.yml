@@ -27,6 +27,8 @@ jobs:
   package:
     if: >-
       github.ref == 'refs/heads/main' &&
+      !contains(github.event.head_commit.message, '[issue11-review-only]') &&
+      !contains(github.event.workflow_run.head_commit.message, '[issue11-review-only]') &&
       (github.event_name != 'workflow_run' ||
        (github.event.workflow_run.conclusion == 'success' &&
         github.event.workflow_run.head_repository.full_name == github.repository &&
