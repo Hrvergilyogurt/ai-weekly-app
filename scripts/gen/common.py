@@ -202,6 +202,10 @@ def format_plan_summary(plan: dict[str, Any], *, sections: list[str] | None = No
     if editorial_notes:
         lines.append(f"- 主编备注（最高优先级覆盖指令）：{editorial_notes}")
 
+    if issue_day == "2027-01-02":
+        from .issue11_review import guidance
+        lines.append(guidance())
+
     theme = (plan.get("theme") or "").strip()
     if theme:
         lines.append(f"- 本期总主题：{theme}")
@@ -312,6 +316,9 @@ def store_blob(data: bytes, ext: str) -> tuple[str, str]:
 
 
 def save_json(path: Path, obj: Any) -> None:
+    if path.name == "2027-01-02.charts.json":
+        from .issue11_review import check_copy
+        check_copy(obj)
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(path.suffix + ".tmp")
     tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
