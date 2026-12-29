@@ -38,6 +38,7 @@ jobs:
     outputs:
       publish: ${{ steps.site.outputs.publish }}
       checks: ${{ steps.site.outputs.checks }}
+      artifact_id: ${{ steps.upload.outputs.artifact_id }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -89,6 +90,7 @@ jobs:
               print("checks=" + json.dumps(checks), file=out)
           PY
       - name: Upload only the static website
+        id: upload
         if: steps.site.outputs.publish == 'true'
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
@@ -107,9 +109,54 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Deploy to GitHub Pages
+      # Use the upload's ID directly. deploy-pages v5.0.1 bundles a legacy
+      # artifact client that loads the deprecated Node.js punycode module.
+      - name: Publish the current artifact through the GitHub Pages API
         id: deployment
-        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        env:
+          ARTIFACT_ID: ${{ needs.package.outputs.artifact_id }}
+        with:
+          debug: false
+          script: |
+            const artifact = Number(process.env.ARTIFACT_ID)
+            if (!Number.isSafeInteger(artifact) || artifact <= 0) {
+              throw new Error('Missing or invalid Pages artifact ID')
+            }
+            const route = '/repos/{owner}/{repo}/pages/deployments'
+            const options = { ...context.repo, request: { timeout: 20000 } }
+            const { data } = await github.request('POST ' + route, {
+              ...options, artifact_id: artifact, pages_build_version: context.sha,
+              oidc_token: await core.getIDToken()
+            })
+            const id = data.id || data.status_url?.split('/').pop() || context.sha
+            const target = route + '/{pages_deployment_id}'
+            const params = { ...options, pages_deployment_id: id }
+            const failed = new Set(['deployment_failed', 'deployment_content_failed',
+                                    'deployment_cancelled', 'deployment_lost'])
+            const deadline = Date.now() + 600000
+            let delay = 5000
+            while (Date.now() < deadline) {
+              await new Promise(resolve => setTimeout(resolve, delay))
+              let status
+              try {
+                status = (await github.request('GET ' + target, params)).data.status
+              } catch (error) {
+                if (error.status && error.status !== 429 && error.status < 500) throw error
+                core.info('Transient status error, retrying')
+                delay = Math.min(delay * 2, 30000)
+                continue
+              }
+              core.info('Pages deployment: ' + status)
+              if (status === 'succeed') {
+                core.setOutput('page_url', data.page_url)
+                return
+              }
+              if (failed.has(status)) throw new Error('Pages: ' + status)
+              delay = Math.min(delay + 2000, 30000)
+            }
+            await github.request('POST ' + target + '/cancel', params)
+            throw new Error('Pages deployment timed out, cancellation requested')
 
   verify:
     needs: [package, deploy]
