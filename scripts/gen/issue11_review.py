@@ -45,7 +45,8 @@ def review(checks, now=None):
                 url = urlsplit(ref["url"])
                 h = url.hostname or ""
                 if (url.scheme != "https" or not any(h == d or h.endswith("." + d) for d in HOSTS[key])
-                        or url[:3] in old or not url.path.strip("/") or not ref["locator"].strip()):
+                        or url[:3] in old or not url.path.strip("/") or not ref["locator"].strip()
+                        or re.search(r"119s6088enr|Sale_Order_with_Exhibits_A-C_12-22-26", url.path, re.I)):
                     raise ValueError(f"{key} 需要新的正式文件及定位")
                 sources.append(ref["url"] + " " + ref["locator"])
             if not sources or not item.get("note", "").strip():
@@ -91,22 +92,23 @@ def check_copy(doc, checks=None):
         "平台销售令": r"(?:Character\.?AI|平台|2,?470万美元).{0,35}待签(?:署)?(?:书面|销售)令",
     }
     rules["法案处置未核"] = (r"(?:S\.?6088|该法案|该案|芯片出口管制法案)(?:(?!未|尚|不|若|是否|拟|如|一旦).){0,22}"
-                            r"(?:已(?:经|正式|获|经正式)?(?:签署|成法|生效|被否决|遭否决|成为法律)|"
-                            r"自动生效|自然生效|无签字成法|正式成法|正式生效|遭口袋否决)|"
+                            r"(?:已(?:经|正式|获|经正式)?(?:签署|成法|生效|被否决|遭否决|成为法律|成为公法)|"
+                            r"自动生效|自然生效|无签字成法|正式成法|正式生效|遭口袋否决|获总统签署|签署成法)|"
                             r"(?:总统|特朗普)(?:已|正式|已经)(?:签署|否决)S\.?6088")
-    rules["平台交割未核"] = (r"(?:Character\.?AI|消费平台|平台交易|平台资产|2,?470万美元|SmirksandPangs)"
+    rules["平台交割未核"] = (r"(?:Character\.?AI|消费平台|平台交易|平台资产|平台出售|2,?470万美元|SmirksandPangs)"
                             r"(?:(?!Disney|另案|未|尚|若|是否|如|不).){0,32}(?:已(?:经|正式)?(?:完成)?(?:交割|移交|终止)|"
                             r"完成交割|自动终止|交割完成|正式交割)")
     for s in paragraphs(doc):
         for clause in re.split(r"[。！？；\n]", re.sub(r"[\s*\x60]", "", s)):
             for label, pattern in rules.items():
+                if not re.search(pattern, clause, re.I):
+                    continue
                 if label == "美光履约窗口" and re.search(r"(?:未披露|无法证明|未证实|不代表|未确认|不等于).{0,12}HBM", clause, re.I):
                     continue
                 key = {"平台交割未核": "platform", "法案处置未核": "s6088"}.get(label)
                 if key and checks[key]["status"] == "verified":
                     # A verified extension or veto must not authorize the opposite outcome.
-                    allowed = re.sub(r"[ 。，、\s*\x60]", "", checks[key]["wording"])
-                    if clause.replace("，", "").replace("、", "") in allowed:
+                    approved = re.sub(r"[\s*\x60]", "", checks[key]["wording"])
+                    if clause in re.split(r"[。！？；]", approved):
                         continue
-                if re.search(pattern, clause, re.I):
-                    raise ValueError(f"第11期 {label}，请按核查表修订后重试。{clause[:120]}")
+                raise ValueError(f"第11期 {label}，请按核查表修订后重试。{clause[:120]}")
