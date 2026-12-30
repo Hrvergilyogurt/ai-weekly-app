@@ -1,0 +1,154 @@
+{
+  "asOf": "北京时间 12 月 30 日 10:48",
+  "date": "2026年12月30日",
+  "day": "2026-12-30",
+  "figure": {
+    "src": {
+      "label": "Dealroom：OpenAI单季现金消耗135亿美元上市路遇阻（2026-12-28）",
+      "level": "媒体转述",
+      "url": "https://dealroom.co/news/x-2137436388865773912-openais-rocky-road-to-ipo-13-5bn-quarterly-burn-and-investor-pushback-on/"
+    },
+    "text": "OpenAI在2026年第三季度消耗的现金总额，含算力承购、运营及折旧开支，单季流出折射出前沿大模型对现金流的刚性挤占。",
+    "unit": "美元",
+    "value": "135 亿"
+  },
+  "generated": {
+    "at": "2026-12-30T02:48:22Z",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "items": [
+    {
+      "link": {
+        "label": "查看全球算力芯片与代工供应链",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "BNN Bloomberg：英伟达AI主导权松动面临客户自研分流（2026-12-29）",
+          "level": "媒体转述",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/"
+        },
+        {
+          "label": "24/7 Wall St：英伟达HBM内存需求份额预测将降至43%（2026-12-28）",
+          "level": "第三方估算",
+          "url": "https://247wallst.com/investing/2026/12/28/nvidias-grip-on-ai-memory-is-set-to-slip-from-71-to-43/"
+        }
+      ],
+      "tag": "芯片与云",
+      "text": "路透社披露，谷歌已在台积电等晶圆代工厂大幅锁定2027年先进制程产能，其自研TPU外协代工规模预计将与英伟达同期的主力芯片订单量大致持平。同时，英伟达核心大客户Meta已与黑石支持的算力平台Crux AI达成协议，承租该平台持有的2027年谷歌TPU绝大部分算力容量。摩尔士丹利测算显示，至2027年英伟达占全行业HBM总需求的比例将从高位滑落至37.3%，而谷歌自研芯片占比预计升至36.0%。",
+      "title": "谷歌TPU产能比肩英伟达 Meta锁定转租打破垄断",
+      "why": "超大规模云厂商自研ASIC正由内部闭环转向跨巨头共享与对外租赁。英伟达独家主导的GPU供应格局首次在物理晶圆代工与HBM产能层面遭遇正面对流，头部买方的资本开支结构发生分流。"
+    },
+    {
+      "link": {
+        "label": "查看头部大模型公司财务与估值看板",
+        "view": "unicorns"
+      },
+      "srcs": [
+        {
+          "label": "Dealroom：OpenAI单季现金消耗135亿美元上市路遇阻（2026-12-28）",
+          "level": "媒体转述",
+          "url": "https://dealroom.co/news/x-2137436388865773912-openais-rocky-road-to-ipo-13-5bn-quarterly-burn-and-investor-pushback-on/"
+        },
+        {
+          "label": "TradingView：Anthropic股价创新高而OpenAI面临融资挑战（2026-12-29）",
+          "level": "第三方可核实",
+          "url": "https://www.tradingview.com/news/binance_news:b7d36a0a6094b:0-anthropic-shares-hit-record-as-openai-faces-20-billion-fundraising-challenge/"
+        }
+      ],
+      "tag": "资本市场",
+      "text": "英国《金融时报》披露，OpenAI在上一季度运营与资本开支中累计消耗现金135亿美元，且第四季度实际营收未达内部目标。为覆盖巨额基础设施承购支出并筹备2027年上半年首次公开募股（IPO），OpenAI计划以1.25万亿至1.4万亿美元估值筹措200亿至300亿美元新融资。但公募基金与中东主权财富基金对其估值提出严格审查，认购意向推进迟缓；对比之下，已于11月上市的Anthropic市值已站稳2000亿美元。",
+      "title": "OpenAI单季消耗现金135亿美元 万亿估值融资承压",
+      "why": "大模型研发机构的高额算力租赁合同形成了刚性流出。当商业化变现速度难以弥补资本支出扩张时，一级市场对万亿美元估值未盈利主体的承接意愿收窄，算力扩张与财务平衡矛盾加剧。"
+    },
+    {
+      "link": {
+        "label": "查看中国算力芯片自主化追踪",
+        "view": "domestic"
+      },
+      "srcs": [
+        {
+          "label": "联合早报：摩尔线程创始人称中美AI算力差距1比7（2026-12-29）",
+          "level": "第三方可核实",
+          "url": "https://www.zaobao.com.sg/news/china/story20261229-10220594"
+        }
+      ],
+      "tag": "芯片",
+      "text": "在2026 MUSA开发者大会上，摩尔线程宣布启动“庐山”工程，打通芯片设计、晶圆代工制造、先进封装测试、模组加速卡、整机到超节点及万卡智算集群的全国产化链条。现场正式发布旗舰GPU MTT S6000、配套服务器MTT SGX6000H以及256卡超节点MTT C256。MTT S6000综合AI算力提升至上一代S5000的3倍。创始人张建中指出，当前中美物理算力差距约为1:7，补齐差距需依靠全栈协同研发。",
+      "title": "摩尔线程启动庐山工程 发布MTT S6000及超节点集群",
+      "why": "面对外部供应链限制，中国芯片企业正加速从单一芯片设计单点突破转向系统工程。依托系统级互联、超节点扩展与全国产代工链条构建集群底座，用工程架构弥补先进制程的物理短板。"
+    },
+    {
+      "link": {
+        "label": "查看全球AI立法与数据安全监管图谱",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "央视网：人工智能法草案提请全国人大常委会会议初次审议（2026-12-29）",
+          "level": "第三方可核实",
+          "url": "https://news.cctv.com/2026/12/29/ARTIxQeFSIjhDFuzwETDOTmJ261229.shtml"
+        }
+      ],
+      "tag": "监管",
+      "text": "据新华社报道，《中华人民共和国人工智能法（草案）》正式提请十四届全国人大常委会第二十六次会议初次审议。草案在统筹高质量发展与高水平安全原则下，确立了全产业链基础性监管框架。重点涵盖算法与模型分级分类管理、训练数据要素来源合法性、算力资源调度安全，以及具有自主决策能力的AI智能体在金融、医疗等垂直场景下的民事归责与合规边界，系国内首部国家级综合性人工智能法律草案。",
+      "title": "人工智能法草案初审 算法分级与智能体责任入法",
+      "why": "标志着中国AI产业治理从分散的部门规章进入国家顶层立法阶段。高风险模型界定、智能体自主行为责任划分及跨境算力调度的合规标准将逐步明朗，为产业资本开支提供可预期的法律依据。"
+    },
+    {
+      "link": {
+        "label": "查看智能体部署与端侧数据合规案例",
+        "view": "cases"
+      },
+      "srcs": [
+        {
+          "label": "AI Forward：Anthropic证实桌面端扫描涉及部分办公设备（2026-12-29）",
+          "level": "第三方可核实",
+          "url": "https://aiforwardgroup.com/insights/claude-desktop-umber-finch-scanner-check/"
+        }
+      ],
+      "tag": "AI 应用",
+      "text": "Anthropic证实其在12月15日至27日期间，对Claude Desktop桌面客户端静默植入了代号Umber Finch的检测模块。该功能扫描了用户的硬件序列号、处理器型号、系统加密状态及安全芯片公钥等指标。Anthropic解释称仅针对个人版中低于10%的账户以排查黑产转售API，未读取对话与本地文件，但承认抓取维度超标，已在最新更新中移除代码并承诺销毁数据。第三方逆向显示该模块具备153项指标检查能力。",
+      "title": "Anthropic承认静默扫描 智能体端侧权限触碰合规红线",
+      "why": "模型应用由聊天交互向具备本地操作权限的智能体演进时，安全防欺诈与企业数据主权的冲突暴露。个人账户在办公环境中的设备指纹采集成跨国机构IT合规新盲区，倒逼端侧权限立法规范。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "Financial Times",
+      "src": {
+        "label": "Dealroom：OpenAI单季现金消耗135亿美元上市路遇阻（2026-12-28）",
+        "level": "媒体转述",
+        "url": "https://dealroom.co/news/x-2137436388865773912-openais-rocky-road-to-ipo-13-5bn-quarterly-burn-and-investor-pushback-on/"
+      },
+      "text": "深度梳理OpenAI资产负债表与表外固定算力承购合约，对比已挂牌竞对Anthropic的财务表现，剖析在公募机构审视下未盈利AI龙头从私募走向IPO时的资本结构张力。",
+      "title": "OpenAI万亿估值难题：拆解135亿美元单季现金消耗"
+    },
+    {
+      "from": "Bloomberg",
+      "src": {
+        "label": "BNN Bloomberg：英伟达AI主导权松动面临客户自研分流（2026-12-29）",
+        "level": "媒体转述",
+        "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/"
+      },
+      "text": "基于台积电先进晶圆投片量、Crux AI算力托管架构及Meta长期转租合同，详细还原云服务巨头通过联合采购自研ASIC稀释GPU依赖的真实商业账本。",
+      "title": "硅谷芯片算力分流：谷歌TPU如何冲击英伟达数据中心防线"
+    }
+  ],
+  "watch": [
+    {
+      "text": "美国《2026年出口管制现代化法案》自动生效，重点关注工业与安全局（BIS）关于海外算力代工穿透审查规则的落地执行。",
+      "when": "2027 年 1 月 1 日"
+    },
+    {
+      "text": "拉斯维加斯CES 2027科技展，英伟达与AMD等半导体厂商将公布新一代芯片架构排期，检验自研ASIC分流下的定价策略。",
+      "when": "2027 年 1 月 5 日至 8 日"
+    },
+    {
+      "text": "全国人大常委会预计公开《人工智能法（草案）》全文征求意见，重点核验高风险模型定义与AI智能体责任界定条款。",
+      "when": "2027 年 1 月上旬"
+    }
+  ],
+  "weekday": "周三"
+}
