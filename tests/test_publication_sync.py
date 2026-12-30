@@ -4,11 +4,25 @@ import unittest
 from unittest.mock import patch
 
 from scripts import build
+from scripts.verify_publication import may_publish
 from scripts.gen import meeting_audit, special_evidence
 from scripts.gen.gemini import ResearchResult, SourceLink
 
 
 class SyncTests(unittest.TestCase):
+    def test_review_only_marker_does_not_follow_a_writer(self):
+        review = "[issue11-review-only] Merge #15"
+        main = "自动更新（daily）：简报至 2026-12-30"
+        pages = Path(".github/workflows/pages.yml").read_text()
+        self.assertNotIn("!contains(github.event.workflow_run.head_commit.message", pages)
+        self.assertIn("may_publish(message,", pages)
+        for event in ("schedule", "workflow_dispatch", "push"):
+            upstream = {"event": event, "head_commit": {"message": review}}
+            self.assertEqual(may_publish(main, upstream), event != "push")
+            self.assertFalse(may_publish(review, upstream))
+        self.assertFalse(may_publish(review, {}))
+        self.assertTrue(may_publish(main, {}))
+
     def test_every_writer_watched_by_real_name(self):
         root = Path(".github/workflows")
         pages = (root / "pages.yml").read_text()

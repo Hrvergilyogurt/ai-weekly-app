@@ -29,7 +29,8 @@ jobs:
     if: >-
       github.ref == 'refs/heads/main' &&
       !contains(github.event.head_commit.message, '[issue11-review-only]') &&
-      !contains(github.event.workflow_run.head_commit.message, '[issue11-review-only]') &&
+      !(github.event.workflow_run.event == 'push' &&
+        contains(github.event.workflow_run.head_commit.message, '[issue11-review-only]')) &&
       (github.event_name != 'workflow_run' ||
        (github.event.workflow_run.conclusion == 'success' &&
         github.event.workflow_run.head_repository.full_name == github.repository &&
@@ -65,7 +66,17 @@ jobs:
           import hashlib, json, os, subprocess, time, urllib.request
           from pathlib import Path
           site = Path("docs")
-          from scripts.verify_publication import manifest
+          from scripts.verify_publication import manifest, may_publish
+          # A scheduled writer may have started on a review-only commit. Inspect what
+          # would actually be packaged, including any intervening changes on main.
+          with open(os.environ["GITHUB_EVENT_PATH"]) as source:
+              event = json.load(source)
+          message = subprocess.check_output(["git", "log", "-1", "--format=%B"], text=True)
+          if not may_publish(message, event.get("workflow_run") or {}):
+              print("Review-only main: skipping packaging, deployment and verification")
+              with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+                  print("publish=skip", file=out)
+              raise SystemExit(0)
           feed, checks = manifest(site)
           tree = subprocess.check_output(["git", "rev-parse", "HEAD:docs"], text=True).strip()
           marker = "pages-version.json"

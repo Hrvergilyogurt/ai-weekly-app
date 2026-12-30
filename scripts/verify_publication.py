@@ -7,6 +7,14 @@ from pathlib import Path
 from . import build
 
 
+def may_publish(main_message, upstream):
+    tag = "[issue11-review-only]"
+    if tag in main_message.lower():
+        return False
+    original = (upstream.get("head_commit") or {}).get("message") or ""
+    return upstream.get("event") != "push" or tag not in original.lower()
+
+
 def require(condition, detail):
     if not condition:
         raise ValueError(detail)
