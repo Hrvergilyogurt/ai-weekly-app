@@ -295,7 +295,10 @@ def update_domestic(day_str: str | None = None, *, dry_run: bool = False) -> boo
         for b in recent_briefs
     )
 
+    inference_checks = "核查推理经济性时，分开找 DeepSeek 预填充和解码机型、同负载整机电量、合格输出及可比购租合同。重点查 DeepInfer 原始发布及厂商技术资料。SM100 不能单独确认具体机型，设备功率预算不能替代电表。保留观测时间和测试条件，未披露时不推断已确认。"
     research_prompt = f"""当前日期为 {fmt_date_cn(d)}（{today_iso}）。请联网检索自 {doc.get('asOf', '')} 至 {today_iso} 期间，中国 AI 产业链「国产替代进度」的**确凿新进展**（涵盖 AI 计算芯片、DRAM/HBM、NAND/SSD、晶圆代工先进制程、半导体设备、EDA/IP、材料、先进封装、光模块光芯片、服务器整机、软件栈生态、大模型、智算中心与算力服务）。
+
+{inference_checks}
 
 【现有看板基线】
 {summary_text}
@@ -347,6 +350,8 @@ def update_domestic(day_str: str | None = None, *, dry_run: bool = False) -> boo
 2. 所有 `url` 必须以 `https://` 开头且严格来自下方检索来源清单，禁止使用官网裸首页或跳转链接。
 3. 评分 `scores` 与 `stage` 默认保守维持不变（不需修改时不要输出 `scores` 字段）。
 4. 区分出货颗数/收入/算力、推理/训练、规划/量产，不夸大、不使用禁用营销词。
+
+{inference_checks}
 
 【现有看板基线】
 {summary_text[:3500]}

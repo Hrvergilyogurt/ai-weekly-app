@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 27 日 20:15",
+  "asOf": "北京时间 2026 年 12 月 31 日 02:28",
   "groups": [
     {
       "id": "events",
@@ -12,6 +12,95 @@
   ],
   "intro": "正方（路径 A：物理与交付瓶颈）指电力、变压器、载板材料与审批阻力导致项目交付后移、预算保留但节奏错配；反方（路径 B：回报审视与融资紧缩）指终端回报覆盖不足或边际信用收缩驱动主动削减。本面板承接定量引擎 20 项指标与跨期假设 H01—H08，严格执行五级证据阶梯（规划 → 送样认证 → 正式订单 → 实际出货验收 → 收入毛利现金流）与异口径隔离原则，配套在线交互看板（https://hrvergilyogurt.github.io/ai-weekly-app/compute-tracker/）。",
   "items": [
+    {
+      "con": "若优势只出现在英伟达稀缺现货或高价云实例场景，不能推论为硬件效率领先。机型、同一时间窗的整机电量及两边可比合同仍待核实。",
+      "group": "readings",
+      "history": [],
+      "id": "inference-cost",
+      "latest": {
+        "date": "2026-12-31",
+        "text": "按 DeepSeek V4.1 Flash 线上吞吐，计入输入处理，每百万输出自购估算为昇腾 2.45 元、GB200 代理 0.71 元。长租约 2.48 元对 1.04 元。SM100 未披露具体型号，64 卡同域是离线解码线索。线上并发不等，电费按规格估算，尚无同负载电表数据。"
+      },
+      "name": "推理成本｜昇腾 950DT 与英伟达 SM100",
+      "pro": "若昇腾能以更低的单位成本满足相同首字时延、单路速度与可用率，替代才有经济性支持。分开比较自购、长租和临时扩容。",
+      "question": "在相同模型、输入结构与服务目标下，交付一百万个合格输出 Token 需要多少成本？",
+      "sources": [
+        {
+          "label": "本刊计算器｜切换购租方式、替换吞吐与电表读数",
+          "level": "本刊推算",
+          "url": "https://hrvergilyogurt.github.io/ai-weekly-app/compute-tracker/inference-cost.html"
+        },
+        {
+          "label": "DeepSeek｜部署问答与 SM100 收入口径",
+          "level": "企业披露",
+          "url": "https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md"
+        },
+        {
+          "label": "DeepSeek｜12 月 1 日线上运行表（转载原图）",
+          "level": "媒体转述",
+          "url": "https://cdn3.ldstatic.com/original/4X/1/6/b/16b18768105e4b26a5c0290c919a29434cbe2f42.jpeg"
+        },
+        {
+          "label": "DeepInfer｜同域 64 卡解码与预填充测试",
+          "level": "企业披露",
+          "url": "https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md#performance-benchmarks"
+        },
+        {
+          "label": "英伟达｜SM100 支持矩阵",
+          "level": "企业披露",
+          "url": "https://docs.nvidia.com/bionemo/inference-runtime/references/support-matrix/"
+        },
+        {
+          "label": "英伟达｜GB200 NVL72 互联规格",
+          "level": "企业披露",
+          "url": "https://www.nvidia.com/en-us/data-center/gb200-nvl72/"
+        },
+        {
+          "label": "HIVE｜10 月 27 日集群采购与计算合同说明",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326005585/exhibit99-1.htm"
+        },
+        {
+          "label": "HIVE｜11 月 9 日卡数、期限与服务总额",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326005856/exhibit99-1.htm"
+        },
+        {
+          "label": "HIVE｜6 月 18 日计算合同",
+          "level": "企业披露",
+          "url": "https://www.hivedigitaltechnologies.com/news/hives-buzz-hpc-closes-usd-220-million-sovereign-ai-gpu-contract-with-bell-ai-fabric-for-cohere-inc/"
+        },
+        {
+          "label": "Mysteel｜12 月 29 日昇腾 650E 报价",
+          "level": "第三方可核实",
+          "url": "https://suanli.mysteel.com/a/26122909/3FE5E080F345D153.html"
+        },
+        {
+          "label": "八卡昇腾月租公开报价",
+          "level": "第三方可核实",
+          "url": "https://www.861.cn/suanli/ascend-950dt-8card.html"
+        },
+        {
+          "label": "英伟达｜整柜功率预算表 3",
+          "level": "企业披露",
+          "url": "https://docs.nvidia.com/mission-control/docs/2.5.0/systems-administration-guide/prs/faq"
+        },
+        {
+          "label": "华为｜Atlas 650E 输入功率规格",
+          "level": "企业披露",
+          "url": "https://www.hiascend.com/en-sg/hardware/ai-server?tag=650e"
+        },
+        {
+          "label": "CoreWeave｜GB200 四卡按需公开价",
+          "level": "企业披露",
+          "url": "https://www.coreweave.com/pricing"
+        }
+      ],
+      "status": "watching",
+      "statusLabel": "有吞吐数据，电量待核",
+      "when": "",
+      "whenLabel": "随采购合同、部署披露和同负载实测复核"
+    },
     {
       "con": "四大云厂 2027 正式指引跌破 +20% 或高杠杆客户因融资/回报主动缩减承诺，RPO 与预付款净流出扩大",
       "group": "readings",
@@ -410,6 +499,10 @@
   ],
   "log": [
     {
+      "at": "12 月 31 日 02:28",
+      "text": "新增推理单位成本监测。收录同并发基准、线上流量、自购与租赁估价，待核具体机型、真实合同及整机电量。本次专项复核不调整 H01—H08 判断、20 项景气指标及原有快照日期。"
+    },
+    {
       "at": "12 月 27 日 20:15",
       "text": "完成 2026-12-27（周日）例行更新与跨期核查：景气象限维持「路径 A 主导（80.0%，3 触发 / 2 预警）」与路径 B（46.2%，2 触发 / 8 预警），模型权重、阈值公式与指标结构不变。核心新增与纠偏：① PJM 2029/30 容量拍卖录得创纪录 16,313 MW 缺口（总储备率 8.0% vs 目标 20.4%，清算价触顶 $337.83/MW·日）；② 财政部 12-24 10Y 美债 5.04%、FRED 12-23 HY OAS 收窄至 3.55%、Silicon Data H100 12-24 报 $3.17/GPU·h；③ SK 海力士 DART 12-24 公告拟出资上限 $10B（13.4 万亿韩元）设外部 AI/半导体基金；④ BIS 2026-26009 于 12-22 正式刊登联邦公报，S.6088 截至 12-27 未见正式签署公告；⑤ 纠偏 S&P 12-22 降英伟达 AA- 原文依据（M&G 修饰因子与 >1.5x 杠杆门槛），与 10-Q 附注 $118B 最高担保分列；⑥ 并入光模块 9M26 收现/付现基线与 1—11 月中国集成电路出口量价差。"
     },
@@ -421,5 +514,5 @@
   "note": "本面板于每周日 20:00（UTC+8）例行更新（每月 10—12 日窗补录台股月度营收），与《AI商业周刊》第 10 期起固定栏目「AI算力产业链投资观察」及在线交互看板（https://hrvergilyogurt.github.io/ai-weekly-app/compute-tracker/）共用单一事实源。仅追踪基本面、瓶颈、信用利差与可证伪条件，不提供个股目标价或买卖建议。",
   "special": "ai-compute-inflection",
   "title": "关键节点监测：AI算力产业链投资观察与双路径拐点",
-  "updatedAt": "2026-12-27T20:15:00+08:00"
+  "updatedAt": "2026-12-31T02:28:00+08:00"
 }

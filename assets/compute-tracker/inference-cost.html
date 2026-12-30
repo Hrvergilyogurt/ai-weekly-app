@@ -1,0 +1,287 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>昇腾 950DT 与 SM100 · 每百万 Token 和每卡时全成本</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f5f6;color:#163040;font-size:15px;line-height:1.58;margin:0;font-family:-apple-system,BlinkMacSystemFont,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1170px;padding:20px 24px 55px;margin:auto}header{background:#13384f;color:white;padding:26px 30px;border-radius:14px}header p{color:#dbedf2;margin:0 0 3px}h1{font-size:clamp(22px,3vw,32px);line-height:1.28;margin:6px 0 10px}h2{margin:0 0 12px;font-size:18px}h3{font-size:14px;color:#466678;margin:0;font-weight:600}.top{letter-spacing:1.1px;color:#9cddda;font-size:13px}
+.box{padding:19px 21px;border-radius:12px;background:white;border:1px solid #dce6ec;min-width:0}.cards,.grid{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin-top:14px}.grid{grid-template-columns:1.02fr 1fr;align-items:start}
+.value{font-size:30px;font-weight:700;margin-right:10px}.ok{color:#006c60}.no{color:#a44316}small,.sub{color:#536e7f;font-size:13px}.pad{margin-top:15px}p{margin:7px 0}.fields{display:grid;grid-template-columns:1.6fr 1fr 1fr;column-gap:9px;row-gap:8px;align-items:center;font-size:14px}input{font:inherit;font-variant-numeric:tabular-nums;font-weight:600;color:#115881;border-radius:6px;border:1px solid #bcd2df;min-width:0;width:100%;text-align:right;padding:6px;background:#f5fafc}
+input:invalid{border-color:#b64217;background:#fff0d9}button{font:inherit;font-size:14px;padding:7px 14px;border:1px solid #acc5d1;background:#fff;border-radius:7px;cursor:pointer;color:#164863}button.active,button:hover{background:#185c71;border-color:#185c71;color:white}nav{display:flex;gap:8px;margin:14px 0 0;flex-wrap:wrap}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:7px 3px;text-align:right;border-bottom:1px solid #dbe4e8}td:first-child,th:first-child{text-align:left}th{color:#4e6876;font-weight:550}tr.sum{background:#e6f2f3;color:#104257;font-weight:700}tr.sum td{padding-left:5px;padding-right:6px}
+summary{font-weight:650;cursor:pointer;padding:6px 0}details{margin-top:10px;border-top:1px solid #dbe4e8;padding-top:6px}a{color:#176483;text-underline-offset:3px}li{margin-bottom:5px}ul{padding-left:20px}.bar{position:relative;height:10px;margin:8px 0 10px;background:#e8edf1;border-radius:5px}.bar i{display:block;height:100%;border-radius:5px}.bar b{position:absolute;top:-4px;bottom:-4px;background:#152e42;width:2px}.sh{color:#116765}.inputdesc{font-size:13px;color:#506c79;line-height:1.55;margin-bottom:11px}.check{display:flex;flex-wrap:wrap;gap:9px;align-items:center;font-size:14px;margin-top:10px}.check input{width:17px;height:17px}.explain{border-left:3px solid #2b8391;padding-left:12px}.tip{font-size:13px;color:#3c6075;margin-top:12px}#alert{color:#9a340e;font-weight:700}#alert:empty{display:none}.band{margin-top:14px}.source{font-size:14px}.source a{display:inline-block;margin-right:8px}
+@media(max-width:800px){main{padding:12px}.grid{grid-template-columns:1fr}.box{padding:15px}header{padding:20px}.cards{gap:9px}.value{font-size:25px;display:block}td,th{font-size:13px}.fields{font-size:13px;column-gap:5px}.fields input{padding:6px 3px}.cards .box{padding:12px}}@media(max-width:480px){.cards{grid-template-columns:1fr}.value{display:inline}}@media print{body{background:#fff}nav{display:none}header{background:#fff;color:#15364b}header p,.top{color:#38505e}.box{break-inside:avoid}main{padding:0}.grid{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr 1fr}}
+
+.market{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px 14px;align-items:end}.market label{min-width:0;display:block;font-size:13px;font-weight:600;color:#466678}.market input,.market select{display:block;font-size:14px;margin-top:4px;width:100%;height:37px;padding:5px 8px;min-width:0}select{font:inherit;border:1px solid #bcd2df;border-radius:6px;color:#115881;background:#f5fafc;font-weight:600}select:disabled{color:#4a626f;background:#f3f6f8} .scroll{overflow-x:auto}.scroll table{min-width:695px}.scroll td,.scroll th{padding:8px 7px}.scroll tr.active{background:#e9f5f4}.scroll th{background:#f0f4f6}.scroll td:nth-child(2){text-align:left} .scroll th:nth-child(2){text-align:left}.traffic{margin:13px 0 0;background:#eff6f7;padding:10px 13px;color:#1d4f60;border-radius:6px;font-size:14px}.caption{display:flex;gap:3px 15px;align-items:center;flex-wrap:wrap}.caption h2{margin-bottom:0}.bar{margin-right:3px}#ps{margin-bottom:5px}.source p{overflow-wrap:anywhere}.market input:invalid{background:#fff0d9}
+@media(max-width:720px){.market{grid-template-columns:1fr 1fr}.market label:first-child,.market label:nth-child(2){grid-column:1/-1}.scroll table{font-size:13px}.market label:nth-child(3){grid-column:1/-1}.market select{font-size:13px}}
+@media print{.scroll table{font-size:9pt;min-width:0}.scroll td,.scroll th{padding:5px 2px}.scroll{overflow:visible}.box{break-inside:auto}.market select,.market input{font-size:9pt}tr{break-inside:avoid}}
+
+.anchorlinks a,.anchorlinks button{display:inline-flex;align-items:center;justify-content:center;background:#eff6f6;text-decoration:none;border:0;color:#155b65;border-radius:6px;padding:6px 12px;font-weight:600;font-size:14px}
+.anchorlinks button{margin-left:auto;background:#155b65;color:white}.anchorlinks a:hover{background:#dceae9}
+#vpanel{border-top:4px solid #167f7b}.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}.calc-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:space-between}.calc-head h2{margin:0}.calc-head small{color:#126c68}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0 10px}
+.tile{padding:14px 17px;border:1px solid #c9dfe0;border-radius:9px;background:#f5faf9}.tile:nth-child(2){background:#f2f6fa;border-color:#d3e0ec}.tile b{font-size:29px;color:#105c5a}.tile:nth-child(2) b{color:#174e72}.tile span{font-size:14px;color:#385669}.tile h3{font-weight:650}.tile .strip{height:8px;margin:8px 0 6px;display:flex;max-width:100%;border-radius:6px;overflow:hidden;background:#dde7ea}.strip i{display:block;height:8px}.inputpart{background:#45a89d}.outputpart{background:#235f89}.stripkey{display:inline-block;width:9px;height:9px;border-radius:2px;margin:0 4px 0 0}#vmessage{border-left:3px solid #167f7b;padding:5px 12px;background:#f3f8f8;margin:12px 0}#vmessage b{color:#164f66}
+table.key th,table.key td{padding:6px 7px}#vreport .key td:nth-child(2){color:#126a63}#vreport .key td:nth-child(3){color:#174c75}.vform{display:grid;grid-template-columns:1.55fr 1fr 1fr;gap:7px;align-items:center;font-size:13px}.vform h3:nth-child(n+2){text-align:right}.vform input{padding:6px 5px}.vinputs label{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center;font-size:14px;margin-top:6px}.sectionhead{color:#13384f;margin:25px 0 6px;font-size:21px}.vinputs small{display:block;margin-top:9px}.vform .th{font-weight:600}summary{font-size:15px}#alert{position:sticky;top:0;z-index:3;background:#fff7ec;padding:8px}#refnote{font-size:13px}#energyAnswers{margin-top:12px}.tabmini{padding:6px 0}#vpanel,#audit,#bmodule,#sources,#bench,#billing,#baseFields{scroll-margin-top:14px}#vpanel .scroll .num td:nth-child(2),#vpanel .scroll .num th:nth-child(2){text-align:right}.vnote{color:#496777;font-size:13px}.scroll th{vertical-align:bottom}
+@media(max-width:760px){.vgrid{grid-template-columns:1fr}.tile{padding:10px}.tile b{font-size:23px}.anchorlinks{gap:5px}.anchorlinks a,.anchorlinks button{padding:6px 9px;font-size:13px}.anchorlinks button{margin-left:0}.pair{gap:9px}.tile span{font-size:12px}.tile h3{font-size:13px}.vform{gap:4px}.vform input{padding:6px 3px}table.key td,table.key th{padding:6px 3px}}@media(max-width:510px){.pair{grid-template-columns:1fr}.tile b{font-size:25px}}@media print{nav.anchorlinks{display:none}.tile{break-inside:avoid}#vpanel .scroll table{font-size:9pt}#vpanel .market label{font-size:10pt}}
+</style></head>
+<body><main><header><div class="top">AI 商业周刊　/　专题监测　·　推理成本　·　2026.12.31</div>
+<h1>昇腾 950DT 与 SM100 的推理全成本</h1>
+<p>按实际任务量比较每百万输出 Token 的成本，计入输入处理、折旧、电费、运维与适配。金额为人民币。</p>
+<p>DeepSeek 只披露了 SM100 架构。64 卡同域解码更符合 GB200 NVL72 的互联条件。两侧的设备成本和用电均为估算。</p></header>
+<nav class="anchorlinks"><a href="./#inference-cost">返回算力看板</a><a href="../#domestic">国产替代进度</a><a href="#vpanel">Token 成本</a><a href="#bench">同并发基准</a><a href="#audit">电表复核</a><a href="#bmodule">八卡成本</a><a href="#sources">原始出处</a><button type="button" id="resetV">恢复基准参数</button></nav>
+<p id="alert" role="alert"></p>
+<section id="vpanel" class="box band">
+<div class="calc-head"><h2>交付一百万个输出 Token</h2><small>按相同输入量计算　·　含预填充与解码</small></div>
+<div class="market pad">
+<label>英伟达设备成本参照<select id="machineV"><option value="g">两阶段均按 GB200</option><option value="bg">预填充 B200，解码 GB200</option><option value="b">两阶段均按 B200 估价</option></select></label>
+<label>采购方式<select id="kindV"><option value="buy">自购 · 折旧及运维</option><option value="lease">租赁 · 含迁移和自付项</option></select></label>
+<label>GB200 租金参照<select id="leaseV"><option value="hive">HIVE 三年合同 · 均摊</option><option value="full">CoreWeave · 付满全月</option><option value="use">CoreWeave · 仅工作时付费</option><option value="manual">自填 · 全月计费</option></select></label>
+</div>
+<div class="pair" id="tilesV" aria-live="polite"></div><div id="vmessage"></div>
+<div class="vgrid"><div class="vinputs"><h3>业务量与合格率</h3>
+<label>每个输出对应输入数<input id="rV" aria-label="每个输出对应输入数" type="number" min="0" max="1000000.0" step="any" value="124.5" required></label><label>输入缓存命中率／%<input id="hitV" aria-label="输入缓存命中率／%" type="number" min="0" max="100" step="any" value="97.2" required></label><label>预填充工作时负载／%<input id="loadV" aria-label="预填充工作时负载／%" type="number" min="0.01" max="100" step="any" value="80" required></label><label>输出验收通过率／%<input id="goodV" aria-label="输出验收通过率／%" type="number" min="0.01" max="100" step="any" value="100" required></label>
+<small>按两小时线上样本倒推每个输出约对应 124.5 个输入。80% 表示工作期间预填充负载，全年时间利用率在下方单列。通过率对两边共同生效，已经扣除无效输出时填 100%。</small>
+</div><div><h3>每卡吞吐量　<small>Token／秒，可改</small></h3><div class="vform pad"><span></span><h3>950DT</h3><h3>SM100</h3>
+<span>未命中预填充，满载</span><input id="prefV0" aria-label="昇腾 未命中预填充，满载" type="number" min="0.01" max="100000000.0" step="any" value="26030" required><input id="prefV1" aria-label="英伟达 未命中预填充，满载" type="number" min="0.01" max="100000000.0" step="any" value="77740" required><span>解码输出，多路合计</span><input id="decV0" aria-label="昇腾 解码输出，多路合计" type="number" min="0.01" max="100000000.0" step="any" value="7409" required><input id="decV1" aria-label="英伟达 解码输出，多路合计" type="number" min="0.01" max="100000000.0" step="any" value="17840" required>
+</div><p class="vnote" id="refnote">基准取自 12 月 1 日 16—18 时 DeepSeek-V4.1-Flash 线上原表。平均输入均为 98,440 个 Token，缓存命中率均为 97.2%。两边并发不同，首字时延中位数分别为 277 和 205 毫秒。切换硬件价格不改变这组吞吐。</p><p class="vnote"><a href="#baseFields">调整折旧、运维、用电和利用率</a>　<a href="#billing">修改 GB200 价格及功率</a></p></div></div>
+<div id="vreport" class="pad"><table class="key"><thead><tr><th>任务分解</th><th>950DT</th><th>SM100 估价</th></tr></thead><tbody id="vtotals"></tbody></table>
+<p class="vnote" id="vref"></p></div>
+<details open><summary>不同采购方式下的结果　<small>元／百万合格输出 Token</small></summary><div class="scroll"><table class="vs"><thead><tr><th>对照组合</th><th>采购方式</th><th>昇腾</th><th>对照</th><th>昇腾 ÷ 对照</th><th>成本较低方</th></tr></thead><tbody id="scenV"></tbody></table></div>
+<p class="vnote">同一组吞吐分别套用不同硬件成本，检验估价差异。B200 价格关联下方独立的八卡模块，不能据此推断一台八卡机可复现同域 64 卡吞吐。GB200 参照另取 HIVE 项目及 CoreWeave 公开价。</p></details>
+<details id="billing" open><summary>GB200 集群折算与能耗预算</summary><div class="vgrid"><div class="vinputs">
+<label>集群购置额／万美元<input id="gAmount" aria-label="集群购置额／万美元" type="number" min="0.01" max="100000000.0" step="any" value="16500" required></label><label>采购与合同卡数<input id="gCards" aria-label="采购与合同卡数" type="number" min="1" max="10000000.0" step="1" value="2304" required></label><label>另购网络、存储／%<input id="gNet" aria-label="另购网络、存储／%" type="number" min="0" max="100000000.0" step="any" value="0" required></label><label>计算合同额／万美元<input id="gTCV" aria-label="计算合同额／万美元" type="number" min="0.01" max="100000000.0" step="any" value="22000" required></label><label>合约年数<input id="gTerm" aria-label="合约年数" type="number" min="0.01" max="100000000.0" step="any" value="3" required></label><label>自填租金／美元每卡时<input id="gHourly" aria-label="自填租金／美元每卡时" type="number" min="0.01" max="100000000.0" step="any" value="3.6334" required></label>
+</div><div class="vinputs"><label>工作时整柜功率／kW<input id="gHi" aria-label="工作时整柜功率／kW" type="number" min="0" max="100000000.0" step="any" value="96" required></label><label>其余时整柜功率／kW<input id="gLo" aria-label="其余时整柜功率／kW" type="number" min="0" max="100000000.0" step="any" value="30" required></label><label>每 8 卡外设功率／kW<input id="gExt" aria-label="每 8 卡外设功率／kW" type="number" min="0" max="100000000.0" step="any" value="0.5" required></label>
+<div id="gNote" class="traffic"></div>
+</div></div>
+<p class="vnote">HIVE 10 月公告的一处计数为 2,303，按 6 月签约和 11 月披露取 2,304。1.65 亿美元是集群采购金额，按已含组网与存储处理。计算服务按 2.20 亿美元均摊，2.25 亿美元含额外服务。CoreWeave 按四卡 55.08 美元／小时折算。</p>
+<p class="vnote">GB200 按 72 卡整柜功率折算为每 8 卡，用电表读数可直接替换。沿用下方英伟达一列的汇率、年利用率、折旧、维保、机位、人工、电价、PUE 和租约勾选项。若外设已含在总表中，外设功率填 0。使用机房总表时 PUE 填 1。</p></details>
+<section class="pad" id="bench"><h2>同并发基准　<small>单独比较解码阶段</small></h2>
+<p>两边均用 V4.1 Flash，131,072 上下文，EP64／DP64，固定 3 个推测 Token，按 75% 接受率折算。图上近似读数只用于下表。成本采用上方所选方案，未含输入。</p>
+<div class="scroll"><table class="num"><thead><tr><th>每卡并发</th><th>昇腾吞吐</th><th>SM100 吞吐</th><th>昇腾元／百万</th><th>对照元／百万</th><th>成本倍数</th></tr></thead><tbody id="offV"></tbody></table></div>
+<p class="vnote" id="offInfo"></p></section>
+<details id="audit"><summary>按同一时间窗的电表和账单独立复核</summary>
+<p class="vnote">填入两套系统回放同批请求的实收合格输出、设施电量和非电支出。后者包括同期折旧、运维、网络、迁移或未含电的租金。已经包含电费的包租账单请直接填作支出，另付电量填 0，此时无法比较能效。这里不再乘 PUE、利用率或缓存系数。</p>
+<div class="vform"><span></span><h3>昇腾</h3><h3>英伟达</h3><span>合格输出／Token</span><input id="meterOut0" aria-label="昇腾 合格输出／Token" type="number" min="1" max="100000000000000.0" step="any" value="" placeholder="未填"><input id="meterOut1" aria-label="英伟达 合格输出／Token" type="number" min="1" max="100000000000000.0" step="any" value="" placeholder="未填"><span>另付设施电量／度</span><input id="meterK0" aria-label="昇腾 另付设施电量／度" type="number" min="0" max="100000000000000.0" step="any" value="" placeholder="未填"><input id="meterK1" aria-label="英伟达 另付设施电量／度" type="number" min="0" max="100000000000000.0" step="any" value="" placeholder="未填"><span>同期其他支出／元</span><input id="meterC0" aria-label="昇腾 同期其他支出／元" type="number" min="0" max="100000000000000.0" step="any" value="" placeholder="未填"><input id="meterC1" aria-label="英伟达 同期其他支出／元" type="number" min="0" max="100000000000000.0" step="any" value="" placeholder="未填"></div>
+<div id="energyAnswers" class="traffic"></div></details>
+<details><summary>公式、数据范围与判定</summary><p>以交付百万合格输出为单位，g 为通过率，R 为输入输出比，h 为缓存命中率，L 为工作时预填充负载，p 和 d 分别为预填充与解码的每卡吞吐。</p>
+<p>预填充卡时 P ＝ 10⁶ × R × (1−h) ÷ (3,600 × p × L × g)。解码卡时 D ＝ 10⁶ ÷ (3,600 × d × g)。总成本 ＝ P × 预填充每卡时成本 ＋ D × 解码每卡时成本。</p>
+<p>每百万输入仅分摊预填充，含命中。每百万混合按提交的全部输入及生成输出计量。已计入外设和存储预算，未单列缓存命中的额外读写费。若更改命中率，模型保持未命中吞吐不变。读取开销或批处理效率发生变化时，请更新吞吐。</p>
+<p>每有效卡时耗电 ＝（工作功率 × 利用率 ＋ 其余功率 × 空余率 ＋ 外设）× PUE ÷ (8 × 利用率)。电费已经进入自购成本，全包租赁不另加电费。实际综合成本比低于 1 时昇腾占优。下方收入比只用于旧版卡时分析。</p></details></section>
+<h2 class="sectionhead" id="bmodule">八卡成本与收入比　<small>沿用境内外 B200 价格参照</small></h2>
+<p class="sub">收入比为 <strong id="target"></strong>。下列卡时比较单独使用 B200 报价。点击场景按钮恢复整组八卡输入，顶部的 Token 业务量和 GB200 专属参数保持不变。</p>
+<nav id="presets"></nav><p class="sub" id="ps"></p><section class="box band">
+<div class="caption"><h2>B200 的采购与租赁参照</h2><small>采购和租用分开计算，任一项均可单独切换</small></div>
+<div class="market pad">
+<label>八卡整机价格<select id="buyref">
+<option value="us">美国 · Supermicro 起价</option><option value="jp">日本 · Datasection 批量协议</option><option value="uk">英国 · Strathclyde 大学授标</option><option value="cn">境内 · 1,382 万元</option><option value="custom">手动填入人民币整机价</option></select></label>
+<label>每卡租赁价格<select id="rentref">
+<option value="lambda">Lambda · 按需 $7.69</option><option value="hive">HIVE · 签约 $2.90</option><option value="alpha">Alpha · 合同折算约 $3.352</option><option value="nebius">Nebius · 按需 $8.50</option><option value="aws">AWS · 预订 $14.208</option><option value="cn">境内 · 每台月租 32 万元</option><option value="custom">手动填入人民币全月等值</option></select></label>
+<label>付费时长<select id="timing"><option value="month">整月付费 · 平均 730 小时</option><option value="use">仅有效时段付费 · 理想情景</option></select></label>
+<label>美元兑人民币<input aria-label="美元兑人民币" type="number" id="usd" min="0.1" max="100" step="any" value="6.6998" required></label>
+<label>英镑兑人民币<input aria-label="英镑兑人民币" type="number" id="gbp" min="0.1" max="100" step="any" value="8.5187" required></label>
+<label>海外整机价格调整／%<input aria-label="海外整机价格调整" type="number" id="adj" min="-95" max="1000" step="any" value="0" required></label>
+</div>
+<div class="traffic" id="converted"></div>
+<p class="tip">选择参照后自动换算下方的 B200 整机价和租金。直接改这两个金额会切换为手动输入。按需或手动模式可切换计费时长，长期承诺与预订容量按付满约定时段比较。汇率采用 2026 年 12 月 30 日中间价。税费及配置调整仅作用于海外采购。</p>
+</section><div id="cards" class="cards" aria-live="polite"></div>
+<section class="box band"><div class="caption"><h2>成本交叉点</h2><small>固定昇腾方案，反推 B200 价格</small></div><div id="cross"></div></section>
+<div class="grid" id="baseFields">
+<section class="box"><h2>替换为你的报价与运行数据</h2><div class="inputdesc">此处英伟达列以 B200 为例。GB200 专属参数在上方。全月等值为每台每月 730 小时的租费，按需开停时只在计算中扣减空闲时长。修改任一输入即重算，不会上传数据。</div>
+<div id="main" class="fields"></div>
+<details open><summary>运维与迁移预算</summary><div class="fields" id="labor"></div></details>
+<details><summary>供电、设备与机房费用</summary><p class="inputdesc">有机柜电表时，填入有效及其余时段的实测整机千瓦数。若已含外部网络和存储用电，将外设功率改为零。若电费按设施总表计量，PUE 填 1。</p><div id="site" class="fields"></div></details>
+<details open><summary>租金包含的服务</summary><div id="bundles"></div><div class="tip">租赁默认含机位、网络、电力与硬件维保，另付应用运维和迁移。取消勾选后，计入相应自付费用。租用始终不计折旧。</div></details></section>
+<section><div class="box"><h2>全成本明细 <small>　元／有效卡时</small></h2><table><thead><tr><th>分项</th><th>昇腾 950DT</th><th>英伟达 B200</th></tr></thead><tbody id="detail"></tbody></table>
+<div class="tip">计算使用未舍入的样本价。有效利用率已扣除空闲、故障及未满足服务要求的时长。每台每月平均 730 小时。</div></div>
+<section class="box band"><h2>给昇腾的报价上限</h2><div id="bounds"></div><p class="tip">固定英伟达成本及其他参数，逐个反算。各项临界值不能同时使用。价格是测算条件，采购前仍须核实库存、交期、税费和合同范围。</p></section></section></div>
+<section class="box band"><h2>海外与境内样本逐项对照</h2>
+<p class="sub">表中变动 B200 报价，保留上方汇率、海外调价及其余运行参数。成本为元／有效卡时。最后一列为昇腾与 B200 的单位收入成本之比，低于 1 倍时昇腾占优。浅色行标明所选参照。</p>
+<h3 class="pad">八卡整机采购</h3><div class="scroll"><table><thead><tr><th>样本</th><th>原币整机依据</th><th>万元／台</th><th>B200 成本</th><th>昇腾成本比</th><th>每元收入成本比</th></tr></thead><tbody id="buys"></tbody></table></div>
+<p class="tip">英国授标含服务，取 V.2.4 未税金额 281,446.96 英镑，公告 II.1.7 小计少 2 英镑。日本按 2.72 亿美元协议额除以 625 台，后续有交付调整。美国按 Supermicro AS-A126GS-TNBR 配置起价。各笔的日期、税费和服务范围不同，价差不能全部归因于供应限制。</p>
+<h3 class="pad">八卡租赁与按需开停</h3><div class="scroll"><table><thead><tr><th>样本</th><th>每卡时或台月价</th><th>实付万元／台月</th><th>B200 成本</th><th>昇腾成本比</th><th>每元收入成本比</th></tr></thead><tbody id="rents"></tbody></table></div>
+<p class="tip">HIVE 披露 504 卡合同单价。Alpha 取约 2,960 万美元 ÷ 504 卡 ÷ 24 个月 ÷ 730 小时，不另加保证金。两项是不同披露口径，不叠加。按需产品同时列满月、仅有效时段付费两种情况。AWS 取俄亥俄州预订容量每卡时单价，按整月等效比较。实际项目还须核实可用区域、合规、存储与流量账单。</p></section>
+<section class="box band source"><h2>口径与计算方法</h2>
+<p>成本门槛等于两种配置每个有效卡时的同币种收入之比。两边都以美元输入，只取比值，无须换汇。若计价或吞吐变化，请修改收入。若实际收入已分摊全部闲置时间，应改用日历卡时成本，并按电表单独录入平均功率。</p>
+<ul><li>昇腾成本比 ＝ 昇腾每有效卡时全成本 ÷ B200 同口径成本。每元收入成本比 ＝ 昇腾成本比 ÷ 收入比。DeepSeek 低谷价格下的收入比为 17.6 ÷ 47.5，仅适用于可比工作量、服务质量与时延。不同硬件的同任务实测可替换收入假设。</li>
+<li>海外八卡整机价 ＝ 原币价格 × 汇率 ×（1 ＋ 调整率）。整月租金 ＝ 每卡时美元价 × 美元汇率 × 8 × 730。若只在有效时段付费，将整月租金乘以有效利用率。两边的用户侧运维与迁移单列。</li>
+<li>每台有效卡时 H ＝ 8 × 8,760 × 有效利用率。安装成本 K ＝ 整机价 ×（1 ＋ 额外网络与存储比例）。</li><li>折旧按零残值直线法计算。年度维保 ＝ K × 维保率。硬件费用未计融资、补贴与税收抵扣。</li>
+<li>平均 IT 功率 ＝ 有效时功率 × 利用率 ＋ 其余时功率 ×（1 − 利用率）＋ 外设功率。年电费 ＝ 平均 IT 功率 × 8,760 × PUE × 电价。</li>
+<li>每台年人工费用 ＝（运维人数 × 12 ＋ 迁移人月 ÷ 摊销年限）× 每人月全成本 ÷ 台数。以迁移摊销期内的年度成本除以 H。人员预算均为情景假设。</li></ul>
+<details open><summary>原始资料与报价依据</summary><div id="sources"></div></details>
+<p class="tip">本页可离线使用。微信原文仅作出处入口，数据核对了同日转载的 DeepSeek 原表。点击原文链接会打开外部网页。机型、采购和租用样本来自不同渠道，无法据此还原 DeepSeek 的合同或实时运行账单。</p></section></main>
+<script>
+const $=id=>document.getElementById(id),fmt=(x,d=2)=>x.toLocaleString('zh-CN',{minimumFractionDigits:d,maximumFractionDigits:d}),pct=x=>fmt(100*x)+'%';
+const fields={
+ main:[['price','八卡整机价／万元',448,1382,0.01],['rent','全月等值／万元',12,32,0.01],['util','有效利用率／%',75,75,0.01,100],['life','折旧年数',4,4,.1],['rph','每有效卡时收入／美元',17.6,47.5,.001]],
+ labor:[['fleet','同组服务器／台',16,16,1],['fte','日常运维／人',2,1],['laborcost','每人月／万元',5,5],['mig','适配与验证／人月',24,6],['years','迁移摊销／年',2,2,.1]],
+ site:[['high','有效时整机／kW',11.6,11.44],['low','其余时整机／kW',3.625,3.575],['external','每台外设／kW',.5,.5],['pue','PUE',1.185,1.185,1],['power','电价／元每度',.38,.38],['net','外部组网与存储／%',8,8],['maint','年维保／%',2,2],['rack','机位网络／元每台月',6000,6000]]};
+const defaults={};for(const [section,rows] of Object.entries(fields)){let html='<h3>每台 8 卡</h3><h3>950DT</h3><h3>B200</h3>';for(const [id,lab,a,b,min=0,max=1e8] of rows){
+html+='<span>'+lab+'</span>';[a,b].forEach((val,i)=>{defaults[id+i]=val;html+='<input aria-label="'+(i?'B200 ':'950DT ')+lab+'" required step="'+(id==='fleet'?'1':'any')+'" min="'+min+'" max="'+max+'" type="number" value="'+val+'" id="'+id+i+'">'})}$(section).innerHTML=html}
+$('bundles').innerHTML=['950DT','B200'].map((a,i)=>'<div class="check"><b>'+a+'</b>'+['电力','机位网络','硬件维保'].map((lab,j)=>'<label class="check" style="margin-top:0"><input type="checkbox" id="in'+i+j+'" checked>'+lab+'</label>').join('')+'</div>').join('');
+const presets=[['境内基准',{},'含税整机报价与同渠道月租。整机运行及其余时段按参考功率的 80% 和 25% 假设。'],['境内同期价',{price0:458.33,price1:1370,rent0:9.6,rent1:25.5},'将采购和租赁切换至 12 月 28 至 29 日的市场资料。配置、租期和含税范围可能不同。'],['昇腾利用率降至 70%',{util0:70},'只调整昇腾利用率，同时更新电量和分摊小时。'],['迁移人月翻倍',{mig0:48},'只把昇腾的一次性迁移从 24 增至 48 人月。'],['较高电价',{power0:.78,power1:.78},'两边电价改为每度 0.78 元。全包租金不另付电费。'],['低租金谈判',{rent0:9.6},'假设昇腾月租降至 9.6 万元，B200 仍按 32 万元计，服务范围不变。']];
+
+presets.unshift(['海外基准',{},'美国超微八卡整机起价与 Lambda 按需价，先按整月付费。下方可分别选择其他市场。'],['海外长租',{},'美国超微起价与 HIVE 已签租金。固定两边机房条件及人员预算。'],['按需开停',{},'对比昇腾整月租用与 Lambda 仅在工作时付费。假定空闲时能完全释放实例。']);
+const num=k=>Number($(k).value), buyref=()=>$('buyref').value,rentref=()=>$('rentref').value;
+const variable=k=>['lambda','nebius','custom'].includes(k),isElastic=()=>variable(rentref())&&$('timing').value==='use';
+const buyNames={uk:'英国高校授标',jp:'日本批量协议',us:'美国厂商起价',cn:'境内整机报价'};
+const quote={uk:'£281,446.96',jp:'$272,000,000 ÷ 625',us:'$461,239.42',cn:'1,382 万元'};
+const leases={hive:['HIVE 签约',2.90],alpha:['Alpha 合同折算',29.6e6/504/24/730],lambda:['Lambda',7.69],nebius:['Nebius',8.5],aws:['AWS 预订容量',14.208],cn:['境内月租',null]};
+function price(k){return k==='custom'?num('price1'):k==='cn'?1382:(k==='uk'?281446.96*num('gbp'):(k==='us'?461239.42:272e6/625)*num('usd'))*(1+num('adj')/100)/1e4}
+function rent(k){return k==='custom'?num('rent1'):k==='cn'?32:leases[k][1]*num('usd')*8*730/1e4}
+function sync(){
+ const x=buyref(),y=rentref();
+ if(!variable(y))$('timing').value='month';
+ $('timing').disabled=!variable(y);
+ if(x!=='custom')$('price1').value=Number(price(x).toFixed(6));
+ if(y!=='custom')$('rent1').value=Number(rent(y).toFixed(6));
+}
+function loadPreset(i){
+ let p=presets[i];Object.entries({...defaults,...p[1]}).forEach(([k,v])=>$(k).value=v);
+ document.querySelectorAll('[type=checkbox]').forEach(e=>e.checked=true);
+ document.querySelectorAll('#presets button').forEach((el,j)=>el.classList.toggle('active',i===j));
+ $('ps').textContent=p[2];$('usd').value=6.6998;$('gbp').value=8.5187;$('adj').value=0;
+ $('buyref').value=i<3?'us':(p[1].price1?'custom':'cn');$('rentref').value=i<3?(i===1?'hive':'lambda'):(p[1].rent1?'custom':'cn');$('timing').value=i===2?'use':'month';
+ sync();calc()
+}
+function crosscheck(a,b,t){
+ const usd=num('usd'),u=num('util1')/100;
+ let buy=(a.buy/t-b.E-b.C-b.O-b.G)*b.cap/(b.A+b.M),unit=(a.buy-b.E-b.C-b.O-b.G)*b.cap/(b.A+b.M);
+ let lim=(a.lease/t-b.O-b.G-b.X)/usd;
+ const one=(v,n=2)=>fmt(Math.max(v,0),n);
+ $('converted').innerHTML='B200　'+(quote[buyref()]||'手动整机价')+' → <b>'+fmt(b.cap)+' 万元／台</b>　·　'+(leases[rentref()]?.[1]?'$'+fmt(leases[rentref()][1],['alpha','aws'].includes(rentref())?3:2)+'／卡时':'人民币租金')+' × 计费 '+fmt(730*(isElastic()?u:1),1)+' 小时／月 → <b>'+fmt(b.rent*(isElastic()?u:1))+' 万元／台月</b>';
+ const delta=1382-buy;
+ const margin=buy<=0?'按当前参数，B200 整机免费时昇腾也满足单位收入成本门槛。':(delta>=0?'相对境内 1,382 万元报价，B200 整机降价 <b>'+fmt(delta)+' 万元（'+pct(delta/1382)+'）</b> 就达到单位收入成本持平点。再降价，B200 占优。':'相对境内 1,382 万元报价，B200 整机还要涨价 <b>'+fmt(-delta)+' 万元（'+pct(-delta/1382)+'）</b>，昇腾才能达到单位收入成本持平点。');
+ $('cross').innerHTML='<p>两种硬件的每卡时全成本在 B200 整机价为 <b>'+one(unit)+' 万元</b> 时持平。考虑收入差异后，B200 整机价达到 <b>'+one(buy)+' 万元</b>，昇腾自购可满足收入比门槛。</p><p class="explain">'+margin+'</p><p>同样看单位收入成本，B200 整月付费的临界价为 <b>'+one(lim*u,3)+' 美元／卡时</b>，仅有效时段付费为 <b>'+one(lim,3)+' 美元／卡时</b>。对方租价高于对应数值时，昇腾租用占优。</p><p class="tip">若计算结果小于零，表中按零显示，表示对方硬件或租金免费时昇腾也已满足相应条件。仅改变一种报价，其余参数不动。若租用另付维保，则按当前设备价格计费。</p>';
+ const row=(on,name,raw,amount,c,ratio)=>'<tr'+(on?' class="active"':'')+'><td>'+name+'</td><td>'+raw+'</td><td>'+fmt(amount)+'</td><td>'+fmt(c)+'</td><td>'+pct(ratio)+'</td><td class="'+(ratio<=t+1e-12?'ok':'no')+'">'+fmt(ratio/t)+' 倍</td></tr>';
+ $('buys').innerHTML=Object.keys(buyNames).map(k=>{let s=build(1,{price:price(k)});return row(k===buyref(),buyNames[k],quote[k],s.cap,s.buy,a.buy/s.buy)}).join('');
+ $('rents').innerHTML=Object.entries(leases).map(([k,[label,q]])=>(variable(k)?[false,true]:[false]).map(e=>{let s=build(1,{rent:rent(k),elastic:e});return row(k===rentref()&&e===isElastic(),label+(variable(k)?e?' · 开停':' · 全月':''),q?'$'+fmt(q,['alpha','aws'].includes(k)?3:2):'32 万元／台月',s.rent*(e?u:1),s.lease,a.lease/s.lease)}).join('')).join('');
+}
+presets.forEach(([title],i)=>{let b=document.createElement('button');b.textContent=title;b.onclick=()=>loadPreset(i);$('presets').append(b)});
+function build(i,override={}){let v=k=>override[k]??(i===1&&k==='price'?price(buyref()):i===1&&k==='rent'?rent(rentref()):Number($(k+i).value)),inc=j=>$('in'+i+j).checked,U=v('util')/100,H=8*8760*U,K=v('price')*1e4*(1+v('net')/100),P=v('high')*U+v('low')*(1-U)+v('external'),E=P*v('power')*v('pue')*8760/H,A=K/v('life')/H,M=K*v('maint')/100/H,C=v('rack')*12/H,F=v('laborcost')*1e4/v('fleet')/H,O=F*12*v('fte'),G=F*v('mig')/v('years'),R=v('rent')*1.2e5/H*(i===1&&(override.elastic??isElastic())?U:1),X=(inc(0)?0:E)+(inc(1)?0:C)+(inc(2)?0:M);
+return {E,A,M,C,O,G,R,X,P,H,F,buy:A+E+M+C+O+G,lease:R+O+G+X,rv:v('rph'),cap:v('price'),rent:v('rent'),years:v('years'),mig:v('mig')}}
+const vdefaults={machineV:'g',kindV:'buy',leaseV:'hive',rV:124.5,hitV:97.2,loadV:80,goodV:100,prefV0:26030,prefV1:77740,decV0:7409,decV1:17840,gAmount:16500,gCards:2304,gNet:0,gTCV:22000,gTerm:3,gHourly:3.6334,gHi:96,gLo:30,gExt:.5};
+const vkeys=Object.keys(vdefaults);
+function resetV(){
+ for(const [id,val]of Object.entries(vdefaults))$(id).value=val;
+ for(let k of ['meterOut','meterK','meterC'])for(let i=0;i<2;i++)$(k+i).value='';
+ loadPreset(0);
+}
+const optionV=id=>$(id).value;
+const vmodels={g:'GB200 估价',bg:'B200 预填充＋GB200 解码',b:'B200 估价'};
+const vrents={hive:'HIVE 合同均摊',full:'CoreWeave 满月',use:'CoreWeave 按需开停',manual:'自填租金'};
+function gbV(mode){
+ const usd=num('usd'),price=num('gAmount')*usd*8/num('gCards');
+ const hrs=num('gTerm')*8760*num('gCards');
+ const rate=mode==='hive'?num('gTCV')*1e4/hrs:mode==='manual'?num('gHourly'):55.08/4;
+ const g=build(1,{price,rent:rate*usd*8*730/1e4,elastic:mode==='use',net:num('gNet'),high:num('gHi')/9,low:num('gLo')/9,external:num('gExt')});
+ return {...g,rate};
+}
+function tokenV(i,p,d,m){
+ const h=num('hitV')/100,g=num('goodV')/100,ratio=num('rV'),load=num('loadV')/100;
+ const pre=num('prefV'+i),dec=num('decV'+i);
+ const php=1e6/(3600*pre*load),ph=php*ratio*(1-h)/g,dh=1e6/(3600*dec*g);
+ const ip=ph*p[m],op=dh*d[m],total=ip+op;
+ const u=num('util'+i)/100;
+ const kwh=(ph*p.P+dh*d.P)*num('pue'+i)/(8*u);
+ const powers=kwh*num('power'+i),nonenergy=total-((m==='buy'||!$('in'+i+'0').checked)?powers:0);
+ return {ip,op,total,ph,dh,kwh,powers,nonenergy,hours:ph+dh,ic:php*(1-h)*p[m],mix:total*g/(ratio+1),inu:php*p[m],p:p[m],d:d[m]};
+}
+function resultV(mode=optionV('machineV'),kind=optionV('kindV'),lease=optionV('leaseV')){
+ const g=gbV(lease),b=build(1),a=build(0),p=mode==='g'?g:b,d=mode==='b'?b:g;
+ const x=tokenV(0,a,a,kind),y=tokenV(1,p,d,kind);
+ return {x,y,rel:x.total/y.total,g,b,a,p,d};
+}
+function cellsV(arr,em=false){return '<tr'+(em?' class="sum"':'')+'>'+arr.map(k=>'<td>'+k+'</td>').join('')+'</tr>'}
+function meterV(i){
+ if(['meterOut','meterK','meterC'].some(k=>$(k+i).value===''))return null;
+ const m=num('meterOut'+i)/1e6;
+ return {unit:(num('meterK'+i)*num('power'+i)+num('meterC'+i))/m,kwh:num('meterK'+i)/m};
+}
+function updateV(a,b){
+ const mode=optionV('machineV'),kind=optionV('kindV'),lease=optionV('leaseV');
+ const {x,y,g,p,d,rel}=resultV(),buy=kind==='buy';
+ const max=Math.max(x.total,y.total),rate=num('goodV')/100;
+ const unit=' 元／百万合格输出';
+ $('tilesV').innerHTML=[x,y].map((v,i)=>'<article class="tile"><h3>'+(i?'SM100 · '+vmodels[mode]:'昇腾 950DT · 650E 估价')+'　'+(buy?'自购':'租用')+'</h3><div><b>'+fmt(v.total,4)+'</b><span>'+unit+'</span></div><div class="strip"><i class="inputpart" style="width:'+v.ip/max*100+'%"></i><i class="outputpart" style="width:'+v.op/max*100+'%"></i></div><span><i class="stripkey inputpart"></i>输入 '+fmt(v.ip,4)+'　<i class="stripkey outputpart"></i>解码 '+fmt(v.op,4)+'</span></article>').join('');
+ const capHr=y.total/x.hours;
+ const ceiling=(capHr-a.E-a.C-a.O-a.G)*a.cap/(a.A+a.M);
+ const rentMax=(capHr-a.O-a.G-a.X)*a.rent/a.R;
+ const capValue=buy?ceiling:rentMax;
+ const mark=Math.abs(rel-1)<1e-9?'两者相同':(rel>1?'昇腾高 '+pct(rel-1):'昇腾低 '+pct(1-rel));
+ $('vmessage').innerHTML='昇腾单位成本为对照的 <b>'+fmt(rel,3)+' 倍</b>，'+mark+'。其他条件不变，昇腾要持平，每有效卡时可花 <b>'+fmt(capHr)+' 元</b>。'+(capValue<0?'即使设备或租金免费，其他成本仍超出上限。':'对应八卡'+(buy?'整机价':'月租')+'上限约 <b>'+fmt(capValue)+' 万元</b>。');
+ const table=[['预填充卡时／百万合格输出','ph',6],['解码卡时／百万合格输出','dh',6],['每有效卡时，预填充／元','p',3],['每有效卡时，解码／元','d',3],['每百万未命中输入／元','inu',5],['每百万输入，含命中／元','ic',5],['每百万合格输出，含输入／元','total',4],['每百万混合 Token／元','mix',5],['设施用电估算／度每百万合格输出','kwh',5],['其中用电价值估算／元','powers',5]];
+ $('vtotals').innerHTML=table.map(([str,k,digits])=>cellsV([str,fmt(x[k],digits),fmt(y[k],digits)],k==='total')).join('');
+ $('vref').textContent='模型按两边相同的业务量计算，预填充卡与解码卡之比分别为 '+fmt(x.ph/x.dh,3)+' 和 '+fmt(y.ph/y.dh,3)+'。能耗来自输入的工作与其余时段功率，全包租用不会重复收电费。'+(mode==='g'?'':' B200 整机价为 '+fmt(b.cap)+' 万元，全月等值 '+fmt(b.rent)+' 万元。')+(!buy&&mode!=='b'?' GB200 按'+vrents[lease]+'估价。':'');
+ let cases=[['g','buy','hive'],['bg','buy','hive'],['b','buy','hive'],['g','lease','hive'],['g','lease','full'],['g','lease','use'],['b','lease','hive']];
+ if(kind==='lease'&&(mode==='bg'||(mode==='g'&&lease==='manual')))cases.push([mode,kind,lease]);
+ $('scenV').innerHTML=cases.map(([m,k,l])=>{
+   let r=resultV(m,k,l),active=m===mode&&k===kind&&(k==='buy'||m==='b'||l===lease);
+   let title=k==='buy'?'自购':m==='b'?'下方所选租约':vrents[l];
+   return cellsV([vmodels[m],title,fmt(r.x.total,4),fmt(r.y.total,4),fmt(r.rel,3)+' 倍',Math.abs(r.rel-1)<1e-9?'持平':r.rel>1?'对照':'昇腾'],active)
+ }).join('');
+ $('gNote').innerHTML='折合每 8 卡 <b>'+fmt(g.cap)+' 万元</b>，自购 <b>'+fmt(g.buy,3)+' 元／有效卡时</b>。<br>'+vrents[lease]+' '+fmt(g.rate,4)+' 美元／卡时，对应租用全成本 '+fmt(g.lease,3)+' 元／有效卡时。';
+ const off=[[8,2650,2800],[32,6790,10420],[64,8380,18000],[128,9130,23840]];
+ $('offV').innerHTML=off.map(([n,f,t])=>{
+   let m=a[kind]*1e6/(3600*f*rate),v=d[kind]*1e6/(3600*t*rate);
+   return cellsV([n+' 路',fmt(f,0),fmt(t,0),fmt(m,3),fmt(v,3),fmt(m/v)+' 倍'],n===64)
+ }).join('');
+ $('offInfo').textContent='每卡吞吐以 Token／秒表示，成本含合格率调整。预填充另取每个数据并行进程 32,768 批量，约 31,700 和 87,900 Token／秒／卡，按满载计每百万未命中输入约 '+fmt(a[kind]*1e6/3600/31700,3)+' 元和 '+fmt(p[kind]*1e6/3600/87900,3)+' 元。两边使用 8 张及 4 张卡。';
+ const ma=meterV(0),mb=meterV(1);
+ let explain=[ma,mb].map((m,i)=>(i?'英伟达':'昇腾')+'　'+(m?fmt(m.unit,5)+' 元／百万合格输出'+(m.kwh>0?'，另付用电 '+fmt(m.kwh,5)+' 度／百万':'，未单列电量'):'待输入同窗读数')).join('<br>');
+ if(ma&&mb&&mb.unit>0)explain+='<br>实付单位成本比　'+fmt(ma.unit/mb.unit,4)+' 倍';
+ $('energyAnswers').innerHTML=explain;
+}
+
+function calc(){const err=document.querySelector('input:invalid');$('alert').textContent=err?'请检查“'+err.getAttribute('aria-label')+'”的数值。利用率须在 0 至 100% 之间且不为零，服务器台数须为正整数。':'';if(err){['cards','detail','bounds','target','converted','cross','buys','rents','tilesV','vmessage','vtotals','vref','scenV','gNote','offV','offInfo','energyAnswers'].forEach(id=>$(id).textContent='—');return}
+const a=build(0),b=build(1),target=a.rv/b.rv;updateV(a,b);crosscheck(a,b,target);$('target').textContent=fmt(100*target,4)+'%';
+let scale=Math.max(target,a.buy/b.buy,a.lease/b.lease)*1.12;
+$('cards').innerHTML=['buy','lease'].map((k,i)=>{let ratio=a[k]/b[k],yes=ratio<=target+1e-12,sy=yes?'ok':'no',left=b[k]*target-a[k];return '<article class="box"><h3>'+(i?'租用':'自购')+'　昇腾成本 ÷ B200 成本</h3><div class="'+sy+'"><span class="value">'+pct(ratio)+'</span>'+(yes?'达标':'超出门槛')+'</div><div class="bar"><i style="width:'+ratio*100/scale+'%;background:'+(yes?'#10887a':'#cb7138')+'"></i><b style="left:'+target*100/scale+'%"></b></div><div>'+fmt(a[k])+' ÷ '+fmt(b[k])+' 元／有效卡时</div><div>每元收入成本为 B200 的 <b>'+fmt(ratio/target)+' 倍</b></div><div class="sub">黑线为收入比。距上限'+(yes?'尚余 ':'还需降低 ')+fmt(Math.abs(left))+' 元／有效卡时</div></article>'}).join('');
+$('detail').innerHTML=[['H','每台年有效卡时',0],['P','平均 IT 功率／kW'],['A','折旧'],['E','电力及散热'],['M','硬件维保'],['C','机位与网络'],['O','软件运维'],['G','迁移及上线'],['buy','自购合计'],['R','租金'],['X','租约外的设备及机房费'],['lease','租用合计（含运维迁移）']].map(([k,l,d=3])=>'<tr class="'+(['buy','lease'].includes(k)?'sum':'')+'"><td>'+l+'</td><td>'+fmt(a[k],d)+'</td><td>'+fmt(b[k],d)+'</td></tr>').join('');
+let pc=(target*b.buy-a.E-a.C-a.O-a.G)*a.cap/(a.A+a.M),rc=(target*b.lease-a.O-a.G-a.X)*a.rent/a.R,mc=a.F>0?a.mig+(target*b.buy-a.buy)*a.years/a.F:Infinity;
+let show=(n,u)=>n<0?'降至零仍不达标':!isFinite(n)?'不受此项约束':fmt(n)+u;
+$('bounds').innerHTML='<p class="explain">自购最高 <b>'+show(pc,' 万元／台')+'</b><br>月租最高 <b>'+show(rc,' 万元／台')+'</b></p><p>自购可承担的迁移投入　<b>'+show(mc,' 人月')+'</b></p><p>自购所需的最低卡时收入　<b>'+fmt(a.buy/b.buy*b.rv)+' 美元</b></p>'}
+document.addEventListener('input',ev=>{let k=ev.target.id;if(vkeys.includes(k)||k.startsWith('meter')){if(k==='gHourly')$('leaseV').value='manual';calc();return}if(k==='price1')$('buyref').value='custom';if(k==='rent1')$('rentref').value='custom';sync();document.querySelectorAll('#presets button').forEach(el=>el.classList.remove('active'));$('ps').textContent='当前为自定义情景。点击任一情景按钮即可恢复对应的整组参数。';calc()});
+const urls={"vqa": "https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md", "vread": "https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md#performance-benchmarks", "vcode": "https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/deep_cluster/hardware/device.py#L150-L166", "vexamples": "https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/examples/README.md#sweeps-and-pareto-curves", "vsm": "https://docs.nvidia.com/bionemo/inference-runtime/references/support-matrix/", "v72": "https://www.nvidia.com/en-us/data-center/gb200-nvl72/", "vb": "https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html", "vmp": "https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg", "vpic": "https://cdn3.ldstatic.com/original/4X/1/6/b/16b18768105e4b26a5c0290c919a29434cbe2f42.jpeg", "vrep": "https://linux.do/t/topic/3282386", "vhive": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326005585/exhibit99-1.htm", "vmore": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326005856/exhibit99-1.htm", "vhj": "https://www.hivedigitaltechnologies.com/news/hives-buzz-hpc-closes-usd-220-million-sovereign-ai-gpu-contract-with-bell-ai-fabric-for-cohere-inc/", "vcore": "https://www.coreweave.com/pricing", "vbud": "https://docs.nvidia.com/mission-control/docs/2.5.0/systems-administration-guide/prs/faq", "v650": "https://www.hiascend.com/en-sg/hardware/ai-server?tag=650e", "vml": "https://mlcommons.org/benchmarks/inference-datacenter/", "vda": "https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/images/decode_pareto_ascend.png", "vdn": "https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/images/decode_pareto.png", "vpa": "https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/images/prefill_pareto_ascend.png", "vpn": "https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/images/prefill_pareto.png",
+ "qa": "https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md",
+ "nv": "https://docs.nvidia.com/bionemo/inference-runtime/references/support-matrix/",
+ "hw": "https://suanli.mysteel.com/a/26122909/3FE5E080F345D153.html",
+ "nb": "https://suanli.mysteel.com/a/26122313/053768B563837F40.html",
+ "mw": "https://suanli.mysteel.com/a/26122912/BEB5D1F4266F4DB7.html",
+ "sh": "https://www.arrbid.com/biddetail/2026-36D9BF99DA9C4588B5BC60E98A8057A5.html",
+ "uk": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=JUL535955",
+ "contract": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225635077.PDF#page=1",
+ "yh": "https://www.861.cn/suanli/ascend-950dt-8card.html",
+ "yn": "https://www.861.cn/suanli/b200-8card.html",
+ "yt": "https://www.861.cn/suanli/",
+ "rh": "https://suanli.mysteel.com/a/26122811/06C832528874C39B.html",
+ "rh2": "https://news.smm.cn/live/detail/MFHN5IKBDZ6U65E2BJ6HRPRIUYQHHI7UQBB6MYQ",
+ "rh3": "https://news.smm.cn/news/ZUWJHANMJRMX2Z7BM53SEK6FBBFC4UA3NDRKW7A",
+ "rb": "https://news.smm.cn/news/DR4GSD7J3EZNM4UOFLZXQOHA6VW776CKLIEMJIQ",
+ "hs": "https://www.hiascend.com/cn/hardware/ai-server/650e",
+ "he": "https://www.hiascend.com/en-sg/hardware/ai-server?tag=650e",
+ "ng": "https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html",
+ "asus": "https://servers.asus.com/products/Servers/GPU-Servers/ESC-NB8-E11?model2Name=ESC-NB8-E11",
+ "pw": "https://www.mdpi.com/2673-2688/7/7/232",
+ "ne": "https://gxt.hunan.gov.cn/gxt/xxgk_71033/gzdt/xintszs/202610/t20261012_34079347.html",
+ "rp": "https://www.reuters.com/world/asia-pacific/chinas-ai-chipmakers-raise-prices-high-bandwidth-memory-shortage-bites-2026-09-10/",
+ "pr": "https://www.mdpi.com/2673-2688/7/7/232",
+ "lr": "https://lambda.com/instances",
+ "exfx": "https://www.chinamoney.com.cn/chinese/ccprnoticecontent/index.html?searchDate=2026-12-30",
+ "exuk": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=JUL535955",
+ "exjp": "https://www.datasection.co.jp/en-financial-report/en-ir-20250704002.pdf#page=1",
+ "exjp2": "https://www.datasection.co.jp/en-financial-report/en-ir-20250812.pdf#page=2",
+ "exjp3": "https://www.datasection.co.jp/en-financial-report/en-ir-20260106005.pdf#page=2",
+ "exsm": "https://store.supermicro.com/us_en/10u-gpu-superserver-as-a126gs-tnbr.html",
+ "exhi": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326002965/exhibit99-1.htm",
+ "exal": "https://www.sec.gov/Archives/edgar/data/1095435/000117184326005284/f20fa_072626.htm",
+ "exla": "https://lambda.com/instances",
+ "exaw": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
+ "exnb": "https://nebius.com/prices",
+ "exds": "https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md"
+};
+$('sources').innerHTML=[['线上披露',['vmp','DeepSeek 公众号入口'],['vpic','12 月 1 日原表镜像'],['vrep','原图转载页'],['vqa','官方部署问答']],['机型与互联',['vsm','英伟达架构表'],['vb','DGX B200'],['v72','GB200 NVL72'],['vcode','DeepInfer 设备判断']],['同模型基准 · cdd32f0c',['vread','测试配置'],['vda','昇腾解码'],['vdn','SM100 解码'],['vpa','昇腾预填充'],['vpn','SM100 预填充'],['vexamples','计量方法']],['GB200 价格',['vhj','HIVE 6 月合同'],['vhive','10 月采购与融资'],['vmore','11 月卡数与总额'],['vcore','CoreWeave 价目']],['电力边界',['v650','Atlas 650E'],['vbud','GB200 整柜预算表 3'],['vml','MLCommons 测量说明']],['汇率与海外采购',['exfx','中国外汇交易中心 12月30日'],['exuk','英国 · UOS-35464-2025'],['exjp','日本 · 2025年7月签约'],['exjp2','协议金额'],['exjp3','交付变更'],['exsm','美国 · Supermicro 八卡起价']],['海外租赁',['exhi','HIVE 业绩公告 · 搜索 $2.90'],['exal','Alpha 年报 · 搜索 Buzz'],['exla','Lambda 8× B200'],['exnb','Nebius HGX B200'],['exaw','AWS P6-B200 · Ohio']],['收入与架构',['qa','DeepSeek 部署问答'],['nv','NVIDIA SM100 支持矩阵']],['采购报价',['hw','Mysteel 12月29日·950DT'],['nb','12月23日·B200'],['mw','12月29日·同期行情']],['境内中标与合同',['sh','上海公告转载'],['contract','神州数码合同公告']],['八卡租金',['yt','易方科贸12月27日同表'],['yh','950DT'],['yn','B200'],['rh','Mysteel 北京报价'],['rh2','SMM 12月30日'],['rh3','SMM 含柜电条款']],['功率与机房',['he','昇腾 650E，14.5 kW'],['ng','DGX B200，14.3 kW'],['pw','独立训练实测'],['ne','内蒙古绿电与 PUE']]].map(([t,...pairs])=>'<p><b>'+t+'</b>　'+pairs.map(([k,l])=>'<a target="_blank" rel="noreferrer noopener" href="'+urls[k]+'">'+l+'</a>').join(' ')+'</p>').join('');
+$('resetV').onclick=resetV;resetV();
+// Only accept the dashboard's named rental scenarios. Custom inputs stay in this page.
+if (typeof location !== 'undefined') {
+ const scenario = new URLSearchParams(location.search).get('case');
+ if (scenario === 'hive' || scenario === 'full') {
+  $('kindV').value = 'lease';
+  $('leaseV').value = scenario;
+  calc();
+ }
+}
+</script></body></html>

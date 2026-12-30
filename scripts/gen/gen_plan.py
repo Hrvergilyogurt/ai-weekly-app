@@ -263,7 +263,7 @@ def _collect_monday_signals(meeting_day: dt.date, target_saturday: dt.date) -> t
             )
             for it in pending_items[:4]:
                 watch_lines.append(
-                    f"  * [{it.get('status')}] {it.get('title') or it.get('label') or ''}（{it.get('when') or it.get('date') or ''}）"
+                    f"  * [{it.get('status')}] {it.get('name') or it.get('title') or it.get('label') or ''}（{it.get('whenLabel') or it.get('when') or it.get('date') or ''}）"
                 )
     if active_watchers:
         summary["activeWatchers"] = active_watchers[:8]

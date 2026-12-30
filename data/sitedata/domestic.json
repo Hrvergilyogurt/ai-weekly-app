@@ -1,6 +1,10 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "changelog": [
+    {
+      "date": "2026-12-31",
+      "text": "增加昇腾与 SM100 推理吞吐及单位成本对照。按同并发基准、线上样本和本刊估价分列，原有 13 个环节的评分和阶段不变。"
+    },
     {
       "date": "2026-12-30",
       "text": "刷新至 2026-12-30 并接入每周一 08:35 自动增量巡检（weekly.yml）及选题会/周纵览/正刊单一事实源：更新中芯国际 2026 Q3（收入 31.90 亿美元、毛利率 29.9%、产能利用率 97.3%）、长鑫科技 Q3 营收与 HBM3E 爬坡待验状态、华为昇腾 950DT 落地与 960DT 排期、DeepSeek 开源昇腾算子库及 V4.1-Flash-1214 联合训练披露，并补录 12-28《人工智能法（草案）》一审与 12-29 摩尔线程 MTT S6000 发布。"
@@ -23,6 +27,16 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-31",
+      "segment": "compute-services",
+      "src": {
+        "label": "AI商业周刊｜推理成本计算器与核算依据",
+        "level": "本刊推算",
+        "url": "https://hrvergilyogurt.github.io/ai-weekly-app/compute-tracker/inference-cost.html"
+      },
+      "text": "本刊复算 12 月 1 日 DeepSeek 线上样本。计入输入处理，昇腾 950DT 与 SM100 每百万输出自购成本约 2.45 元和 0.71 元。对照按 GB200 集群价估算，机型未确认，功率未同测。"
+    },
     {
       "date": "2026-12-29",
       "segment": "ai-chips",
@@ -444,6 +458,10 @@
       ],
       "name": "AI 计算芯片（GPU / NPU）",
       "nextCheck": [
+        {
+          "date": "2027-01",
+          "what": "核对 DeepSeek 披露的 SM100 具体型号，预填充与解码分别查证"
+        },
         {
           "date": "2027-01",
           "what": "壁仞 1 月 2 日 33.47% 大额解禁消化情况及科创板国产 GPU 2026 业绩预告"
@@ -1342,6 +1360,26 @@
       "id": "compute-services",
       "indicators": [
         {
+          "date": "2026-12",
+          "name": "V4.1 Flash 线上每卡输出吞吐",
+          "src": {
+            "label": "DeepSeek｜线上运行数据原表，12 月 1 日 16—18 时（转载）",
+            "level": "媒体转述",
+            "url": "https://cdn3.ldstatic.com/original/4X/1/6/b/16b18768105e4b26a5c0290c919a29434cbe2f42.jpeg"
+          },
+          "value": "昇腾 950DT 每秒 7,409 个 Token，对照每秒 17,840 个。平均输入 98,440 个，缓存命中率 97.2%，并发不同。"
+        },
+        {
+          "date": "2026-12",
+          "name": "同并发解码，64 路／卡",
+          "src": {
+            "label": "DeepSeek｜DeepInfer 同一模型解码曲线",
+            "level": "企业披露",
+            "url": "https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/README.md#performance-benchmarks"
+          },
+          "value": "每卡每秒约 8,380 对 18,000 个 Token。两组均为 64 卡、131,072 上下文。按图估读，不能当作整机能效。"
+        },
+        {
           "date": "2026-06",
           "name": "中国智能算力规模（FP16，2026 年 6 月末）",
           "src": {
@@ -1384,6 +1422,10 @@
       ],
       "name": "智算中心与算力服务",
       "nextCheck": [
+        {
+          "date": "2027-01",
+          "what": "核对同请求、同并发和同延时约束下的整机电量、合格输出与实际购租合同"
+        },
         {
           "date": "2026-11",
           "what": "阿里、腾讯三季度资本开支与国产芯片采购表态"

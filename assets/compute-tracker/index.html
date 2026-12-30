@@ -100,6 +100,23 @@
   footer { text-align: center; color: var(--muted); font-size: 12px; padding: 14px 24px 32px; }
   a.ext { color: var(--blue); text-decoration: none; }
   a.ext:hover { text-decoration: underline; }
+  #inference-cost { scroll-margin-top: 12px; }
+  .ic-head, .ic-nav { display:flex; flex-wrap:wrap; gap:8px 16px; align-items:baseline; }
+  .ic-head { justify-content:space-between; }
+  .ic-head h2 { margin:0; font-size:18px; color:var(--navy); }
+  .ic-head span, .ic-meta { font-size:13px; color:var(--muted); }
+  .ic-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:10px 0; }
+  .ic-grid a { border:1px solid var(--line); padding:12px; color:var(--navy); border-radius:6px; text-decoration:none; }
+  .ic-grid a:hover,.ic-grid a:focus-visible { background:#f7fafd; border-color:var(--blue); }
+  .ic-grid strong { display:flex; justify-content:space-between; flex-wrap:wrap; gap:4px; }
+  .ic-grid small { color:var(--blue); font-size:12px; }
+  .ic-row { display:grid; grid-template-columns:4em 1fr 3em; align-items:center; margin-top:6px; font-size:13px; }
+  .ic-row b { text-align:right; font-size:16px; font-variant-numeric:tabular-nums; }
+  .ic-row i { background:var(--slate-bg); height:9px; border-radius:2px; overflow:hidden; }
+  .ic-row i::before { content:''; display:block; background:#13766d; width:var(--bar); height:100%; }
+  .ic-row:last-child i::before { background:var(--blue); }
+  .ic-nav a { font-weight:600; color:#174e73; text-underline-offset:3px; }
+  @media (max-width:800px) { .ic-grid { grid-template-columns:1fr; gap:6px; } }
 </style>
 </head>
 <body>
@@ -118,6 +135,36 @@
 </header>
 
 <main class="wrap">
+  <section id="inference-cost" class="card" aria-labelledby="ic-title">
+    <div class="ic-head">
+      <h2 id="ic-title">推理成本监测 · 昇腾 950DT 与英伟达 SM100</h2>
+      <span>2026 年 12 月 31 日基准　｜　机型与整机电量待核</span>
+    </div>
+    <p>按 DeepSeek 线上吞吐估算，昇腾在自购和长租两种情景下成本较高。把英伟达的价格换成按需云价、按整月计费，昇腾的成本低约 36%。这项差异来自采购条款。</p>
+    <div class="ic-meta">元／百万合格输出 Token，含输入处理　·　各图同一刻度，满格 4 元　·　英伟达侧按 GB200 估价</div>
+    <div class="ic-grid">
+      <a href="inference-cost.html"><strong>自购 · 集群均摊 <small>复算自购 ↗</small></strong>
+        <span class="ic-row">昇腾<i style="--bar:61.15%"></i><b>2.45</b></span>
+        <span class="ic-row">英伟达<i style="--bar:17.66%"></i><b>0.71</b></span>
+      </a>
+      <a href="inference-cost.html?case=hive"><strong>租用 · HIVE 三年合同 <small>复算长租 ↗</small></strong>
+        <span class="ic-row">昇腾<i style="--bar:62.02%"></i><b>2.48</b></span>
+        <span class="ic-row">英伟达<i style="--bar:25.96%"></i><b>1.04</b></span>
+      </a>
+      <a href="inference-cost.html?case=full"><strong>租用 · CoreWeave 满月 <small>复算云价 ↗</small></strong>
+        <span class="ic-row">昇腾<i style="--bar:62.02%"></i><b>2.48</b></span>
+        <span class="ic-row">英伟达<i style="--bar:96.46%"></i><b>3.86</b></span>
+      </a>
+    </div>
+    <p class="ic-meta">12 月 1 日 V4.1 Flash 线上样本中，两侧缓存命中率均为 97.2%，每卡每秒输出 7,409 和 17,840 个 Token，并发与时延不同。另看离线同并发曲线，每卡 64 路时约为 8,380 和 18,000。后者仅涵盖解码。</p>
+    <p class="ic-meta">昇腾侧用 650E 报价及八卡月租作参照。SM100 仅标识架构，64 卡互联提供解码机型线索。电费按功率预算推算。下一步分别核对两阶段部署、相同服务条件下的电表读数及可比合同。</p>
+    <nav class="ic-nav" aria-label="推理成本资料">
+      <a href="inference-cost.html#bench">同并发对照</a>
+      <a href="inference-cost.html#audit">按电表复核</a>
+      <a href="inference-cost.html#sources">数据出处与报价</a>
+      <a href="../#domestic">国产替代进度</a>
+    </nav>
+  </section>
   <section class="card" aria-label="专题研究"><a href="optical-order-cash.html" style="color:#174e73;font-weight:700">专题研究 · 光模块的订单预期与备货成本 ↗</a><p>2026-12-27 ｜ 中际旭创与新易盛的销售收现、采购付款和库存对照</p></section>
   <section class="grid-4" id="kpiRow"></section>
 

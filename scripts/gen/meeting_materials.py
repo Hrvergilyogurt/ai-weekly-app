@@ -169,15 +169,18 @@ def load_materials(issue_no: int, index: str, root: Path = ROOT) -> Materials:
             raise ValueError(f"选题池 #{number} 标题、状态或编号无效")
         seen.add(int(number))
         title, state = heading[1], status[1]
+        eligible_from = re.fullmatch(r"candidate_from_issue_([1-9]\d*)", state)
+        if state.startswith("candidate_from_issue_") and not eligible_from:
+            raise ValueError(f"储备题 #{number} 起始期号无效")
         link = re.search(r"\(\.\./\.\./(reference/editorial_briefs/[\w-]+\.md)\)", entry)
-        if (state == "manual_hold" or "**策划书**" in entry) and not link:
+        if (state == "manual_hold" or eligible_from or "**策划书**" in entry) and not link:
             raise ValueError(f"储备题 #{number} 缺少策划书")
         if link:
             aliases = re.search(r"(?m)^- \*\*去重别名\*\*：(.+)$", entry)
             names = tuple(t.strip() for t in aliases[1].split("｜") if t.strip()) if aliases else ()
             brief = _brief(root, link[1], title, names)
             briefs.append(dict(brief, number=int(number), status=state))
-            if state == "research_reference":
+            if state == "research_reference" or eligible_from:
                 plan = "data/plans/research-" + Path(link[1]).name
                 raw = (root / plan).read_bytes()
                 full = raw.decode("utf-8")
@@ -188,6 +191,11 @@ def load_materials(issue_no: int, index: str, root: Path = ROOT) -> Materials:
                         or Path(plan).name not in entry):
                     raise ValueError(f"完整策划书与摘要不一致 #{number}")
                 briefs[-1].update(planPath=plan, planSha256=sha256(raw).hexdigest())
+                if eligible_from:
+                    # Validate the files for all issues, but only include the pitch from its first eligible meeting.
+                    if issue_no >= int(eligible_from[1]):
+                        current.append(f"#{number} candidate（未排期，仅供比较）《{title}》 " + excerpt[1].strip())
+                    continue
                 holds.append(Hold(int(number), title, Path(link[1]).stem, names))
                 print(f"[plan] 研究储备 #{number} {plan} 核对通过，课件 SHA256={course['sha256']}")
                 references.append(f"《{title}》 " + excerpt[1].strip())

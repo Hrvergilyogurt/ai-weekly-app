@@ -279,7 +279,9 @@ class TestCollectWeekContextSpecials(unittest.TestCase):
         from scripts.gen.gen_domestic import load_domestic_summary
         summary = load_domestic_summary(REPO_ROOT / "data", max_events=6)
         self.assertIn("中国 AI 国产替代进度单一事实源", summary)
-        self.assertIn("2026-12-30", summary)
+        current = json.loads((REPO_ROOT / "data/sitedata/domestic.json").read_text("utf-8"))
+        self.assertRegex(current["asOf"], r"^\d{4}-\d{2}-\d{2}$")
+        self.assertIn(f"截至 {current['asOf']}", summary)
         self.assertNotIn("domestic.json", summary)
         for seg_id in (
             "ai-chips", "dram-hbm", "nand-ssd", "foundry-advanced",

@@ -33,6 +33,23 @@ class TestMeetingMaterials(unittest.TestCase):
         self.assertIn("locked_for_issue_11", m.context)
         self.assertNotIn("_for_issue_12", m.context)
 
+    def test_rolling_candidate_is_not_an_assignment(self):
+        brief = next(b for b in self.materials.summary["briefs"] if b["number"] == 57)
+        if brief["status"] != "candidate_from_issue_12":
+            self.skipTest("选题池状态已变更")
+        self.assertNotIn("#57 ", self.materials.context)
+        self.assertEqual(len(brief["planSha256"]), 64)
+        self.assertEqual(brief["figures"], ["图一", "图二"])
+        self.assertGreaterEqual(brief["sourceCount"], 10)
+        for issue in (12, 13):
+            with self.subTest(issue=issue):
+                meeting = load_materials(issue, self.index)
+                self.assertEqual(meeting.context.count("#57 "), 1)
+                self.assertIn("#57 candidate（未排期，仅供比较）", meeting.context)
+                self.assertIn("SM100 只确认架构", meeting.context)
+                self.assertNotIn(57, meeting.summary["held"])
+                self.assertNotIn("#57 ", meeting.restriction)
+
     def test_research_reference(self):
         m = self.materials
         brief = next(b for b in m.summary["briefs"] if b["number"] == 30)

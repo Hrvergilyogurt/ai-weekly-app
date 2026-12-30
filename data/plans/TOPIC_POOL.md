@@ -1036,3 +1036,15 @@
   - *The Wall Street Journal*（Kimberley Kao，2026 年 9 月，*AI Startup Plaud Plans 2028 U.S. IPO Filing*，内部剪报核验）〔媒体转述〕；
   - TechCrunch（2026-06-16，`https://techcrunch.com/2026/06/16/plaud-says-its-software-business-topped-100m-in-arr-after-shipping-over-2m-ai-notetakers/`）〔第三方可核实〕；
   - KrASIA / 36 氪（2026-05-11，`https://kr-asia.com/tencents-rumored-plaud-deal-points-to-looming-ai-hardware-contest`，含腾讯否认口径）〔媒体转述〕。
+
+---
+
+## 57. 《昇腾替代英伟达，先算一百万个输出 Token 的成本》
+
+- **当前状态**：`candidate_from_issue_12`（第 12 期起供选题会评估，未排期，不占固定版面）
+- **建议落地栏目**：国产替代观察，2,800—3,800 字。算力产业链投资观察可引用成本图，不再另起同题。
+- **策划书**：[选题摘要](../../reference/editorial_briefs/inference-cost.md) · [完整策划书](research-inference-cost.md)
+- **去重别名**：昇腾与 SM100 的推理成本｜950DT 与 GB200 每百万输出成本
+- **读者决策**：同一批长上下文业务，自购、长租、临时扩容各自在哪个报价下值得迁移。与 #2 云厂商自研芯片、Token 价格与模型收费选题分开。
+- **核实条件**：跟踪两阶段机型清单、同请求同服务标准的电表和合格输出、可比的采购与租赁账单。没有新增证据就保留看板，不把算例改写成采购实绩。
+- **研究入口**：[算力看板](https://hrvergilyogurt.github.io/ai-weekly-app/compute-tracker/#inference-cost) · [可调计算器与来源](https://hrvergilyogurt.github.io/ai-weekly-app/compute-tracker/inference-cost.html) · 《AI赋能产业跃迁》2.3、4.7。
