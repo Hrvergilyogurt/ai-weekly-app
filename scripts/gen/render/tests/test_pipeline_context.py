@@ -275,6 +275,107 @@ class TestCollectWeekContextSpecials(unittest.TestCase):
         cleaned = gen_issue._sanitize_article(art, 1, 8, fallback_sources=fallback)
         self.assertEqual(cleaned["sources"], fallback)
 
+    def test_load_domestic_summary_contains_13_segments_and_no_internal_filenames(self):
+        from scripts.gen.gen_domestic import load_domestic_summary
+        summary = load_domestic_summary(REPO_ROOT / "data", max_events=6)
+        self.assertIn("中国 AI 国产替代进度单一事实源", summary)
+        self.assertIn("2026-12-30", summary)
+        self.assertNotIn("domestic.json", summary)
+        for seg_id in (
+            "ai-chips", "dram-hbm", "nand-ssd", "foundry-advanced",
+            "equipment", "eda-ip", "materials", "advanced-packaging",
+            "optical", "servers", "software-stack", "llm", "compute-services",
+        ):
+            self.assertIn(f"[{seg_id}]", summary)
+
+    def test_gen_domestic_incremental_update_clamps_scores_and_validates_schema(self):
+        from scripts.gen import gen_domestic
+        base_doc = json.loads((REPO_ROOT / "data" / "sitedata" / "domestic.json").read_text("utf-8"))
+        patch = {
+            "has_updates": True,
+            "changelog_entry": "测试增量巡检",
+            "new_events": [
+                {
+                    "date": "2026-12-31",
+                    "segment": "dram-hbm",
+                    "text": "测试新增 HBM3E 良率爬坡事件，仅用于单测验证护栏。",
+                    "src": {
+                        "label": "测试机构：HBM3E 报告（2026-12-31）",
+                        "url": "https://example.com/hbm3e-test-report",
+                        "level": "第三方估算",
+                    },
+                },
+                {
+                    "date": "2026-12-31",
+                    "segment": "invalid-seg",
+                    "text": "非法环节应被丢弃。",
+                    "src": {"label": "x", "url": "https://example.com/x", "level": "媒体转述"},
+                },
+            ],
+            "segment_updates": [
+                {
+                    "id": "dram-hbm",
+                    "stage": "全球领先",  # 距「起步」3 档，应被钳位至「替代中」
+                    "scores": {"share": 5, "gap": 1},  # 2->5 钳位至 3；2->1 允许
+                    "new_indicators": [
+                        {
+                            "name": "测试 HBM3E 指标",
+                            "value": "良率测试值（单测）",
+                            "date": "2026-12",
+                            "src": {
+                                "label": "测试来源（2026-12-31）",
+                                "url": "https://example.com/hbm3e-ind",
+                                "level": "媒体转述",
+                            },
+                        }
+                    ],
+                }
+            ],
+        }
+        updated, changed = gen_domestic._apply_patch(base_doc, patch, "2026-12-31")
+        self.assertTrue(changed)
+        self.assertEqual(updated["asOf"], "2026-12-31")
+        self.assertEqual(updated["events"][0]["date"], "2026-12-31")
+        self.assertEqual(updated["events"][0]["segment"], "dram-hbm")
+        dh = next(s for s in updated["segments"] if s["id"] == "dram-hbm")
+        self.assertEqual(dh["stage"], "替代中")
+        self.assertEqual(dh["scores"]["share"], 3)
+        self.assertEqual(dh["scores"]["gap"], 1)
+        self.assertEqual(dh["indicators"][0]["name"], "测试 HBM3E 指标")
+        self.assertEqual(validate_against_schema("sitedata", updated), [])
+
+    def test_plan_weekly_and_issue_inject_domestic_ssot(self):
+        import datetime as dt
+        import shutil
+        from scripts.gen import gen_plan, gen_weekly
+        signals_text, _ = gen_plan._collect_monday_signals(dt.date(2026, 12, 28), dt.date(2027, 1, 2))
+        self.assertIn("信号5B：中国 AI 国产替代进度", signals_text)
+        self.assertIn("[ai-chips]", signals_text)
+
+        captured_prompts: list[str] = []
+        fake_res = SimpleNamespace(text="调研", sources=[])
+
+        def _cap_research(prompt, **kwargs):
+            captured_prompts.append(prompt)
+            return fake_res
+
+        with tempfile.TemporaryDirectory() as td:
+            td_path = Path(td)
+            (td_path / "weekly").mkdir()
+            (td_path / "briefs").mkdir()
+            with (
+                mock.patch.object(gen_weekly, "DATA_DIR", td_path),
+                mock.patch("scripts.gen.gen_domestic.DATA_DIR", td_path),
+                mock.patch.object(gen_weekly, "research_with_search", side_effect=_cap_research),
+                mock.patch.object(gen_weekly, "generate_json", side_effect=RuntimeError("stop-after-research")),
+            ):
+                (td_path / "sitedata").mkdir()
+                shutil.copy2(REPO_ROOT / "data" / "sitedata" / "domestic.json", td_path / "sitedata" / "domestic.json")
+                with self.assertRaisesRegex(RuntimeError, "stop-after-research"):
+                    gen_weekly.generate_weekly("2027-01-02", dry_run=True)
+        self.assertIn("中国 AI 国产替代进度单一事实源", captured_prompts[0])
+        self.assertIn("中国 AI 产业链", captured_prompts[0])
+
 
 if __name__ == "__main__":
     unittest.main()

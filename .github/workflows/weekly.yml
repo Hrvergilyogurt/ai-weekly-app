@@ -1,4 +1,4 @@
-name: Weekly Content (周纵览 / 周五制图 / 独角兽与课件同步 / 周刊PDF / 数据周报)
+name: Weekly Content (周纵览 / 周五制图 / 独角兽与课件同步 / 国产替代 / 周刊PDF / 数据周报)
 
 on:
   schedule:
@@ -12,6 +12,8 @@ on:
     - cron: "45 1 * * 6"
     # 北京时间每周一 08:00（UTC 00:00）：数据周报图表
     - cron: "0 0 * * 1"
+    # 北京时间每周一 08:35（UTC 00:35）：增量巡检更新「中国 AI 国产替代进度」看板（衔接 09:15 选题会）
+    - cron: "35 0 * * 1"
   workflow_dispatch:
     inputs:
       task:
@@ -21,6 +23,7 @@ on:
         options:
           - precharts
           - unicorns
+          - domestic
           - weekly
           - issue
           - charts
@@ -82,6 +85,8 @@ jobs:
             TASK="issue"
           elif [ "${{ github.event.schedule }}" = "0 0 * * 1" ]; then
             TASK="charts"
+          elif [ "${{ github.event.schedule }}" = "35 0 * * 1" ]; then
+            TASK="domestic"
           else
             TASK="weekly"
           fi

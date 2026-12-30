@@ -1643,7 +1643,8 @@ def _write_one_batch(
             "01 本周结论（3–5 项实质变化及研究含义）；02 Capex 追踪（实际支出/指引/投运/融资回款，不加总不可比口径）；"
             "03 光互连验证（800G/1.6T 订单、出货、良率、价格与瓶颈，CPO/NPO/LPO 仅有实质证据才展开）；"
             "04 业绩与定价（美/A/港股实质变化公司的盈利、估值、相对表现与成交集中度并列，明示有效收盘日）；"
-            "05 判断修订（按维持/增强/削弱/修订标明跨周假设状态与反证）；06 下期验证（未来 1–4 周关键验证节点与带唯一 ID 的追踪表）。"
+            "05 判断修订（按维持/增强/削弱/修订标明跨周假设状态与反证）；06 下期验证（未来 1–4 周关键验证节点与带唯一 ID 的追踪表），"
+            "并对照中国国产算力替代与本土供应链（芯片/代工/HBM/光互连）的实证变化。"
         )
         watch_path = DATA_DIR / "sitedata" / "watch-compute-supply.json"
         if watch_path.exists():
@@ -1670,6 +1671,17 @@ def _write_one_batch(
                 )
             except Exception as exc:
                 print(f"[issue] 警告：读取算力监测面板失败，已跳过注入（{exc}）", file=sys.stderr)
+
+    domestic_sections = {"每周要闻", "AI算力产业链投资观察", "行业分析", "公司观察", "企业案例"}
+    if any(s in domestic_sections for s, _ in sec_pairs):
+        from .gen_domestic import load_domestic_summary
+        dom_summary = load_domestic_summary(DATA_DIR, max_events=6)
+        if dom_summary:
+            dchart_note += (
+                "\n" + dom_summary + "\n"
+                "若本批文章涉及中国 AI 国产替代或本土供应链，请在相关文章 `related` 中附上 "
+                '{"view": "domestic", "label": "国产替代进度"}，且严禁在正文中出现内部文件名。'
+            )
 
     batch_plan_note = ""
     if editorial_plan is not None:

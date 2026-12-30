@@ -1,6 +1,10 @@
 {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-30",
   "changelog": [
+    {
+      "date": "2026-12-30",
+      "text": "刷新至 2026-12-30 并接入每周一 08:35 自动增量巡检（weekly.yml）及选题会/周纵览/正刊单一事实源：更新中芯国际 2026 Q3（收入 31.90 亿美元、毛利率 29.9%、产能利用率 97.3%）、长鑫科技 Q3 营收与 HBM3E 爬坡待验状态、华为昇腾 950DT 落地与 960DT 排期、DeepSeek 开源昇腾算子库及 V4.1-Flash-1214 联合训练披露，并补录 12-28《人工智能法（草案）》一审与 12-29 摩尔线程 MTT S6000 发布。"
+    },
     {
       "date": "2026-12-25",
       "text": "更新半导体设备（equipment）双向出口管制视图：据美国政府出版局（GovInfo）S. 6088 终稿精确化 MATCH 条款范围与签署状态（特朗普 12-24 表态将签署、截至 12-25 待签）；补入中国存量 343 台 ASML 浸没式 DUVi（截至 2026Q1 末，CTS/TrendForce 估算）对国产 2027E 约 20 台上限（5.8% 替代率、94.2% 缺口）的维护与替代约束；补录 12-24 中美休战展期至 2027-07-10 同步暂缓商务部 2025 年第 61 号 0.1% 稀土域外规则，但中方保留《两用物项出口管制条例》第 49 条上游永磁体对等杠杆（注明 ASML 2025 年报未公开单机中国原产稀土价值占比）。"
@@ -20,6 +24,26 @@
   ],
   "events": [
     {
+      "date": "2026-12-29",
+      "segment": "ai-chips",
+      "src": {
+        "label": "联合早报：摩尔线程创始人称中美 AI 算力差距 1 比 7（2026-12-29）",
+        "level": "第三方可核实",
+        "url": "https://www.zaobao.com.sg/news/china/story20261229-10220594"
+      },
+      "text": "摩尔线程启动“庐山工程”并发布新一代 MTT S6000 及超节点集群；创始人张建中称中美 AI 算力供给差距约为 1 比 7（企业表述，后续实际交付与良率待验证）。"
+    },
+    {
+      "date": "2026-12-28",
+      "segment": "llm",
+      "src": {
+        "label": "央视网：人工智能法草案提请全国人大常委会会议初次审议（2026-12-29）",
+        "level": "第三方可核实",
+        "url": "https://news.cctv.com/2026/12/29/ARTIxQeFSIjhDFuzwETDOTmJ261229.shtml"
+      },
+      "text": "十四届全国人大常委会初次审议《中华人民共和国人工智能法（草案）》，涵盖算法分级分类、全生命周期安全监管与智能体责任归属（尚处审议阶段，未生效）。"
+    },
+    {
       "date": "2026-12-24",
       "segment": "equipment",
       "src": {
@@ -38,16 +62,6 @@
         "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
       },
       "text": "Artificial Analysis Intelligence Index v5.1.1（12-23 引入 mini-swe-agent 3.1.0 上下文压缩）与 DeepRSI v1.1（12-24）发布：美闭源 Claude Opus 5.6 (max) 65 分居首，中国已发布权重模型 Kimi K3.1 Pro 43 分（商限）、DeepSeek V4.1 Flash 1214 40 分（MIT），权重尚未上传的 Kimi K3.2 Flash 44 分、MiniMax-M4 43 分；DeepRSI v1.1 48 小时测试中中国模型公开-私有过拟合差值达 10.0%–19.2%（vs. GPT-6.3 Astra 2.9%）。"
-    },
-    {
-      "date": "2026-12-17",
-      "segment": "llm",
-      "src": {
-        "label": "Vals AI：中国大模型专业任务横向评测（2026-12-17）",
-        "level": "第三方可核实",
-        "url": "https://www.vals.ai/content/chinese-ai-models-professional-tasks"
-      },
-      "text": "Vals AI（12-17）与 Epoch AI（12-22）独立评测显示，中美模型在金融（差 2.79 pp）、法律（差 3.86 pp）接近追平，但在端到端编程（差 8.79 pp）与长程智能体（LiveBench 2.0 差 30+ 分）仍存显著代差；40B 以下开源档位 Meta Muse Glimmer 1.5（30B，ECI 156.3 / AA 31）反超阿里 Qwen4-35B-A3B（ECI 151 / AA 24）。"
     },
     {
       "date": "2026-12-21",
@@ -70,6 +84,16 @@
       "text": "美国参议院（12-20 一致同意）与众议院（12-21 以 331–0）通过独立法案 S. 6088，特朗普 12-24 向 NBC 表态将签署但不否决，截至 12-25 仍待正式签字生效。第 3 条（MATCH 条款）设 150 天盟友对齐窗口（可一次性豁免延后最多 90 天），法定覆盖浸没式 DUVi（ECCN 3B993.f.1，不含 3B993.F.1.b2 参数）、3B001/3B002 及先进 TSV、混合/热压键合设备（豁免干式 DUV 与外资既有在华晶圆厂），对新机出口适用推定拒绝、对存量设备维护（含现场/远程服务与固件更新，不含整机更换）设许可要求。"
     },
     {
+      "date": "2026-12-17",
+      "segment": "llm",
+      "src": {
+        "label": "Vals AI：中国大模型专业任务横向评测（2026-12-17）",
+        "level": "第三方可核实",
+        "url": "https://www.vals.ai/content/chinese-ai-models-professional-tasks"
+      },
+      "text": "Vals AI（12-17）与 Epoch AI（12-22）独立评测显示，中美模型在金融（差 2.79 pp）、法律（差 3.86 pp）接近追平，但在端到端编程（差 8.79 pp）与长程智能体（LiveBench 2.0 差 30+ 分）仍存显著代差；40B 以下开源档位 Meta Muse Glimmer 1.5（30B，ECI 156.3 / AA 31）反超阿里 Qwen4-35B-A3B（ECI 151 / AA 24）。"
+    },
+    {
       "date": "2026-12-16",
       "segment": "llm",
       "src": {
@@ -78,6 +102,16 @@
         "url": "https://www.volcengine.com/"
       },
       "text": "字节跳动明确将企业 AI 定为核心长期业务，飞书与豆包工作合并 ARR 突破 65 亿元，豆包工作上线不足 4 个月 DAU 超 1200 万；视频生成仅占总推理 Token 的 1.4%，用 30 美元淘汰旧卡（免 HBM）跑通。"
+    },
+    {
+      "date": "2026-12-14",
+      "segment": "software-stack",
+      "src": {
+        "label": "Tom's Hardware：DeepSeek V4.1-Flash 联合训练披露（2026-12-15）",
+        "level": "媒体转述",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor"
+      },
+      "text": "DeepSeek 发布 V4.1-Flash-1214，首次公开注明由英伟达 GPU 与华为昇腾 950DT 联合训练，并称模型生成昇腾算子内核效率较前代提升约 3.57 倍（未披露双方算力占比及具体英伟达型号）。"
     },
     {
       "date": "2026-12-11",
@@ -349,16 +383,6 @@
       "indicators": [
         {
           "date": "2026-06",
-          "name": "中国数据中心 AI 加速器出货份额（按出货量，2026 上半年）",
-          "src": {
-            "label": "路透社（The Edge 转载）：IDC 报告显示英伟达在华 AI 芯片份额下滑、华为缩小差距（2026-10-13）",
-            "level": "第三方估算",
-            "url": "https://theedgemalaysia.com/node/821603"
-          },
-          "value": "英伟达 34%（67.8 万片，同比 −44%）；华为 28%（57.2 万片）"
-        },
-        {
-          "date": "2026-06",
           "name": "国产厂商合计出货份额（按出货量，2026 上半年，IDC 分项加总）",
           "src": {
             "label": "C114 通信网：IDC 报告——英伟达中国市场 AI 芯片份额下滑（2026-10-13）",
@@ -396,6 +420,26 @@
             "url": "https://www.caijing.com.cn/"
           },
           "value": "沐曦营收 28.24 亿、扣非 +2.59 亿（毛利率 55%）；摩尔 32.89 亿、扣非 −1.31 亿（54%）；燧原 23.32 亿、亏 7.54 亿（32%，预付款 77 亿/+75 倍）"
+        },
+        {
+          "date": "2026-12",
+          "name": "华为昇腾 950DT 峰值参数与 960DT 排期（2026）",
+          "src": {
+            "label": "Tom's Hardware：DeepSeek V4.1-Flash 与昇腾 950DT 联合训练（2026-12-15）",
+            "level": "媒体转述",
+            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor"
+          },
+          "value": "950DT FP8 1 PFLOPS（约 H200 一半、B200 稠密口径 22%）、144GB 显存、4TB/s 带宽，Q4 投入部署；960DT 提前至 2027 Q1（待验量产发货）"
+        },
+        {
+          "date": "2026-12",
+          "name": "摩尔线程庐山工程与 MTT S6000（2026-12）",
+          "src": {
+            "label": "联合早报：摩尔线程创始人称中美 AI 算力差距 1 比 7（2026-12-29）",
+            "level": "第三方可核实",
+            "url": "https://www.zaobao.com.sg/news/china/story20261229-10220594"
+          },
+          "value": "启动“庐山工程”并发布新一代 MTT S6000 与超节点集群；创始人称中美 AI 算力供给差距约 1:7（企业表述，未披露实测量产良率）"
         }
       ],
       "name": "AI 计算芯片（GPU / NPU）",
@@ -405,8 +449,8 @@
           "what": "壁仞 1 月 2 日 33.47% 大额解禁消化情况及科创板国产 GPU 2026 业绩预告"
         },
         {
-          "date": "2027-04",
-          "what": "IDC 2026 全年中国加速器出货份额与华为昇腾 960 批量交付进展"
+          "date": "2027-Q1",
+          "what": "华为昇腾 960DT 能否按提前日程实现批量交付，以及 IDC 2026 全年加速器出货份额"
         }
       ],
       "players": [
@@ -432,7 +476,7 @@
     },
     {
       "benchmark": "三星、SK 海力士、美光二季度 DRAM 收入份额约 39%、26%、25%，并已量产 HBM3E。",
-      "bottleneck": "HBM 的堆叠、良率与无 EUV 条件下的工艺推进；国产昇腾等芯片的 HBM 来源有限。",
+      "bottleneck": "HBM 堆叠良率与无 EUV 条件下的工艺推进制约高端供给；摩根士丹利 12 月估算 2027 年国产 HBM 供给仅够配套约 80 万颗 AI 加速器（长鑫未官方确认）。",
       "chain": "算力硬件",
       "id": "dram-hbm",
       "indicators": [
@@ -467,25 +511,25 @@
           "value": "约 9%（Counterpoint 预计 2028 年约 11%）"
         },
         {
-          "date": "2026-05",
-          "name": "长鑫 HBM3 量产时间表",
+          "date": "2026-12",
+          "name": "长鑫 Q3 营收与 HBM3E 爬坡状态",
           "src": {
-            "label": "Digital Today：中国低端 HBM 战线扩大（2026-05-21）",
+            "label": "科创板日报（东方财富刊发）：长鑫科技 2026 Q3 营收（2026-10-30）",
             "level": "媒体转述",
-            "url": "https://www.digitaltoday.co.kr/en/view/57201/china-led-low-spec-hbm-front-expands-raising-concerns-over-impact-on-korean-memory-profits"
+            "url": "https://finance.eastmoney.com/a/202610303916923282.html"
           },
-          "value": "业界目标 2026 年底前量产；DigiTimes 认为年内量产可能性不大"
+          "value": "长鑫科技 2026 Q3 营收约 1,187.14 亿元；摩根士丹利 12 月估算 HBM3E 初期良率约 40%、2027 年国产配套上限约 80 万颗（公司未官方确认）"
         }
       ],
       "name": "存储 · DRAM 与 HBM",
       "nextCheck": [
         {
-          "date": "2026-12",
-          "what": "长鑫 HBM3 是否如业界目标在年底前量产"
+          "date": "2027-Q1",
+          "what": "长鑫 HBM3E 良率能否突破约 40% 初期估算水平并扩大对国产训练卡实际供货"
         },
         {
-          "date": "2026-11",
-          "what": "Counterpoint 三季度 DRAM 份额，长鑫能否守住第四"
+          "date": "2027-Q1",
+          "what": "Counterpoint 2026 Q4 与全年 DRAM 市场份额读数"
         }
       ],
       "players": [
@@ -502,7 +546,7 @@
       },
       "stage": "起步",
       "trend": "up",
-      "verdict": "通用 DRAM 已升至全球第四，但 AI 芯片所需 HBM3 仍处送样阶段，是国产算力最紧的环节之一。"
+      "verdict": "通用 DRAM 已升至全球第四，但 AI 训练卡所需国产 HBM3E 的产能与初期良率仍是 2026 年底最紧约束。"
     },
     {
       "benchmark": "三星、SK 海力士位元出货份额分别约 25%、22%，并主导企业级 SSD 市场。",
@@ -582,24 +626,24 @@
       "id": "foundry-advanced",
       "indicators": [
         {
-          "date": "2026-06",
-          "name": "中芯国际二季度收入（2026）",
+          "date": "2026-09",
+          "name": "中芯国际三季度收入与毛利率（2026）",
           "src": {
-            "label": "新华财经：中芯国际单季销售收入首次突破 30 亿美元（2026-08-13）",
+            "label": "中芯国际：2026 年第三季度未经审核业绩公布（2026-11-12）",
             "level": "企业披露",
-            "url": "https://www.cnfin.com/yw-lb/detail/20260813/4454978_1.html"
+            "url": "https://smic.cdn.shwebspace.com/uploads/6af57440/ER_TC.pdf"
           },
-          "value": "30.06 亿美元，同比 +36.1%；毛利率 25.3%"
+          "value": "31.90 亿美元，毛利率 29.9%；第四季度毛利率指引 26%—28%（不披露单一技术节点收入）"
         },
         {
-          "date": "2026-06",
-          "name": "中芯国际产能利用率与月产能（2026 年二季度）",
+          "date": "2026-09",
+          "name": "中芯国际产能利用率（2026 年三季度）",
           "src": {
-            "label": "新华财经：中芯国际单季销售收入首次突破 30 亿美元（2026-08-13）",
+            "label": "中芯国际：A 股 2026 年第三季度报告（2026-11-13）",
             "level": "企业披露",
-            "url": "https://www.cnfin.com/yw-lb/detail/20260813/4454978_1.html"
+            "url": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225669092.PDF"
           },
-          "value": "93.7%；109.65 万片/月（折合 8 英寸）"
+          "value": "整体产能利用率 97.3%（较二季度 93.7% 上升 3.6 个百分点，衡量全部产线繁忙度，不可据此反推先进节点良率）"
         },
         {
           "date": "2025-12",
@@ -625,8 +669,8 @@
       "name": "晶圆制造 · 先进制程",
       "nextCheck": [
         {
-          "date": "2026-11",
-          "what": "中芯三季度业绩：毛利率 26%—28% 指引是否兑现、先进产能扩张口径"
+          "date": "2027-02",
+          "what": "中芯国际 2026 Q4 业绩：毛利率 26%—28% 指引兑现情况与 2027 年先进节点扩产口径"
         }
       ],
       "players": [
@@ -641,7 +685,7 @@
       },
       "stage": "起步",
       "trend": "up",
-      "verdict": "已在无 EUV 条件下量产 5nm 级 N+3，但微缩程度、先进产能与良率均明显受限。"
+      "verdict": "已在无 EUV 条件下量产 7nm 级演进工艺 N+3，但微缩程度、先进节点产能与良率均明显受限；2026 Q3 整体产能利用率升至 97.3%。"
     },
     {
       "benchmark": "ASML、应用材料、泛林、东京电子、KLA 主导全球市场；EUV 光刻机仅 ASML 可供。",
@@ -1159,6 +1203,26 @@
             "url": "https://www.36kr.com/"
           },
           "value": "8 家主流模型已支持国产芯片推理；公开或被披露用国产芯片训练的仅 4 家（DeepSeek/美团用昇腾、千问用平头哥、字节 Seed-OSS 36B）"
+        },
+        {
+          "date": "2026-12",
+          "name": "DeepSeek 开源昇腾算子库（2026-12）",
+          "src": {
+            "label": "SCMP：DeepSeek 开源华为芯片运行代码（2026-12-02）",
+            "level": "媒体转述",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny"
+          },
+          "value": "开源面向华为昇腾芯片的模型运行与优化代码，补齐算子与推理工具链（降低单一依赖 CUDA 门槛）"
+        },
+        {
+          "date": "2026-12",
+          "name": "DeepSeek V4.1-Flash-1214 联合训练（2026-12）",
+          "src": {
+            "label": "Tom's Hardware：DeepSeek V4.1-Flash 联合训练披露（2026-12-15）",
+            "level": "媒体转述",
+            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor"
+          },
+          "value": "官方注明由英伟达 GPU 与华为昇腾 950DT 联合训练（未披露双方算力占比及具体英伟达型号，未经外部独立验证）"
         }
       ],
       "name": "软件栈与开发生态",
@@ -1182,7 +1246,7 @@
       },
       "stage": "起步",
       "trend": "up",
-      "verdict": "主流开源模型已能首日适配国产芯片推理，但训练侧与开发者规模仍明显落后于 CUDA。"
+      "verdict": "主流开源模型已普及国产芯片推理，DeepSeek 于 12 月开源昇腾算子库并首次披露 V4.1-Flash-1214 由英伟达与昇腾 950DT 联合训练，但独立主力预训练与开发者规模仍明显落后 CUDA。"
     },
     {
       "benchmark": "Google、Anthropic、OpenAI 与 Meta 闭源模型占据 Artificial Analysis 智能指数 v5.1.1（2026-12-23）前十（榜首 Claude Opus 5.6 为 65 分）；40B 以下开源榜首亦于 12 月 18 日易主 Meta Muse Glimmer 1.5（ECI 156.3）。",

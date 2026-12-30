@@ -10,7 +10,7 @@
 | `watch-ai-capex`、`watch-anthropic-ipo`、`watch-bull-case`、`watch-midterms-ai` | 4 个「关键节点监测」面板（嵌入对应 `specials` 文章） | **每交易日 2 次**：北京时间 **08:13—08:23**（美股收盘后）与 **16:13—16:23**（亚洲收盘后） |
 | `watch-compute-supply`、`watch-us-china-llm` | 算力产业链投资观察 & 中美大模型评测监测面板（周度托管） | **每周 1 次**（由对应周度流程维护） |
 | `watch-vc-reports` | CB Insights & PitchBook AI 研报发布节奏监测面板（`WEEKLY_MANAGED_WATCHES`） | **每周 2 次**：北京时间 **周三 08:30** 与 **周日 20:30**（`scripts/gen/gen_reports.py`） |
-| `domestic` | 「国产替代进度」页（`view="domestic"`），13 个环节评分与事件 | **每周 1 次**（基线 `2026-11-04`） |
+| `domestic` | 「国产替代进度」页（`view="domestic"`），13 个环节评分与事件 | **每周一 08:35** 自动增量巡检（`scripts/gen/gen_domestic.py` / `weekly.yml`）并同步注入选题会、周纵览与正刊 |
 | `industry` | 「行业数据」页（`view="data"`）卡片文案与图表数据覆写 | **按财报/价目表动态更新**（如 12/9 更新） |
 | `progress` | 「AI 进程看板」页（`view="progress"`）五环判断与 38 项指标 | **每周一早间**（北京时间约 07:56，与 `charts/*` 同步） |
 | `unicorns` | 「AI 独角兽名录」页（`view="unicorns"`）元数据 + `rosterAsset` 完整名录 | **每周 1 次**（周四中午约 12:27 北京时间；另附 Excel 下载 blob） |

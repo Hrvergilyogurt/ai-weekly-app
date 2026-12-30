@@ -125,7 +125,15 @@ def generate_weekly(day_str: str | None = None, *, force: bool = False, dry_run:
 
     plan = load_editorial_plan(d)
     plan_guidance = _format_weekly_plan_guidance(plan)
-    plan_block = f"\n\n{plan_guidance}" if plan_guidance else ""
+    from .gen_domestic import load_domestic_summary
+    domestic_summary = load_domestic_summary(DATA_DIR, max_events=6)
+    domestic_block = (
+        f"\n\n{domestic_summary}\n"
+        "请确保 `中国 AI 产业链` 板块与上述国产替代 13 环节口径对齐（区分出货颗数/收入/算力、推理/训练、规划/量产）。"
+        if domestic_summary
+        else ""
+    )
+    plan_block = (f"\n\n{plan_guidance}" if plan_guidance else "") + domestic_block
 
     research_prompt = f"""请检索 {range_str}（{start.isoformat()} 至 {end.isoformat()}，美股截至 {end.isoformat()} 收盘）全球与中国 AI 产业一周全貌，用于《AI商业周刊》第 {no:02d} 期「一周行业纵览」。
 

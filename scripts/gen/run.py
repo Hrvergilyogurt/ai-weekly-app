@@ -50,7 +50,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="AI商业周刊 内容生成与构建入口")
     ap.add_argument(
         "task",
-        choices=["brief", "dchart", "watch", "daily", "weekly", "issue", "charts", "precharts", "unicorns", "special", "plan", "reports", "build-check"],
+        choices=["brief", "dchart", "watch", "daily", "weekly", "issue", "charts", "precharts", "unicorns", "domestic", "special", "plan", "reports", "build-check"],
     )
     ap.add_argument("--day", help="目标日期 YYYY-MM-DD（默认北京时间今日）")
     ap.add_argument("--force", action="store_true", help="覆盖当日已有文件")
@@ -121,6 +121,9 @@ def main() -> None:
             sync_course_only=args.sync_course_only,
             dry_run=args.dry_run,
         )
+    elif args.task == "domestic":
+        from .gen_domestic import update_domestic
+        update_domestic(args.day, dry_run=args.dry_run)
     elif args.task == "special":
         from .gen_special import generate_special
         generate_special(args.topic, slug=args.slug, day_str=args.day, force=args.force, dry_run=args.dry_run)

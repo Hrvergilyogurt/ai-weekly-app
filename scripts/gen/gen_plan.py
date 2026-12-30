@@ -266,6 +266,12 @@ def _collect_monday_signals(meeting_day: dt.date, target_saturday: dt.date) -> t
     if watch_lines:
         parts.append("【信号5：关键节点监测面板（watch-*）】\n" + "\n".join(watch_lines))
 
+    # 5B. 中国 AI 国产替代进度（data/sitedata/domestic.json，13 环节 SSOT）
+    from .gen_domestic import load_domestic_summary
+    domestic_summary = load_domestic_summary(DATA_DIR, max_events=8)
+    if domestic_summary:
+        parts.append("【信号5B：中国 AI 国产替代进度（13 环节 SSOT）】\n" + domestic_summary)
+
     # 6. 近期特别报道清单（防 slug 与选题重复）
     specials_dir = DATA_DIR / "specials"
     special_lines: list[str] = []
@@ -1046,7 +1052,8 @@ def generate_plan(
 4. `weeklyGuidance.watchSegments[].seg` 必须从 10 个固定产业链环节精确选取：{json.dumps(SEGMENTS_10, ensure_ascii=False)}。
 5. `weeklyGuidance.bubbleWatch[].dim` 必须从 `["val", "debt", "crowd", "cash"]` 精确选取。
 6. 所有 `module` 字段请对照下方完整课程提纲填写（如 `"课程模块二 · 2.2"`），注意平衡全刊模块覆盖，不要全部挤在单一模块。
-7. `sources` 须来自下方检索来源清单，使用真实 `https://` 链接与合法五级 `level`。{feedback_block}{factcheck_block}
+7. `sources` 须来自下方检索来源清单，使用真实 `https://` 链接与合法五级 `level`。
+8. 结合信号 5B 评估本周中国 AI 国产替代（芯片/HBM/代工/设备/软件栈/模型）的实质变化与到期 `nextCheck` 节点，在「行业分析 / 公司观察 / 企业案例 / AI算力产业链投资观察」中优先安排持续追踪或实证拆解（严禁与近期已刊撞题）。{feedback_block}{factcheck_block}
 
 【选题会规范】
 {plan_spec[:2500]}
@@ -1057,7 +1064,7 @@ def generate_plan(
 {course_outline}
 
 【本周本地信号】
-{signals_text[:10000]}
+{signals_text[:16000]}
 
 【选题会联网调研纪要】
 {research.text}
