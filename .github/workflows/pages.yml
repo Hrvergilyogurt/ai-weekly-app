@@ -4,13 +4,14 @@ on:
     branches: [main]
     paths:
       - 'docs/**'
+      - 'scripts/verify_publication.py'
       - '.github/workflows/pages.yml'
   # GITHUB_TOKEN pushes do not start another push workflow. Check main again
   # after each site writer, and after the independent reading-class smoke test.
   workflow_run:
     workflows:
       - 'Daily Content (简报 / 监测 / 今日图表)'
-      - 'Weekly Content (周纵览 / 周五制图 / 独角兽与课件同步 / 周刊PDF / 数据周报)'
+      - 'Weekly Content (周纵览 / 周五制图 / 独角兽与课件同步 / 国产替代 / 周刊PDF / 数据周报)'
       - 'Special Report (特别报道 · 网站先发)'
       - 'VC Reports Monitor (CB Insights & PitchBook 研报监控)'
       - '读图课 · 栏目与样刊验收'
@@ -46,7 +47,16 @@ jobs:
         with:
           ref: refs/heads/main
           persist-credentials: false
-          sparse-checkout: docs
+          sparse-checkout: |
+            docs
+            scripts
+            data/briefs
+            data/weekly
+            data/issues
+            data/charts
+            data/dcharts
+            data/sitedata
+            data/specials
       - name: Check public assets and identify this site version
         id: site
         shell: bash
@@ -55,23 +65,8 @@ jobs:
           import hashlib, json, os, subprocess, time, urllib.request
           from pathlib import Path
           site = Path("docs")
-          if site.is_symlink() or any(p.is_symlink() for p in site.rglob("*")):
-              raise SystemExit("Refusing symlinks in the Pages artifact")
-          feed = json.loads((site / "feed.json").read_bytes())
-          if not feed.get("rev") or not feed.get("files"):
-              raise SystemExit("Incomplete feed.json")
-          for item in feed["files"].values():
-              file = (site / item).resolve()
-              if not file.is_relative_to(site.resolve()) or not file.is_file() or not file.stat().st_size:
-                  raise SystemExit("Invalid feed file: " + item)
-          paths = ["index.html", "feed.json", "sw.js", "reading/index.html",
-                   "reading/swiss-credit/index.html", "reading/reading.js"]
-          checks = {}
-          for name in paths:
-              data = (site / name).read_bytes()
-              if not data:
-                  raise SystemExit("Empty public file: " + name)
-              checks[name] = hashlib.sha256(data).hexdigest()
+          from scripts.verify_publication import manifest
+          feed, checks = manifest(site)
           tree = subprocess.check_output(["git", "rev-parse", "HEAD:docs"], text=True).strip()
           marker = "pages-version.json"
           version = {"docs_tree": tree, "feed_rev": feed["rev"]}
@@ -176,23 +171,33 @@ jobs:
         run: |
           python3 - <<'PY'
           import hashlib, json, os, time, urllib.request
+          from concurrent.futures import ThreadPoolExecutor
+          from urllib.parse import quote
           base = "https://hrvergilyogurt.github.io/ai-weekly-app/"
           pending = json.loads(os.environ["EXPECTED"])
           if not pending:
               raise SystemExit("Missing site checks")
           deadline = time.monotonic() + 220
+          total = len(pending)
+          def compare(pair):
+              name, digest = pair
+              try:
+                  url = base + quote(name, safe="/") + "?verify=" + str(time.time_ns())
+                  with urllib.request.urlopen(url, timeout=18) as r:
+                      if r.status == 200 and hashlib.sha256(r.read()).hexdigest() == digest:
+                          return name
+              except OSError as exc:
+                  print(name, exc)
           while pending and time.monotonic() < deadline:
-              for name in list(pending):
-                  try:
-                      with urllib.request.urlopen(base + name + "?verify=" + str(time.time_ns()), timeout=10) as r:
-                          if r.status == 200 and hashlib.sha256(r.read()).hexdigest() == pending[name]:
-                              print("Live SHA-256 OK:", name)
-                              del pending[name]
-                  except OSError as exc:
-                      print(name, exc)
+              with ThreadPoolExecutor(max_workers=6) as pool:
+                  for name in pool.map(compare, list(pending.items())):
+                      if name:
+                          print("Live SHA-256 OK:", name)
+                          del pending[name]
               if pending:
                   print("Waiting for Pages:", list(pending), flush=True)
                   time.sleep(10)
           if pending:
               raise SystemExit("Live files differ: " + ", ".join(pending))
+          print("Live verified:", total, "files including all released issue bodies and PDFs")
           PY

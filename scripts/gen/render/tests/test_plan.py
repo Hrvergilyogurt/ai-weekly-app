@@ -24,6 +24,7 @@ from scripts.gen import (
     gen_issue,
     gen_plan,
     gen_special,
+    meeting_audit,
     gen_weekly,
     run as gen_run,
 )
@@ -372,12 +373,30 @@ class TestDownstreamIntegrationAndFallback(unittest.TestCase):
             ],
         }
 
+    def _special_sources(self, result):
+        # Exercise the real six-source gate without external I/O or model credentials.
+        result.sources.extend(SourceLink("fixture", f"https://example.org/item/{i}") for i in range(5))
+
+        def fetch(url):
+            return dict(text="reported facts " + url, chars=60, final=url, refs=[], sha256=url, status="待复核")
+
+        def judge(prompt, **kwargs):
+            statements, packet = json.loads(prompt.split("\n", 1)[1])
+            return {"rows": [dict(id=r["id"], kind="一手", status="已比对", checks=[
+                dict(field="special.body[1].text", claim=statements["special.body[1].text"],
+                     quote="reported facts", verdict="支持")]) for r in packet]}
+
+        self.enterContext(mock.patch.object(meeting_audit, "get_text", side_effect=fetch))
+        self.enterContext(mock.patch.object(meeting_audit, "generate_json", side_effect=judge))
+        return [dict(label="测试来源", url=link.url, level="第三方可核实") for link in result.sources]
+
     def test_gen_special_plan_skip_override_and_fallback(self):
         fake_res = SimpleNamespace(
             text="调研文本",
             sources=[SourceLink(title="Reuters", url="https://www.reuters.com/technology/test-special")],
             queries=["test"],
         )
+        sources = self._special_sources(fake_res)
         with tempfile.TemporaryDirectory() as td:
             td_path = Path(td)
             (td_path / "specials").mkdir()
@@ -409,7 +428,7 @@ class TestDownstreamIntegrationAndFallback(unittest.TestCase):
                 mock.patch.object(common, "DATA_DIR", td_path),
                 mock.patch.object(gen_special, "DATA_DIR", td_path),
                 mock.patch.object(gen_special, "research_with_search", side_effect=_cap_res),
-                mock.patch.object(gen_special, "generate_json", return_value=self._fake_special_doc()),
+                mock.patch.object(gen_special, "generate_json", return_value=dict(self._fake_special_doc(), sources=sources)),
             ):
                 slug, doc = gen_special.generate_special(day_str="2026-12-16", dry_run=True)
                 self.assertEqual(slug, "china-non-gpu-shift")
@@ -433,7 +452,7 @@ class TestDownstreamIntegrationAndFallback(unittest.TestCase):
                 mock.patch.object(common, "DATA_DIR", td_path),
                 mock.patch.object(gen_special, "DATA_DIR", td_path),
                 mock.patch.object(gen_special, "research_with_search", side_effect=_cap_res),
-                mock.patch.object(gen_special, "generate_json", return_value=self._fake_special_doc()),
+                mock.patch.object(gen_special, "generate_json", return_value=dict(self._fake_special_doc(), sources=sources)),
             ):
                 gen_special.generate_special(day_str="2026-12-16", dry_run=True)
                 self.assertIn("选定 1 个最值得写成深度", captured_prompts[-1])
@@ -444,6 +463,7 @@ class TestDownstreamIntegrationAndFallback(unittest.TestCase):
             sources=[SourceLink(title="GovInfo", url="https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm")],
             queries=["S. 6088"],
         )
+        sources = self._special_sources(fake_res)
         real_plan_path = Path(__file__).resolve().parents[4] / "data" / "plans" / "2027-01-02.json"
         real_plan = json.loads(real_plan_path.read_text("utf-8"))
 
@@ -461,6 +481,7 @@ class TestDownstreamIntegrationAndFallback(unittest.TestCase):
                     }
                 ],
             )
+            d["sources"] = sources
             d.update(overrides)
             return d
 

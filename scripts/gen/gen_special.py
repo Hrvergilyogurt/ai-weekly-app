@@ -32,11 +32,12 @@ from .common import (
 )
 from .gemini import format_sources_for_prompt, generate_json, research_with_search
 from .meeting_materials import load_materials
+from . import special_evidence
 
 
 def _safe_slug(slug: str) -> str:
     s = re.sub(r"[^a-z0-9-]+", "-", slug.lower()).strip("-")
-    return s[:48] or f"special-{now_bj().strftime('%Y%m%d')}"
+    return s[:40].rstrip("-") or f"special-{now_bj().strftime('%Y%m%d')}"
 
 
 def _select_planned_special(plan: dict[str, Any] | None) -> tuple[str, dict[str, Any] | None]:
@@ -163,7 +164,9 @@ def generate_special(
 
     effective_topic_label = topic or (active_planned.get("workingTitle") if active_planned else None) or "自动选题"
     print(f"[special] 正在深度调研特别报道（topic={effective_topic_label}）...")
-    research = research_with_search(research_prompt, system=EDITORIAL_SYSTEM_PROMPT, pro=True)
+    research, evidence = special_evidence.retrieve(
+        research_with_search, research_prompt, EDITORIAL_SYSTEM_PROMPT, (active_planned or {}).get("sources") or [])
+
     print(f"[special] 调研完成：获取 {len(research.sources)} 条来源链接")
 
     spec_text = load_spec("specials")
@@ -186,7 +189,7 @@ def generate_special(
             p_lines.append("- 必查数据：" + "；".join(str(x) for x in active_planned["mustCheckData"]))
         planned_sources = active_planned.get("sources") or []
         if isinstance(planned_sources, list) and planned_sources:
-            p_lines.append("- 选题会已核一手来源（请优先直接引用并保留原链接与证据等级）：")
+            p_lines.append("- 选题会线索（仅能引用下方可读清单中的最终网址）：")
             for src in planned_sources:
                 if not isinstance(src, dict):
                     continue
@@ -231,7 +234,7 @@ def generate_special(
   - `formula`: `{{"t": "formula", "text": "公式或算式", "note": "口径说明"}}`
   - `steps`: `{{"t": "steps", "items": ["步骤/推演1", "..."]}}`
 - `module` 请对照下方课程提纲，填写最贴合的课程模块（格式如 `"课程模块二 · 2.2"`）。
-- `sources` 放 6–20 条，URL 必须来自下方检索来源清单。{planned_synth_block}
+- `sources` 放 6–20 条，必须逐字使用下方清单的最终网址，至少一手原件一条、本轮搜索一条，每条须能直接支持正文中的具体主张。{planned_synth_block}
 
 【课程提纲参考】
 {course_outline}
@@ -246,7 +249,8 @@ def generate_special(
 {research.text}
 
 【检索来源清单】
-{format_sources_for_prompt(research.sources, limit=40)}
+{format_sources_for_prompt(research.sources, limit=len(research.sources))}
+本次检索命中的最终链接（其余是重新取证的选题会线索）：{[u for u, r in evidence.items() if r["origin"] == "search"]}
 
 请直接输出 JSON 对象。"""
 
@@ -308,6 +312,8 @@ def generate_special(
         last_errs.extend(check_sources(doc.get("sources") or []))
         if materials:
             last_errs.extend(materials.errors({"articles": [dict(doc, slug=chosen_slug)]}))
+        if not last_errs:
+            last_errs.extend(special_evidence.verify(doc, evidence))
         if not last_errs:
             break
         print(f"[special] 第 {attempt + 1} 次校验失败：{last_errs[:4]}", file=sys.stderr)

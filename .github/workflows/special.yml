@@ -49,28 +49,36 @@ jobs:
           python-version: "3.12"
 
       - name: Install Python dependencies
-        run: python -m pip install --quiet --upgrade jsonschema
+        run: python -m pip install --quiet --upgrade jsonschema beautifulsoup4 pypdf
 
       - name: Generate special report and rebuild docs
+        env:
+          AIW_SPECIAL_AUDIT: ${{ runner.temp }}/special-audit.jsonl
+          SPECIAL_TOPIC: ${{ inputs.topic }}
+          SPECIAL_SLUG: ${{ inputs.slug }}
+          SPECIAL_DAY: ${{ inputs.day }}
         run: |
           ARGS=(special)
-          if [ -n "${{ inputs.topic }}" ]; then
-            ARGS+=(--topic "${{ inputs.topic }}")
-          fi
-          if [ -n "${{ inputs.slug }}" ]; then
-            ARGS+=(--slug "${{ inputs.slug }}")
-          fi
-          if [ -n "${{ inputs.day }}" ]; then
-            ARGS+=(--day "${{ inputs.day }}")
-          fi
+          if [[ -n "$SPECIAL_TOPIC" ]]; then ARGS+=(--topic "$SPECIAL_TOPIC"); fi
+          if [[ -n "$SPECIAL_SLUG" ]]; then ARGS+=(--slug "$SPECIAL_SLUG"); fi
+          if [[ -n "$SPECIAL_DAY" ]]; then ARGS+=(--day "$SPECIAL_DAY"); fi
           python3 -m scripts.gen.run "${ARGS[@]}"
+
+      - name: Save publication decision and evidence fingerprints
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: special-audit-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/special-audit.jsonl
+          if-no-files-found: ignore
+          retention-days: 30
 
       - name: Commit and push if changed
         id: push
         run: |
           git config user.name "AI商业周刊 自动采编"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data assets/blob docs
+          git add data/specials assets/blob docs
           if git diff --cached --quiet; then
             echo "没有新变化，跳过提交"
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -89,7 +97,7 @@ jobs:
           SPECIAL_FILE: ${{ steps.push.outputs.special_file }}
         run: |
           gh label create special-report --color 1D76DB --description "周三特别报道自动发布提醒" --force || true
-          python3 - "$SPECIAL_FILE" <<'PY' > /tmp/special_issue_meta.env
+          python3 - "$SPECIAL_FILE" <<'PY' > /tmp/special_issue_title
           import json, sys
           from pathlib import Path
           p = Path(sys.argv[1])
@@ -114,7 +122,7 @@ jobs:
           if deck:
               body += ["### 导语摘要", "", deck, ""]
           Path("/tmp/special_issue_body.md").write_text("\n".join(body), encoding="utf-8")
-          print(f'ISSUE_TITLE="特别报道已发布：{title}（{day}）"')
+          print(f"特别报道已发布：{title}（{day}）")
           PY
-          source /tmp/special_issue_meta.env
+          ISSUE_TITLE=$(cat /tmp/special_issue_title)
           gh issue create --title "$ISSUE_TITLE" --label special-report --assignee Hrvergilyogurt --body-file /tmp/special_issue_body.md

@@ -53,16 +53,27 @@ def load(name):
     return docs
 
 
+def special_date(doc):
+    data = doc["data"]
+    for value in (data.get("asOf"), data.get("day")):
+        match = re.search(r"(\d{4})[年-](\d{1,2})[月-](\d{1,2})日?", str(value))
+        if match:
+            return tuple(map(int, match.groups()))
+    return (0, 0, 0)
+
+
 def build_feed():
     feed = {}
     for name, (order, limit) in COLLECTIONS.items():
         docs = load(name)
         if order: docs.sort(key=lambda d: str(d["data"].get(order, "")), reverse=True)
+        if name == "specials" and len(docs) > limit:
+            docs.sort(key=special_date, reverse=True)
         feed[name] = docs[:limit] if limit else docs
     return feed
 
 
-def feed_files(feed):
+def feed_files(feed, blobs=None):
     """返回 (目录, {文件路径: 内容})。目录 feed.json 很小，每次打开都检查；数据文件按内容命名，可以一直缓存。"""
     files, names = {}, {}
     for name, docs in feed.items():
@@ -70,8 +81,9 @@ def feed_files(feed):
         path = f"feed/{name}.{hashlib.sha256(body.encode()).hexdigest()[:12]}.json"
         files[path] = body; names[name] = path
     latest = feed["briefs"][0]["data"].get("day", "") if feed["briefs"] else ""
-    rev = hashlib.sha256(json.dumps(names, sort_keys=True).encode()).hexdigest()[:16]
-    return {"rev": rev, "latest": latest, "files": names}, files
+    index = {"latest": latest, "files": names, "blobs": dict(sorted((blobs or {}).items()))}
+    index["rev"] = hashlib.sha256(json.dumps(index, sort_keys=True).encode()).hexdigest()[:16]
+    return index, files
 
 
 def script_json(obj):
@@ -172,11 +184,16 @@ def main():
     for pid, pname in pdf_names.items():
         if pid in blobs:
             blobs[pid] = f"pdf/{pname}"
-    index, files = feed_files(feed)
+    index, files = feed_files(feed, blobs)
     html = build_html(config, blobs); man = json.dumps(manifest(), ensure_ascii=False, indent=2)
     missing = sorted(referenced_blobs(SRC.read_text("utf-8"), feed) - set(blobs))
     if missing: warn(f"有 {len(missing)} 个网站文件还没下载，App 里会显示不出来：{' '.join(missing)}")
-    if OUT.exists(): shutil.rmtree(OUT)
+    # 监管看板直接维护在 docs/regulation；重建采编输出时保留它。
+    if OUT.exists():
+        for child in OUT.iterdir():
+            if child.name == "regulation": continue
+            if child.is_symlink() or not child.is_dir(): child.unlink()
+            else: shutil.rmtree(child)
     shutil.copytree(ASSETS / "icons", OUT / "icons")
     reading_site.build(OUT / "reading")
     if (ASSETS / "errata").exists():

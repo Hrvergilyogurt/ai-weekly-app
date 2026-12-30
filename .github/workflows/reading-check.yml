@@ -4,6 +4,14 @@ on:
     paths:
       - '.github/workflows/**'
       - 'scripts/reading/**'
+      - 'scripts/build.py'
+      - 'scripts/app/shim.js'
+      - 'source/site.html'
+      - 'scripts/verify_publication.py'
+      - 'scripts/sync_smoke.py'
+      - 'scripts/gen/gen_special.py'
+      - 'scripts/gen/special_*.py'
+      - 'tests/test_publication_sync.py'
       - 'data/reading/**'
       - 'scripts/gen/reading_class.py'
       - 'scripts/gen/gen_plan.py'
@@ -36,6 +44,12 @@ jobs:
         run: python -m unittest scripts.gen.render.tests.test_reading_class scripts.gen.render.tests.test_meeting_materials scripts.gen.render.tests.test_plan
       - name: Validate repository and rebuild the public site locally
         run: python -m scripts.gen.run build-check
+      - name: Verify rebuilt publication and reload an old tab in Chrome
+        run: |
+          git diff --exit-code --stat -- docs/feed.json docs/feed docs/index.html docs/sw.js docs/pdf docs/_blob docs/regulation
+          python -m scripts.verify_publication
+          python -m pip install --quiet playwright
+          python -m scripts.sync_smoke
       - name: Print an isolated sample issue and exercise lessons in Chrome
         run: python -m scripts.gen.render.tests.reading_smoke
       - name: Check editorial dependencies and read-only inputs
@@ -62,4 +76,36 @@ jobs:
           name: weekly-ci-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/weekly-ci.txt
           if-no-files-found: error
+          retention-days: 7
+
+  live-evidence:
+    if: github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[special-probe]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --quiet jsonschema beautifulsoup4 pypdf
+      - name: Run a public-source rehearsal without writing plans or articles
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+          GEMINI_PRO_MODEL: ${{ vars.GEMINI_PRO_MODEL || vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+          GEMINI_BASE_URL: ${{ vars.GEMINI_BASE_URL || '' }}
+          AIW_SPECIAL_AUDIT: ${{ runner.temp }}/special-audit.jsonl
+        run: |
+          python -m scripts.gen.special_probe
+          test -z "$(git status --porcelain --untracked-files=all -- data docs)"
+      - name: Save source fingerprints and decisions
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: special-probe-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/special-audit.jsonl
+          if-no-files-found: ignore
           retention-days: 7

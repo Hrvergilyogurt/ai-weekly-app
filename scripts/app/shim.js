@@ -11,7 +11,7 @@
   var SAVED_KEY = "aiw-feed-index";
   var REFRESH_MS = 15 * 60 * 1000;
   var BASE = location.pathname.replace(/[^\/]*$/, "");
-  var BLOBS = window.__aiwBlobs || {};
+  var BLOBS = window.__aiwBlobs = window.__aiwBlobs || {};
   var T0 = Date.now();
 
   /* ---------- 文件地址改写 ---------- */
@@ -20,7 +20,7 @@
     if (typeof u !== "string" || u.indexOf("/_blob/") < 0) return u;
     var m = BLOB_RE.exec(u);
     if (!m || (m[1] && m[1] !== location.host)) return u;
-    var target = BLOBS[m[2]] || m[2];
+    var target = Object.prototype.hasOwnProperty.call(BLOBS, m[2]) ? BLOBS[m[2]] : m[2];
     if (target.indexOf("pdf/") === 0) return BASE + "pdf/" + encodeURIComponent(target.slice(4)) + (m[3] || "");
     return BASE + "_blob/" + target + (m[3] || "");
   }
@@ -86,12 +86,21 @@
 
   function loadCol(name) {
     var file = index && index.files[name];
-    if (!file || loadedFile[name] === file) return Promise.resolve();
+    if (!file) return Promise.resolve();
+    if (loadedFile[name] === file) {
+      // 正文与目录分开下载。上次正文失败时，即使目录没变也要重新通知订阅方。
+      if (name === "issues" && data.issues.some(function (d) {
+        var x = d.data;
+        return x.contentAsset && !(x.articles || []).length && !(window.__aiwFull || {})[x.contentAsset];
+      })) changed(name);
+      return Promise.resolve();
+    }
     if (loading[name] && loading[name].file === file) return loading[name].p;
     var p = origFetch.call(window, file)
       .then(function (r) { if (!r.ok) throw new Error(file + " " + r.status); return r.json(); })
       .then(function (docs) {
         if (!index || index.files[name] !== file) return; // 期间目录又变了，用新的
+        if (!Array.isArray(docs)) throw new Error("bad collection " + name);
         var before = name === "briefs" ? latestDay() : "";
         data[name] = docs; loadedFile[name] = file; delete failedCol[name];
         changed(name);
@@ -109,7 +118,17 @@
   function useIndex(ix) {
     // 离线时拿到的可能是更早的目录，不能用旧数据盖住新数据
     if (index && (ix.latest || "") < (index.latest || "")) return;
-    if (index && index.rev === ix.rev) return;
+    // 先整体检查映射，再交付新目录。保留上一版映射，兼容还在阅读的旧文章。
+    if (ix.blobs) {
+      var ids = Object.keys(ix.blobs);
+      if (!ids.every(function (id) {
+        var file = ix.blobs[id];
+        return /^[A-Za-z0-9_-]{4,120}$/.test(id) && id !== "__proto__" &&
+          typeof file === "string" && /^(?:[A-Za-z0-9_-]+\.[a-zA-Z0-9]+|pdf\/[^/\\?#\x00-\x1f]+\.pdf)$/.test(file);
+      })) throw new Error("bad attachment map");
+      ids.forEach(function (id) { BLOBS[id] = ix.blobs[id]; });
+    }
+    // 同版本也重试未成功加载的集合，loadCol 会跳过已到齐的数据。
     index = ix; window.__aiwFeed = ix; store.set(SAVED_KEY, JSON.stringify(ix));
     var core = Object.keys(ix.files).filter(function (n) { return !LATER[n] || wanted[n] || have(n); });
     Promise.all(core.map(loadCol)).then(function () {
@@ -129,7 +148,7 @@
   try { saved = JSON.parse(store.get(SAVED_KEY) || "null"); } catch (e) {}
   var first = refresh();
   if (saved && saved.files) {
-    var useSaved = function () { if (!index) useIndex(saved); };
+    var useSaved = function () { if (!index) try { useIndex(saved); } catch (e) { /* 损坏的本地目录 */ } };
     setTimeout(useSaved, 1500); first.then(function () { if (indexFailed) useSaved(); });
   }
 
