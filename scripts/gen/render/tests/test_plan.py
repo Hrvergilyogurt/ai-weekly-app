@@ -438,6 +438,88 @@ class TestDownstreamIntegrationAndFallback(unittest.TestCase):
                 gen_special.generate_special(day_str="2026-12-16", dry_run=True)
                 self.assertIn("选定 1 个最值得写成深度", captured_prompts[-1])
 
+    def test_gen_special_retries_issue11_check_copy_and_normalizes_meta(self):
+        fake_res = SimpleNamespace(
+            text="调研文本",
+            sources=[SourceLink(title="GovInfo", url="https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm")],
+            queries=["S. 6088"],
+        )
+        real_plan_path = Path(__file__).resolve().parents[4] / "data" / "plans" / "2027-01-02.json"
+        real_plan = json.loads(real_plan_path.read_text("utf-8"))
+
+        def _make_doc(text: str, **overrides) -> dict:
+            d = self._fake_special_doc()
+            d.update(
+                day="2026-12-30",
+                asOf="2026年12月30日",
+                body=[{"t": "h", "text": "核心脉络"}, {"t": "p", "text": text}],
+                sources=[
+                    {
+                        "label": "GovInfo：S. 6088 送签稿（2026-12-21）",
+                        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+                        "level": "第三方可核实",
+                    }
+                ],
+            )
+            d.update(overrides)
+            return d
+
+        with tempfile.TemporaryDirectory() as td:
+            td_path = Path(td)
+            (td_path / "specials").mkdir()
+            (td_path / "briefs").mkdir()
+            (td_path / "plans").mkdir()
+            (td_path / "plans" / "2027-01-02.json").write_text(
+                json.dumps(real_plan, ensure_ascii=False), encoding="utf-8"
+            )
+
+            synth_prompts: list[str] = []
+            responses = [
+                _make_doc("S. 6088已生效，相关企业须立即遵从。", section="错误栏目", column="错误", minutes="15", tracker=""),
+                _make_doc("美国国会已于12月21日将 S. 6088 送交总统，截稿时未取得后续正式处置文件。", section="错误栏目", column="错误", minutes=14.6, tracker=""),
+            ]
+
+            def _fake_gen(prompt, **kwargs):
+                synth_prompts.append(prompt)
+                return responses[len(synth_prompts) - 1]
+
+            with (
+                mock.patch.object(common, "DATA_DIR", td_path),
+                mock.patch.object(gen_special, "DATA_DIR", td_path),
+                mock.patch.object(gen_special, "research_with_search", return_value=fake_res),
+                mock.patch.object(gen_special, "generate_json", side_effect=_fake_gen),
+            ):
+                slug, doc = gen_special.generate_special(day_str="2026-12-30", dry_run=True)
+
+            self.assertEqual(slug, "export-controls-and-compute-debt")
+            self.assertEqual(len(synth_prompts), 2)
+            self.assertIn("【第11期硬门禁措辞红线", synth_prompts[0])
+            self.assertIn("https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm", synth_prompts[0])
+            self.assertIn("法案处置未核", synth_prompts[1])
+            self.assertEqual(doc["section"], "特别报道 · 网站先发")
+            self.assertEqual(doc["column"], "特别报道")
+            self.assertEqual(doc["tracker"], "watch-compute-supply")
+            self.assertEqual(doc["minutes"], 15)
+
+            # All 4 attempts failing check_copy must raise RuntimeError and write nothing.
+            fail_prompts: list[str] = []
+
+            def _always_bad(prompt, **kwargs):
+                fail_prompts.append(prompt)
+                return _make_doc("S. 6088已生效，相关企业须立即遵从。")
+
+            with (
+                mock.patch.object(common, "DATA_DIR", td_path),
+                mock.patch.object(gen_special, "DATA_DIR", td_path),
+                mock.patch.object(gen_special, "research_with_search", return_value=fake_res),
+                mock.patch.object(gen_special, "generate_json", side_effect=_always_bad),
+            ):
+                with self.assertRaises(RuntimeError) as ctx:
+                    gen_special.generate_special(day_str="2026-12-30", dry_run=False)
+            self.assertEqual(len(fail_prompts), 4)
+            self.assertIn("法案处置未核", str(ctx.exception))
+            self.assertFalse((td_path / "specials" / "export-controls-and-compute-debt.json").exists())
+
     def test_gen_weekly_injects_plan_and_falls_back_cleanly(self):
         plan = _make_sample_plan(editorial_notes="重点核查新云私募信贷利差")
         formatted = gen_weekly._format_weekly_plan_guidance(plan)

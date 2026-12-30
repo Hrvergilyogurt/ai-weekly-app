@@ -184,9 +184,30 @@ def generate_special(
             p_lines.append("- 核心必答问题：" + "；".join(str(x) for x in active_planned["keyQuestions"]))
         if active_planned.get("mustCheckData"):
             p_lines.append("- 必查数据：" + "；".join(str(x) for x in active_planned["mustCheckData"]))
+        planned_sources = active_planned.get("sources") or []
+        if isinstance(planned_sources, list) and planned_sources:
+            p_lines.append("- 选题会已核一手来源（请优先直接引用并保留原链接与证据等级）：")
+            for src in planned_sources:
+                if not isinstance(src, dict):
+                    continue
+                s_label = str(src.get("label") or "").strip()
+                s_level = str(src.get("level") or "").strip()
+                s_url = str(src.get("url") or "").strip()
+                if s_url:
+                    p_lines.append(f"  * {s_label}〔{s_level}〕| {s_url}")
         planned_synth_block = "\n\n【本周选题会特别报道要求】\n" + "\n".join(p_lines)
     if plan_context_block:
         planned_synth_block += plan_context_block
+
+    issue11_redlines_block = ""
+    if issue11:
+        issue11_redlines_block = """
+
+【第11期硬门禁措辞红线（违者将退回重写）】
+- 严分 S. 6088 送签稿与现行 EAR §744.24：不得写“S. 6088/送签稿/新法规定/设定/明确 1,200 万汇总 TPP 门槛”；1,200 万汇总 TPP 门槛属现行 EAR §744.24，S. 6088 仅授权成法后 60 日内由商务部发布远程访问许可终规并另定汇总门槛。
+- 法案处置未核：不得写 S. 6088 或该法案“已签署/已成法/已生效/正式生效/自动生效/无签字成法/被否决/遭口袋否决”；只可写“美国国会已于 12 月 21 日将 S. 6088 送交总统，截稿时未取得后续正式处置文件”。
+- 平台交割未核：不得写 Character.AI 消费平台（2,470 万美元 / Smirks and Pangs）“已完成交割/已移交/已终止/自动终止”或“待签署书面令/销售令”；只可写“平台销售令已于 12 月 22 日签署（Disney 另案），截稿时尚未取得交割完成公告”。
+- 其他禁写口径：不得写“七年期 HBM 照付不议长约/合同”；不得写“266.56 亿元为最终成交价/合同总价/签约金额”（须标为报价加权推算）。"""
 
     synth_prompt = f"""请将下方深度调研资料写成《AI商业周刊》「特别报道 · 网站先发」的完整 JSON，并在顶层附带一个 `suggested_slug`（纯英文小写短词+连字符，如 `nvidia-rubin-compliance`；保存前程序会移除该临时字段）。
 
@@ -219,7 +240,7 @@ def generate_special(
 {spec_text[:2500]}
 
 【风格样例】
-{sample_str}
+{sample_str}{issue11_redlines_block}
 
 【调研资料】
 {research.text}
@@ -233,7 +254,7 @@ def generate_special(
     chosen_slug = slug or (str(active_planned.get("suggestedSlug") or "") if active_planned else "")
     last_errs: list[str] = []
 
-    for attempt in range(3):
+    for attempt in range(4):
         p_try = synth_prompt + (
             "\n\n【上次校验失败，请修正】\n" + "\n".join(f"- {e}" for e in last_errs) if attempt > 0 else ""
         )
@@ -247,11 +268,21 @@ def generate_special(
         doc["day"] = day_iso
         doc["asOf"] = date_cn
         doc["updatedAt"] = iso_bj()
-        doc.setdefault("section", "特别报道 · 网站先发")
-        doc.setdefault("column", "特别报道")
+        doc["section"] = "特别报道 · 网站先发"
+        if doc.get("column") not in ("特别报道", "科技前沿"):
+            doc["column"] = "特别报道"
         doc.setdefault("issueLabel", "网站先发")
         if active_planned and active_planned.get("tracker") and not doc.get("tracker"):
             doc["tracker"] = str(active_planned["tracker"])
+        elif not doc.get("tracker"):
+            doc.pop("tracker", None)
+        mins = doc.get("minutes")
+        if isinstance(mins, bool):
+            doc.pop("minutes", None)
+        elif isinstance(mins, (int, float)):
+            doc["minutes"] = max(1, min(119, int(round(mins))))
+        elif isinstance(mins, str) and re.fullmatch(r"\s*\d+(?:\.\d+)?\s*", mins):
+            doc["minutes"] = max(1, min(119, int(round(float(mins.strip())))))
 
         # 清理不支持的 block 类型
         cleaned_body = []
@@ -267,9 +298,13 @@ def generate_special(
             if isinstance(s, dict) and s.get("url"):
                 s["url"] = normalize_url_https(s["url"])
 
+        last_errs = []
         if issue11:
-            check_copy(doc)
-        last_errs = validate_against_schema("specials", doc)
+            try:
+                check_copy(doc)
+            except ValueError as exc:
+                last_errs.append(str(exc))
+        last_errs.extend(validate_against_schema("specials", doc))
         last_errs.extend(check_sources(doc.get("sources") or []))
         if materials:
             last_errs.extend(materials.errors({"articles": [dict(doc, slug=chosen_slug)]}))
@@ -279,6 +314,8 @@ def generate_special(
 
     if last_errs:
         raise RuntimeError("特别报道校验失败: " + "; ".join(last_errs[:5]))
+    if issue11:
+        check_copy(doc)
 
     out_path = DATA_DIR / "specials" / f"{chosen_slug}.json"
     if dry_run:
