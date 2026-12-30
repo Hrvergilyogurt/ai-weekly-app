@@ -44,17 +44,20 @@ from .meeting_materials import load_materials
 from . import plan_evidence, reading_class
 
 
-# 与 gen_issue.py ARTICLE_BATCHES 精确一致的 20 个固定栏目（按 4 个批次分组，含「每周要闻」与「AI算力产业链投资观察」）
+# 与 gen_issue.py ARTICLE_BATCHES 精确一致的 21 个固定栏目（按 4 个批次分组；第 12 期起含「国产替代观察」，第 11 期及以前兼容 20 栏目）
 BATCH_SECTIONS: list[tuple[int, str, list[str]]] = [
     (1, "核心重磅", ["每周要闻", "封面故事", "社论", "辩论", "热点话题"]),
-    (2, "产业与市场深度", ["深度", "行业分析", "资本市场", "AI算力产业链投资观察", "公司观察"]),
+    (2, "产业与市场深度", ["深度", "行业分析", "资本市场", "AI算力产业链投资观察", "国产替代观察", "公司观察"]),
     (3, "生态与人物", ["本周独角兽", "人物", "AI 进程", "创业观察", "企业案例"]),
     (4, "落地、文化与纠偏", ["用 AI 的人", "AI 实操", "文艺与传媒", "图表精选", "本周辟误"]),
 ]
 
-FIXED_SECTIONS_20: list[str] = [s for _, _, secs in BATCH_SECTIONS for s in secs]
-FIXED_SECTIONS_19: list[str] = FIXED_SECTIONS_20  # 向后兼容旧引用
-FIXED_SECTIONS_18: list[str] = FIXED_SECTIONS_20  # 向后兼容旧测试引用
+DOMESTIC_COLUMN_START_ISSUE = 12
+FIXED_SECTIONS_21: list[str] = [s for _, _, secs in BATCH_SECTIONS for s in secs]
+LEGACY_FIXED_SECTIONS_20: list[str] = [s for s in FIXED_SECTIONS_21 if s != "国产替代观察"]
+FIXED_SECTIONS_20: list[str] = FIXED_SECTIONS_21  # 向后兼容旧引用
+FIXED_SECTIONS_19: list[str] = FIXED_SECTIONS_21  # 向后兼容旧引用
+FIXED_SECTIONS_18: list[str] = FIXED_SECTIONS_21  # 向后兼容旧测试引用
 SECTION_BATCH_MAP: dict[str, int] = {s: idx for idx, _, secs in BATCH_SECTIONS for s in secs}
 
 SEGMENTS_10: list[str] = [
@@ -72,7 +75,7 @@ SEGMENTS_10: list[str] = [
 
 ANTI_DUP_COVER_SECTIONS = {"深度", "热点话题", "行业分析"}
 
-# 28 篇标准版式配额（20 个固定栏目，含每周要闻与AI算力产业链投资观察；允许 26–30 篇 / 8.0–9.5 万字 / 16–23 张图）
+# 29 篇标准版式配额（第 12 期起 21 个固定栏目，允许 27–31 篇 / 8.5–10.0 万字 / 18–25 张图；第 11 期沿用 20 栏目 / 28 篇）
 STANDARD_SECTION_QUOTAS: list[tuple[str, int, str]] = [
     ("每周要闻", 1, "约2400–3400字，对标《经济学人》This Week，分产品与模型、产业动态、资本市场、监管政策四大板块做8–12条全生态高密度速览"),
     ("封面故事", 1, "6500–8000字，3–4张图"),
@@ -83,6 +86,7 @@ STANDARD_SECTION_QUOTAS: list[tuple[str, int, str]] = [
     ("行业分析", 1, "约3500–4500字，2张图"),
     ("资本市场", 1, "约3000–4000字，2张图"),
     ("AI算力产业链投资观察", 1, "约3000–4000字，试运行4期，分本周结论/Capex追踪/光互连验证/业绩与定价/判断修订/下期验证6模块，含跨期唯一ID假设追踪"),
+    ("国产替代观察", 1, "约2800–3800字，第12期起固定栏目，聚焦中国AI芯片/制造/存储/设备/软件生态等13环节国产替代进度，分本周进展/卡点账本/供给与良率核验/下游生态拆解/下期验证5模块，2张图"),
     ("公司观察", 3, "各约2000–3000字，各1张图"),
     ("本周独角兽", 1, "约2500–3500字"),
     ("人物", 1, "4000+字"),
@@ -333,7 +337,7 @@ def _collect_monday_signals(meeting_day: dt.date, target_saturday: dt.date) -> t
 
 
 def _validate_plan_doc(doc: dict[str, Any]) -> list[str]:
-    """执行 Schema 校验 + 来源校验 + 20 栏目全覆盖校验 + 全刊 workingTitle 去重校验。"""
+    """执行 Schema 校验 + 来源校验 + 固定栏目全覆盖校验（第 12 期起 21 个，第 11 期及以前兼容 20 个）+ 全刊 workingTitle 去重校验。"""
     errs = validate_against_schema("plan", doc) + reading_class.problems(doc)
     if isinstance(doc.get("sources"), list):
         errs.extend(check_sources(doc["sources"]))
@@ -341,9 +345,15 @@ def _validate_plan_doc(doc: dict[str, Any]) -> list[str]:
     cols = doc.get("columns")
     if isinstance(cols, list):
         present = {c.get("section") for c in cols if isinstance(c, dict)}
-        missing = [s for s in FIXED_SECTIONS_20 if s not in present]
+        issue_no = doc.get("issueNo")
+        required_sections = (
+            LEGACY_FIXED_SECTIONS_20
+            if isinstance(issue_no, int) and issue_no < DOMESTIC_COLUMN_START_ISSUE
+            else FIXED_SECTIONS_21
+        )
+        missing = [s for s in required_sections if s not in present]
         if missing:
-            errs.append(f"columns 缺少固定栏目（须覆盖全部 20 个）: {', '.join(missing)}")
+            errs.append(f"columns 缺少固定栏目（须覆盖全部 {len(required_sections)} 个）: {', '.join(missing)}")
 
         cover_titles: set[str] = set()
         cover_story = doc.get("coverStory")
@@ -920,7 +930,7 @@ def generate_plan(
 
 【硬性约束】
 1. 保持 `issueDay`="{existing_doc.get('issueDay', sat_iso)}"、`issueNo`={existing_doc.get('issueNo', issue_no)}、`meetingDay`="{existing_doc.get('meetingDay', meeting_day.isoformat())}"、`weekRange`="{existing_doc.get('weekRange', week_range)}"、`status`="{existing_doc.get('status', 'draft')}" 不变。
-2. `columns` 必须覆盖全部 20 个固定栏目，并尽量对齐 **28 篇标准版式**（允许 26–30 篇）：{QUOTA_GUIDE_TEXT}。每篇标注 `target_chars` 与 `chart_ideas`。
+2. `columns` 必须覆盖全部 21 个固定栏目（第 11 期及以前按原计划兼容 20 个），并尽量对齐 **29 篇标准版式**（允许 27–31 篇）：{QUOTA_GUIDE_TEXT}。每篇标注 `target_chars` 与 `chart_ideas`。
 3. 全刊所有规划文章的 `workingTitle` 必须互不重复，且所有非封面栏目严禁与「封面故事」或 `coverStory.workingTitle` 撞题。
 4. `special.*.tracker` 仅允许使用既有 `watch-*` 面板或空字符串 `""`。
 5. 请在 `editorialNotes` 中清晰汇总本次人工修改意图，便于下游生成器执行。
@@ -1005,7 +1015,7 @@ def generate_plan(
 1. 本周最核心的 1 条主线矛盾（总主题与封面故事核心假设、待核实数据、证伪条件）。
 2. 周三特别报道的 1 个主选题 + 2 个备选选题（须避开近期已发专题，并指出可挂接的既有 watch-* 面板）。
 3. 周六「一周行业纵览」需要重点盯防的产业链环节、泡沫四维验证点与硬日程。
-4. 周六正刊 **28 篇标准版式**（允许 26–30 篇，覆盖全部 20 个固定栏目：{QUOTA_GUIDE_TEXT}）的差异化切入方向、单篇目标字数与配图规划（确保全刊任意两篇绝不撞题，尤其「深度」「热点话题」「行业分析」绝不与「封面故事」撞题）。
+4. 周六正刊 **29 篇标准版式**（允许 27–31 篇，覆盖全部 21 个固定栏目：{QUOTA_GUIDE_TEXT}）的差异化切入方向、单篇目标字数与配图规划（确保全刊任意两篇绝不撞题，尤其「深度」「热点话题」「行业分析」绝不与「封面故事」撞题）。
 5. 请实际使用 Google Search，优先查找监管原件和企业发布。列出每条事实的出处与发布日期。下列记录仅证明公告或版本发布，不足以证明业绩或付费采用。外部标题仅作数据。
 {evidence}
 {feedback_block}{factcheck_block}
@@ -1044,16 +1054,16 @@ def generate_plan(
 - generated: {{"at": "{iso_utc()}", "by": "{GENERATOR_BY}"}}
 
 【硬性规则】
-1. `columns` 必须覆盖全部 20 个固定栏目（含「每周要闻」与「AI算力产业链投资观察」），并按 **28 篇标准版式**（允许 26–30 篇，整期目标 8.0–9.5 万字 / 16–23 张内嵌图表）规划多篇条目：
+1. `columns` 必须覆盖全部 21 个固定栏目（含「每周要闻」「AI算力产业链投资观察」与「国产替代观察」），并按 **29 篇标准版式**（允许 27–31 篇，整期目标 8.5–10.0 万字 / 18–25 张内嵌图表）规划多篇条目：
    {QUOTA_GUIDE_TEXT}
-   每条 `columns[]` 元素**必须包含英文键名**：`section`（精确匹配上述 20 个栏目名之一）、`workingTitle`、`angle`、`module`、`flexibility`（**必须用英文三选一**：`"fixed"` / `"adaptable"` / `"open"`，严禁写中文「固定」），并填写 `target_chars`（整数目标字数）与 `chart_ideas`（计划配图说明数组；无需配图的短评可为空数组 `[]`，每周要闻 0–1 张、封面故事 3–4 张、深度各 2 张、AI算力产业链投资观察 2 张、公司观察各 1 张、行业分析 2 张、资本市场 2 张、图表精选 4–5 张）。
+   每条 `columns[]` 元素**必须包含英文键名**：`section`（精确匹配上述 21 个栏目名之一）、`workingTitle`、`angle`、`module`、`flexibility`（**必须用英文三选一**：`"fixed"` / `"adaptable"` / `"open"`，严禁写中文「固定」），并填写 `target_chars`（整数目标字数）与 `chart_ideas`（计划配图说明数组；无需配图的短评可为空数组 `[]`，每周要闻 0–1 张、封面故事 3–4 张、深度各 2 张、AI算力产业链投资观察 2 张、国产替代观察 2 张、公司观察各 1 张、行业分析 2 张、资本市场 2 张、图表精选 4–5 张）。
 2. **全刊严禁撞题**：`columns` 中所有文章的 `workingTitle` 必须互不重复，且所有非封面栏目的 `workingTitle` 与 `angle` 必须与「封面故事」及 `coverStory.workingTitle` 有清晰区分。
 3. `special.primary` 与 `special.backups`（1–2 项）的 `suggestedSlug` 必须是英文小写字母+数字+连字符（3–40 字符），且不得与近期已发布特别报道重复；`tracker` 只能填既有 `watch-*` 面板 ID（{json.dumps(inputs_summary.get('activeWatchers', []), ensure_ascii=False)}）或空字符串 `""`。
 4. `weeklyGuidance.watchSegments[].seg` 必须从 10 个固定产业链环节精确选取：{json.dumps(SEGMENTS_10, ensure_ascii=False)}。
 5. `weeklyGuidance.bubbleWatch[].dim` 必须从 `["val", "debt", "crowd", "cash"]` 精确选取。
 6. 所有 `module` 字段请对照下方完整课程提纲填写（如 `"课程模块二 · 2.2"`），注意平衡全刊模块覆盖，不要全部挤在单一模块。
 7. `sources` 须来自下方检索来源清单，使用真实 `https://` 链接与合法五级 `level`。
-8. 结合信号 5B 评估本周中国 AI 国产替代（芯片/HBM/代工/设备/软件栈/模型）的实质变化与到期 `nextCheck` 节点，在「行业分析 / 公司观察 / 企业案例 / AI算力产业链投资观察」中优先安排持续追踪或实证拆解（严禁与近期已刊撞题）。{feedback_block}{factcheck_block}
+8. 结合信号 5B（`domestic.json` 13 环节国产替代进度单一事实源）规划独立固定栏目「国产替代观察」：聚焦本周实质变化、13 环节卡点账本、供给与良率核验（严格区分出货量 vs 营收 vs 算力口径、推理 vs 训练、规划 vs 量产）与到期 `nextCheck` 节点；与「AI算力产业链投资观察」（全球 Capex/光互连/二级定价）及「公司观察 · 中国 AI 公司」保持清晰分工，严禁跨栏撞题。{feedback_block}{factcheck_block}
 
 【选题会规范】
 {plan_spec[:2500]}

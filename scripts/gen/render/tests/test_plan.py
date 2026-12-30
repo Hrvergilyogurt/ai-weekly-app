@@ -640,7 +640,7 @@ class TestMultiArticle28Layout(unittest.TestCase):
                 elif sec == "公司观察":
                     t_chars = 2400
                     charts = [f"{sec}{k}-收入增速图"]
-                elif sec in ("行业分析", "资本市场", "AI算力产业链投资观察"):
+                elif sec in ("行业分析", "资本市场", "AI算力产业链投资观察", "国产替代观察"):
                     t_chars = 3800
                     charts = [f"{sec}-图1", f"{sec}-图2"]
                 elif sec == "图表精选":
@@ -671,22 +671,25 @@ class TestMultiArticle28Layout(unittest.TestCase):
 
     def test_28_article_plan_validates_and_renders_totals_chars_and_charts(self):
         plan = self._make_28_article_plan()
-        self.assertEqual(len(plan["columns"]), 28)
+        self.assertEqual(len(plan["columns"]), 29)
         self.assertEqual(common.validate_against_schema("plan", plan), [])
         self.assertEqual(gen_plan._validate_plan_doc(plan), [])
 
         md = gen_plan.render_plan_markdown(plan)
-        self.assertIn("共 **28** 篇", md)
+        self.assertIn("共 **29** 篇", md)
         self.assertIn("总目标字数约", md)
-        self.assertIn("规划配图 **20** 张", md)
+        self.assertIn("规划配图 **22** 张", md)
         self.assertIn("7,200", md)
         self.assertIn("北美算力GW需求曲线", md)
 
-        # format_plan_summary for Batch 2 includes both 深度 articles and all 3 公司观察 articles with target_chars & chart_ideas
-        batch2_summary = common.format_plan_summary(plan, sections=["深度", "行业分析", "资本市场", "公司观察", "AI算力产业链投资观察"])
-        self.assertIn("共 8 篇", batch2_summary)
+        # format_plan_summary for Batch 2 includes both 深度 articles, 国产替代观察, and all 3 公司观察 articles
+        batch2_summary = common.format_plan_summary(
+            plan, sections=["深度", "行业分析", "资本市场", "公司观察", "AI算力产业链投资观察", "国产替代观察"]
+        )
+        self.assertIn("共 9 篇", batch2_summary)
         self.assertIn("深度第1篇独立测试标题", batch2_summary)
         self.assertIn("深度第2篇独立测试标题", batch2_summary)
+        self.assertIn("国产替代观察第1篇独立测试标题", batch2_summary)
         self.assertIn("公司观察第3篇独立测试标题", batch2_summary)
         self.assertIn("目标约5000字", batch2_summary)
         self.assertIn("配图规划(2张)", batch2_summary)
@@ -761,9 +764,110 @@ class TestMultiArticle28Layout(unittest.TestCase):
                 self.assertIn("目标约7200字", section_prompt("封面故事"))
                 self.assertIn("北美算力GW需求曲线", section_prompt("封面故事"))
                 self.assertIn("AI算力产业链投资观察第1篇", section_prompt("AI算力产业链投资观察"))
+                self.assertIn("国产替代观察第1篇", section_prompt("国产替代观察"))
+                self.assertIn("国产替代进度", section_prompt("国产替代观察"))
                 batch3_prompt = section_prompt("企业案例")
                 self.assertIn("企业案例第1篇独立测试标题", batch3_prompt)
                 self.assertIn("企业案例第2篇独立测试标题", batch3_prompt)
+
+    def test_validate_plan_doc_domestic_column_rollout_boundary(self):
+        legacy_plan = self._make_28_article_plan()
+        legacy_plan["issueNo"] = 11
+        legacy_plan["issueDay"] = "2027-01-02"
+        legacy_plan["columns"] = [c for c in legacy_plan["columns"] if c["section"] != "国产替代观察"]
+        self.assertEqual(len(legacy_plan["columns"]), 28)
+        self.assertEqual(gen_plan._validate_plan_doc(legacy_plan), [])
+
+        issue12_plan = copy.deepcopy(legacy_plan)
+        issue12_plan["issueNo"] = 12
+        issue12_plan["issueDay"] = "2027-01-09"
+        errs = gen_plan._validate_plan_doc(issue12_plan)
+        self.assertTrue(any("国产替代观察" in e for e in errs))
+
+    def test_gen_issue_preserves_locked_issue11_28_articles(self):
+        base_plan = self._make_28_article_plan()
+        fake_res = SimpleNamespace(
+            text="调研文本",
+            sources=[SourceLink(title="Reuters", url="https://www.reuters.com/technology/test-rollout")],
+            queries=["test"],
+        )
+
+        def _make_fake_gen(active_batches):
+            calls = []
+
+            def _fake_gen_json(prompt, **kwargs):
+                calls.append(prompt)
+                if len(calls) == 1:
+                    return {
+                        "theme": base_plan["theme"],
+                        "front": {"title": "卷首语", "byline": "编者", "paras": ["测试正文。"], "figures": []},
+                    }
+                batch_idx = len(calls) - 2
+                _, sec_pairs = active_batches[batch_idx]
+                return {
+                    "articles": [
+                        {
+                            "section": s,
+                            "column": c,
+                            "title": f"{s}输出标题",
+                            "deck": "导语",
+                            "byline": "本刊产业组",
+                            "minutes": 5,
+                            "module": "课程模块一 · 1.1",
+                            "body": [{"t": "p", "text": "正文。"}],
+                            "sources": [
+                                {
+                                    "label": "路透社：测试（2027-01-02）",
+                                    "url": "https://www.reuters.com/technology/test-rollout",
+                                    "level": "媒体转述",
+                                }
+                            ],
+                        }
+                        for s, c in sec_pairs
+                    ]
+                }
+
+            return _fake_gen_json
+
+        # Issue 11 locked 20-section plan keeps 28 articles (skips 国产替代观察)
+        plan11 = copy.deepcopy(base_plan)
+        plan11["issueNo"] = 11
+        plan11["issueDay"] = "2027-01-02"
+        plan11["status"] = "locked"
+        plan11["columns"] = [c for c in plan11["columns"] if c["section"] != "国产替代观察"]
+        batches11 = [b for b in gen_issue.ARTICLE_BATCHES if not all(s == "国产替代观察" for s, _ in b[1])]
+
+        # Issue 12 plan runs all 18 batches / 29 articles
+        plan12 = copy.deepcopy(base_plan)
+        plan12["issueNo"] = 12
+        plan12["issueDay"] = "2027-01-09"
+
+        with tempfile.TemporaryDirectory() as td:
+            td_path = Path(td)
+            for sub in ("briefs", "dcharts", "weekly", "specials", "issues", "plans"):
+                (td_path / sub).mkdir()
+            (td_path / "plans" / "2027-01-02.json").write_text(json.dumps(plan11, ensure_ascii=False), encoding="utf-8")
+            (td_path / "plans" / "2027-01-09.json").write_text(json.dumps(plan12, ensure_ascii=False), encoding="utf-8")
+
+            with (
+                mock.patch.object(common, "DATA_DIR", td_path),
+                mock.patch.object(gen_issue, "DATA_DIR", td_path),
+                mock.patch.object(gen_issue, "research_with_search", return_value=fake_res),
+                mock.patch.object(gen_issue, "generate_json", side_effect=_make_fake_gen(batches11)),
+            ):
+                doc11 = gen_issue.generate_issue("2027-01-02", dry_run=True, skip_pdf=True)
+                self.assertEqual(len(doc11["articles"]), 28)
+                self.assertFalse(any(a["section"] == "国产替代观察" for a in doc11["articles"]))
+
+            with (
+                mock.patch.object(common, "DATA_DIR", td_path),
+                mock.patch.object(gen_issue, "DATA_DIR", td_path),
+                mock.patch.object(gen_issue, "research_with_search", return_value=fake_res),
+                mock.patch.object(gen_issue, "generate_json", side_effect=_make_fake_gen(gen_issue.ARTICLE_BATCHES)),
+            ):
+                doc12 = gen_issue.generate_issue("2027-01-09", dry_run=True, skip_pdf=True)
+                self.assertEqual(len(doc12["articles"]), 29)
+                self.assertTrue(any(a["section"] == "国产替代观察" for a in doc12["articles"]))
 
 
 class TestHardeningAndWorkflowSafety(unittest.TestCase):

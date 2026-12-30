@@ -54,8 +54,8 @@ from .render.svg_sanitize import sanitize_svg
 from .render.svgchart import render as render_svg_chart
 
 
-# 28 篇标准周刊版式（20 个固定栏目，含「每周要闻」和「AI算力产业链投资观察」：72–92 页、8.0–9.5 万字、16–23 张内嵌 SVG 图表）
-# 拆分为 17 个高聚焦写作批次，支持 4 线程并发 + 逐批独立联网深搜，避免打包压缩。
+# 29 篇标准周刊版式（第 12 期起 21 个固定栏目，含「每周要闻」「AI算力产业链投资观察」与「国产替代观察」：76–96 页、8.5–10.0 万字、18–25 张内嵌 SVG 图表；第 11 期兼容锁定 28 篇）
+# 拆分为 18 个高聚焦写作批次，支持 4 线程并发 + 逐批独立联网深搜，避免打包压缩。
 ARTICLE_BATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     (
         "每周要闻（1 篇 2400–3400 字，对标《经济学人》This Week，分产品模型/产业动态/资本市场/监管政策 4 板块做 8–12 条全生态速览）",
@@ -106,6 +106,10 @@ ARTICLE_BATCHES: list[tuple[str, list[tuple[str, str]]]] = [
             ("公司观察", "公司观察 · 中国 AI 公司"),
             ("AI算力产业链投资观察", "产业与资本 · 投资观察"),
         ],
+    ),
+    (
+        "国产替代观察（1 篇 2800–3800 字 + 2 张图，聚焦中国 AI 芯片/制造/存储/设备/软件生态 13 环节进展、卡点账本与下期验证）",
+        [("国产替代观察", "中国 AI · 国产替代观察")],
     ),
     (
         "本周独角兽 + 创业观察（各 2500–3500 字 + 1 张图）",
@@ -166,6 +170,7 @@ SECTION_TARGETS: dict[str, dict[str, int]] = {
     "深度": {"min_chars": 3800, "target_chars": 5000, "min_blocks": 22, "max_blocks": 34, "charts": 3, "sources": 16},
     "公司观察": {"min_chars": 1700, "target_chars": 2300, "min_blocks": 13, "max_blocks": 22, "charts": 1, "sources": 7},
     "AI算力产业链投资观察": {"min_chars": 2800, "target_chars": 3600, "min_blocks": 16, "max_blocks": 26, "charts": 2, "sources": 10},
+    "国产替代观察": {"min_chars": 2600, "target_chars": 3400, "min_blocks": 15, "max_blocks": 26, "charts": 2, "sources": 10},
     "本周独角兽": {"min_chars": 2600, "target_chars": 3400, "min_blocks": 18, "max_blocks": 28, "charts": 2, "sources": 6},
     "人物": {"min_chars": 3400, "target_chars": 4400, "min_blocks": 20, "max_blocks": 30, "charts": 2, "sources": 12},
     "行业分析": {"min_chars": 3800, "target_chars": 4800, "min_blocks": 22, "max_blocks": 34, "charts": 3, "sources": 16},
@@ -1672,10 +1677,25 @@ def _write_one_batch(
             except Exception as exc:
                 print(f"[issue] 警告：读取算力监测面板失败，已跳过注入（{exc}）", file=sys.stderr)
 
-    domestic_sections = {"每周要闻", "AI算力产业链投资观察", "行业分析", "公司观察", "企业案例"}
+    if any(s == "国产替代观察" for s, _ in sec_pairs):
+        dchart_note += (
+            "\n【「国产替代观察」栏目专属体例（第 12 期起固定栏目，2,800–3,800 字，2 张图）】"
+            "聚焦中国 AI 芯片/先进制造/存储与 HBM/设备材料/先进封装/互连与软件生态等 13 环节的国产替代实证进度，按五大模块（`h` 小标题）组织："
+            "01 本周进展与核心变化（3–5 项实质变化及其对产业链约束的含义）；"
+            "02 13 环节状态与卡点账本（含结构化 `table`，对照芯片/代工/HBM/设备/封装/软件生态当前阶段与主要瓶颈）；"
+            "03 供给、良率与产能核验（严守五级证据阶梯：规划→送样认证→正式订单→实际出货验收→收入毛利现金流；严格区分出货量 vs 营收 vs 算力口径、推理 vs 训练、规划 vs 量产、海外转述 vs 企业/官方披露，绝不跨阶外推）；"
+            "04 下游采用与生态迁移拆解（云厂、大模型团队与算子/框架/互联适配的真实进度、切换摩擦与替代边界）；"
+            "05 下期验证节点（未来 1–4 周关键里程碑、待核实数据与反证条件）。"
+            "与「AI算力产业链投资观察」（全球 Capex/光互连/二级定价）及「公司观察 · 中国 AI 公司」（单家公司商业深挖）保持清晰边界，避免跨栏撞题。"
+            "请在 `related` 中务必包含 "
+            '{"view": "domestic", "label": "国产替代进度"}。'
+        )
+
+    domestic_sections = {"每周要闻", "AI算力产业链投资观察", "国产替代观察", "行业分析", "公司观察", "企业案例"}
     if any(s in domestic_sections for s, _ in sec_pairs):
         from .gen_domestic import load_domestic_summary
-        dom_summary = load_domestic_summary(DATA_DIR, max_events=6)
+        max_dom_events = 10 if any(s == "国产替代观察" for s, _ in sec_pairs) else 6
+        dom_summary = load_domestic_summary(DATA_DIR, max_events=max_dom_events)
         if dom_summary:
             dchart_note += (
                 "\n" + dom_summary + "\n"
@@ -1873,7 +1893,19 @@ def generate_issue(
                 cleaned_front_figs.append(fg)
         front["figures"] = cleaned_front_figs
 
-    # 第二步：4 线程并发撰写 17 个高聚焦批次（共 28 篇）
+    # 第二步：4 线程并发撰写 18 个高聚焦批次（共 29 篇；第 11 期已锁定为 28 篇时跳过「国产替代观察」）
+    omit_domestic = (
+        isinstance(editorial_plan, dict)
+        and editorial_plan.get("issueDay") == "2027-01-02"
+        and not any(
+            isinstance(c, dict) and c.get("section") == "国产替代观察"
+            for c in (editorial_plan.get("columns") or [])
+        )
+    )
+    active_batches = [
+        b for b in ARTICLE_BATCHES
+        if not (omit_domestic and all(s == "国产替代观察" for s, _ in b[1]))
+    ]
     batch_results: dict[int, list[dict[str, Any]]] = {}
     max_workers = 1 if dry_run else 4
     do_batch_search = not dry_run
@@ -1898,7 +1930,7 @@ def generate_issue(
                 issue_spec=issue_spec,
                 do_batch_search=do_batch_search,
             )
-            for bidx, (bname, spairs) in enumerate(ARTICLE_BATCHES)
+            for bidx, (bname, spairs) in enumerate(active_batches)
         ]
         for fut in futs:
             bidx, arts = fut.result()
@@ -1919,7 +1951,7 @@ def generate_issue(
 
     articles: list[dict[str, Any]] = []
     art_idx = 1
-    for bidx, (_, spairs) in enumerate(ARTICLE_BATCHES):
+    for bidx, (_, spairs) in enumerate(active_batches):
         batch_arts = batch_results.get(bidx) or []
         for pos, art in enumerate(batch_arts):
             exp_sec, exp_col = spairs[min(pos, len(spairs) - 1)]

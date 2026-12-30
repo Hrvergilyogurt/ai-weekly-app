@@ -51,6 +51,7 @@ PRECHART_SLOTS: list[tuple[str, int, str]] = [
     ("行业分析", 2, "全链体检结构图或容量转化漏斗（建议 funnel_split / relay / stacked_hbar）"),
     ("资本市场", 2, "二级市场估值、信用利差或发债压力测试图（建议 prop_blocks / column / dumbbell）"),
     ("AI算力产业链投资观察", 2, "Capex 执行与光互连证据阶梯图 + 业绩定价对照图（建议 infographic / dumbbell）"),
+    ("国产替代观察", 2, "13 环节国产替代进度/瓶颈对照图 + 关键产能/份额/财务验证图（建议 hbar / dumbbell / funnel_split）"),
     ("公司观察", 3, "3 家重点公司各配 1 张核心财务/业务对比图"),
     ("本周独角兽", 1, "独角兽估值/收入或赛道对比图"),
     ("人物", 2, "人物关键指标大数字卡（bignum）+ 关键财务/订单对照（hbar）"),
@@ -196,8 +197,17 @@ def generate_precharts(
     sources_text = format_sources_for_prompt(research.sources, limit=50)
 
     # 分 2 批生成全刊图表 spec，确保数量充足且字段精确
-    half = len(PRECHART_SLOTS) // 2
-    slot_groups = [PRECHART_SLOTS[:half], PRECHART_SLOTS[half:]]
+    omit_domestic = (
+        sat_iso == "2027-01-02"
+        and isinstance(editorial_plan, dict)
+        and not any(
+            isinstance(c, dict) and c.get("section") == "国产替代观察"
+            for c in (editorial_plan.get("columns") or [])
+        )
+    )
+    active_slots = [slot for slot in PRECHART_SLOTS if not (omit_domestic and slot[0] == "国产替代观察")]
+    half = len(active_slots) // 2
+    slot_groups = [active_slots[:half], active_slots[half:]]
     verified_charts: list[dict[str, Any]] = []
     chart_seq = 1
 
