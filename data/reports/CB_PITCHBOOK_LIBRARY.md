@@ -1,6 +1,6 @@
 # CB Insights & PitchBook AI 研报资料库
 
-> **数据截点**：2026-12-28｜**总收录**：17 份（CB Insights 9 份、PitchBook 8 份）｜**已入选题池/成稿**：7 份
+> **数据截点**：2026-12-30｜**总收录**：17 份（CB Insights 9 份、PitchBook 8 份）｜**已入选题池/成稿**：7 份
 > **在线交互检索看板**：https://hrvergilyogurt.github.io/ai-weekly-app/research-library/
 > **单一事实源**：`data/reports/cb_pitchbook.json`（每周三 08:30 与每周日 20:30 北京时间自动巡检；禁止绕过订阅墙，未读全文一律标注「仅录公开摘要」）。
 

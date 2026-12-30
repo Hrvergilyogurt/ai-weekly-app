@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 28 日 02:09",
+  "asOf": "北京时间 2026 年 12 月 30 日 14:58",
   "groups": [
     {
       "id": "events",
@@ -280,5 +280,5 @@
   "note": "每周三 08:30 与每周日 20:30（北京时间）由 scripts/gen/gen_reports.py 例行更新，已纳入 WEEKLY_MANAGED_WATCHES。完整检索与指标筛选请访问 https://hrvergilyogurt.github.io/ai-weekly-app/research-library/",
   "special": "vc-ai-reports-tracker",
   "title": "关键节点监测：CB Insights 与 PitchBook AI 研报",
-  "updatedAt": "2026-12-28T02:09:45+08:00"
+  "updatedAt": "2026-12-30T14:58:09+08:00"
 }

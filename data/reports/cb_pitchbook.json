@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-30",
   "note": "本库由 scripts/gen/gen_reports.py 维护，每周三 08:30 与每周日 20:30（UTC+8）例行检索 CB Insights 与 PitchBook 最新 AI 产业生态与 AI 独角兽公开报告落地页。",
   "reports": [
     {
@@ -867,6 +867,11 @@
   ],
   "run_log": [
     {
+      "added_count": 0,
+      "at": "2026-12-30T14:58:09+08:00",
+      "text": "例行巡检（回看 14 天）：新增 0 份，拦截/跳过 6 条。"
+    },
+    {
       "added_count": 2,
       "at": "2026-12-28T02:09:45+08:00",
       "text": "例行巡检（回看 14 天）：新增 2 份，拦截/跳过 0 条。"
@@ -882,5 +887,5 @@
     "PitchBook"
   ],
   "title": "CB Insights & PitchBook AI 研报资料库",
-  "updatedAt": "2026-12-28T02:09:45+08:00"
+  "updatedAt": "2026-12-30T14:58:09+08:00"
 }
