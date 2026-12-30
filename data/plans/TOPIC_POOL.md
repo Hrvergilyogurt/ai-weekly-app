@@ -1011,3 +1011,27 @@
   - 美国众院能源与商业委员会听证会公告（2026-12-29，`https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos`）〔第三方可核实〕；
   - 参议员 Sanders 新闻稿（2026-09-23，`https://www.sanders.senate.gov/press-releases/news-sanders-casar-introduce-legislation-to-create-new-federal-agency-to-ban-artificial-superintelligence-pause-advanced-ai-development/`）〔第三方可核实〕；
   - 纽约金融服务厅（NY DFS）DIGIT / RAISE 主页（`https://www.dfs.ny.gov/digit`）〔第三方可核实〕。
+
+---
+
+## 56. 《Plaud：先盈利后融资的 AI 硬件账本》
+
+- **当前状态**：`candidate_for_jan_2027`（2026-12-30 主编确认入池；建议排入 **第 13–14 期（2027-01-16 / 01-23）** `本周独角兽` 槽位，可与 `#50` OpenAI 消费硬件链形成“巨头重资造硬件 vs. 深圳供应链轻硬件现金流样本”跨期对照）
+- **去重别名**：Plaud｜Plaud Note｜AI录音硬件独角兽｜许高 Nathan Xu｜2028美股IPO
+- **建议落地栏目**：`本周独角兽`（独角兽档案八问标准篇幅，2,400–3,000 字）
+- **关联课程模块**：课程模块四 · 4.12（AI 独角兽图谱与分层定价）、附录六（AI 独角兽名录）；模块二 · 2.1/2.9（消费级 AI 硬件与端侧入口）
+- **防重边界**：避开 `#50`（OpenAI `io Products` / `Aolian` / Meta `Muse Charm` 等巨头端侧硬件竞赛）的宏大供应链叙事，专拆 Plaud 单体公司的“先众筹、先盈利、后融 A 轮”现金流路径、软硬收入结构与 2028 IPO 定价考题。
+- **档案八问核心框架与硬口径红线**：
+  1. **它是谁**：2021 年由 **许高（Nathan Xu，CEO）** 与 **Charles Liu（CTO）** 联合创立、2022 年正式注册的 AI 语音记录硬件与工作流软件公司（本刊独角兽名录第 338 位，2026-12-23 收录）；采用“旧金山总部与商业化 + 深圳硬件研发制造 + 新加坡亚太枢纽”跨境架构，全球员工约 **640 人**（2026 年 9 月 WSJ 报道为中国约 300 人、旧金山约 100 人，芯片外采含瑞昱 Realtek，深圳组装）〔企业披露〕〔媒体转述〕。
+  2. **为什么是现在**：2026 年 12 月 21 日 CEO 接受《Inc.》专访披露完成 **7,300 万美元 A 轮融资**、投后估值 **超 10 亿美元**，并预计 2026 年全年销售额达 **5.6 亿美元**（较 2025 年 2.8 亿美元翻倍），目标在年收入破 10 亿美元后于 **2028 年赴美 IPO**〔企业披露〕〔第三方可核实〕。
+  3. **钱从哪来**：早期以 Kickstarter 众筹和产品销售自循环起步；2026 年 9 月 WSJ 报道最大股东为淡马锡全资子公司 **祥峰控股（Vertex Holdings / Vertex Ventures）**，12 月 21 日 A 轮已知投资方含 **Vertex Ventures、Carbide Ventures**（领投方及精确估值未披露）。**硬红线：2026 年 5 月 36 氪曾传腾讯参投且估值达 20 亿美元，但腾讯当时予以否认；撰稿时须以公司公开口径“超 10 亿美元”为准，传闻须明标〔媒体转述/遭否认〕，严禁混写。**
+  4. **钱怎么赚**：“硬件一次性买断 + 软件分层订阅”双轨——硬件含磁吸卡片 **Plaud Note / Note Pro**（约 159–189 美元）、穿戴胶囊 **NotePin / NotePin S**（约 159–179 美元）及 2026 年 8 月推出的录音耳机 **Plaud One**；软件附赠 300 分钟/月免费额度，付费档为 **Pro（约 100 美元/年）** 与 **Unlimited（约 240 美元/年）**，2026 年 5 月上线企业版 **Plaud Team**。企业披露用户逾 **300 万**（覆盖 170+ 国家，欧美约占 2/3）、企业客户逾 **8,000 家**（以中小企业为主），2024/2025/2026E 销售额约 **7,000 万 / 2.8 亿 / 5.6 亿美元**（其中硬件约占 **2/3**、软件订阅约占 **1/3**），2026 年 6 月披露软件 ARR 破 **1 亿美元**且已实现规模盈利。**硬红线：所有销售额、ARR 与“高度盈利”口径均系公司自报且未经审计，5.6 亿美元为年底预测值，严禁写成经审计 GAAP 营收。**
+  5. **站在哪**：处于**物理世界语音采集入口 × 应用层个人/企业工作流**，卡位 Zoom/Teams/Google Meet 与纯软件笔记独角兽（如 Granola，2026-03 估值 15 亿美元）覆盖不到的**线下对话与通话场景**（外勤销售、问诊、律所、工地巡检），并通过开放第三方 AI Agent 接入（企业称逾 20 万用户启用）尝试切入“线下企业智能体工作流”。
+  6. **凭什么**：避开 Humane AI Pin / Rabbit R1“替代手机”的高门槛死路，做“低摩擦、高频单点配件”；叠加深圳硬件供应链迭代效率与欧美高客单价品牌营销，成为极少数先靠现金流跑通正向单位经济再拿大额 VC 的 AI 硬件案例。
+  7. **怕什么**：① **软硬收入错配与估值折价**——约 2/3 收入仍靠一次性硬件，2026 年同比增速已从 4 倍放缓至约 2 倍，若订阅占比与大客户续费率无法持续抬升，2028 IPO 易被按消费电子而非 AI SaaS 定价；② **社交禁忌与合规天花板**——许高直言最大阻力是线下录音的“社交不适感”及美欧各地双边同意录音法规（如加州全员同意条款），大企业法务与信息安全部门亦对外置录音硬件持审慎态度；③ **两端夹击**——硬件侧面临 Anker、传音系 Viaim、Vibe 等同质化竞争，软件侧面临微软/Google/Zoom 免费捆绑与纯软件竞品挤压。
+  8. **学什么**：消费级 AI 硬件创业与企业采购的两条现实标尺——硬件壁垒不在堆砌通用算力而在**无摩擦采集线下独有数据**；评估“AI 硬件+订阅”公司时，须拆开一次性出货量与次年订阅留存率，并前置核查企业数据留存与录音合规边界。
+- **核心已核信源**：
+  - *Inc.* 专访（2026-12-21，`https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180`）及 TradedVC 融资记录（2026-12-23，`https://traded.co/vc/deal/plaud-secures-73-million-in-series-a-funding-round/`）〔企业披露 / 第三方可核实〕；
+  - *The Wall Street Journal*（Kimberley Kao，2026 年 9 月，*AI Startup Plaud Plans 2028 U.S. IPO Filing*，内部剪报核验）〔媒体转述〕；
+  - TechCrunch（2026-06-16，`https://techcrunch.com/2026/06/16/plaud-says-its-software-business-topped-100m-in-arr-after-shipping-over-2m-ai-notetakers/`）〔第三方可核实〕；
+  - KrASIA / 36 氪（2026-05-11，`https://kr-asia.com/tencents-rumored-plaud-deal-points-to-looming-ai-hardware-contest`，含腾讯否认口径）〔媒体转述〕。
