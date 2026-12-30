@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 30 日 10:50",
+  "asOf": "北京时间 2026 年 12 月 30 日 18:30",
   "groups": [
     {
       "id": "events",
@@ -17,11 +17,16 @@
       "authority": "开发者自愿参与，行政令没有设立普遍发布许可。",
       "con": "客户验收和评估可以并行，30天不能整段计为停工。",
       "group": "events",
-      "history": [],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "text": "提前访问以其他可信伙伴获得模型的时间为参照。采购方要先取得伙伴访问日，再核对政府测试是否影响实际交付。"
+        }
+      ],
       "id": "advance",
       "latest": {
-        "date": "2026-12-29",
-        "text": "提前访问以其他可信伙伴获得模型的时间为参照。采购方要先取得伙伴访问日，再核对政府测试是否影响实际交付。"
+        "date": "2026-12-30",
+        "text": "EO 14409 系白宫 5 月叫停较长 90 天审查草案后，于 6 月 2 日改签的自愿 30 天提前访问版本；8—9 月行业拟设类 FINRA 自律机构方案亦在部分科技高管反对下搁浅，改为非约束性自愿承诺〔媒体转述〕。10 月 5 日参议员沃伦等致函财长贝森特质询行业影响与未公开评估门槛〔第三方可核实〕。提前访问仍以其他可信伙伴获得模型的时间为参照，采购方须先取得伙伴访问日再核对交付。"
       },
       "name": "向政府提前开放模型",
       "pro": "核对新的行政文件、参与承诺与产品交付记录。",
@@ -33,6 +38,16 @@
           "label": "行政令原文",
           "level": "第三方可核实",
           "url": "https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/"
+        },
+        {
+          "label": "WSJ：白宫内部 AI 监管路线拉锯与类 FINRA 方案搁浅（2026-09-16）",
+          "level": "媒体转述",
+          "url": "https://www.wsj.com/tech/ai/inside-the-white-house-tussle-to-sway-trump-on-ai-0043d567"
+        },
+        {
+          "label": "参议员沃伦等致财长贝森特质询信：EO 14409 与行业影响（2026-10-05）",
+          "level": "第三方可核实",
+          "url": "https://www.warren.senate.gov/wp-content/uploads/2026/10/2026.10.5-Letter-to-Trump-Admin-re-Industry-Influence-Over-AI-Policy.pdf"
         }
       ],
       "status": "watching",
@@ -178,6 +193,81 @@
       "whenLabel": "2026年核对州报告入口"
     },
     {
+      "actor": "在纽约州运营的前沿 AI 开发者及大型前沿开发者",
+      "authority": "纽约州金融服务局下设 DIGIT 办公室负责登记、规则制定与执法协调，州总检察长可依法执法。",
+      "con": "与加州 SB 53 并行适用，不因联邦未立法或白宫反对州法而失效；对开源已分发副本另有例外边界。",
+      "group": "events",
+      "history": [],
+      "id": "newyork-raise",
+      "latest": {
+        "date": "2026-12-30",
+        "text": "纽约州 RAISE Act 定于 2027 年 1 月 1 日生效。州金融服务局下设 DIGIT 办公室已上线在线登记门户，要求大型前沿模型开发者在 1 月 1 日前登记、在官网公布安全与透明框架、按季提交灾难性风险评估并在 72 小时内上报严重安全事件。"
+      },
+      "name": "纽约州前沿模型登记与 72 小时报告",
+      "pro": "核对 DIGIT 门户首批登记名单、公开安全框架披露质量与高管合规认证落实。",
+      "provision": "NY GBS §1421 · RAISE Act / DIGIT",
+      "question": "大型前沿 AI 开发者须按 2027-01-01 生效的 RAISE Act 完成州级登记、公开安全框架、按季提交灾难性风险评估并在 72 小时内报告严重安全事件。",
+      "scope": "美国纽约州",
+      "sources": [
+        {
+          "label": "纽约州长办公室：DIGIT 门户上线与 RAISE Act 元旦生效说明（2026-11-19）",
+          "level": "第三方可核实",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-breaks-ground-permanent-empire-ai-supercomputing-center-marking-major"
+        },
+        {
+          "label": "纽约州长办公室：RAISE Act 72 小时报告与季度评估细则（2026-09-21）",
+          "level": "第三方可核实",
+          "url": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new"
+        },
+        {
+          "label": "纽约州参议院法规原文：GBS §1421",
+          "level": "第三方可核实",
+          "url": "https://www.nysenate.gov/legislation/laws/GBS/1421"
+        }
+      ],
+      "status": "pro",
+      "statusLabel": "已立法 · 元旦生效",
+      "theme": "模型发布",
+      "trigger": "2027 年 1 月 1 日起须向州 DIGIT 办公室登记、公开安全框架并在 72 小时内报告严重安全事件。",
+      "when": "2027-01-01",
+      "whenLabel": "2027-01-01 生效"
+    },
+    {
+      "actor": "前沿 AI 模型开发企业及五州政府监管机构",
+      "authority": "目前为五州州长联合政策倡议，尚无强制约束力，须观察各州 2027 年议会是否转化为正式法案。",
+      "con": "公开署名倡议不等同已生效法律，且“政府与行业共定标准”具体执行权责尚未落地。",
+      "group": "events",
+      "history": [],
+      "id": "governors-safety",
+      "latest": {
+        "date": "2026-12-30",
+        "text": "新泽西州长 Sherrill、宾州州长 Shapiro、特拉华州长 Meyer、弗吉尼亚州长 Spanberger 与马里兰州长 Moore 于 12 月 30 日在《华盛顿邮报》联合发表署名文章，提出五项跨州 AI 安全框架，要求新模型发布前后均由开发者出资接受独立安全评测、评估方获得等同内部研发的访问权限，并应对 AI 冲击数字加密与关键基建的紧急风险。"
+      },
+      "name": "五州州长联合呼吁独立评测与应急权",
+      "pro": "跟踪五州议会 2027 年 Q1 是否据此提出统一文本法案或行政令。",
+      "provision": "NJ/PA/DE/VA/MD 五州州长联合安全框架",
+      "question": "新泽西、宾夕法尼亚、特拉华、弗吉尼亚与马里兰五州州长联合主张模型开发者出资接受独立安全评测并建立应急响应权限，能否推动新一轮州级联合立法？",
+      "scope": "美国五州 · 联合倡议",
+      "sources": [
+        {
+          "label": "InsiderNJ：五州州长公布联合 AI 安全框架全文摘录（2026-12-30）",
+          "level": "媒体转述",
+          "url": "https://www.insidernj.com/governor-sherrill-announces-joint-effort-on-ai-safety-with-other-governors/"
+        },
+        {
+          "label": "Washington Examiner：五位民主党州长提出跨州 AI 安全框架（2026-12-30）",
+          "level": "媒体转述",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4847681/five-democratic-governors-framework-ai-development/"
+        }
+      ],
+      "status": "watching",
+      "statusLabel": "五州联合倡议",
+      "theme": "模型发布",
+      "trigger": "12 月 30 日五位州长联合署名文章提出模型发布前后由开发者出资接受独立评测及加密/网安应急机制。",
+      "when": "",
+      "whenLabel": "2026-12-30 发布倡议"
+    },
+    {
       "actor": "Anthropic 的相关研发团队",
       "authority": "由公司按其内部治理程序执行。",
       "con": "不能推断所有模型推迟八周上市，外部调查也须列明可访问的数据。",
@@ -262,11 +352,16 @@
       "authority": "由国会与总统按宪法程序处理，执行条款分别查主管部门。",
       "con": "总统表态不足以起算成法后的执行期限。",
       "group": "readings",
-      "history": [],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "text": "12月20、21日先后获两院通过。路透社报道，总统27日称拟不签字让其自行成法。实际成法日仍以法律记录核定。"
+        }
+      ],
       "id": "export",
       "latest": {
-        "date": "2026-12-29",
-        "text": "12月20、21日先后获两院通过。路透社报道，总统27日称拟不签字让其自行成法。实际成法日仍以法律记录核定。"
+        "date": "2026-12-30",
+        "text": "12 月 20 日参院一致同意、21 日众院 331–0 通过（Roll Call 382）〔第三方可核实〕。总统 27 日表态不签字亦不否决，预计 2027 年 1 月 1—2 日自动成法（含 18 个月禁松绑、民事罚金上限翻倍至 4 倍交易额或 120 万美元、10 年追诉期、150 日盟友设备对齐及强制国会上报）。《纽约时报》12 月 30 日调查详述此前执法受阻与移交司法部经过（商务部否认拖延调查）〔媒体转述〕。实际成法日与公法编号仍以官方记录核定。"
       },
       "name": "美国出口管制现代化法案",
       "pro": "查正式公法编号、生效条款与实施规则。",
@@ -283,6 +378,16 @@
           "label": "路透社报道",
           "level": "媒体转述",
           "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+        },
+        {
+          "label": "众议院书记官办公室：S.6088 全院 331-0 唱名记录（Roll Call 382，2026-12-21）",
+          "level": "第三方可核实",
+          "url": "https://clerk.house.gov/Votes/2026382"
+        },
+        {
+          "label": "NYT：出口管制执法受阻、听证会与 S.6088 全票通过调查（2026-12-30）",
+          "level": "媒体转述",
+          "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html"
         }
       ],
       "status": "watching",
@@ -565,6 +670,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-30",
+      "text": "增补纽约州 RAISE Act 元旦生效与五州州长联合安全倡议节点；补充 EO 14409 缩水与类 FINRA 方案搁浅脉络，以及 S.6088 众院 331-0 唱名记录与自动生效追踪。"
+    },
+    {
       "at": "2026-12-29",
       "text": "首次收录三套模型发布安排、中美企业交易证据、客服责任与税费情景。"
     }
@@ -572,5 +681,5 @@
   "note": "核查日与文件日期分列。立法状态按官方新文本更新。若国会换届，旧编号保留，重提案另列并比对差异。企业披露及报道保留归属。",
   "special": "ai-regulation",
   "title": "AI 安全与监管跟踪",
-  "updatedAt": "2026-12-30T10:50:07+08:00"
+  "updatedAt": "2026-12-30T18:30:00+08:00"
 }

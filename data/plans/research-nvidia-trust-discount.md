@@ -1,6 +1,6 @@
 # 《AI商业周刊》选题策划书｜好财报与坏治理：英伟达的四个月
 
-> 2026-12-27 修订定稿 · 已入选题池 #29（`candidate_for_issue_12`），网站事实卡同步上线（`data/specials/nvidia-trust-discount.json`）。
+> 2026-12-27 修订定稿 · 2026-12-30 增补治理与监管反噬主轴（方案 2 路径 A）· 已入选题池 #29（`candidate_for_issue_12`），网站事实卡同步上线（`data/specials/nvidia-trust-discount.json`）。
 
 ## 工作题与导语
 
@@ -27,7 +27,7 @@
 **最强反方制约**：利率变化、同业估值调整、毛利率预期波动、出口管制收紧可销售范围，以及大型基础设施融资平台本身存在较长交割周期。若无可比信用利差走阔或项目条款变化，结论须严格收束在“评级先动、市场与资金方重定价尚未证实”。
 
 1. **9 月的三副镜头与关键原判断**：梳理 1843 人物特写（pp.55–58）、Briefing 融资报道（pp.13–15）与 Leaders 社论（p.7）各自的核心论据及可检验前提。
-2. **组织稳定、地缘外交与内控现实**：对照 1843（p.58）对约 60 人直接汇报、当众反馈、**副总裁 Rev Lebaredian 所称“高管团队 20 年稳定、公开点名但不惩罚”**，以及**5 月随特朗普乘空军一号访华、出任清华大学顾问委员、称在台湾年投约 1,500 亿美元**的叙事；回核 11 月 CEO 辞任与 11 天后复任、12 月 9 日 10-Q 披露的两项重大内控缺陷（高层基调不足、高管未按利益冲突政策申报及员工举报未上报）、12 月 3 日参院听证承认相信芯片存在走私“渗漏”，以及标普点名复核对台受管制出货。
+2. **组织稳定、地缘外交与内控现实**：对照 1843（p.58）对约 60 人直接汇报、当众反馈、**副总裁 Rev Lebaredian 所称“高管团队 20 年稳定、公开点名但不惩罚”**，以及**5 月随特朗普乘空军一号访华、出任清华大学顾问委员、称在台湾年投约 1,500 亿美元**的叙事；回核 11 月 CEO 辞任与 11 天后复任、12 月 9 日 10-Q 披露的两项重大内控缺陷（高层基调不足、高管未按利益冲突政策申报及员工举报未上报）、12 月 3 日参院听证承认相信芯片存在走私“渗漏”，以及标普点名复核对台受管制出货。**【2026-12-30 补记 · 从行政弹性到立法锁死】**：整合 *LA Times*（11-17）与 *NYT*（12-30）披露的制度与合规线索，补充一条比第 11 期更深层的反噬因果链——为什么英伟达极力游说换来的行政弹性（2025-12 白宫谈定对华售芯 25% 政府分成许可），反而因内部合规断点（2025-10 将 Megaspeed 列入内部禁售名单但未通知集成商续发逾 7.8 亿美元 Blackwell、法务联系 BIS 办案探员致案件移交 DOJ、许可草案条款发给中国客户律师征求修改后汇总发回 BIS）催化了国会 331–0 立法锁死（S.6088：18 个月禁松绑 + 4 倍罚金/120 万美元上限 + 10 年追诉期 + 强制国会上报）；*注：严禁采纳私生活细节，匿名信源标〔媒体转述〕并并置英伟达拒绝置评、商务部否认拖延调查与中方否认间谍指控。* 若 1 月 4 日选题会需要分流版面，亦可将本条拆出为第 12 期配套 `热点话题` 或 `社论`（暂题：《游说换弹性，为何逼出立法锁死》）。
 3. **2,970 亿美元媒体敞口图 vs 1,180 亿美元法定附注**：逐项对账 Briefing 第 14 页《Friends with benefits》`$297bn` 关系图（华尔街基金 `$125bn`、OpenAI/SB Energy `$105bn`、Hut 8 `$50bn`、CoreWeave `$6.3bn`、Sharon AI `$4.9bn`、IREN `$3.4bn`、Lambda `$1.5bn`、Nscale `$0.9bn`）及摩根士丹利 2029 年初“全口径债务 `$200bn`”测算，对照 12 月 9 日 FY27 Q3 10-Q 法定附注（供应承诺 `$2,790亿→$3,900亿`、未起租租赁 `$250亿→$740亿`、最高担保敞口 `$1,085亿→$1,180亿`、AI 云协议 `$360亿→$320亿`）与 5,000 亿美元华尔街平台截至 11 月中旬零公开成交报道。同时回核 Briefing p.15 的 GPU 残值假设（CoreWeave A100 延至 2029 年、SemiAnalysis 测算 H100 一年期租价 `$2.80/小时`）与年度迭代之间的张力。
 4. **社论测算、标普门槛与两类市场信号**：将 Leaders（p.7）“**利润从明年假设平台下滑 60% 才会失去投资级**”的静态杠杆测算，与标普 12 月 22 日实际下调理由（M&G 修饰因子先降一档）及后续降级财务门槛（**调整后债务/EBITDA > 1.5 倍**，原文未引 1,180 亿美元担保金额）并排对比；同时回核社论结尾以“**高盛、贝莱德、黑石加入 5,000 亿美元计划**”作为背书的判断。在此基础上分开呈现经营实绩、评级原文、债市/CDS 利差（待补）与股价相对回报，避免混同因果。
 5. **改判条件与后续追踪窗口**：列明后续内控整改验证、美元债利差与 5 年期 CDS、5,000 亿美元平台首笔交易条款、H100/B200 公开租价以及 Q4 10-K/订单读数，各自会把判断推向“信用重定价”“维持观望”还是“需求主导”。
@@ -39,12 +39,12 @@
 - **经营与治理〔企业披露〕**：FY27 Q3（截至 2026-10-25）营收 `1,158` 亿美元（同比 `+103%`），GAAP 毛利率 `74.8%`（non-GAAP `74.9%`），Q4 指引 `1,300` 亿美元（含额外一周）；11 月 12 日黄仁勋辞任、11 月 23 日董事会一致投票复任；12 月 9 日补交 Q3 10-Q 披露两项重大内控缺陷（高层基调不足、未按利益冲突政策申报及举报未上报；公司称未导致已发布报表错报）。
 - **表外承诺与附注〔企业披露〕**：FY27 Q3 10-Q 较 Q2——供应与产能承诺 `2,790亿→3,900亿` 美元、未开始数据中心租赁 `250亿→740亿` 美元、最高担保总敞口 `1,085亿→1,180亿` 美元（附注 8 及 10 分项为 `35亿＋1,050亿＋95亿` 美元）、AI 云协议 `360亿→320亿` 美元。不同会计性质不相加；最高担保额不等于预计损失。
 - **信用评级〔第三方可核实〕**：S&P Global Ratings `2026-12-22` 原文（`id/3679945`）：长期发行人信用评级由 `AA` 下调至 `AA−`、展望负面，短期与商业票据维持 `A-1+`，M&G 修饰因子由 `neutral` 调至 `moderately negative`；**仍属投资级（距非投资级尚有 6 档）**；原文未提 `1,180` 亿美元具体担保金额，仅将激进财务政策或对伙伴/客户信用支持推高调整后债务/EBITDA 超 `1.5` 倍列为后续降级触发条件之一。
-- **平台进度与政策边界〔媒体转述〕〔第三方可核实〕**：彭博 `2026-11-15`（经 Dealroom 转述）称 `5,000` 亿美元融资平台截至当时零笔交易，贷款方与客户要求更高残值保护；`2026-12-03` 参院银行委员会公开听证黄仁勋承认相信装有英伟达芯片的计算机正被走私进入中国；`S.6088` 于 `2026-12-20` 参院一致同意、`2026-12-21` 众院 `331-0` 通过，特朗普 `12-24` 口头称打算签署，截至 `2026-12-27` 未见白宫正式签署公告，尚未成法。
+- **平台进度与政策边界〔媒体转述〕〔第三方可核实〕**：彭博 `2026-11-15`（经 Dealroom 转述）称 `5,000` 亿美元融资平台截至当时零笔交易，贷款方与客户要求更高残值保护；`2026-12-03` 参院银行委员会公开听证黄仁勋承认相信装有英伟达芯片的计算机正被走私进入中国；`S.6088` 于 `2026-12-20` 参院一致同意、`2026-12-21` 众院 `331-0`（Roll Call 382）通过，特朗普 `12-27` 逆转口头表态宣布不签字亦不否决，法案预计 `2027-01-01—02` 自动成法（实际成法日以公法记录核定）。*2026-12-30 补记*：*NYT* 据听证记录与内部文件披露三项合规断点（未通知集成商续发逾 `7.8` 亿美元 Blackwell、法务外联 BIS 致案件移交 DOJ、许可草案交客户律师修改），英伟达拒绝置评、商务部否认拖延调查、中方否认间谍指控〔媒体转述，非执法定论〕。
 
 ### 二、仍待查缺口（锁稿前优先补齐）
 1. **债市与信用衍生品历史序列**：英伟达长久期美元债 OAS 利差及 5 年期 CDS 走势（2026-09-01 至锁稿日），对照投资级科技债指数。
 2. **5,000 亿美元融资平台 11 月中旬后更新**：是否出现首笔具名签约、交割或提款，以及条款（残值支持比例、追索权、定价）有无披露；公开未见不等于已证实为零。
-3. **1 月初治理与监管动态**：是否存在新增 8-K 整改披露、SEC 问询进展或 S.6088 正式签署公告。
+3. **1 月初治理与监管动态**：是否存在新增 8-K 整改披露、SEC/DOJ 问询进展或 S.6088 正式公法编号与生效记录。
 4. **GPU 公开租价对比**：2026 年 12 月末至 2027 年 1 月初 H100 / B200 一年期合约公开租价对照 9 月 Briefing 所引 `$2.80/小时`（需核同一口径与供应商）。
 5. **Hugging Face 并购案卷（如用作旁证）**：Q3 10-Q 附注 16 现金对价约 `119` 亿美元，待核 DOJ / 欧委会反垄断审查阶段；未获批前不计入已交割。
 
@@ -69,7 +69,7 @@
 
 1. **英伟达披露**：[FY27 Q3 10-Q（2026-12-09）](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)、[FY27 Q3 业绩新闻稿](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)、[CFO Commentary](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27cfocommentary.htm)、[11-12 交接公告](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm)、[11-23 复任公告](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm)、[11-30 合规项目公告](https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs)。
 2. **评级与行情**：[S&P Global Ratings `id/3679945`（2026-12-22）](https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945)、[Nasdaq 历史行情](https://www.nasdaq.com/market-activity/stocks/nvda/historical)（需补同源 SOX/S&P 500 及债券/CDS 利差数据源）。
-3. **政策与听证**：[参院银行委员会听证页（2026-12-03）](https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls)、[众院外交事务委员会 S.6088 新闻稿（2026-12-21）](https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026)、[众院三委员会联合声明（2026-11-23）](https://chinaselectcommittee.house.gov/media/press-releases/statement-on-jensen-huang-s-reinstatement-at-nvidia)。
-4. **平台进度线索（媒体转述）**：[Dealroom 转述彭博（2026-11-15）](https://dealroom.co/news/172794-nvidia-s-500b-ai-financing-platform-has-produced-zero-deals/)；需继续向出资方与贷款人公告核实最新成交与条款。
+3. **政策与听证**：[参院银行委员会听证页（2026-12-03）](https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls)、[众院外交事务委员会 S.6088 新闻稿（2026-12-21）](https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026)、[众院 S.6088 331-0 唱名记录（Roll Call 382）](https://clerk.house.gov/Votes/2026382)、[GovInfo S.6088 送签文本 ENR（2026-12-22）](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf)、[众院三委员会联合声明（2026-11-23）](https://chinaselectcommittee.house.gov/media/press-releases/statement-on-jensen-huang-s-reinstatement-at-nvidia)、[BIS EAR §744.24 联邦公报（2026-11-19）](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm)。
+4. **平台进度与治理线索（媒体转述）**：[Dealroom 转述彭博（2026-11-15）](https://dealroom.co/news/172794-nvidia-s-500b-ai-financing-platform-has-produced-zero-deals/)、[Los Angeles Times（2026-11-17）](https://www.latimes.com/politics/story/2026-11-17/divided-trump-team-closes-ranks-ahead-of-ai-talks-with-china)、[路透（2026-12-27）](https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/)、[The New York Times（2026-12-30）](https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html)；需继续向出资方与贷款人公告核实最新成交与条款。
 
 **排期触发与核数纪律**：1 月 4 日选题会按上述方案 A / 方案 B 拍板；若走方案 A，1 月 6 日收稿、1 月 7 日完成独立事实与引文核查（`scripts.gen.audit_issue` 门禁）。所有 10—12 月读数**以本刊核数台账与一手原件为准**，未核到统一写「待核」，不得从选题池摘要或二级评论回填。

@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 30 日 07:22",
+  "asOf": "北京时间 2026 年 12 月 30 日 18:30",
   "groups": [
     {
       "id": "events",
@@ -183,11 +183,16 @@
     {
       "con": "通过大范围压过州 AI 法律的条款",
       "group": "events",
-      "history": [],
+      "history": [
+        {
+          "date": "2026-11-09",
+          "text": "参议院商务委员会已推进儿童网上安全法和三部儿童 AI 安全法案，BGR 集团认为可能与州法优先权条款打包；白宫推动打包，民主党一方此前反对把两者绑在一起（Axios，6 月 29 日）。截至美东 11 月 8 日未表决。"
+        }
+      ],
       "id": "preemption",
       "latest": {
-        "date": "2026-11-09",
-        "text": "参议院商务委员会已推进儿童网上安全法和三部儿童 AI 安全法案，BGR 集团认为可能与州法优先权条款打包；白宫推动打包，民主党一方此前反对把两者绑在一起（Axios，6 月 29 日）。截至美东 11 月 8 日未表决。"
+        "date": "2026-12-30",
+        "text": "第 119 届国会跛脚鸭会期已休会，联邦层面未通过压过州 AI 法律的优先权条款（此前白宫在 2025 年 12 月行政令及 2026 年立法游说中推动联邦优先权，但两党在 2026 年底仍未达成一致）。随着联邦优先权落空，纽约州 RAISE Act 将于 2027 年 1 月 1 日正式生效（要求大型前沿模型开发者登记并履行 72 小时严重事件报告义务）；新泽西、宾夕法尼亚、特拉华、弗吉尼亚与马里兰五位民主党州长亦于 12 月 30 日发表联合倡议，推动跨州独立评测与应急安全框架。企业合规继续沿“按州分散应对 + 静待 120 届国会新立法”轨道演进。"
       },
       "name": "州法优先权是否借儿童网上安全法打包",
       "pro": "本届国会没有通过大范围压过州 AI 法律的条款，州法继续有效、合规按州做",
@@ -202,12 +207,27 @@
           "label": "Axios：众议院表决引出参议院儿童网上安全之争（2026-06-29）",
           "level": "媒体转述",
           "url": "https://www.axios.com/2026/06/29/house-vote-senate-clash-kids-online-safety"
+        },
+        {
+          "label": "纽约州长办公室：RAISE Act 与 DIGIT 登记门户 2027-01-01 生效（2026-11-19）",
+          "level": "第三方可核实",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-breaks-ground-permanent-empire-ai-supercomputing-center-marking-major"
+        },
+        {
+          "label": "InsiderNJ：五州州长公布跨州 AI 安全框架联合倡议（2026-12-30）",
+          "level": "媒体转述",
+          "url": "https://www.insidernj.com/governor-sherrill-announces-joint-effort-on-ai-safety-with-other-governors/"
+        },
+        {
+          "label": "Legal 500：缺乏联邦统一标准下的美国各州 AI 立法格局（2026-12-29）",
+          "level": "第三方可核实",
+          "url": "https://www.legal500.com/intelligence/united-states/corporate-commercial-law/state-ai-laws-in-the-absence-of-a-federal-standard"
         }
       ],
-      "status": "pending",
-      "statusLabel": "待发生",
-      "when": "",
-      "whenLabel": "跛脚鸭会期"
+      "status": "pro",
+      "statusLabel": "正方：本届未通过优先权，州法生效",
+      "when": "2027-01-01",
+      "whenLabel": "第119届国会未通过，纽约法元旦生效"
     },
     {
       "con": "最终文本不含此类条款",
@@ -1324,6 +1344,10 @@
   ],
   "log": [
     {
+      "at": "12 月 30 日 18:30",
+      "text": "更新「州法优先权」节点为偏向正方：第 119 届国会未通过联邦压过州 AI 法律条款，纽约州 RAISE Act 定于 2027 年 1 月 1 日生效，新泽西等五州州长 12 月 30 日联合呼吁跨州独立安全评测与应急框架。另对照 12 月 27 日特朗普表态 S.6088 不签不否决自动生效与 1 月 3 日第 120 届国会开议节点，美国 AI 监管与出口管制重心正从行政弹性转向国会与州级法定约束。"
+    },
+    {
       "at": "12 月 30 日 07:22",
       "text": "美东时间12月29日，众议院能源与商业委员会候任主席Frank Pallone（民主党）宣布，将于2027年2月9日召开新国会首场重大AI安全听证会；Dario Amodei、Sam Altman、Elon Musk、Sundar Pichai与Mark Zuckerberg已同意首次同台作证。"
     },
@@ -1491,5 +1515,5 @@
   "note": "本面板不评价任何政党和候选人，只记录事实和对企业的影响。利益披露：本刊借助 Anthropic 开发的 AI 助手 Claude 检索资料、起草本文并维护本面板；面板涉及 Anthropic 的竞争对手 OpenAI，Anthropic 向倡导 AI 安全监管的 Public First Action 捐款逾 4000 万美元（据报道）。不构成投资建议。",
   "special": "midterms-aftermath",
   "title": "中期选举之后的 AI 产业：关键节点监测",
-  "updatedAt": "2026-12-30T07:22:15+08:00"
+  "updatedAt": "2026-12-30T18:30:00+08:00"
 }
