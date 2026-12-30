@@ -71,6 +71,13 @@ class TestReading(unittest.TestCase):
 
     def test_plan_replay(self):
         prior=json.loads((common.ROOT/'data/plans/2026-12-26.json').read_text('utf8'))
+        prior['columns'].append({
+            'section': '国产替代观察',
+            'workingTitle': '国产算力链本周量产验证与卡点复盘',
+            'angle': '第12期起新增固定栏目回放测试，聚焦13环节卡点账本与供给良率核验，不与封面撞题。',
+            'module': '课程模块一 · 1.2',
+            'flexibility': 'adaptable',
+        })
         with (patch.object(gen_plan,'next_issue_no',return_value=12),
               patch.object(gen_plan.plan_evidence,'primary_sources',return_value=[]),
               patch.object(gen_plan,'research_with_search',return_value=ResearchResult('离线回放')),
@@ -82,7 +89,7 @@ class TestReading(unittest.TestCase):
         self.assertFalse(r.problems(doc))
         self.assertIn('常设栏目 · 读图课',gen_plan.render_plan_markdown(doc))
         self.assertEqual(len(doc['columns']),len(prior['columns']))
-        self.assertEqual(len(set(x['section'] for x in doc['columns'])),20)
+        self.assertEqual(len(set(x['section'] for x in doc['columns'])),21)
         common.save_json(self.root/'data/plans/2027-01-09.json',doc)
         self.assertTrue(r.problems(dict(doc,issueDay='2027-01-16')))
         desk=Materials({},'',[Hold(99,'暂缓讨论','test-hold',('禁止复用',))])
