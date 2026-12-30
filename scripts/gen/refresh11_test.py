@@ -181,9 +181,11 @@ class ReviewRefresh(unittest.TestCase):
                     print(f'[PASS] {name} articles=28 PDF={meta["pdf"]["pages"]} pages SHA256={sha} hits={hits} manual=preserved stale=blocked PR=verified')
 
     def test_lock_and_early(self):
-        for status in ('confirmed','locked'):
+        for status in ('draft','confirmed','locked'):
+            f.plan_ok(dict(plan,status=status))
+        for bad in (dict(plan,status='archived'),dict(plan,issueDay='2027-01-09'),dict(plan,issueNo=12)):
             with self.assertRaises(ValueError):
-                f.plan_ok(dict(plan,status=status))
+                f.plan_ok(bad)
         with self.assertRaises(ValueError):
             f.ready(dict(issueDay=DAY,checks=base),date(AM))
     def test_delivery_roundtrip(self):

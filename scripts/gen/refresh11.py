@@ -51,7 +51,8 @@ def norm(s):
 
 
 def plan_ok(doc):
-    require((doc.get('issueDay'), doc.get('issueNo'), doc.get('status')) == (DAY, 11, 'draft'),
+    require((doc.get('issueDay'), doc.get('issueNo')) == (DAY, 11)
+            and doc.get('status') in ('draft', 'confirmed', 'locked'),
             '期号、日期或状态有变，拒绝刷新')
 
 
