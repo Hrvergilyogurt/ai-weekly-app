@@ -37,8 +37,8 @@
     bar("aiw-toast", "<span>已离线，显示的是上次同步的内容</span>", 4000);
   });
 
-  var standalone = (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone;
   var ua = navigator.userAgent || "";
+  var standalone = (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone || /AIWeeklyAndroid\//i.test(ua);
   var isWeChat = /MicroMessenger/i.test(ua);
   var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   var isAndroid = /Android/i.test(ua);
@@ -96,8 +96,12 @@
             '<p class="aiw-tip">提示：安装后每次打开会自动同步最新简报与周刊，已看过的文章断网时也能继续读。</p>' +
           '</div>' +
           '<div class="aiw-panel" data-panel="android">' +
+            '<div class="aiw-apk-box">' +
+              '<a class="aiw-apk-btn" href="https://github.com/Hrvergilyogurt/ai-weekly-app/releases/latest/download/AIWeekly-latest.apk" target="_blank" rel="noopener">下载安卓独立客户端（APK · 离线可读）</a>' +
+              '<p class="aiw-apk-sub">v1.0.0 · 内置简报 / 当期正刊 / 读图课与原版 PDF 阅读器</p>' +
+            '</div>' +
             '<ol>' +
-              '<li>用 <b>Chrome</b>、<b>Edge</b> 或手机自带浏览器（华为 / 小米 / OPPO / vivo / 三星浏览器）打开本页面。</li>' +
+              '<li>若不愿安装 APK，也可用 <b>Chrome</b>、<b>Edge</b> 或手机自带浏览器打开本页面添加桌面版（PWA）。</li>' +
               '<li>如果上方出现 <b>「立即一键安装到桌面」</b> 按钮，直接点击即可完成安装。</li>' +
               '<li>若未弹出，点击浏览器右上角或底部的 <b>「⋮ / 菜单」</b>，选择 <b>「安装应用」</b> 或 <b>「添加到主屏幕 / 添加到桌面」</b>，点确认即可。</li>' +
             '</ol>' +

@@ -1,0 +1,95 @@
+name: Android Client Build
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "android/**"
+      - "scripts/sync_android_seed.py"
+      - ".github/workflows/android.yml"
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "可选：填写标签（如 android-v1.0.1）以同时发布到 GitHub Releases"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow for icon checks
+        run: pip install pillow
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Set up Gradle cache
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Sync & verify offline seed
+        run: |
+          python3 scripts/sync_android_seed.py
+          python3 scripts/sync_android_seed.py --check
+
+      - name: Decode Release Keystore (if configured)
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 --decode > "$RUNNER_TEMP/release.jks"
+            echo "ANDROID_KEYSTORE_PATH=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
+          else
+            echo "No ANDROID_KEYSTORE_BASE64 secret configured; release will fall back to debug signing."
+          fi
+
+      - name: Run unit tests & build release APK
+        working-directory: android
+        env:
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: ./gradlew testDebugUnitTest assembleRelease --no-daemon
+
+      - name: Stage friendly APK filenames
+        run: |
+          mkdir -p dist
+          cp android/app/build/outputs/apk/release/app-release.apk dist/AIWeekly-latest.apk
+          VERSION=$(grep -oE 'versionName\s*=\s*"[^"]+"' android/app/build.gradle.kts | head -1 | cut -d'"' -f2)
+          DAY=$(date -u +%Y%m%d)
+          cp android/app/build/outputs/apk/release/app-release.apk "dist/AI商业周刊-v${VERSION}-${DAY}.apk"
+          ls -lh dist/
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ai-weekly-android-apk
+          path: dist/*.apk
+
+      - name: Publish GitHub Release (when release_tag supplied)
+        if: inputs.release_tag != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${{ inputs.release_tag }}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/*.apk --clobber
+          else
+            gh release create "$TAG" dist/*.apk --latest \
+              --title "《AI商业周刊》安卓独立客户端 ${TAG#android-}" \
+              --notes "自动化构建发布，支持离线首屏阅读、内容寻址增量同步、内置 A4 PDF 阅读器与本地离线交互专区。"
+          fi

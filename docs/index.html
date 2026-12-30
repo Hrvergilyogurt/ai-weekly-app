@@ -548,6 +548,10 @@ onScroll();
 .aiw-native-wrap{margin:0 0 12px}
 .aiw-native-btn{width:100%;padding:10px 14px;border:none;border-radius:4px;background:#0d6a54;color:#fff;font-size:14px;font-weight:700;cursor:pointer}
 .aiw-native-btn:hover{background:#0a5442}
+.aiw-apk-box{margin:0 0 12px;padding:12px 13px;background:#e0eee8;border:1px solid #0d6a54;border-radius:4px}
+.aiw-apk-btn{display:block;width:100%;box-sizing:border-box;padding:10px 14px;border-radius:4px;background:#14211d;color:#f6f8f6;text-align:center;text-decoration:none;font-size:14px;font-weight:700}
+.aiw-apk-btn:hover{background:#0d6a54}
+.aiw-apk-sub{margin:6px 0 0;font-size:12px;line-height:1.5;color:#27443c;text-align:center}
 .aiw-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0}
 .aiw-tabs button{padding:8px 6px;border:1px solid #d2d9d3;border-radius:4px;background:#f6f8f6;color:#36434c;font-size:13px;font-weight:700;cursor:pointer}
 .aiw-tabs button.active{background:#121b22;color:#fff;border-color:#121b22}
@@ -704,8 +708,8 @@ body:has(dialog.aiw-view[open]){overflow:hidden}
     bar("aiw-toast", "<span>已离线，显示的是上次同步的内容</span>", 4000);
   });
 
-  var standalone = (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone;
   var ua = navigator.userAgent || "";
+  var standalone = (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone || /AIWeeklyAndroid\//i.test(ua);
   var isWeChat = /MicroMessenger/i.test(ua);
   var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   var isAndroid = /Android/i.test(ua);
@@ -763,8 +767,12 @@ body:has(dialog.aiw-view[open]){overflow:hidden}
             '<p class="aiw-tip">提示：安装后每次打开会自动同步最新简报与周刊，已看过的文章断网时也能继续读。</p>' +
           '</div>' +
           '<div class="aiw-panel" data-panel="android">' +
+            '<div class="aiw-apk-box">' +
+              '<a class="aiw-apk-btn" href="https://github.com/Hrvergilyogurt/ai-weekly-app/releases/latest/download/AIWeekly-latest.apk" target="_blank" rel="noopener">下载安卓独立客户端（APK · 离线可读）</a>' +
+              '<p class="aiw-apk-sub">v1.0.0 · 内置简报 / 当期正刊 / 读图课与原版 PDF 阅读器</p>' +
+            '</div>' +
             '<ol>' +
-              '<li>用 <b>Chrome</b>、<b>Edge</b> 或手机自带浏览器（华为 / 小米 / OPPO / vivo / 三星浏览器）打开本页面。</li>' +
+              '<li>若不愿安装 APK，也可用 <b>Chrome</b>、<b>Edge</b> 或手机自带浏览器打开本页面添加桌面版（PWA）。</li>' +
               '<li>如果上方出现 <b>「立即一键安装到桌面」</b> 按钮，直接点击即可完成安装。</li>' +
               '<li>若未弹出，点击浏览器右上角或底部的 <b>「⋮ / 菜单」</b>，选择 <b>「安装应用」</b> 或 <b>「添加到主屏幕 / 添加到桌面」</b>，点确认即可。</li>' +
             '</ol>' +

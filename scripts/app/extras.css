@@ -28,6 +28,10 @@
 .aiw-native-wrap{margin:0 0 12px}
 .aiw-native-btn{width:100%;padding:10px 14px;border:none;border-radius:4px;background:#0d6a54;color:#fff;font-size:14px;font-weight:700;cursor:pointer}
 .aiw-native-btn:hover{background:#0a5442}
+.aiw-apk-box{margin:0 0 12px;padding:12px 13px;background:#e0eee8;border:1px solid #0d6a54;border-radius:4px}
+.aiw-apk-btn{display:block;width:100%;box-sizing:border-box;padding:10px 14px;border-radius:4px;background:#14211d;color:#f6f8f6;text-align:center;text-decoration:none;font-size:14px;font-weight:700}
+.aiw-apk-btn:hover{background:#0d6a54}
+.aiw-apk-sub{margin:6px 0 0;font-size:12px;line-height:1.5;color:#27443c;text-align:center}
 .aiw-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0}
 .aiw-tabs button{padding:8px 6px;border:1px solid #d2d9d3;border-radius:4px;background:#f6f8f6;color:#36434c;font-size:13px;font-weight:700;cursor:pointer}
 .aiw-tabs button.active{background:#121b22;color:#fff;border-color:#121b22}

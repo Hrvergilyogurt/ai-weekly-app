@@ -3,3 +3,14 @@ __pycache__/
 # 投票原始导出以 claude.ai 用户编号命名，不进公开仓库；App 里只用构建时去掉编号的票数
 data/votes/
 data/dvotes/
+
+# Android 工程构建缓存、构建期生成的离线种子与签名密钥（严禁入库）
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/seed/
+*.jks
+*.keystore
+*.p12
+*.pass
