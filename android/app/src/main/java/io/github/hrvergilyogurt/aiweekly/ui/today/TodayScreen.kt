@@ -24,11 +24,14 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material.icons.filled.ExpandLess
 import androidx.compose.material.icons.filled.ExpandMore
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.FilterChipDefaults
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Tab
 import androidx.compose.material3.TabRow
@@ -51,8 +54,10 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import io.github.hrvergilyogurt.aiweekly.data.model.Article
 import io.github.hrvergilyogurt.aiweekly.data.model.DailyBrief
 import io.github.hrvergilyogurt.aiweekly.data.model.DailyChart
+import io.github.hrvergilyogurt.aiweekly.data.model.FeedDoc
 import io.github.hrvergilyogurt.aiweekly.data.model.WatchItem
 import io.github.hrvergilyogurt.aiweekly.data.model.WatchTracker
 import io.github.hrvergilyogurt.aiweekly.data.sync.AppContentSnapshot
@@ -71,6 +76,7 @@ fun TodayScreen(
     onSelectBriefDay: (String) -> Unit,
     onSelectTrackerId: (String) -> Unit,
     onNavigateToSpecial: (String) -> Unit,
+    onOpenSpecialsTab: () -> Unit = {},
     initialSubTab: Int = 0,
 ) {
     val c = EditorialThemeColors
@@ -110,8 +116,11 @@ fun TodayScreen(
         when (subTab) {
             0 -> BriefsTabContent(
                 briefs = snapshot.briefs,
+                specials = snapshot.specials,
                 selectedDay = selectedBriefDay,
                 onSelectDay = onSelectBriefDay,
+                onNavigateToSpecial = onNavigateToSpecial,
+                onOpenSpecialsTab = onOpenSpecialsTab,
             )
             1 -> DailyChartsTabContent(dcharts = snapshot.dcharts)
             else -> TrackersTabContent(
@@ -125,10 +134,140 @@ fun TodayScreen(
 }
 
 @Composable
+private fun SpecialReportsHomeBanner(
+    specials: List<FeedDoc<Article>>,
+    onOpenLatest: (String) -> Unit,
+    onOpenSpecialsTab: () -> Unit,
+) {
+    val c = EditorialThemeColors
+    val latest = specials.firstOrNull() ?: return
+    val dateLabel = latest.data.asOf.ifBlank { latest.data.day }
+
+    Surface(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 14.dp),
+        color = c.band,
+        shape = RoundedCornerShape(4.dp),
+        border = BorderStroke(1.dp, c.marker.copy(alpha = 0.45f)),
+    ) {
+        Row(modifier = Modifier.fillMaxWidth()) {
+            Box(
+                modifier = Modifier
+                    .width(4.dp)
+                    .height(142.dp)
+                    .background(c.marker)
+            )
+            Column(
+                modifier = Modifier
+                    .weight(1f)
+                    .padding(horizontal = 13.dp, vertical = 12.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                ) {
+                    Box(
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(2.dp))
+                            .background(c.marker)
+                            .padding(horizontal = 7.dp, vertical = 2.dp)
+                    ) {
+                        Text(
+                            text = "特别报道 · 网站先发",
+                            style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.5.sp),
+                            color = c.band,
+                            fontWeight = FontWeight.Bold,
+                        )
+                    }
+                    Text(
+                        text = "全部 ${specials.size} 篇 →",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = c.marker,
+                        fontWeight = FontWeight.SemiBold,
+                        modifier = Modifier.clickable { onOpenSpecialsTab() },
+                    )
+                }
+
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clickable { onOpenLatest(latest.id) },
+                    verticalArrangement = Arrangement.spacedBy(3.dp),
+                ) {
+                    Text(
+                        text = latest.data.title,
+                        style = MaterialTheme.typography.titleMedium.copy(
+                            fontSize = 16.sp,
+                            lineHeight = 22.sp,
+                            fontWeight = FontWeight.Bold,
+                        ),
+                        color = c.bandFg,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                    if (dateLabel.isNotBlank()) {
+                        Text(
+                            text = dateLabel,
+                            style = MaterialTheme.typography.labelSmall,
+                            color = c.bandMuted,
+                        )
+                    }
+                }
+
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Button(
+                        onClick = onOpenSpecialsTab,
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = c.accent,
+                            contentColor = Color.White,
+                        ),
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 0.dp),
+                        shape = RoundedCornerShape(3.dp),
+                        modifier = Modifier.height(34.dp),
+                    ) {
+                        Text(
+                            text = "进入特别报道专栏",
+                            style = MaterialTheme.typography.labelMedium,
+                            fontWeight = FontWeight.Bold,
+                            maxLines = 1,
+                        )
+                    }
+                    OutlinedButton(
+                        onClick = { onOpenLatest(latest.id) },
+                        border = BorderStroke(1.dp, c.marker),
+                        colors = ButtonDefaults.outlinedButtonColors(contentColor = c.marker),
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 0.dp),
+                        shape = RoundedCornerShape(3.dp),
+                        modifier = Modifier.height(34.dp),
+                    ) {
+                        Text(
+                            text = "阅读最新 →",
+                            style = MaterialTheme.typography.labelMedium,
+                            fontWeight = FontWeight.SemiBold,
+                            maxLines = 1,
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
 private fun BriefsTabContent(
     briefs: List<DailyBrief>,
+    specials: List<FeedDoc<Article>>,
     selectedDay: String?,
     onSelectDay: (String) -> Unit,
+    onNavigateToSpecial: (String) -> Unit,
+    onOpenSpecialsTab: () -> Unit,
 ) {
     val c = EditorialThemeColors
     val context = LocalContext.current
@@ -177,6 +316,17 @@ private fun BriefsTabContent(
                         ),
                     )
                 }
+            }
+        }
+
+        // 首页显眼「特别报道」快捷入口卡片
+        if (specials.isNotEmpty()) {
+            item(key = "specials-home-banner") {
+                SpecialReportsHomeBanner(
+                    specials = specials,
+                    onOpenLatest = onNavigateToSpecial,
+                    onOpenSpecialsTab = onOpenSpecialsTab,
+                )
             }
         }
 

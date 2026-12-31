@@ -41,6 +41,16 @@
       ]
     },
     {
+      "name": "特别报道",
+      "url": "./#specials",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
       "name": "本期目录",
       "url": "./",
       "icons": [

@@ -37,6 +37,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import io.github.hrvergilyogurt.aiweekly.data.model.Article
 import io.github.hrvergilyogurt.aiweekly.data.model.IssueSummary
 import io.github.hrvergilyogurt.aiweekly.data.prefs.UserLibraryState
@@ -60,7 +61,7 @@ import kotlinx.serialization.json.put
 private enum class MainTab(val label: String, val icon: ImageVector) {
     TODAY("今日", Icons.Default.Newspaper),
     ISSUES("周刊", Icons.AutoMirrored.Filled.MenuBook),
-    SPECIALS("专题", Icons.Default.Layers),
+    SPECIALS("特别报道", Icons.Default.Layers),
     DATA("数据", Icons.Default.DataUsage),
     LIBRARY("书签", Icons.Default.Bookmark),
 }
@@ -112,7 +113,7 @@ private fun AIWeeklyRoot(
     var activeTab by rememberSaveable {
         mutableStateOf(
             when {
-                initialFragment.startsWith("special/") -> MainTab.SPECIALS
+                initialFragment == "specials" || initialFragment.startsWith("special/") -> MainTab.SPECIALS
                 initialFragment == "unicorns" -> MainTab.DATA
                 initialFragment == "today" -> MainTab.TODAY
                 else -> MainTab.TODAY
@@ -130,6 +131,7 @@ private fun AIWeeklyRoot(
     var selectedBriefDay by rememberSaveable { mutableStateOf<String?>(null) }
     var selectedTrackerId by rememberSaveable { mutableStateOf<String?>(null) }
     var todayInitialSubTab by rememberSaveable { mutableIntStateOf(0) }
+    var specialsInitialSubTab by rememberSaveable { mutableIntStateOf(0) }
     var selectedIssueNo by rememberSaveable { mutableStateOf<Int?>(null) }
     var dataInitialFilter by rememberSaveable { mutableStateOf("") }
 
@@ -332,7 +334,14 @@ private fun AIWeeklyRoot(
                             selected = selected,
                             onClick = { activeTab = tab },
                             icon = { Icon(tab.icon, contentDescription = tab.label) },
-                            label = { Text(tab.label) },
+                            label = {
+                                Text(
+                                    text = tab.label,
+                                    maxLines = 1,
+                                    softWrap = false,
+                                    fontSize = 11.sp,
+                                )
+                            },
                             colors = NavigationBarItemDefaults.colors(
                                 selectedIconColor = c.accent,
                                 selectedTextColor = c.accent,
@@ -358,6 +367,10 @@ private fun AIWeeklyRoot(
                         onSelectBriefDay = { selectedBriefDay = it },
                         onSelectTrackerId = { selectedTrackerId = it },
                         onNavigateToSpecial = { spId -> overlay = OverlayRoute.SpecialArticle(spId) },
+                        onOpenSpecialsTab = {
+                            specialsInitialSubTab = 0
+                            activeTab = MainTab.SPECIALS
+                        },
                         initialSubTab = todayInitialSubTab,
                     )
 
@@ -377,6 +390,7 @@ private fun AIWeeklyRoot(
                         bookmarkedKeys = bookmarkedKeys,
                         onOpenSpecial = { spId -> overlay = OverlayRoute.SpecialArticle(spId) },
                         onOpenDesk = { title, path -> overlay = OverlayRoute.Desk(title, path) },
+                        initialSubTab = specialsInitialSubTab,
                     )
 
                     MainTab.DATA -> DataHubScreen(

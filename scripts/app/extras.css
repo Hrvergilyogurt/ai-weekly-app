@@ -147,5 +147,54 @@ body:has(dialog.aiw-view[open]){overflow:hidden}
 .nav2 .prim .reading-link{display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:16px;white-space:nowrap;font-weight:700;color:var(--accent);padding:10px 15px;border-bottom:3px solid transparent;margin-bottom:-1px}
 .nav2 .prim .reading-link:hover{border-color:var(--accent)}
 .colgrid a.reading-link{display:block;text-decoration:none;color:var(--ink);text-align:left}
-@media(max-width:980px){.nav2 .prim .reading-link{flex:1 1 0;padding:10px 6px 9px}}
-@media(max-width:420px){.nav2 .prim .reading-link,.nav2 .prim button:not(.nav-search){font-size:14px;padding-inline:3px;min-width:max-content}.nav2 .prim .nav-search{padding-inline:8px}}
+@media(max-width:980px){.nav2 .prim .reading-link{flex:0 0 auto;padding:10px 10px 9px}}
+@media(max-width:760px){.nav2 .prim{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;max-width:100%;margin-right:0}.nav2 .prim::-webkit-scrollbar{display:none}.nav2 .prim button,.nav2 .prim .reading-link{flex:0 0 auto;white-space:nowrap}}
+@media(max-width:420px){.nav2 .prim .reading-link,.nav2 .prim button:not(.nav-search){font-size:14px;padding-inline:9px;min-width:max-content}.nav2 .prim .nav-search{padding-inline:8px}}
+
+/* Prominent 特别报道 entry: primary nav tab, homepage banner, and directory page. */
+.nav2 .prim button.nav-sp{color:var(--accent);background:var(--accent-soft);border-bottom-color:var(--accent)}
+.nav2 .prim button.nav-sp small{color:var(--accent);opacity:.85}
+.nav2 .prim button.nav-sp:hover{color:var(--paper);background:var(--accent);border-bottom-color:var(--accent)}
+.nav2 .prim button.nav-sp:hover small{color:var(--band-fg);opacity:.9}
+.nav2 .prim button.nav-sp[aria-selected=true]{color:var(--paper);background:var(--ink);border-bottom-color:var(--ink)}
+.nav2 .prim button.nav-sp[aria-selected=true] small{color:var(--band-muted)}
+
+.sp-banner{display:flex;align-items:center;justify-content:space-between;gap:14px 20px;margin:14px 0 6px;padding:12px 16px;background:var(--band);color:var(--band-fg);border-left:4px solid var(--marker);border-radius:3px;box-shadow:0 4px 16px rgba(18,27,34,.08)}
+.sp-banner-main{display:flex;align-items:center;gap:10px 14px;min-width:0;flex:1}
+.sp-banner-badge{flex:none;display:inline-flex;align-items:center;padding:3px 8px;border-radius:2px;background:var(--marker);color:#121b22;font-family:var(--f-data);font-size:11px;font-weight:700;letter-spacing:.06em;white-space:nowrap}
+.sp-banner-latest{display:flex;align-items:baseline;gap:8px;min-width:0;flex:1;padding:0;border:0;background:transparent;color:var(--band-fg);text-align:left;cursor:pointer}
+.sp-banner-latest:hover b{text-decoration:underline;text-underline-offset:4px}
+.sp-banner-date{flex:none;font-family:var(--f-data);font-size:11.5px;color:var(--band-muted);white-space:nowrap}
+.sp-banner-latest b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--f-head);font-size:15.5px;font-weight:800;line-height:1.4}
+.sp-banner-read{flex:none;font-family:var(--f-data);font-size:12px;color:var(--marker);font-weight:600;white-space:nowrap}
+.sp-banner-all{flex:none;padding:8px 14px;border:1px solid var(--marker);border-radius:3px;background:var(--accent);color:#fff;font-family:var(--f-body);font-size:13px;font-weight:700;white-space:nowrap;cursor:pointer;transition:background .15s ease,transform .15s ease}
+.sp-banner-all:hover{background:#095442;transform:translateY(-1px)}
+
+.liv-sp-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.liv-sp-all{padding:4px 10px;border:1px solid rgba(255,255,255,.3);border-radius:2px;background:transparent;color:var(--marker);font-family:var(--f-data);font-size:12px;font-weight:600;white-space:nowrap;cursor:pointer}
+.liv-sp-all:hover{border-color:var(--marker);background:rgba(255,255,255,.08)}
+
+.sp-dir-page{max-width:980px}
+.sp-dir-filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 18px}
+.sp-dir-filters button{padding:7px 14px;border:1px solid var(--rule);border-radius:3px;background:var(--sheet);color:var(--ink-2);font-family:var(--f-body);font-size:13.5px;font-weight:600;cursor:pointer}
+.sp-dir-filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.sp-dir-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.sp-dir-card{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:16px 18px;border:1px solid var(--rule);border-top:3px solid var(--ink);border-radius:3px;background:var(--sheet);color:var(--ink);text-align:left;cursor:pointer;transition:border-color .15s ease,box-shadow .15s ease,transform .15s ease}
+.sp-dir-card:hover{border-top-color:var(--accent);border-color:var(--accent);box-shadow:0 8px 22px rgba(18,27,34,.08);transform:translateY(-1px)}
+.sp-dir-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-family:var(--f-data);font-size:11.5px;color:var(--muted)}
+.sp-dir-tag{padding:2px 7px;border-radius:2px;background:var(--accent-soft);color:var(--accent);font-weight:700}
+.sp-dir-card h3{margin:0;font-family:var(--f-head);font-size:19px;font-weight:900;line-height:1.4;color:var(--ink)}
+.sp-dir-card p{margin:0;font-size:14px;line-height:1.68;color:var(--ink-2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.sp-dir-card .liv-sp-trk{font-family:var(--f-data);font-size:11.5px;color:var(--muted);line-height:1.5}
+.sp-dir-go{margin-top:auto;padding-top:4px;font-family:var(--f-data);font-size:12.5px;font-weight:700;color:var(--accent)}
+
+@media(max-width:760px){
+  .sp-banner{flex-direction:column;align-items:stretch;gap:10px;padding:12px 14px}
+  .sp-banner-main{flex-direction:column;align-items:flex-start;gap:6px}
+  .sp-banner-latest{width:100%;flex-wrap:wrap;gap:4px 8px}
+  .sp-banner-latest b{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;font-size:15px}
+  .sp-banner-all{width:100%;text-align:center}
+  .sp-dir-list{grid-template-columns:minmax(0,1fr)}
+}
+@media print{.sp-banner,.liv-sp-all,.sp-dir-filters{display:none!important}}
+

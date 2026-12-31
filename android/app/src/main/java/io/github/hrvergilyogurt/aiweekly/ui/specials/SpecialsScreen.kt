@@ -27,12 +27,18 @@ import androidx.compose.material.icons.filled.LibraryBooks
 import androidx.compose.material.icons.filled.Rule
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
+import androidx.compose.material3.Tab
+import androidx.compose.material3.TabRow
+import androidx.compose.material3.TabRowDefaults.SecondaryIndicator
+import androidx.compose.material3.TabRowDefaults.tabIndicatorOffset
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -67,10 +73,16 @@ fun SpecialsScreen(
     bookmarkedKeys: Set<String>,
     onOpenSpecial: (String) -> Unit,
     onOpenDesk: (title: String, seedRelPath: String) -> Unit,
+    initialSubTab: Int = 0,
 ) {
     val c = EditorialThemeColors
+    var subTab by rememberSaveable(initialSubTab) { mutableIntStateOf(initialSubTab) }
     var selectedFilter by rememberSaveable { mutableStateOf("全部") }
 
+    val tabs = listOf(
+        "特别报道 (${snapshot.specials.size})",
+        "研究专区 (${INTERACTIVE_DESKS.size + 1})",
+    )
     val columns = listOf("全部", "特别报道", "科技前沿")
     val filtered = if (selectedFilter == "全部") {
         snapshot.specials
@@ -78,140 +90,180 @@ fun SpecialsScreen(
         snapshot.specials.filter { it.data.column == selectedFilter }
     }
 
-    LazyColumn(
+    Column(
         modifier = Modifier
             .fillMaxSize()
-            .background(c.paper),
-        contentPadding = PaddingValues(14.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
+            .background(c.paper)
     ) {
-        item {
-            Text(
-                text = "离线交互工具与研究专区",
-                style = MaterialTheme.typography.titleSmall,
-                color = c.muted,
-            )
+        TabRow(
+            selectedTabIndex = subTab,
+            containerColor = c.sheet,
+            contentColor = c.accent,
+            indicator = { positions ->
+                SecondaryIndicator(
+                    modifier = Modifier.tabIndicatorOffset(positions[subTab]),
+                    height = 2.5.dp,
+                    color = c.accent,
+                )
+            },
+            divider = { HorizontalDivider(color = c.rule) },
+        ) {
+            tabs.forEachIndexed { idx, label ->
+                Tab(
+                    selected = subTab == idx,
+                    onClick = { subTab = idx },
+                    text = {
+                        Text(
+                            text = label,
+                            style = MaterialTheme.typography.labelLarge,
+                            color = if (subTab == idx) c.accent else c.muted,
+                            maxLines = 1,
+                        )
+                    },
+                )
+            }
         }
 
-        // 2x2 交互专区卡片
-        item {
-            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                INTERACTIVE_DESKS.chunked(2).forEach { pair ->
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                    ) {
-                        pair.forEach { desk ->
-                            Surface(
-                                modifier = Modifier
-                                    .weight(1f)
-                                    .clickable { onOpenDesk(desk.title, desk.path) },
-                                color = c.sheet,
-                                shape = RoundedCornerShape(4.dp),
-                                border = BorderStroke(1.dp, c.rule),
+        if (subTab == 1) {
+            LazyColumn(
+                modifier = Modifier.fillMaxSize(),
+                contentPadding = PaddingValues(14.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                item {
+                    Text(
+                        text = "离线交互工具与研究专区",
+                        style = MaterialTheme.typography.titleSmall,
+                        color = c.muted,
+                    )
+                }
+
+                // 2x2 交互专区卡片
+                item {
+                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        INTERACTIVE_DESKS.chunked(2).forEach { pair ->
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
                             ) {
-                                Column(modifier = Modifier.padding(12.dp)) {
-                                    Box(
+                                pair.forEach { desk ->
+                                    Surface(
                                         modifier = Modifier
-                                            .size(32.dp)
-                                            .clip(RoundedCornerShape(4.dp))
-                                            .background(c.accentSoft),
-                                        contentAlignment = Alignment.Center,
+                                            .weight(1f)
+                                            .clickable { onOpenDesk(desk.title, desk.path) },
+                                        color = c.sheet,
+                                        shape = RoundedCornerShape(4.dp),
+                                        border = BorderStroke(1.dp, c.rule),
                                     ) {
-                                        Icon(
-                                            imageVector = desk.icon,
-                                            contentDescription = null,
-                                            tint = c.accent,
-                                            modifier = Modifier.size(18.dp),
-                                        )
+                                        Column(modifier = Modifier.padding(12.dp)) {
+                                            Box(
+                                                modifier = Modifier
+                                                    .size(32.dp)
+                                                    .clip(RoundedCornerShape(4.dp))
+                                                    .background(c.accentSoft),
+                                                contentAlignment = Alignment.Center,
+                                            ) {
+                                                Icon(
+                                                    imageVector = desk.icon,
+                                                    contentDescription = null,
+                                                    tint = c.accent,
+                                                    modifier = Modifier.size(18.dp),
+                                                )
+                                            }
+                                            Spacer(Modifier.height(8.dp))
+                                            Text(
+                                                text = desk.title,
+                                                style = MaterialTheme.typography.titleSmall,
+                                                color = c.ink,
+                                            )
+                                            Spacer(Modifier.height(2.dp))
+                                            Text(
+                                                text = desk.subtitle,
+                                                style = MaterialTheme.typography.bodySmall.copy(fontSize = 11.5.sp),
+                                                color = c.muted,
+                                                maxLines = 2,
+                                                overflow = TextOverflow.Ellipsis,
+                                            )
+                                        }
                                     }
-                                    Spacer(Modifier.height(8.dp))
-                                    Text(
-                                        text = desk.title,
-                                        style = MaterialTheme.typography.titleSmall,
-                                        color = c.ink,
-                                    )
-                                    Spacer(Modifier.height(2.dp))
-                                    Text(
-                                        text = desk.subtitle,
-                                        style = MaterialTheme.typography.bodySmall.copy(fontSize = 11.5.sp),
-                                        color = c.muted,
-                                        maxLines = 2,
-                                        overflow = TextOverflow.Ellipsis,
-                                    )
                                 }
+                            }
+                        }
+                        // 勘误与修订入口
+                        Surface(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clickable { onOpenDesk("勘误与修订档案", "errata/2026-12-19.html") },
+                            color = c.sheet,
+                            shape = RoundedCornerShape(4.dp),
+                            border = BorderStroke(1.dp, c.rule),
+                        ) {
+                            Row(
+                                modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Default.Rule,
+                                    contentDescription = null,
+                                    tint = c.accent,
+                                    modifier = Modifier.size(18.dp),
+                                )
+                                Spacer(Modifier.width(8.dp))
+                                Text(
+                                    text = "勘误与修订档案（第 08 / 09 期核校记录）",
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = c.ink2,
+                                    modifier = Modifier.weight(1f),
+                                )
+                                Text("查看 →", style = MaterialTheme.typography.labelSmall, color = c.accent)
                             }
                         }
                     }
                 }
-                // 勘误与修订入口
-                Surface(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .clickable { onOpenDesk("勘误与修订档案", "errata/2026-12-19.html") },
-                    color = c.sheet,
-                    shape = RoundedCornerShape(4.dp),
-                    border = BorderStroke(1.dp, c.rule),
+            }
+            return@Column
+        }
+
+        LazyColumn(
+            modifier = Modifier.fillMaxSize(),
+            contentPadding = PaddingValues(14.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            // 特报筛选条
+            item {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
-                    Row(
-                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp),
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
-                        Icon(
-                            imageVector = Icons.Default.Rule,
-                            contentDescription = null,
-                            tint = c.accent,
-                            modifier = Modifier.size(18.dp),
+                    Text(
+                        text = "深度特报（${filtered.size}）",
+                        style = MaterialTheme.typography.titleSmall,
+                        color = c.muted,
+                        modifier = Modifier.weight(1f),
+                    )
+                    columns.forEach { col ->
+                        val selected = selectedFilter == col
+                        FilterChip(
+                            selected = selected,
+                            onClick = { selectedFilter = col },
+                            label = { Text(col, style = MaterialTheme.typography.labelSmall) },
+                            colors = FilterChipDefaults.filterChipColors(
+                                selectedContainerColor = c.band,
+                                selectedLabelColor = c.bandFg,
+                                containerColor = c.sheet,
+                                labelColor = c.ink2,
+                            ),
+                            border = FilterChipDefaults.filterChipBorder(
+                                enabled = true,
+                                selected = selected,
+                                borderColor = c.rule,
+                                selectedBorderColor = c.band,
+                            ),
                         )
-                        Spacer(Modifier.width(8.dp))
-                        Text(
-                            text = "勘误与修订档案（第 08 / 09 期核校记录）",
-                            style = MaterialTheme.typography.labelMedium,
-                            color = c.ink2,
-                            modifier = Modifier.weight(1f),
-                        )
-                        Text("查看 →", style = MaterialTheme.typography.labelSmall, color = c.accent)
                     }
                 }
             }
-        }
-
-        // 特报筛选条
-        item {
-            Spacer(Modifier.height(4.dp))
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-            ) {
-                Text(
-                    text = "深度专题（${filtered.size}）",
-                    style = MaterialTheme.typography.titleSmall,
-                    color = c.muted,
-                    modifier = Modifier.weight(1f),
-                )
-                columns.forEach { col ->
-                    val selected = selectedFilter == col
-                    FilterChip(
-                        selected = selected,
-                        onClick = { selectedFilter = col },
-                        label = { Text(col, style = MaterialTheme.typography.labelSmall) },
-                        colors = FilterChipDefaults.filterChipColors(
-                            selectedContainerColor = c.band,
-                            selectedLabelColor = c.bandFg,
-                            containerColor = c.sheet,
-                            labelColor = c.ink2,
-                        ),
-                        border = FilterChipDefaults.filterChipBorder(
-                            enabled = true,
-                            selected = selected,
-                            borderColor = c.rule,
-                            selectedBorderColor = c.band,
-                        ),
-                    )
-                }
-            }
-        }
 
         items(filtered, key = { it.id }) { doc ->
             val sp = doc.data
@@ -294,6 +346,7 @@ fun SpecialsScreen(
                     }
                 }
             }
+        }
         }
     }
 }

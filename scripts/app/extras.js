@@ -98,7 +98,7 @@
           '<div class="aiw-panel" data-panel="android">' +
             '<div class="aiw-apk-box">' +
               '<a class="aiw-apk-btn" href="https://github.com/Hrvergilyogurt/ai-weekly-app/releases/latest/download/AIWeekly-latest.apk" target="_blank" rel="noopener">下载安卓独立客户端（APK · 离线可读）</a>' +
-              '<p class="aiw-apk-sub">v1.0.0 · 内置简报 / 当期正刊 / 读图课与原版 PDF 阅读器</p>' +
+              '<p class="aiw-apk-sub">v1.0.1 · 内置简报 / 特别报道 / 当期正刊 / 读图课与原版 PDF 阅读器</p>' +
             '</div>' +
             '<ol>' +
               '<li>若不愿安装 APK，也可用 <b>Chrome</b>、<b>Edge</b> 或手机自带浏览器打开本页面添加桌面版（PWA）。</li>' +

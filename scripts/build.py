@@ -154,6 +154,7 @@ def manifest():
                   {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
                   {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
         "shortcuts": [{"name": "今日简报", "url": "./#today", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+                      {"name": "特别报道", "url": "./#specials", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
                       {"name": "本期目录", "url": "./", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}]}
 
 
