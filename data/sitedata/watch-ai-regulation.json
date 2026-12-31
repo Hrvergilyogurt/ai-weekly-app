@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 30 日 18:30",
+  "asOf": "北京时间 2026 年 12 月 31 日 10:54",
   "groups": [
     {
       "id": "events",
@@ -402,11 +402,16 @@
       "authority": "企业披露流量，主管机关发布判断，具体合同与法律责任须另取证。",
       "con": "流量不能证明全部样本进入训练。路透查阅的300余份是文件，不能换算成违规企业数。",
       "group": "readings",
-      "history": [],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "text": "Anthropic 2月称约2.4万个账号产生逾1,600万次交互。9月又披露用户请求转发指控。中国商务部9月9日反对美方指控。就9月的具体说法，《华尔街日报》报道月之暗面谢绝评论，DeepSeek 未回应。"
+        }
+      ],
       "id": "distill",
       "latest": {
-        "date": "2026-12-29",
-        "text": "Anthropic 2月称约2.4万个账号产生逾1,600万次交互。9月又披露用户请求转发指控。中国商务部9月9日反对美方指控。就9月的具体说法，《华尔街日报》报道月之暗面谢绝评论，DeepSeek 未回应。"
+        "date": "2026-12-31",
+        "text": "美媒披露 SpaceX 工程师拟采集约 100 万个分步编程样本调用 Claude 用于训练 Grok，Anthropic 发现后于 11 月切断其员工访问权限。12 月 31 日埃隆·马斯克辩称 Grok 训练数据达 130 万亿 Token、调用量微不足道，并称争端已平息、特斯拉已与 Anthropic 签新采购协议。违规蒸馏博弈演化为本土前沿团队直接冲突。"
       },
       "name": "模型输出训练与用户请求转发",
       "pro": "核对训练授权、实际数据流、可审计的训练记录和有效裁定。",
@@ -414,6 +419,21 @@
       "question": "调用模型、采购训练服务和处理用户请求的企业。输出被用于训练、请求转交第三方、服务条款或实际接收方变化。",
       "scope": "中美 · 企业与政府回应",
       "sources": [
+        {
+          "label": "Forbes Australia：SpaceX Grok trained on Anthropic Claude（2026-12-30）",
+          "level": "媒体转述",
+          "url": "https://www.forbes.com.au/news/innovation/spacex-grok-trained-on-anthropic-claude/"
+        },
+        {
+          "label": "The Straits Times：SpaceX covertly used Anthropic AI to train Grok, New York Times reports（2026-12-31）",
+          "level": "媒体转述",
+          "url": "https://www.straitstimes.com/world/united-states/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports"
+        },
+        {
+          "label": "The Economic Times：Elon Musk downplays use of Anthropic's AI to train Grok（2026-12-31）",
+          "level": "媒体转述",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/articleshow/137185785.cms?UTM_Source=Google_Newsstand&UTM_Campaign=RSS_Feed&UTM_Medium=Referral"
+        },
         {
           "label": "2月企业披露",
           "level": "企业披露",
@@ -445,8 +465,8 @@
           "url": "https://bdnews24.com/technology/1cvvjvxd8c"
         }
       ],
-      "status": "watching",
-      "statusLabel": "争议 · 分列各方材料",
+      "status": "mixed",
+      "statusLabel": "曝出违规蒸馏·当事方达成新约",
       "theme": "中美交易",
       "trigger": "输出被用于训练、请求转交第三方、服务条款或实际接收方变化。",
       "when": "",
@@ -670,6 +690,10 @@
   ],
   "log": [
     {
+      "at": "12 月 31 日 10:54",
+      "text": "核准更新 1 项：条目 distill（模型输出训练与用户请求转发）监测到重大商业冲突进展。《纽约时报》披露 SpaceX 秘密调用 Anthropic 模型输出用于训练 Grok 代码能力，触发 Anthropic 权限封控。埃隆·马斯克公开辩称调用量占 130 万亿 Token 极低并称已达成新采购协议。该事件证实前沿模型蒸馏冲突已从跨境监管蔓延至美系一线实验室直接合规对抗。"
+    },
+    {
       "at": "2026-12-30",
       "text": "增补纽约州 RAISE Act 元旦生效与五州州长联合安全倡议节点；补充 EO 14409 缩水与类 FINRA 方案搁浅脉络，以及 S.6088 众院 331-0 唱名记录与自动生效追踪。"
     },
@@ -681,5 +705,5 @@
   "note": "核查日与文件日期分列。立法状态按官方新文本更新。若国会换届，旧编号保留，重提案另列并比对差异。企业披露及报道保留归属。",
   "special": "ai-regulation",
   "title": "AI 安全与监管跟踪",
-  "updatedAt": "2026-12-30T18:30:00+08:00"
+  "updatedAt": "2026-12-31T10:54:43+08:00"
 }
