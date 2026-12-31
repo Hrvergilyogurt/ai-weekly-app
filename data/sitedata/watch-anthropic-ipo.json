@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 30 日 16:30",
+  "asOf": "北京时间 2026 年 12 月 31 日 16:36",
   "groups": [
     {
       "id": "events",
@@ -674,13 +674,13 @@
         },
         {
           "label": "Reuters：Anthropic 首周下跌考验华尔街对 AI 未来盈利的押注与 Morningstar 估值（2026-11-25）",
-          "url": "https://www.reuters.com/business/anthropics-slide-tests-wall-streets-lofty-bets-future-ai-profits-2026-11-25/",
-          "level": "媒体转述"
+          "level": "媒体转述",
+          "url": "https://www.reuters.com/business/anthropics-slide-tests-wall-streets-lofty-bets-future-ai-profits-2026-11-25/"
         },
         {
           "label": "美国证交会 EDGAR：Anthropic Form 424B4 最终招股书（CIK 2130357，2026-11-20）",
-          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
-          "level": "企业披露"
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
         }
       ],
       "status": "mixed",
@@ -973,13 +973,13 @@
         },
         {
           "label": "Forbes：Anthropic 因用户退订风波关闭 Claude 桌面端隐蔽扫描工具（2026-12-29）",
-          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/29/anthropic-shuts-down-claude-tracking-tool-after-users-cancel-subscriptions/",
-          "level": "媒体转述"
+          "level": "媒体转述",
+          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/29/anthropic-shuts-down-claude-tracking-tool-after-users-cancel-subscriptions/"
         },
         {
           "label": "Direxion：Anthropic 2027 年 1—2 月十亿股限售解禁日历（2026-12-28）",
-          "url": "https://www.direxion.com/xchange/anthropics-january-unlocks-put-a-billion-shares-on-the-calendar",
-          "level": "媒体转述"
+          "level": "媒体转述",
+          "url": "https://www.direxion.com/xchange/anthropics-january-unlocks-put-a-billion-shares-on-the-calendar"
         }
       ],
       "status": "pro",
@@ -1184,23 +1184,23 @@
         },
         {
           "label": "Forbes：Anthropic 因用户退订风波关闭 Claude 桌面端隐蔽扫描工具（2026-12-29）",
-          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/29/anthropic-shuts-down-claude-tracking-tool-after-users-cancel-subscriptions/",
-          "level": "媒体转述"
+          "level": "媒体转述",
+          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/29/anthropic-shuts-down-claude-tracking-tool-after-users-cancel-subscriptions/"
         },
         {
           "label": "美国众院能源与商业委员会：宣布 2027 年 2 月 9 日五大 AI CEO 听证会（2026-12-29）",
-          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
-          "level": "第三方可核实"
+          "level": "第三方可核实",
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
         },
         {
           "label": "METR：Anthropic 对齐嵌入式评估报告（2026-12-22）",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
-          "level": "第三方可核实"
+          "level": "第三方可核实",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
         },
         {
           "label": "METR：Anthropic 控制嵌入式评估报告（2026-12-22）",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-          "level": "第三方可核实"
+          "level": "第三方可核实",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
         }
       ],
       "status": "watching",
@@ -1378,5 +1378,5 @@
   "note": "利益披露：本刊借助 Anthropic 开发的 AI 助手 Claude 检索资料、起草本文并维护本面板；涉及 Anthropic 的节点只依据其公开文件和媒体报道，不作褒贬。不构成投资建议。",
   "special": "anthropic-ipo",
   "title": "Anthropic 上市：关键节点监测",
-  "updatedAt": "2026-12-30T16:30:00+08:00"
+  "updatedAt": "2026-12-31T16:36:02+08:00"
 }
