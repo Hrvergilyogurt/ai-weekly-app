@@ -13,6 +13,7 @@ on:
       - 'scripts/gen/special_*.py'
       - 'tests/test_publication_sync.py'
       - 'data/reading/**'
+      - 'scripts/gen/meeting_materials.py'
       - 'scripts/gen/reading_class.py'
       - 'scripts/gen/gen_plan.py'
       - 'scripts/gen/gen_precharts.py'

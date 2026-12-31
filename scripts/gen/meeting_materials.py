@@ -14,7 +14,7 @@ from zipfile import ZipFile
 from .common import ROOT
 
 
-def _word(path: Path) -> tuple[list[str], dict]:
+def _word(path: Path, *, with_table_flag: bool = False) -> tuple[list, dict]:
     rel = path.name
     raw = path.read_bytes()
     with ZipFile(BytesIO(raw)) as z:
@@ -22,15 +22,27 @@ def _word(path: Path) -> tuple[list[str], dict]:
     if body is None:
         raise ValueError(f"Word 正文缺失 {rel}")
     # Read paragraphs in document order, including every cell. Runs may split words.
-    paras = ["".join(t.text or "" for t in p.iterfind(".//{*}t")).strip()
-             for p in body.iterfind(".//{*}p")]
+    items: list[tuple[str, bool]] = []
+    for child in body:
+        if child.tag.rsplit("}", 1)[-1] == "p":
+            s = "".join(t.text or "" for t in child.iterfind(".//{*}t")).strip()
+            if s:
+                items.append((s, False))
+        else:
+            for p in child.iterfind(".//{*}p"):
+                s = "".join(t.text or "" for t in p.iterfind(".//{*}t")).strip()
+                if s:
+                    items.append((s, True))
     tables = len(body.findall(".//{*}tbl"))
-    if not any(paras) or not tables:
+    if not items or not tables:
         raise ValueError(f"正文或表格缺失 {rel}")
-    return [s for s in paras if s], {
+    summary = {
         "path": rel, "sha256": sha256(raw).hexdigest(),
         "paragraphs": len(body.findall("{*}p")), "tables": tables,
     }
+    if with_table_flag:
+        return items, summary
+    return [s for s, _ in items], summary
 
 
 def _course(root: Path, index: str) -> tuple[dict, list[str]]:
@@ -44,7 +56,8 @@ def _course(root: Path, index: str) -> tuple[dict, list[str]]:
     if any(stamp(p.name) > stamp(rel) for p in (root / rel).parent.glob("*.docx")
            if not p.name.startswith("~$")):
         raise ValueError("课程索引未指向最新日期的提纲，请先同步索引")
-    paras, summary = _word(root / rel)
+    items, summary = _word(root / rel, with_table_flag=True)
+    paras = [s for s, _ in items]
     summary["path"] = rel
     headings = {s.split()[0] for s in paras}
     required = {prefix + n for prefix, nums in (("模块", "一二三四五六七八"), ("附录", "一二三四五六七"))
@@ -53,10 +66,11 @@ def _course(root: Path, index: str) -> tuple[dict, list[str]]:
         raise ValueError(f"课件缺章 {sorted(required - headings)}")
     cases = []
     section = ""
-    for s in paras:
-        number = re.match(r"^([1-8]\.\d+)\s", s)
-        if number:
-            section = number[1]
+    for s, in_table in items:
+        if not in_table:
+            number = re.match(r"^([1-8]\.\d+)\s", s)
+            if number:
+                section = number[1]
         if re.match(r"^(教学案例|融资辨析|估值练习)\s", s) and len(s) <= 70:
             cases.append(f"{section} {s}")
     for s in paras:
