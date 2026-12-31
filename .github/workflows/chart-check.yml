@@ -9,6 +9,7 @@ on:
       - 'scripts/app/extras.css'
       - 'assets/chart-layouts.json'
       - '.github/workflows/chart-check.yml'
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
