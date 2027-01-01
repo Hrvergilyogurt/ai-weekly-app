@@ -13,7 +13,9 @@
 from __future__ import annotations
 
 import argparse
+import contextlib
 import datetime as dt
+import io
 import json
 import re
 import sys
@@ -211,6 +213,24 @@ def generate_precharts(
     verified_charts: list[dict[str, Any]] = []
     chart_seq = 1
 
+    issue11_guard = ""
+    issue11_check_fn = None
+    issue11_checks = None
+    if sat_iso == "2027-01-02":
+        from .issue11_review import check_copy as _i11_check_copy, read_checks as _i11_read_checks, review as _i11_review
+        issue11_checks = _i11_read_checks()
+        with contextlib.redirect_stdout(io.StringIO()):
+            guard_text = _i11_review(issue11_checks)
+        issue11_check_fn = _i11_check_copy
+        issue11_guard = (
+            "\n【第11期核查红线（严禁触碰，适用于图题、图注、alt 与图表内文字）】\n"
+            + guard_text
+            + "\n- 严禁在图题/图注/alt/标签中写「S. 6088 已签署/已生效/自动生效/成法/被否决」，只能写「已于12月21日送交总统」或「10日宪政审查窗口/处置待核」。"
+            + "\n- 严禁写「S. 6088 规定 1,200 万 TPP」（须明确归属现行 EAR 规则）。"
+            + "\n- 严禁写「Character.AI 消费平台已完成交割/自动终止/待签书面销售令」，只能写「法院已批准出售，尚未取得交割完成公告」。"
+            + "\n- 严禁写「七年 HBM 照付不议长约」或「266.56 亿元为最终成交/合同总价」。\n"
+        )
+
     for gidx, group in enumerate(slot_groups, 1):
         slot_desc = json.dumps(
             [{"section": s, "count": cnt, "hint": hint} for s, cnt, hint in group],
@@ -223,7 +243,7 @@ def generate_precharts(
 {slot_desc}
 
 每项必须包含：`section`（精确匹配上表）、`title`（10–30字）、`caption`（25–120字，含口径与来源）、`kind`（`"chart"`）、`span`（`"wide"`）、`spec`（严格遵循下方 7 种规范）。
-
+{issue11_guard}
 {CHART_SPEC_GUIDE}
 
 【本周线索与检索资料】
@@ -253,6 +273,12 @@ def generate_precharts(
                 if not ok:
                     print(f"[precharts] 丢弃空图/残缺图（{sec} - {item.get('title')}）：{reason}", file=sys.stderr)
                     continue
+                cand_title = str(item.get("title") or f"图 {chart_seq}").strip()[:120]
+                cand_alt = str(spec.get("alt") or item.get("caption") or "")[:600]
+                cand_caption = str(item.get("caption") or spec.get("note") or "")[:600]
+                if issue11_check_fn is not None:
+                    with contextlib.redirect_stdout(io.StringIO()):
+                        issue11_check_fn({"title": cand_title, "alt": cand_alt, "caption": cand_caption, "spec": spec})
                 if dry_run:
                     blob_url = f"/_blob/prechart{chart_seq:02d}00000000000000000000"
                 else:
@@ -263,9 +289,9 @@ def generate_precharts(
                         "file": fname,
                         "url": blob_url,
                         "type": spec.get("type"),
-                        "title": str(item.get("title") or f"图 {chart_seq}").strip()[:120],
-                        "alt": str(spec.get("alt") or item.get("caption") or "")[:600],
-                        "caption": str(item.get("caption") or spec.get("note") or "")[:600],
+                        "title": cand_title,
+                        "alt": cand_alt,
+                        "caption": cand_caption,
                         "kind": "chart",
                         "span": "wide",
                         "verify": reason,

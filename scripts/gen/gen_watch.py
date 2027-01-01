@@ -154,6 +154,8 @@ def _update_one_watch(path: Path, *, dry_run: bool = False) -> bool:
                 if not check_sources([s], require_https=True):
                     it.setdefault("sources", []).insert(0, s)
                     existing_urls.add(url)
+            if isinstance(it.get("sources"), list):
+                it["sources"] = it["sources"][:20]
             applied += 1
 
         if applied > 0:
