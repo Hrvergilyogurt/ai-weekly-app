@@ -1,10 +1,11 @@
 {
   "checks": {
     "platform": {
+      "approvedHeading": "Character.AI 完成交割，聊天记录能否随平台一并变现？",
       "checkedAt": "2027-01-02T03:08:00+08:00",
       "evidence": [
         {
-          "locator": "Case 26-11603 (BLS) Doc 423（2026-12-31 归档，Ref. Doc 405），第1–2页，Notice of Sale Closing（债务人代理律师 Heather P. Lambert 签署）",
+          "locator": "美国特拉华州破产法院，案号 26-11603 (BLS)，Doc 423，2026年12月31日归档。第1页第2段确认交割日，第1段引 Doc 405，第2页为卖方代理律师签署页。",
           "url": "https://cases.stretto.com/f/AXtEUK2tHZhStwB5jQVPsNg9ivxI4LWU8S9N6bUljlSY9diOUJEznSKor_HFt_IQG1dtlGy7gpSPMHYcFPvV0JGOJL-0fyfovpcLXA7SfnOQOjE.pdf"
         }
       ],
@@ -18,7 +19,7 @@
       "required": "查26-11603 (BLS) Doc 405之后消费平台买方的交割通知、延期修订或有效书面终止。核对文件号、当事人、交易标的、生效日及页码，排除Disney。",
       "reviewAfter": "2027-01-01T06:00:00+08:00",
       "status": "verified",
-      "wording": "Character.AI消费平台向Smirks and Pangs出售已于2026年12月31日完成交割（Doc 423）。"
+      "wording": "卖方提交的交割通知确认，Character.AI 消费平台资产交易于2026年12月31日完成交割。"
     },
     "s6088": {
       "checkedAt": null,

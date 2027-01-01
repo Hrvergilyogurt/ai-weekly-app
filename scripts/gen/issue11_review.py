@@ -23,6 +23,10 @@ def read_checks(plans=PLANS):
     return obj["checks"]
 
 
+def _warn_overdue(key):
+    print(f"::warning::{LABEL[key]} 已到复核时间，尚无有效结论，仅用保守表述")
+
+
 def review(checks, now=None):
     """Validate source metadata, not the merits of a document. Never auto-promote."""
     now = now or dt.datetime.now(dt.timezone.utc)
@@ -55,7 +59,7 @@ def review(checks, now=None):
             raise ValueError(f"{key} 须写明未决原因")
         if state != "verified":
             if now >= window and (stamp is None or stamp < window):
-                print(f"::warning::{LABEL[key]} 已到复核时间，尚无有效结论，仅用保守表述")
+                _warn_overdue(key)
             lines.append(f"{LABEL[key]} 仅可采用已证阶段。{item['wording']} 不推定后续结果。")
         else:
             lines.append(f"{LABEL[key]} 结果只可逐句引用以下已核表述。{item['wording']} " + " / ".join(sources))
@@ -111,4 +115,9 @@ def check_copy(doc, checks=None):
                     approved = re.sub(r"[\s*\x60]", "", checks[key]["wording"])
                     if clause in re.split(r"[。！？；]", approved):
                         continue
+                    # Markdown and rendered subheads must match the approved closing, not just the buyer.
+                    if key == "platform" and approved.endswith("于2026年12月31日完成交割。"):
+                        heading = re.sub(r"\s+", "", checks[key].get("approvedHeading", "")).rstrip("？")
+                        if heading and re.sub(r"^#{1,6}", "", clause) == heading:
+                            continue
                 raise ValueError(f"第11期 {label}，请按核查表修订后重试。{clause[:120]}")

@@ -17,12 +17,17 @@ from .gen_weekly import _format_weekly_plan_guidance
 from .meeting_materials import Materials
 
 
+def pending_checks():
+    checks = audit.read_checks()
+    for key, item in checks.items():
+        item.update(status="pending", checkedAt=None, evidence=[], wording=audit.LABEL[key])
+    return checks
+
+
 class ReviewTests(unittest.TestCase):
     def setUp(self):
         self.plan = json.loads((audit.PLANS / (audit.DAY + ".json")).read_text("utf-8"))
-        self.checks = audit.read_checks()
-        for key, item in self.checks.items():
-            item.update(status="pending", checkedAt=None, evidence=[], wording=audit.LABEL[key])
+        self.checks = pending_checks()
 
     def test_evidence_and_plan(self):
         self.assertFalse(_validate_plan_doc(self.plan))
@@ -50,6 +55,43 @@ class ReviewTests(unittest.TestCase):
                 audit.review(self.checks, dt.datetime.fromisoformat(now.replace("Z", "+00:00")))
             self.assertEqual(out.getvalue().count("::warning::"), count)
             self.assertEqual([x["status"] for x in self.checks.values()], ["pending", "pending"])
+
+    def test_verified_platform_copy(self):
+        real = audit.read_checks()
+        item = real["platform"]
+        self.assertEqual(item["status"], "verified")
+        self.assertIn("Doc 423", item["evidence"][0]["locator"])
+        self.assertIn("2026年12月31日完成交割", item["wording"])
+        text = (audit.PLANS / (audit.DAY + ".copy.md")).read_text("utf-8")
+        for value in (item["approvedHeading"], item["wording"], item["evidence"][0]["url"]):
+            self.assertIn(value, text)
+        audit.check_copy({"title": item["approvedHeading"], "body": [item["wording"]]}, real)
+        for bad in (item["wording"].replace("31日", "22日"), "Character.AI平台自动终止",
+                    item["approvedHeading"].replace("聊天记录", "所有数据")):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                audit.check_copy(bad, real)
+        different = dict(real, platform=dict(item, wording="Character.AI 平台交易已终止。"))
+        with self.assertRaises(ValueError):
+            audit.check_copy(item["approvedHeading"], different)
+        with patch.object(audit, "_warn_overdue"), self.assertRaises(ValueError):
+            audit.check_copy(item["approvedHeading"], self.checks)
+
+    def test_verified_platform_does_not_silence_other_deadlines(self):
+        checks = audit.read_checks()
+        checks["s6088"] = self.checks["s6088"]
+        now = dt.datetime.fromisoformat("2027-01-02T13:05:00+08:00")
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            audit.review(checks, now)
+        self.assertIn("::warning::S. 6088", out.getvalue())
+        self.assertNotIn("::warning::Character.AI", out.getvalue())
+
+
+class SyntheticReviewTests(unittest.TestCase):
+    def setUp(self):
+        self.checks = pending_checks()
+        # Only simulated reviews: keep runner annotations for actual editorial records.
+        self.enterContext(patch.object(audit, "_warn_overdue"))
 
     def test_unsupported_claims(self):
         for text in ["S. 6088已生效", "特朗普已签署 S. 6088", "Character.AI平台已完成交割",

@@ -125,6 +125,10 @@ def edits(doc, weekly, before, after):
 
 
 class ReviewRefresh(unittest.TestCase):
+    def setUp(self):
+        # All refresh scenarios use synthetic status records and a simulated clock.
+        self.enterContext(patch.object(v, '_warn_overdue'))
+
     def test_5_outcomes(self):
         cases=[('VV',True,True,False),('VU',True,False,False),('UV',False,True,False),
                ('UU',False,False,False),('late',False,True,True)]

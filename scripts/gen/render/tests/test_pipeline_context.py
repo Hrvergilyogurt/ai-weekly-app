@@ -19,6 +19,32 @@ from scripts.gen import gen_issue, gen_special
 from scripts.gen.common import DATA_DIR, check_sources, load_spec, validate_against_schema
 
 
+class TestIssue11PlatformSources(unittest.TestCase):
+    def test_corrections_batch_receives_approved_copy_and_sources(self):
+        from scripts.gen import issue11_review as review
+        plan = json.loads((DATA_DIR / "plans" / (review.DAY + ".json")).read_text("utf-8"))
+        platform = review.read_checks()["platform"]
+        column = plan["columns"][27]
+        self.assertEqual(column["section"], "本周辟误")
+        urls = {s["url"] for s in column["sources"]}
+        self.assertIn(platform["evidence"][0]["url"], urls)
+        with mock.patch.object(gen_issue, "generate_json", return_value={"articles": []}) as generate, \
+             mock.patch.object(gen_issue, "research_with_search", side_effect=AssertionError("offline")):
+            gen_issue._write_one_batch(
+                0, "本周辟误", [("本周辟误", "更正与核对")], no=11, theme=plan["theme"],
+                asof="2027-01-01", date_label=review.DAY, friday_iso="2027-01-01",
+                week_ctx="", plan_research_text="", base_sources=[], week_dcharts=[],
+                editorial_plan=plan, course_outline="", issue_spec="", do_batch_search=False)
+        prompt = generate.call_args.args[0]
+        for value in (platform["wording"], platform["approvedHeading"], platform["evidence"][0]["url"],
+                      "2,470万美元", "3,200万美元", "2,000万美元", "36个月",
+                      "receives-court-approval-for-sales-to-smirks-and-pangs-and-disney/",
+                      "portal.ct.gov/ag/", ".pdf#page=66", ".pdf#page=122"):
+            self.assertIn(value, prompt)
+        for stale in ("交割须另证", "截稿时尚未取得平台交割完成公告", "查Doc 405后续"):
+            self.assertNotIn(stale, prompt)
+
+
 class TestCourseOutlineNotTruncated(unittest.TestCase):
     def test_course_outline_spec_contains_module_8_and_appendix_7(self):
         outline = load_spec("course_outline")
