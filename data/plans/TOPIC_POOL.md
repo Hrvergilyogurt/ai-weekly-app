@@ -1097,3 +1097,9 @@
   - Gizmodo（2026-12-20，`https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556`）〔媒体转述〕；
   - TMC Insight（2026-12-28，`https://insight.tmcnet.com/insight/ai-safety-researchers-reportedly-quit-claude-over-new-limits-6aab43`）〔媒体转述〕；
   - Carnegie Endowment（2026-11-19，中方政策界对 AI 减速态度，`https://carnegieendowment.org/research/2026/11/what-does-china-think-about-an-ai-slowdown`）〔第三方可核实〕。
+
+---
+
+## 60. 《中美 AI 安全困境，谁为分歧买单？》
+
+- **当前状态**：`candidate_for_issue_12`（第 12 期深度候选，暂不排期）
