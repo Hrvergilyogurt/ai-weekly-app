@@ -85,3 +85,20 @@ class SyncTests(unittest.TestCase):
                 self.assertEqual(bool(special_evidence.verify(self.doc, pool)), bool(params))
         self.doc["sources"][0]["url"] = "https://example.org/never-returned"
         self.assertTrue(special_evidence.verify(self.doc, pool))
+
+
+class ReviewedChartPublicationTests(unittest.TestCase):
+    def test_reviewed_charts_are_in_generated_site(self):
+        root = Path(__file__).resolve().parents[1]
+        plan = json.loads((root / "data/plans/2027-01-02.charts.json").read_text())
+        feed = json.loads((root / "docs/feed.json").read_text())
+        self.assertEqual(len(plan["charts"]), 25)
+        for chart in plan["charts"]:
+            bid = chart["url"].rsplit("/", 1)[1]
+            with self.subTest(blob=bid):
+                name = feed["blobs"][bid]
+                self.assertEqual(name, bid + ".svg")
+                self.assertEqual((root / "docs/_blob" / name).read_bytes(),
+                                 (root / "assets/blob" / name).read_bytes())
+        self.assertEqual((root / "docs/precharts/index.html").read_bytes(),
+                         (root / "assets/precharts/index.html").read_bytes())
