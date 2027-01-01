@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2027 年 1 月 1 日 10:54",
+  "asOf": "北京时间 2027 年 1 月 2 日 05:25",
   "groups": [
     {
       "id": "events",
@@ -316,6 +316,61 @@
       "trigger": "下一次重大预训练的拟启动日与新模型的训练完成日分别计时。",
       "when": "",
       "whenLabel": "2026-12-10 发布"
+    },
+    {
+      "actor": "使用前沿闭源模型开展外部模型研究的机构，以及获准接触未发布前沿模型的定向企业客户",
+      "authority": "由模型开发商依服务条款与商业合同单方设定，尚无联邦统一访问标准，正面临国会议员与反垄断审视。",
+      "con": "Axios 报道的千万至上亿美元报价多处于洽谈阶段且未公开正式合同文本，不宜等同于已入账收入；实验室自我限制预训练的真实动机仍待结合豁免名单与竞争影响另行取证。",
+      "group": "events",
+      "history": [],
+      "id": "pretrain-access",
+      "latest": {
+        "date": "2027-01-02",
+        "text": "Anthropic 于 2026 年 12 月 18 日宣布，下一代 Opus 起将对用于外部大语言模型预训练的调用实施屏蔽，称系为防范高危能力扩散并承认部分合规研究将受波及；12 月 21 日公司另启动自我改进“限速”试点〔企业披露〕。媒体与外部研究者指出，此举已引发部分安全研究员弃用 Claude，亦有人质疑其意在防止竞争对手借助模型反超〔媒体转述〕。同日 Axios 披露，OpenAI 与 Anthropic 正与少数大客户探讨以数千万至上亿美元价格出售未发布前沿模型权限（OpenAI 启动 Voyager 计划，定向提供内部模型 GPT-Ada 访问），参议员 Chris Van Hollen 公开批评企业商业利益不应凌驾公共安全〔媒体转述〕。"
+      },
+      "name": "前沿模型预训练禁令与未发布模型私售",
+      "pro": "核对 Anthropic 下一代 Opus 实际屏蔽清单与豁免流程、OpenAI Voyager 首批签约客户与安全审查标准，以及 2027 年 2 月 9 日众议院听证会及反垄断监管机构是否介入审查。",
+      "provision": "Anthropic 预训练护栏、限速试点与 OpenAI Voyager",
+      "question": "前沿实验室一方面限制外部研究者调用其模型开展预训练，另一方面向大客户洽谈高价未发布模型访问权限，安全防线与商业竞争壁垒如何划界？",
+      "scope": "企业治理与商业边界 · 美国",
+      "sources": [
+        {
+          "label": "Anthropic：扩大 AI 研究安全护栏与预训练限制公告（2026-12-18）",
+          "level": "企业披露",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "label": "Anthropic：自我改进“限速”试点公告（2026-12-21）",
+          "level": "企业披露",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+        },
+        {
+          "label": "Axios：OpenAI 与 Anthropic 洽谈出售未发布前沿模型定向访问权限（2026-12-21）",
+          "level": "媒体转述",
+          "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+        },
+        {
+          "label": "TradingView / Benzinga：参议员 Chris Van Hollen 批评未发布模型定向私售（2026-12-22）",
+          "level": "媒体转述",
+          "url": "https://www.tradingview.com/news/benzinga:2159152be094b:0-sen-chris-van-hollen-slams-openai-anthropic-over-plans-to-sell-access-to-unreleased-ai-models-corporate-greed-shouldn-t-decide/"
+        },
+        {
+          "label": "Gizmodo：Anthropic 新增预训练限制及合法研究受影响争议（2026-12-20）",
+          "level": "媒体转述",
+          "url": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556"
+        },
+        {
+          "label": "TMC Insight：部分安全研究员因新限制转离 Claude（2026-12-28）",
+          "level": "媒体转述",
+          "url": "https://insight.tmcnet.com/insight/ai-safety-researchers-reportedly-quit-claude-over-new-limits-6aab43"
+        }
+      ],
+      "status": "mixed",
+      "statusLabel": "安全护栏与商业博弈并行",
+      "theme": "模型发布",
+      "trigger": "实验室以安全为由屏蔽外部大语言模型预训练调用，同时与少数高付费客户洽谈未发布模型定向访问协议。",
+      "when": "",
+      "whenLabel": "2026-12-18 至 12-22 进展"
     },
     {
       "actor": "涉及受管制物项的出口、再出口或境内转移方",
@@ -700,6 +755,10 @@
   ],
   "log": [
     {
+      "at": "1 月 2 日 05:25",
+      "text": "增补条目 pretrain-access（前沿模型预训练禁令与未发布模型私售）：跟踪 Anthropic 12 月 18 日屏蔽外部 LLM 预训练限制与 21 日限速试点、Axios 披露 OpenAI/Anthropic 洽谈高价未发布模型定向权限（含 Voyager/GPT-Ada），以及参议员 Chris Van Hollen 公开质疑。"
+    },
+    {
       "at": "1 月 1 日 10:54",
       "text": "纽约州 RAISE Act 于 2027 年 1 月 1 日正式施行。州金融服务局下属 DIGIT 办公室明确，年营收超 5 亿美元且算力大于 10^26 整数/浮点运算的前沿开发者须于当日完成法定登记并公开安全治理框架，违者面临每日 1,000 美元民事罚款；72 小时严重安全事件强制报告程序及公众涉险举报入口同步上线。"
     },
@@ -719,5 +778,5 @@
   "note": "核查日与文件日期分列。立法状态按官方新文本更新。若国会换届，旧编号保留，重提案另列并比对差异。企业披露及报道保留归属。",
   "special": "ai-regulation",
   "title": "AI 安全与监管跟踪",
-  "updatedAt": "2027-01-01T10:54:07+08:00"
+  "updatedAt": "2027-01-02T05:25:00+08:00"
 }
