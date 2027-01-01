@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980" role="img" aria-labelledby="t d">
+  <title id="t">三个半月逆转：从“呼吁减速”到“安全筑墙与国会听证”</title>
+  <desc id="d">2026 年 9 月至 2027 年 2 月：中美外交、美国反垄断与前沿实验室商业边界的五道分叉口</desc>
+  <defs>
+    <style>
+      .f { font-family: "Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Background & Top Accent -->
+  <rect x="0" y="0" width="1440" height="980" fill="#FAFAF6"/>
+  <rect x="0" y="0" width="1440" height="12" fill="#006D66"/>
+
+  <!-- Header -->
+  <text x="55" y="60" class="f" font-size="24" font-weight="700" fill="#006D66">AI 商业周刊   /   读图课     +     安全博弈   /   时间轴</text>
+  <text x="1385" y="60" class="f" font-size="22" font-weight="700" text-anchor="end" fill="#425F6B">2027.01.02     /     图二</text>
+  <text x="52" y="136" class="f" font-size="45" font-weight="700" fill="#102F41">三个半月逆转：从“呼吁减速”到“安全筑墙与国会听证”</text>
+  <text x="55" y="186" class="f" font-size="24" font-weight="400" fill="#425F6B">2026 年 9 月至 2027 年 2 月：中美外交、反垄断诉讼与前沿实验室商业边界的五道分叉口</text>
+  <line x1="55" y1="214" x2="1385" y2="214" stroke="#CDDCD9" stroke-width="2.5"/>
+
+  <!-- Highlight Box for Col 5 (Pending Window) -->
+  <rect x="1152" y="232" width="238" height="540" fill="#FBF2F2" stroke="#8C2D2D" stroke-width="2" stroke-dasharray="7 5" rx="8"/>
+  <text x="1271" y="253" class="f" font-size="13" font-weight="700" text-anchor="middle" fill="#8C2D2D">待验证窗口</text>
+
+  <!-- Left Swimlane Labels -->
+  <rect x="55" y="294" width="118" height="186" fill="#006D66" rx="6"/>
+  <text x="114" y="366" class="f" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">中美政府</text>
+  <text x="114" y="396" class="f" font-size="18" font-weight="400" text-anchor="middle" fill="#E3F2F0">与硬法落地</text>
+  <text x="114" y="432" class="f" font-size="13" text-anchor="middle" fill="#BFE0DC">外交 / 管制</text>
+  <text x="114" y="452" class="f" font-size="13" text-anchor="middle" fill="#BFE0DC">立法 / 执法</text>
+
+  <rect x="55" y="538" width="118" height="214" fill="#315C82" rx="6"/>
+  <text x="114" y="618" class="f" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">前沿实验室</text>
+  <text x="114" y="648" class="f" font-size="18" font-weight="400" text-anchor="middle" fill="#E6EEF5">商业与诉讼</text>
+  <text x="114" y="684" class="f" font-size="13" text-anchor="middle" fill="#C4D7E8">产品 / 资本</text>
+  <text x="114" y="704" class="f" font-size="13" text-anchor="middle" fill="#C4D7E8">禁令 / 诉讼</text>
+
+  <!-- Central Timeline Spine -->
+  <line x1="186" y1="509" x2="1378" y2="509" stroke="#102F41" stroke-width="4"/>
+
+  <!-- Column 1: 2026.09 中旬 (x=190, w=226, cx=303) -->
+  <text x="303" y="279" class="f" font-size="18" font-weight="700" text-anchor="middle" fill="#102F41">2026.09 中旬</text>
+  <circle cx="303" cy="509" r="10" fill="#006D66"/>
+  <circle cx="303" cy="509" r="4" fill="#FFFFFF"/>
+  <line x1="303" y1="480" x2="303" y2="499" stroke="#006D66" stroke-width="2"/>
+  <line x1="303" y1="519" x2="303" y2="538" stroke="#315C82" stroke-width="2"/>
+
+  <rect x="190" y="294" width="226" height="186" fill="#FFFFFF" stroke="#CDDCD9" stroke-width="1.5" rx="5"/>
+  <rect x="190" y="294" width="226" height="6" fill="#006D66" rx="2"/>
+  <text x="206" y="328" class="f" font-size="18" font-weight="700" fill="#006D66">会前预期极低</text>
+  <text x="206" y="358" class="f" font-size="15" fill="#1E3440">• 9/13 国安部发文</text>
+  <text x="206" y="382" class="f" font-size="15" fill="#1E3440">  警示六类 AI 风险</text>
+  <text x="206" y="408" class="f" font-size="15" fill="#1E3440">• 9/17 FT 报美方对</text>
+  <text x="206" y="432" class="f" font-size="15" fill="#1E3440">  峰会成果预期极低</text>
+  <text x="206" y="458" class="f" font-size="15" fill="#425F6B">• 蒸馏指控摩擦升温</text>
+
+  <rect x="190" y="538" width="226" height="214" fill="#FFFFFF" stroke="#CDDCD9" stroke-width="1.5" rx="5"/>
+  <rect x="190" y="538" width="226" height="6" fill="#315C82" rx="2"/>
+  <text x="206" y="572" class="f" font-size="18" font-weight="700" fill="#315C82">减速撞上反垄断</text>
+  <text x="206" y="602" class="f" font-size="15" fill="#1E3440">• 9/12 Amodei 发文</text>
+  <text x="206" y="626" class="f" font-size="15" fill="#1E3440">  呼吁前沿主动减速</text>
+  <text x="206" y="652" class="f" font-size="15" fill="#1E3440">• 中方批“商业利益”</text>
+  <text x="206" y="678" class="f" font-size="15" fill="#1E3440">• 9/18 Buist 集体诉</text>
+  <text x="206" y="702" class="f" font-size="15" fill="#1E3440">  四巨头涉谢尔曼法</text>
+  <text x="206" y="728" class="f" font-size="14" fill="#5C7682">  （尚无合谋认定）</text>
+
+  <!-- Column 2: 2026.09 下旬 (x=432, w=226, cx=545) -->
+  <text x="545" y="279" class="f" font-size="18" font-weight="700" text-anchor="middle" fill="#102F41">2026.09 下旬</text>
+  <circle cx="545" cy="509" r="10" fill="#006D66"/>
+  <circle cx="545" cy="509" r="4" fill="#FFFFFF"/>
+  <line x1="545" y1="480" x2="545" y2="499" stroke="#006D66" stroke-width="2"/>
+  <line x1="545" y1="519" x2="545" y2="538" stroke="#315C82" stroke-width="2"/>
+
+  <rect x="432" y="294" width="226" height="186" fill="#FFFFFF" stroke="#CDDCD9" stroke-width="1.5" rx="5"/>
+  <rect x="432" y="294" width="226" height="6" fill="#006D66" rx="2"/>
+  <text x="448" y="328" class="f" font-size="18" font-weight="700" fill="#006D66">外交破冰建制</text>
+  <text x="448" y="358" class="f" font-size="15" fill="#1E3440">• 9/20 纽约首谈 AI</text>
+  <text x="448" y="384" class="f" font-size="15" fill="#1E3440">• 9/23–25 华盛顿</text>
+  <text x="448" y="408" class="f" font-size="15" fill="#1E3440">  元首同意建 AI 对话</text>
+  <text x="448" y="432" class="f" font-size="15" fill="#1E3440">  与事件沟通渠道</text>
+  <text x="448" y="458" class="f" font-size="15" fill="#425F6B">• 美称 SI 中称 AI</text>
+
+  <rect x="432" y="538" width="226" height="214" fill="#FFFFFF" stroke="#CDDCD9" stroke-width="1.5" rx="5"/>
+  <rect x="432" y="538" width="226" height="6" fill="#315C82" rx="2"/>
+  <text x="448" y="572" class="f" font-size="18" font-weight="700" fill="#315C82">安全拖累营收？</text>
+  <text x="448" y="602" class="f" font-size="15" fill="#1E3440">• 9/28 OpenAI 取消</text>
+  <text x="448" y="626" class="f" font-size="15" fill="#1E3440">  GPT-6.1 Astra 发布</text>
+  <text x="448" y="652" class="f" font-size="15" fill="#1E3440">• 9/29 WSJ 播客追问</text>
+  <text x="448" y="676" class="f" font-size="15" fill="#1E3440">  安全争议是否伤及</text>
+  <text x="448" y="700" class="f" font-size="15" fill="#1E3440">  营收与融资估值</text>
+  <text x="448" y="728" class="f" font-size="14" fill="#5C7682">  （3 个月后显著分化）</text>
+
+  <!-- Column 3: 2026.11 中下旬 (x=674, w=226, cx=787) -->
+  <text x="787" y="279" class="f" font-size="18" font-weight="700" text-anchor="middle" fill="#102F41">2026.11 中下旬</text>
+  <circle cx="787" cy="509" r="10" fill="#006D66"/>
+  <circle cx="787" cy="509" r="4" fill="#FFFFFF"/>
+  <line x1="787" y1="480" x2="787" y2="499" stroke="#006D66" stroke-width="2"/>
+  <line x1="787" y1="519" x2="787" y2="538" stroke="#315C82" stroke-width="2"/>
+
+  <rect x="674" y="294" width="226" height="186" fill="#FFFFFF" stroke="#CDDCD9" stroke-width="1.5" rx="5"/>
+  <rect x="674" y="294" width="226" height="6" fill="#006D66" rx="2"/>
+  <text x="690" y="328" class="f" font-size="18" font-weight="700" fill="#006D66">对话筹备与硬锁</text>
+  <text x="690" y="358" class="f" font-size="15" fill="#1E3440">• 11/10 美财长称正</text>
+  <text x="690" y="382" class="f" font-size="15" fill="#1E3440">  筹建事件直通热线</text>
+  <text x="690" y="408" class="f" font-size="15" fill="#1E3440">• 11/19 BIS 远程</text>
+  <text x="690" y="432" class="f" font-size="15" fill="#1E3440">  算力新规正式生效</text>
+  <text x="690" y="458" class="f" font-size="15" fill="#425F6B">• APEC 重申人类控制</text>
+
+  <rect x="674" y="538" width="226" height="214" fill="#FFFFFF" stroke="#CDDCD9" stroke-width="1.5" rx="5"/>
+  <rect x="674" y="538" width="226" height="6" fill="#315C82" rx="2"/>
+  <text x="690" y="572" class="f" font-size="18" font-weight="700" fill="#315C82">上市与单边减速</text>
+  <text x="690" y="602" class="f" font-size="15" fill="#1E3440">• 11/19 Anthropic</text>
+  <text x="690" y="626" class="f" font-size="15" fill="#1E3440">  超额募资上市</text>
+  <text x="690" y="652" class="f" font-size="15" fill="#1E3440">• 11/30 Amodei 续篇</text>
+  <text x="690" y="676" class="f" font-size="15" fill="#1E3440">  单边延后预训练 6 周</text>
+  <text x="690" y="700" class="f" font-size="15" fill="#1E3440">  试行 14 天等待期</text>
+  <text x="690" y="728" class="f" font-size="14" fill="#5C7682">  （仍坚持对华管制）</text>
+
+  <!-- Column 4: 2026.12 中下旬 (x=916, w=226, cx=1029) -->
+  <text x="1029" y="279" class="f" font-size="18" font-weight="700" text-anchor="middle" fill="#102F41">2026.12 中下旬</text>
+  <circle cx="1029" cy="509" r="10" fill="#006D66"/>
+  <circle cx="1029" cy="509" r="4" fill="#FFFFFF"/>
+  <line x1="1029" y1="480" x2="1029" y2="499" stroke="#006D66" stroke-width="2"/>
+  <line x1="1029" y1="519" x2="1029" y2="538" stroke="#315C82" stroke-width="2"/>
+
+  <rect x="916" y="294" width="226" height="186" fill="#FFFFFF" stroke="#CDDCD9" stroke-width="1.5" rx="5"/>
+  <rect x="916" y="294" width="226" height="6" fill="#006D66" rx="2"/>
+  <text x="932" y="328" class="f" font-size="18" font-weight="700" fill="#006D66">对话受阻+立法</text>
+  <text x="932" y="358" class="f" font-size="15" fill="#1E3440">• 12/13 FT 曝深圳与</text>
+  <text x="932" y="382" class="f" font-size="15" fill="#1E3440">  迈阿密对话受阻</text>
+  <text x="932" y="408" class="f" font-size="15" fill="#1E3440">• 12/21 S.6088 通过</text>
+  <text x="932" y="432" class="f" font-size="15" fill="#1E3440">• 12/30 中国反间谍</text>
+  <text x="932" y="458" class="f" font-size="15" fill="#425F6B">  条例纳入 AI 违法</text>
+
+  <rect x="916" y="538" width="226" height="214" fill="#FFFFFF" stroke="#CDDCD9" stroke-width="1.5" rx="5"/>
+  <rect x="916" y="538" width="226" height="6" fill="#315C82" rx="2"/>
+  <text x="932" y="572" class="f" font-size="18" font-weight="700" fill="#315C82">筑墙与内讧爆发</text>
+  <text x="932" y="602" class="f" font-size="15" fill="#1E3440">• 12/18 Anthropic</text>
+  <text x="932" y="626" class="f" font-size="15" fill="#1E3440">  屏蔽外部预训练</text>
+  <text x="932" y="652" class="f" font-size="15" fill="#1E3440">• 12/21 曝洽谈天价</text>
+  <text x="932" y="676" class="f" font-size="15" fill="#1E3440">  私售未发布模型</text>
+  <text x="932" y="702" class="f" font-size="15" fill="#1E3440">• 12/30 SpaceX 蒸馏</text>
+  <text x="932" y="728" class="f" font-size="14" fill="#5C7682">  （双雄财务分化拉大）</text>
+
+  <!-- Column 5: 2027.01–02 窗口 (x=1158, w=226, cx=1271) -->
+  <text x="1271" y="279" class="f" font-size="18" font-weight="700" text-anchor="middle" fill="#8C2D2D">2027.01–02 窗口</text>
+  <circle cx="1271" cy="509" r="11" fill="#8C2D2D"/>
+  <circle cx="1271" cy="509" r="4" fill="#FFFFFF"/>
+  <line x1="1271" y1="480" x2="1271" y2="498" stroke="#8C2D2D" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="1271" y1="520" x2="1271" y2="538" stroke="#8C2D2D" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <rect x="1158" y="294" width="226" height="186" fill="#FFFFFF" stroke="#E0BABA" stroke-width="1.5" rx="5"/>
+  <rect x="1158" y="294" width="226" height="6" fill="#8C2D2D" rx="2"/>
+  <text x="1174" y="328" class="f" font-size="18" font-weight="700" fill="#8C2D2D">硬法生效与听证</text>
+  <text x="1174" y="358" class="f" font-size="15" fill="#1E3440">• 1/1 纽约 RAISE</text>
+  <text x="1174" y="382" class="f" font-size="15" fill="#1E3440">  法案正式生效</text>
+  <text x="1174" y="408" class="f" font-size="15" fill="#1E3440">• 2/1 中国反间谍</text>
+  <text x="1174" y="432" class="f" font-size="15" fill="#1E3440">  实施条例正式施行</text>
+  <text x="1174" y="458" class="f" font-size="15" fill="#8C2D2D">• 2/9 五大 CEO 听证</text>
+
+  <rect x="1158" y="538" width="226" height="214" fill="#FFFFFF" stroke="#E0BABA" stroke-width="1.5" rx="5"/>
+  <rect x="1158" y="538" width="226" height="6" fill="#8C2D2D" rx="2"/>
+  <text x="1174" y="572" class="f" font-size="18" font-weight="700" fill="#8C2D2D">解禁与司法考验</text>
+  <text x="1174" y="602" class="f" font-size="15" fill="#1E3440">• 1/5 起 Anthropic</text>
+  <text x="1174" y="626" class="f" font-size="15" fill="#1E3440">  10.09 亿股限售解禁</text>
+  <text x="1174" y="652" class="f" font-size="15" fill="#1E3440">• 2/10 Buist 案举行</text>
+  <text x="1174" y="676" class="f" font-size="15" fill="#1E3440">  驳回动议庭审</text>
+  <text x="1174" y="702" class="f" font-size="15" fill="#1E3440">• 核验 Voyager 签约</text>
+  <text x="1174" y="728" class="f" font-size="14" fill="#8C2D2D">  与 OpenAI 融资落地</text>
+
+  <!-- Conclusion Banner -->
+  <rect x="55" y="798" width="1330" height="88" fill="#102F41" rx="5"/>
+  <text x="720" y="852" class="f" font-size="26" font-weight="700" text-anchor="middle" fill="#FFFFFF">安全承诺没有消解商业竞争：中美摩擦、反垄断诉讼与现金流压力，正把“自愿自律”推向“硬法与排他壁垒”。</text>
+
+  <!-- Footer Sources -->
+  <text x="55" y="936" class="f" font-size="19" font-weight="400" fill="#425F6B">资料来源：中国外交部、国务院令第 855 号、美国联邦公报 / 国会记录、加州北区法院案卷、</text>
+  <text x="55" y="962" class="f" font-size="18" font-weight="400" fill="#5C7682">Anthropic / OpenAI 公告及 FT / Axios / PBS / WSJ 报道（截至 2027-01-02）。时间轴仅标示公开节点，不代表因果必然。</text>
+</svg>

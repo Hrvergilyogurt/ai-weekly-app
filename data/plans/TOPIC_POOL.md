@@ -1008,10 +1008,12 @@
   1. **正方（经济罚金与现行法执法）**：纽约 RAISE 法案（2027-01-01 生效，100 万/300 万美元罚金与 72 小时上报）→ 众院 3%/7% 全球营收罚金草案 + 现行法民事追责（四州起诉 10 家）+ 资本成本折现约束（FT Lex 测算推迟训练可省现值），主张避免刑责窒息创新与触发中美“模型差距”。
   2. **反方（高管个人刑责与法定硬闸门）**：FT 社论与 Sanders/Casar 最高 20 年监禁提案指出，在 2 万亿美元市值与千亿美元烧钱面前高额罚金易沦为经营成本；单边安全承诺因囚徒困境瓦解，且 *Buist v. Anthropic* 反垄断案卡死行业自发协同。
   3. **可证伪节点**：2027-02-09 美国众院能源与商业委员会五大 AI CEO 听证会是否推动 3%/7% 罚则草案或高管问责条款进入跨党派审议。
+- **中美安全分歧的外部制约与预制信息图**：须同步呈现“怕对华领先优势流失”如何反复压制美国联邦硬法推进（参见 2026-09 华盛顿峰会后中美 AI 对话虽搭起框架却在 12 月迈阿密受阻、而 *Buist* 反垄断诉讼卡死行业私下协调减速）；已预制共用参考信息图 `reference/editorial_briefs/figures/us-china-ai-safety-divergence.svg` 与 `reference/editorial_briefs/figures/ai-safety-arc-sep2026-feb2027.svg`。
 - **核心已核信源**：
   - 美国众院能源与商业委员会听证会公告（2026-12-29，`https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos`）〔第三方可核实〕；
   - 参议员 Sanders 新闻稿（2026-09-23，`https://www.sanders.senate.gov/press-releases/news-sanders-casar-introduce-legislation-to-create-new-federal-agency-to-ban-artificial-superintelligence-pause-advanced-ai-development/`）〔第三方可核实〕；
-  - 纽约金融服务厅（NY DFS）DIGIT / RAISE 主页（`https://www.dfs.ny.gov/digit`）〔第三方可核实〕。
+  - 纽约金融服务厅（NY DFS）DIGIT / RAISE 主页（`https://www.dfs.ny.gov/digit`）〔第三方可核实〕；
+  - 中国外交部《中美达成八点成果共识》（2026-09-26，`https://www.fmprc.gov.cn/zyxw/202609/t20260926_12031616.shtml`）〔第三方可核实〕。
 
 ---
 
@@ -1063,6 +1065,7 @@
   2. **OpenAI 的节奏失误与现金流收紧**：2026-09-28 因安全与治理顾虑临时取消 GPT-6.1 Astra 发布（后续改推 GPT-6.1 Sol、GPT-6.2、GPT-6.3 Astra）〔企业披露〕〔媒体转述〕；外媒披露 GPT-6.2 市场反响平淡，截至 11 月底年化营收（ARR）停滞在约 500 亿美元、较 Q4 内部目标（620 亿美元）低近 20%，2026 年预计现金消耗达 450 亿美元（高于原计划约 80%），新一轮融资规模据报缩减至 200 亿美元（首批到位约 110 亿美元），二级私股市场卖盘与买盘比例达 30:1，芯片抵押贷款期限由 5 年缩短至 3 年〔媒体转述〕。
   3. **Anthropic 的“安全溢价”与硬约束**：以安全治理标签叠加企业级与编程黏性，于 2026 年 11 月以约 1,170 亿美元超额募资上市，SEC 424B4 披露 2026 前 9 个月营收约 330 亿美元（市场媒体称 10 月底 ARR 达 810 亿美元、全年一致预期约 540 亿美元）〔企业披露〕〔媒体转述〕；但同时面临 Q3 GAAP 营业利润率由 Q2 的 +8.4% 转负至 −3.3%、缺乏标普/穆迪/惠誉投资级评级，以及高估值下的千亿美元级持续烧钱与限售股解禁考验〔企业披露〕〔第三方估算〕。
   4. **可证伪节点**：2027 Q1 OpenAI 剩余融资交割进度与新模型商业留存数据、Anthropic 首份 FY2026 年报（验证 Q4 营收与自由现金流），以及 2027-02-09 美国众院五大 AI CEO 听证会证词。
+- **配图规划（2 张）**：① 双雄商业化与融资分化账本图（OpenAI ARR/目标缺口/烧钱/融资缩水/买卖比 vs. Anthropic 424B4 营收/ARR/营业利润率/募资）；② 复用已预制双泳道演化时间轴 `reference/editorial_briefs/figures/ai-safety-arc-sep2026-feb2027.svg`。
 - **核心已核信源**：
   - WSJ Podcasts（2026-09-29，`https://www.wsj.com/podcasts/whats-news/are-safety-concerns-hitting-openai-anthropics-revenue/eca381eb-3328-44a0-9120-4fc8bb8176b4`）〔媒体转述〕；
   - AP News（2026-09-28，`https://apnews.com/article/open-ai-artificial-intelligence-altman-trump-astra-5afb865b2cddc439efdcf31ebdc406a5`）〔媒体转述〕；
@@ -1080,13 +1083,17 @@
 - **关联课程模块**：课程模块一 · 1.6；模块四 · 4.4；模块六 · 6.8
 - **防重边界**：严避 `#36`（研究储备，聚焦 Anthropic 内部 6 周/14 天研发暂停）、`#55`（聚焦罚金与高管刑责立法辩论）、`#58`（聚焦双雄营收与烧钱对账）以及网站 `distill` 条目（聚焦跨境/同业违规蒸馏）；专写 **实验室对外设定“研究访问禁令”与“高价分级私售未发布模型”并存引发的合规、反垄断与公共安全张力**。
 - **核心账本与可证伪节点**：
-  1. **对外研究筑墙**：2026-12-18 Anthropic 宣布自下一代 Opus 起屏蔽外部大语言模型预训练调用，称旨在防范高危能力扩散并坦言部分正当研究将受误伤；12-21 另启动自我改进“限速”试点〔企业披露〕。此举引发外部安全与学术研究界反弹，外媒称已有安全研究员转离 Claude，业界评论者亦质疑该限制具备防止自身被竞争对手商品化的商业博弈动机〔媒体转述〕。
-  2. **天价定向私售未发布模型**：2026-12-21 Axios 披露，OpenAI 与 Anthropic 正与少数大客户洽谈千万至上亿美元级别的定制协议，拟出售尚未公开发布的前沿模型访问权限；其中 OpenAI 推出 `Voyager` 计划，面向经审核的芯片设计与 AI 基础设施等企业/研究伙伴提供内部模型 `GPT-Ada` 等定向访问〔媒体转述〕。
-  3. **政策反弹与核心矛盾**：参议员 Chris Van Hollen 于 12 月 21–22 日公开批评两家公司“在员工辞职预警前沿风险之际，向少数自选买家兜售未发布模型，企业商业利益不应决定公共安全”〔媒体转述〕。**口径红线**：Axios 所涉千万至上亿美元报价多属洽谈口径、尚未披露正式签约与入账金额，撰稿须与实收营收严格切割；对“安全护栏 vs 商业壁垒”须同时呈现企业安全理由与外部反垄断/研究者质疑，严禁单边定性。
-  4. **可证伪节点**：Anthropic 下一代 Opus 实际屏蔽细则与学术豁免名单、OpenAI `Voyager` 首批公开签约客户与安全审查安排，以及 2027-02-09 众院能源与商业委员会五大 AI CEO 听证会是否就此质询或触发联邦反垄断审视。
+  1. **三个月历史闭环（从 9 月减速呼吁到 12 月“筑墙”）**：2026-09-12 Dario Amodei 发表 *We Must Pace the Frontier* 呼吁减速并强调维持对华芯片管制〔企业披露〕；9 月 17 日《金融时报》引述中方学界批评其“以安全为名行商业与地缘利益之实”，次日（9/18）四名付费用户在加州北区起诉四家巨头（*Buist v. Anthropic*，`5:26-cv-10693-NC`）指控附和减速涉嫌违反《谢尔曼法》〔第三方可核实〕〔媒体转述〕。至 12 月下旬，对“商业利益与安全护栏是否混同”的质疑从跨境外交回流至美国本土国会视野。
+  2. **对外研究筑墙**：2026-12-18 Anthropic 宣布自下一代 Opus 起屏蔽外部大语言模型预训练调用，称旨在防范高危能力扩散并坦言部分正当研究将受误伤；12-21 另启动自我改进“限速”试点〔企业披露〕。此举引发外部安全与学术研究界反弹，外媒称已有安全研究员转离 Claude，业界评论者亦质疑该限制具备防止自身被竞争对手商品化的商业博弈动机〔媒体转述〕。
+  3. **天价定向私售未发布模型**：2026-12-21 Axios 披露，OpenAI 与 Anthropic 正与少数大客户洽谈千万至上亿美元级别的定制协议，拟出售尚未公开发布的前沿模型访问权限；其中 OpenAI 推出 `Voyager` 计划，面向经审核的芯片设计与 AI 基础设施等企业/研究伙伴提供内部模型 `GPT-Ada` 等定向访问〔媒体转述〕。
+  4. **政策反弹与核心矛盾**：参议员 Chris Van Hollen 于 12 月 21–22 日公开批评两家公司“在员工辞职预警前沿风险之际，向少数自选买家兜售未发布模型，企业商业利益不应决定公共安全”〔媒体转述〕。**口径红线**：Axios 所涉千万至上亿美元报价多属洽谈口径、尚未披露正式签约与入账金额，撰稿须与实收营收严格切割；对“安全护栏 vs 商业壁垒”须同时呈现企业安全理由与外部反垄断/研究者质疑，严禁单边定性。
+  5. **可证伪节点**：Anthropic 下一代 Opus 实际屏蔽细则与学术豁免名单、OpenAI `Voyager` 首批公开签约客户与安全审查安排、2027-02-09 众院五大 AI CEO 听证会质询以及 2027-02-10 *Buist* 反垄断案驳回动议听证。
+- **预制信息图**：`reference/editorial_briefs/figures/us-china-ai-safety-divergence.svg`（图一：中美四维安全分歧与三条后果）与 `reference/editorial_briefs/figures/ai-safety-arc-sep2026-feb2027.svg`（图二：三个半月双泳道时间轴）。
 - **核心已核信源**：
+  - Dario Amodei 9/12 长文（`https://darioamodei.com/post/we-must-pace-the-frontier`）与 11/30 续篇（`https://darioamodei.com/post/we-must-pace-the-frontier-part-2`）〔企业披露〕；
   - Anthropic 官方公告（2026-12-18，`https://www.anthropic.com/news/expanding-safeguards-ai-research`；2026-12-21，`https://www.anthropic.com/news/piloting-a-speed-limit`）〔企业披露〕；
   - Axios（2026-12-21，`https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models`）〔媒体转述〕；
   - TradingView / Benzinga（2026-12-22，`https://www.tradingview.com/news/benzinga:2159152be094b:0-sen-chris-van-hollen-slams-openai-anthropic-over-plans-to-sell-access-to-unreleased-ai-models-corporate-greed-shouldn-t-decide/`）〔媒体转述〕；
   - Gizmodo（2026-12-20，`https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556`）〔媒体转述〕；
-  - TMC Insight（2026-12-28，`https://insight.tmcnet.com/insight/ai-safety-researchers-reportedly-quit-claude-over-new-limits-6aab43`）〔媒体转述〕。
+  - TMC Insight（2026-12-28，`https://insight.tmcnet.com/insight/ai-safety-researchers-reportedly-quit-claude-over-new-limits-6aab43`）〔媒体转述〕；
+  - Carnegie Endowment（2026-11-19，中方政策界对 AI 减速态度，`https://carnegieendowment.org/research/2026/11/what-does-china-think-about-an-ai-slowdown`）〔第三方可核实〕。

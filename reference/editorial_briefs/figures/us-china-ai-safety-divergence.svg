@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980" role="img" aria-labelledby="t d">
+  <title id="t">中美 AI 安全为什么“谈得出热线，谈不出刹车”？</title>
+  <desc id="d">四维结构性分歧与三条现实传导后果：从 2026 年 9 月华盛顿共识到 2027 年初的双轨合规</desc>
+  <defs>
+    <style>
+      .f { font-family: "Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif; }
+    </style>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#006D66"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#315C82"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8C2D2D"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background & Top Accent -->
+  <rect x="0" y="0" width="1440" height="980" fill="#FAFAF6"/>
+  <rect x="0" y="0" width="1440" height="12" fill="#006D66"/>
+
+  <!-- Header -->
+  <text x="55" y="60" class="f" font-size="24" font-weight="700" fill="#006D66">AI 商业周刊   /   读图课     +     安全治理   /   中美对照</text>
+  <text x="1385" y="60" class="f" font-size="22" font-weight="700" text-anchor="end" fill="#425F6B">2027.01.02     /     图一</text>
+  <text x="52" y="136" class="f" font-size="47" font-weight="700" fill="#102F41">中美 AI 安全为什么“谈得出热线，谈不出刹车”？</text>
+  <text x="55" y="186" class="f" font-size="24" font-weight="400" fill="#425F6B">四维结构性分歧与三条现实传导后果：从 2026 年 9 月华盛顿共识到 2027 年初的双轨合规</text>
+  <line x1="55" y1="214" x2="1385" y2="214" stroke="#CDDCD9" stroke-width="2.5"/>
+
+  <!-- Section Headings -->
+  <text x="55" y="248" class="f" font-size="19" font-weight="700" fill="#006D66">一、四维结构性分歧（同步减速为何难以落地）</text>
+  <text x="920" y="248" class="f" font-size="19" font-weight="700" fill="#8C2D2D">二、三条现实后果与外溢</text>
+
+  <!-- Left Matrix Table Header -->
+  <rect x="55" y="264" width="830" height="42" fill="#102F41" rx="4"/>
+  <text x="125" y="292" class="f" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">分歧维度</text>
+  <line x1="195" y1="272" x2="195" y2="298" stroke="#4A6B7D" stroke-width="1.5"/>
+  <text x="216" y="292" class="f" font-size="18" font-weight="700" fill="#FFFFFF">美方重心与约束</text>
+  <line x1="540" y1="272" x2="540" y2="298" stroke="#4A6B7D" stroke-width="1.5"/>
+  <text x="561" y="292" class="f" font-size="18" font-weight="700" fill="#FFFFFF">中方重心与约束</text>
+
+  <!-- Row 1: 风险优先级 -->
+  <rect x="55" y="318" width="830" height="104" fill="#FFFFFF" stroke="#D5E1DE" stroke-width="1.5" rx="4"/>
+  <rect x="56" y="319" width="138" height="102" fill="#EDF4F3" rx="3"/>
+  <rect x="55" y="318" width="6" height="104" fill="#006D66" rx="2"/>
+  <text x="127" y="364" class="f" font-size="21" font-weight="700" text-anchor="middle" fill="#102F41">风险优先级</text>
+  <text x="127" y="392" class="f" font-size="15" font-weight="400" text-anchor="middle" fill="#425F6B">安全定义不同</text>
+  <line x1="540" y1="330" x2="540" y2="410" stroke="#E2EBE8" stroke-width="1.5"/>
+  <text x="216" y="348" class="f" font-size="17" fill="#1E3440">聚焦自主失控、网络与生物尾险</text>
+  <text x="216" y="376" class="f" font-size="17" fill="#1E3440">同时强调维持对华前沿领先优势</text>
+  <text x="216" y="404" class="f" font-size="17" fill="#425F6B">兼顾本国关键基础设施与生态安全</text>
+  <text x="561" y="348" class="f" font-size="17" fill="#1E3440">聚焦政治与国家安全、数据/反间谍</text>
+  <text x="561" y="376" class="f" font-size="17" fill="#1E3440">强调“始终处于人类控制之下”</text>
+  <text x="561" y="404" class="f" font-size="17" fill="#425F6B">落实内容管理与自动决策责任法治</text>
+
+  <!-- Row 2: 算力与核验 -->
+  <rect x="55" y="434" width="830" height="104" fill="#FFFFFF" stroke="#D5E1DE" stroke-width="1.5" rx="4"/>
+  <rect x="56" y="435" width="138" height="102" fill="#EDF4F3" rx="3"/>
+  <rect x="55" y="434" width="6" height="104" fill="#006D66" rx="2"/>
+  <text x="127" y="480" class="f" font-size="21" font-weight="700" text-anchor="middle" fill="#102F41">算力与核验</text>
+  <text x="127" y="508" class="f" font-size="15" font-weight="400" text-anchor="middle" fill="#425F6B">筹码捆绑冲突</text>
+  <line x1="540" y1="446" x2="540" y2="526" stroke="#E2EBE8" stroke-width="1.5"/>
+  <text x="216" y="464" class="f" font-size="17" fill="#1E3440">安全对话与算力硬锁并行推进：</text>
+  <text x="216" y="492" class="f" font-size="17" fill="#1E3440">EAR §744.24 远程算力规则生效</text>
+  <text x="216" y="520" class="f" font-size="17" fill="#425F6B">两院通过 S.6088 强化芯片管制</text>
+  <text x="561" y="464" class="f" font-size="17" fill="#1E3440">视单边芯片管制为遏制技术追赶</text>
+  <text x="561" y="492" class="f" font-size="17" fill="#1E3440">反对“以安全之名行封锁之实”</text>
+  <text x="561" y="520" class="f" font-size="17" fill="#425F6B">事故披露易暴露弱点，核验互信极低</text>
+
+  <!-- Row 3: 减速激励 -->
+  <rect x="55" y="550" width="830" height="104" fill="#FFFFFF" stroke="#D5E1DE" stroke-width="1.5" rx="4"/>
+  <rect x="56" y="551" width="138" height="102" fill="#EEF2F6" rx="3"/>
+  <rect x="55" y="550" width="6" height="104" fill="#315C82" rx="2"/>
+  <text x="127" y="596" class="f" font-size="21" font-weight="700" text-anchor="middle" fill="#102F41">减速激励</text>
+  <text x="127" y="624" class="f" font-size="15" font-weight="400" text-anchor="middle" fill="#425F6B">博弈结构失衡</text>
+  <line x1="540" y1="562" x2="540" y2="642" stroke="#E2EBE8" stroke-width="1.5"/>
+  <text x="216" y="580" class="f" font-size="17" fill="#1E3440">惧怕单边减速丢掉客户与份额，</text>
+  <text x="216" y="608" class="f" font-size="17" fill="#1E3440">四巨头附和减速另遭 Buist 案起诉</text>
+  <text x="216" y="636" class="f" font-size="17" fill="#425F6B">（涉《谢尔曼法》第 1 条合谋指控）</text>
+  <text x="561" y="580" class="f" font-size="17" fill="#1E3440">普遍质疑美企“劝慢”含商业动机</text>
+  <text x="561" y="608" class="f" font-size="17" fill="#1E3440">主张落后 6–12 个月应由领先方担责</text>
+  <text x="561" y="636" class="f" font-size="17" fill="#425F6B">尚未作出同步放慢研发的公开承诺</text>
+
+  <!-- Row 4: 治理工具 -->
+  <rect x="55" y="666" width="830" height="104" fill="#FFFFFF" stroke="#D5E1DE" stroke-width="1.5" rx="4"/>
+  <rect x="56" y="667" width="138" height="102" fill="#EEF2F6" rx="3"/>
+  <rect x="55" y="666" width="6" height="104" fill="#315C82" rx="2"/>
+  <text x="127" y="712" class="f" font-size="21" font-weight="700" text-anchor="middle" fill="#102F41">治理工具</text>
+  <text x="127" y="740" class="f" font-size="15" font-weight="400" text-anchor="middle" fill="#425F6B">法规路径分化</text>
+  <line x1="540" y1="678" x2="540" y2="758" stroke="#E2EBE8" stroke-width="1.5"/>
+  <text x="216" y="696" class="f" font-size="17" fill="#1E3440">联邦自愿机制（EO 14409）与</text>
+  <text x="216" y="724" class="f" font-size="17" fill="#1E3440">州法硬登记（纽约 RAISE）并行，</text>
+  <text x="216" y="752" class="f" font-size="17" fill="#425F6B">众院 2/9 听证酝酿罚金与刑责立法</text>
+  <text x="561" y="696" class="f" font-size="17" fill="#1E3440">国内部门法刚性落地：拟人化办法、</text>
+  <text x="561" y="724" class="f" font-size="17" fill="#1E3440">反间谍条例（2027-02 施行）纳管 AI</text>
+  <text x="561" y="752" class="f" font-size="17" fill="#425F6B">头部企业亦参与国际自愿安全承诺</text>
+
+  <!-- Conduction Connectors -->
+  <line x1="886" y1="344" x2="914" y2="344" stroke="#006D66" stroke-width="2.5" marker-end="url(#arr-teal)"/>
+  <line x1="886" y1="518" x2="914" y2="518" stroke="#315C82" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+  <line x1="886" y1="692" x2="914" y2="692" stroke="#8C2D2D" stroke-width="2.5" marker-end="url(#arr-red)"/>
+
+  <!-- Right Consequence Cards (3 cards spanning y=264..770) -->
+  <!-- Card 1 -->
+  <rect x="920" y="264" width="465" height="158" fill="#FFFFFF" stroke="#D5E1DE" stroke-width="1.5" rx="5"/>
+  <rect x="920" y="264" width="8" height="158" fill="#006D66" rx="2"/>
+  <text x="948" y="295" class="f" font-size="15" font-weight="700" fill="#006D66">后果 01  ·  外交层</text>
+  <text x="948" y="328" class="f" font-size="23" font-weight="700" fill="#102F41">建制悬置：有热线壳，无刹车键</text>
+  <text x="948" y="360" class="f" font-size="17" fill="#1E3440">防误判共同利益可搭起“事件沟通渠道”，</text>
+  <text x="948" y="385" class="f" font-size="17" fill="#1E3440">难达同步减速或统一评测门槛；12 月迈阿密</text>
+  <text x="948" y="410" class="f" font-size="17" fill="#425F6B">对话受阻，热线至今无启用或演练记录。</text>
+
+  <!-- Card 2 -->
+  <rect x="920" y="438" width="465" height="158" fill="#FFFFFF" stroke="#D5E1DE" stroke-width="1.5" rx="5"/>
+  <rect x="920" y="438" width="8" height="158" fill="#315C82" rx="2"/>
+  <text x="948" y="469" class="f" font-size="15" font-weight="700" fill="#315C82">后果 02  ·  商业与竞争层</text>
+  <text x="948" y="502" class="f" font-size="23" font-weight="700" fill="#102F41">安全筑墙：禁令与高价私售并行</text>
+  <text x="948" y="534" class="f" font-size="17" fill="#1E3440">Anthropic 12/18 屏蔽外部 LLM 预训练，</text>
+  <text x="948" y="559" class="f" font-size="17" fill="#1E3440">同周 Axios 曝双雄洽谈天价私售未发布模型</text>
+  <text x="948" y="584" class="f" font-size="17" fill="#425F6B">（Voyager），安全护栏与排他壁垒难划界。</text>
+
+  <!-- Card 3 -->
+  <rect x="920" y="612" width="465" height="158" fill="#FFFFFF" stroke="#D5E1DE" stroke-width="1.5" rx="5"/>
+  <rect x="920" y="612" width="8" height="158" fill="#8C2D2D" rx="2"/>
+  <text x="948" y="643" class="f" font-size="15" font-weight="700" fill="#8C2D2D">后果 03  ·  企业合规层</text>
+  <text x="948" y="676" class="f" font-size="23" font-weight="700" fill="#102F41">双轨合规税：三本账必须分开算</text>
+  <text x="948" y="708" class="f" font-size="17" fill="#1E3440">美方远程算力规则与中国反间谍新规叠加，</text>
+  <text x="948" y="733" class="f" font-size="17" fill="#1E3440">跨国企业不能拿外交表态代替合规依据，</text>
+  <text x="948" y="758" class="f" font-size="17" fill="#425F6B">须独立留痕：事件通报、出口许可与岗位审查。</text>
+
+  <!-- Conclusion Banner -->
+  <rect x="55" y="798" width="1330" height="88" fill="#102F41" rx="5"/>
+  <text x="720" y="852" class="f" font-size="27" font-weight="700" text-anchor="middle" fill="#FFFFFF">外交共识 ≠ 落地机制 ≠ 企业法定义务：事故通报、算力许可与本地合规必须分账独立验收。</text>
+
+  <!-- Footer Sources -->
+  <text x="55" y="936" class="f" font-size="19" font-weight="400" fill="#425F6B">资料来源：中国外交部（2026-09-26）、国务院令第 855 号（2026-12-30）、BIS 91 FR 74970、Anthropic（2026-12-18）</text>
+  <text x="55" y="962" class="f" font-size="18" font-weight="400" fill="#5C7682">及 FT / PBS / Axios / Carnegie Endowment 公开记录（截至 2027-01-02）。图示仅概括各方主张与已公布规则，不构成法律意见。</text>
+</svg>
