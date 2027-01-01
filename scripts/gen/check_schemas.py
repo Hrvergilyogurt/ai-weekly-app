@@ -87,6 +87,13 @@ def main() -> int:
         if not result.wasSuccessful():
             return 1
         print(f"[PASS] issue 11 preflight {result.testsRun} checks (read-only)")
+        reviewed_path = DATA / "plans/2027-01-02.charts.json"
+        if reviewed_path.exists() and json.loads(reviewed_path.read_text("utf-8")).get("mappingVersion") == 1:
+            chart_suite = unittest.defaultTestLoader.discover(str(ROOT / "tests"), pattern="test_reviewed_precharts.py")
+            chart_result = unittest.TextTestRunner(verbosity=2).run(chart_suite)
+            if not chart_result.wasSuccessful() or not chart_result.testsRun:
+                return 1
+            print(f"[PASS] issue 11 reviewed precharts {chart_result.testsRun} checks")
 
     # Also validate the non-JSON sources used to assemble the next meeting.
     if (DATA / "plans/TOPIC_POOL.md").is_file():

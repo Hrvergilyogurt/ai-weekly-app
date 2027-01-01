@@ -44,7 +44,7 @@ def _enrich_pack(pack: dict[str, Any], *, inline_svgs: bool, blob_dir: Path) -> 
             continue
         bid = _blob_id_from_url(str(c.get("url") or ""))
         svg_path = blob_dir / f"{bid}.svg" if bid else None
-        gh_url = f"https://github.com/{REPO_SLUG}/blob/main/assets/blob/{bid}.svg" if bid else ""
+        gh_url = f"https://github.com/{REPO_SLUG}/blob/main/assets/blob/{bid}.svg" if bid and not inline_svgs else ""
         if inline_svgs and svg_path and svg_path.is_file():
             b64 = base64.b64encode(svg_path.read_bytes()).decode("ascii")
             img_src = f"data:image/svg+xml;base64,{b64}"
@@ -55,6 +55,10 @@ def _enrich_pack(pack: dict[str, Any], *, inline_svgs: bool, blob_dir: Path) -> 
         charts_out.append(
             {
                 "idx": idx,
+                "articleNo": c.get("articleNo"),
+                "articleTitle": str(c.get("articleTitle") or ""),
+                "evidenceStatus": str(c.get("evidenceStatus") or ""),
+                "sources": [{"label": str(r.get("label") or ""), "url": str(r["url"])} for r in (c.get("sources") or []) if isinstance(r, dict) and str(r.get("url") or "").startswith("https://")],
                 "section": str(c.get("section") or ""),
                 "type": str(c.get("type") or ""),
                 "title": str(c.get("title") or f"图 {idx}"),
@@ -321,7 +325,7 @@ function renderGrid() {
     if (state.sec !== "ALL" && c.section !== state.sec) return false;
     if (state.type !== "ALL" && c.type !== state.type) return false;
     if (state.q) {
-      const hay = [c.title, c.caption, c.section, c.type, c.file, c.blobId].join(" ").toLowerCase();
+      const hay = [c.title, c.caption, c.section, c.type, c.file, c.blobId, c.articleTitle, c.articleNo, c.evidenceStatus].join(" ").toLowerCase();
       if (!hay.includes(state.q)) return false;
     }
     return true;
@@ -341,6 +345,8 @@ function renderGrid() {
       <div class="card-head">
         <span class="badge">#${esc(c.idx)}</span>
         <span class="badge muted">${esc(c.section)}</span>
+        ${c.articleNo ? `<span class="badge muted">稿号 ${esc(String(c.articleNo).padStart(2,"0"))}</span>` : ""}
+        ${c.evidenceStatus ? `<span class="badge muted">${esc(c.evidenceStatus)}</span>` : ""}
         <span class="badge muted">${esc(c.type)}</span>
         ${c.verify ? `<span class="badge ok">${esc(c.verify)}</span>` : ""}
       </div>
@@ -349,6 +355,8 @@ function renderGrid() {
         <img src="${esc(c.src)}" alt="${esc(c.alt)}" loading="lazy">
       </div>
       <p class="caption">${esc(c.caption)}</p>
+      ${c.articleTitle ? `<p class="caption">对应稿件：${esc(c.articleTitle)}</p>` : ""}
+      ${(c.sources || []).length ? `<div class="caption">${c.sources.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.label)}</a>`).join(" · ")}</div>` : ""}
       <div class="card-foot">
         <span>${esc(c.file || c.blobId)}</span>
         <span>${c.ghUrl ? `<a href="${esc(c.ghUrl)}" target="_blank" rel="noopener noreferrer">GitHub 原图 →</a>` : ""}</span>

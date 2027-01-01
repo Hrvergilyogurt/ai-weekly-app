@@ -1,392 +1,1114 @@
 {
+  "issueDay": "2027-01-02",
+  "generatedAt": "2027-01-02T03:29:09+08:00",
+  "total": 25,
+  "weekDchartsCount": 7,
+  "mappingVersion": 1,
   "charts": [
     {
-      "alt": "算力名义开支经通胀平减与电网接入折损示意",
-      "caption": "2026年北美AI名义资本开支达8,650亿美元，经硬件平减指数折算后实际物理算力增速降至48.2%；全球规划至上电转化率跌至60.2%。来源：本刊推算（2026-12-27）。",
+      "articleNo": 2,
+      "articleTitle": "芯片出口管制与算力融资风险",
+      "section": "封面故事",
+      "title": "担保上限集中在SB Energy",
+      "caption": "英伟达10-Q附注10：三项最大名义担保敞口合计1,180亿美元，SB Energy占约89.0%；截至报告期未支付担保款，不是损失额，不与采购承诺相加。",
+      "sources": [
+        {
+          "label": "英伟达10-Q 第19页",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        }
+      ],
+      "evidenceStatus": "原件复核",
+      "alt": "截至2026年10月25日｜最大名义敞口1,180亿美元",
       "file": "pre-20270102-01.svg",
+      "url": "/_blob/24fa08d8d4e02b32945245f5edb09077",
+      "type": "hbar",
       "kind": "chart",
-      "section": "封面故事",
       "span": "wide",
-      "title": "从名义开支到有效通电：算力基建三道折损漏斗",
-      "type": "funnel",
-      "url": "/_blob/f330bd482cd56c94a729da3ef4658824",
-      "verify": "ok(h=398,rects=2)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "rows": [
+          [
+            "SB Energy",
+            1050,
+            "1,050",
+            "#1c657a"
+          ],
+          [
+            "电力与系统",
+            95,
+            "95",
+            "#a47831"
+          ],
+          [
+            "新云土地等",
+            35,
+            "35",
+            "#56656b"
+          ]
+        ],
+        "unit": "亿美元"
+      }
     },
     {
-      "alt": "硬件卡点顺位演进信息图",
-      "caption": "五大环节供给约束轮动，CoWoS封装缓解后，瓶颈依次向HBM存储、IC载板与电网容量接力演进。来源：本刊推算与产业披露（2026-12-27）。",
+      "articleNo": 2,
+      "articleTitle": "芯片出口管制与算力融资风险",
+      "section": "封面故事",
+      "title": "从建设到担保履约的四道关",
+      "caption": "根据英伟达10-Q，相关担保随租约开始而生效，前提是项目融资落实、建筑与电力设施完工并调试；实际担保付款另行判断。股权预付款、附条件私募与担保是不同事项。",
+      "sources": [
+        {
+          "label": "英伟达10-Q 第19页",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "label": "SB Energy S-1/A",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm"
+        }
+      ],
+      "evidenceStatus": "本刊分析框架",
+      "alt": "SB Energy PORTS-Pike｜约4.25 GW IT负荷",
       "file": "pre-20270102-02.svg",
+      "url": "/_blob/7b77d2d84c2e586517dc55995c470b01",
+      "type": "flow",
       "kind": "chart",
-      "section": "封面故事",
       "span": "wide",
-      "title": "算力供应链串联瓶颈顺位接力：卡点向物理层传导",
-      "type": "relay",
-      "url": "/_blob/e8f8ff6fa5e275c58591551a466ec388",
-      "verify": "ok(h=530,rects=19)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "headers": [
+          "环节",
+          "需看到的条件",
+          "证据"
+        ],
+        "rows": [
+          [
+            "融资",
+            "项目融资落实",
+            "融资与交割文件"
+          ],
+          [
+            "建设",
+            "建筑、电力完工",
+            "调试及交付记录"
+          ],
+          [
+            "租约起租",
+            "相关租约开始",
+            "起租证明及付款安排"
+          ],
+          [
+            "担保履约",
+            "出现约定触发情形",
+            "实际代偿披露"
+          ]
+        ]
+      }
     },
     {
-      "alt": "四大科技集团单季资本开支横向对比柱状图",
-      "caption": "2026年第三季度，微软、Alphabet、亚马逊与Meta合计资本开支现金支出达2,019.23亿美元。来源：本刊推算：四大科技集团2026年Q3财报现金流量表现金购建支出汇总（2026-12-27）。",
+      "articleNo": 7,
+      "articleTitle": "Token通缩：增收还是压低账本？",
+      "section": "辩论",
+      "title": "用量与支出，两扇观察窗",
+      "caption": "图V.11：1/5至11/23，用量52倍、支出8.4倍，推算均价−83.8%；10/5至11/16，用量31→44、支出8.2→7.6，均价−34.7%。端点为报告四舍五入值，表观弹性约2.17、0.82，不是因果估计。",
+      "sources": [
+        {
+          "label": "OpenRouter：State of AI 2026 年度调用报告（图 V.1/V.2/V.4/V.11，2026-12-08）",
+          "level": "第三方可核实",
+          "url": "https://openrouter.ai/state-of-ai/2026/"
+        }
+      ],
+      "evidenceStatus": "原件复核",
+      "alt": "OpenRouter付费流量；端点按各窗起点分别归一",
       "file": "pre-20270102-03.svg",
+      "url": "/_blob/bdc7d1c62957fd5413c70160b1f194c9",
+      "type": "windows",
       "kind": "chart",
-      "section": "封面故事",
       "span": "wide",
-      "title": "北美四大科技集团单季物业及设备现金支出对比",
-      "type": "column",
-      "url": "/_blob/1d64bba70aaf63f483a3623a575cda5d",
-      "verify": "ok(h=608,rects=6)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {}
     },
     {
-      "alt": "名义开支增速与实际算力增速剪刀差折线图",
-      "caption": "受硬件BOM通胀与存储涨价吞噬，名义开支增速与真实物理部署增速剪刀差持续扩大。来源：本刊推算：AI算力产能扩张与硬件景气拐点模型（2026-12-27）。",
+      "articleNo": 7,
+      "articleTitle": "Token通缩：增收还是压低账本？",
+      "section": "辩论",
+      "title": "降价58%后，增量要多大？",
+      "caption": "教学情景：价格由1降至0.42，原用量为1，固定成本不变。收入持平需2.38倍用量；单位变动成本为c，原贡献持平需(1−c)/(0.42−c)，适用c<0.42。单位成本≥新价格时不存在有限的正贡献恢复门槛。",
+      "sources": [],
+      "evidenceStatus": "本刊情景测算",
+      "alt": "单位经济压力测试｜本刊假设，不是企业实际成本",
       "file": "pre-20270102-04.svg",
+      "url": "/_blob/88c3c20c245cdc2eb9167738e47c94a8",
+      "type": "threshold",
       "kind": "chart",
-      "section": "封面故事",
       "span": "wide",
-      "title": "北美AI基建名义资本支出与实际物理算力增速走势",
-      "type": "line",
-      "url": "/_blob/57cb467e197266e1ee17df07ce74e541",
-      "verify": "ok(h=640,rects=1)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {}
     },
     {
-      "alt": "英伟达表外担保敞口瀑布拆解",
-      "caption": "英伟达10-Q披露最大表外担保上限1,180亿美元，其中SB Energy设施与电网互联担保达1,050亿美元，占比88.98%。来源：英伟达：Form 10-Q 季度报告附注（2026-11-20）。",
+      "articleNo": 8,
+      "articleTitle": "S. 6088：直出与远程租用边界",
+      "section": "热点话题",
+      "title": "两套远程算力管制的边界",
+      "caption": "现行§744.24涉及指定物项、已知用途、指定总部主体及超过1,200万汇总TPP的算力；S.6088送签稿另设单芯片门槛和成法后60日发规窗口，汇总门槛待主管部门制定。仅呈已送交和文本内容，法案处置以正式复核为准。",
+      "sources": [
+        {
+          "label": "国会日历 · 12月21日送交",
+          "level": "第三方可核实",
+          "url": "https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-28/html/CCAL-119hcal-2026-12-28-pt13.htm"
+        },
+        {
+          "label": "GovInfo · S. 6088 送签稿",
+          "level": "第三方可核实",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+        },
+        {
+          "label": "联邦公报 · EAR §744.24",
+          "level": "第三方可核实",
+          "url": "https://www.federalregister.gov/documents/full_text/html/2026/11/19/2026-23529.html"
+        }
+      ],
+      "evidenceStatus": "本刊分析框架",
+      "alt": "现行EAR §744.24 与 S.6088 送签文本分别列示",
       "file": "pre-20270102-05.svg",
+      "url": "/_blob/97da0d53502d7692aba03c9e40208ea9",
+      "type": "matrix",
       "kind": "chart",
-      "section": "深度",
       "span": "wide",
-      "title": "英伟达1,180亿美元表外最大担保敞口细分构成",
-      "type": "waterfall",
-      "url": "/_blob/62e4c052f62e44e14866670e367d09ed",
-      "verify": "ok(h=604,rects=6)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "headers": [
+          "文本",
+          "覆盖或触发条件",
+          "状态与限制"
+        ],
+        "rows": [
+          [
+            "现行EAR",
+            "指定物项；已知用途；指定对象>1,200万汇总TPP",
+            "核关联数据中心、总部和例外"
+          ],
+          [
+            "送签稿",
+            "TPP≥21,000；或DRAM带宽≥6,500 GB/s",
+            "12月21日送交总统"
+          ],
+          [
+            "拟议终规",
+            "若相关条款成法，60日内发布远程许可终规",
+            "汇总门槛待主管机构确定"
+          ]
+        ]
+      }
     },
     {
-      "alt": "英伟达表内收益与表外担保对比信息图",
-      "caption": "英伟达FY27 Q3营收同比增103%，但表外担保达1,180亿美元，引发标普将管理与治理修饰因子下调至适度负面。来源：英伟达Form 10-Q（2026-11-20）与标普评级（2026-12-22）。",
+      "articleNo": 9,
+      "articleTitle": "PJM拍卖：容量缺口与触顶限价",
+      "section": "热点话题",
+      "title": "三次容量拍卖的可靠性缺口",
+      "caption": "PJM披露2027/28约6,500 MW、2028/29约6,800 MW、2029/30为16,313 MW。最后一次拍卖采购131,466 MW UCAP、出清价337.83美元/MW·日。缺口按拍卖及拍卖外承诺容量与可靠性标准计算。",
+      "sources": [
+        {
+          "label": "拍卖公告",
+          "level": "第三方可核实",
+          "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
+        }
+      ],
+      "evidenceStatus": "原件复核",
+      "alt": "PJM交付年度｜不是当期停电量",
       "file": "pre-20270102-06.svg",
+      "url": "/_blob/ef02a79645b0aad9172418552aed5315",
+      "type": "hbar",
       "kind": "chart",
-      "section": "深度",
       "span": "wide",
-      "title": "英伟达表内强现金流与表外千亿担保敞口对比",
-      "type": "prop_blocks",
-      "url": "/_blob/9b3779974c08b734a2e4d2db63ef7c36",
-      "verify": "ok(h=508,rects=6)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "rows": [
+          [
+            "2027/28",
+            6500,
+            "约6,500",
+            "#56656b"
+          ],
+          [
+            "2028/29",
+            6800,
+            "约6,800",
+            "#56656b"
+          ],
+          [
+            "2029/30",
+            16313,
+            "16,313",
+            "#aa4a37"
+          ]
+        ],
+        "unit": "MW｜2029/30出清价337.83美元/MW·日"
+      }
     },
     {
-      "alt": "集成电路出口量价与逆差分化图",
-      "caption": "2026年前11个月中国集成电路美元出口额同比增112.1%，但数量仅微增3.1%；芯片净逆差扩大至2,505.4亿美元。来源：海关总署：2026年11月全国进出口重点商品总值表（2026-12-08）。",
+      "articleNo": 10,
+      "articleTitle": "谁买走了程序员的下一步？",
+      "section": "深度",
+      "title": "Cursor购买对价的商誉占比",
+      "caption": "SEC报表：初步购买价424.74亿美元，其中商誉366.46亿、可辨认净资产公允价值58.28亿。商誉占约86.3%；不得等同现金支付或证明生态控制已成立。",
+      "sources": [
+        {
+          "label": "SpaceX SEC Acquisitions (Tables), R47",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/R47.htm",
+          "level": "企业披露"
+        }
+      ],
+      "evidenceStatus": "原件复核",
+      "alt": "SpaceX收购会计初步分配｜总额424.74亿美元",
       "file": "pre-20270102-07.svg",
+      "url": "/_blob/1ff85964bdb7fa155fa1b4a546f7f5ec",
+      "type": "hbar",
       "kind": "chart",
-      "section": "深度",
       "span": "wide",
-      "title": "中国集成电路贸易量价剪刀差与逆差结构",
-      "type": "split_mirror",
-      "url": "/_blob/089dd196a9651abe5555b3ecb1b8aa0c",
-      "verify": "ok(h=478,rects=8)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "rows": [
+          [
+            "商誉",
+            366.46,
+            "366.46",
+            "#1c657a"
+          ],
+          [
+            "可辨认净资产",
+            58.28,
+            "58.28",
+            "#a47831"
+          ]
+        ],
+        "unit": "亿美元｜商誉占86.3%"
+      }
     },
     {
-      "alt": "AI实验室资金存量与合同承诺对比哑铃图",
-      "caption": "SpaceX上市即获三家投资级评级，而估值超2万亿美元的AI实验室因庞大算力租赁承诺仍未获投资级主体评级。来源：标普、穆迪及公司SEC披露（2026-12-27）。",
+      "articleNo": 11,
+      "articleTitle": "芯片灰区出清：从代卖到出租",
+      "section": "深度",
+      "title": "从设备销售到算力租赁",
+      "caption": "本刊核验框架。仅分析商业模式与风险；媒体披露金额不得跨重合区间相加，不能从个别被告推断企业被起诉。",
+      "sources": [],
+      "evidenceStatus": "本刊分析框架",
+      "alt": "区分硬件流、使用权与现金流的检验证据",
       "file": "pre-20270102-08.svg",
+      "url": "/_blob/37bc027747cf0b52f0ed2633a5ce28da",
+      "type": "matrix",
       "kind": "chart",
-      "section": "深度",
       "span": "wide",
-      "title": "头部前沿实验室资产负债表与外生信贷评级阶梯",
-      "type": "dumbbell",
-      "url": "/_blob/951deaa46b251da03e9d7dc8a5f11240",
-      "verify": "ok(h=274,rects=3)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "headers": [
+          "模式",
+          "重点证据",
+          "主要风险"
+        ],
+        "rows": [
+          [
+            "设备销售",
+            "发票、报关与终端用户声明",
+            "库存、回款"
+          ],
+          [
+            "算力租赁",
+            "租户、合同、访问权限",
+            "利用率与续约"
+          ],
+          [
+            "后续核验",
+            "许可范围、转租及资产去向",
+            "监管、折旧、违约"
+          ]
+        ]
+      }
     },
     {
-      "alt": "跨境算力规制与S.6088法案状态对比图",
-      "caption": "国会已于12月21日将S. 6088送交总统；现行EAR第744.24条已对远程访问实施逐单审查，两者在性能指标与管控环节上存在明确分工。来源：美国国会及联邦公报（2026-12-28）。",
+      "articleNo": 12,
+      "articleTitle": "双向管制与光刻机压力测试",
+      "section": "行业分析",
+      "title": "ASML设备与服务收入须分开",
+      "caption": "ASML三季度净系统销售84亿欧元、Installed Base Management销售33亿欧元（含服务与现场选件）；均为公司披露约数。两项不可用于反推在华维修收入。",
+      "sources": [
+        {
+          "label": "原稿第9页",
+          "level": "企业披露",
+          "url": "https://www.investor.asml.com/static-files/44d4bee1-b2f9-41b7-b3f8-1bf28f993fe6#page=9"
+        }
+      ],
+      "evidenceStatus": "原件复核",
+      "alt": "Q3 2026｜合计净销售117亿欧元",
       "file": "pre-20270102-09.svg",
+      "url": "/_blob/8011887f28bb772e01ec27db9ab57b4c",
+      "type": "hbar",
       "kind": "chart",
-      "section": "热点话题",
       "span": "wide",
-      "title": "跨境算力监管机制：现行规制与拟议法规对比",
-      "type": "infographic",
-      "url": "/_blob/61e2ad770f75676bff1ffbcab7171b8d",
-      "verify": "ok(h=524,rects=14)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "rows": [
+          [
+            "净系统销售",
+            84,
+            "84",
+            "#1c657a"
+          ],
+          [
+            "存量装机管理",
+            33,
+            "33",
+            "#a47831"
+          ]
+        ],
+        "unit": "亿欧元"
+      }
     },
     {
-      "alt": "大模型监管三种30天合规机制示意图",
-      "caption": "模型部署治理中的三类30天期限分别对应提前安全访问、测试通知与上市登记，责任主体与合规成本差异明确。来源：本刊推算与合规指引（2026-12-29）。",
+      "articleNo": 13,
+      "articleTitle": "博通与自研ASIC的回报账",
+      "section": "资本市场",
+      "title": "AI半导体贡献博通六成营收",
+      "caption": "公司财报：AI半导体收入223亿美元，约占总收入62.9%；剩余收入131.42亿美元为本刊差额计算，包含其他半导体与软件。AI半导体不可等同于纯ASIC收入。",
+      "sources": [
+        {
+          "label": "博通财报",
+          "level": "企业披露",
+          "url": "https://investors.broadcom.com/node/64871/pdf#page=1"
+        }
+      ],
+      "evidenceStatus": "原件复核",
+      "alt": "FY26 Q4｜季度总营收354.42亿美元",
       "file": "pre-20270102-10.svg",
+      "url": "/_blob/eacce179c85745c865fc3470f212152f",
+      "type": "hbar",
       "kind": "chart",
-      "section": "热点话题",
       "span": "wide",
-      "title": "前沿模型上线监管：三种“30天”窗口机制拆解",
-      "type": "infographic",
-      "url": "/_blob/c5d547f2c7b01d797ec5b44d3fa4589e",
-      "verify": "ok(h=524,rects=14)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "rows": [
+          [
+            "AI半导体",
+            223,
+            "223",
+            "#1c657a"
+          ],
+          [
+            "其余收入",
+            131.42,
+            "131.42",
+            "#56656b"
+          ]
+        ],
+        "unit": "亿美元｜AI半导体占62.9%"
+      }
     },
     {
-      "alt": "PJM电网容量供需与缺口横向条形图",
-      "caption": "PJM基础残余拍卖出清容量仅131.5 GW，较法定可靠性目标缺口达16.3 GW，出清价升至337.83美元/MW·日。来源：PJM Interconnection：2029/2030 Base Residual Auction Report（2026-12-23）。",
+      "articleNo": 14,
+      "articleTitle": "算力投资观察：交付与利差分化",
+      "section": "AI算力产业链投资观察",
+      "title": "算力投资压力如何验证",
+      "caption": "本刊监测框架：资本开支按现金流量表、信用利差同期限比较、工程进度及起租分别核验。观察事实与假设检验分栏，不从评级事件直接推断利差已经扩大。",
+      "sources": [],
+      "evidenceStatus": "本刊分析框架",
+      "alt": "先看资金，再看交付，最后看回款｜非预测评级",
       "file": "pre-20270102-11.svg",
+      "url": "/_blob/634868a39d4a350f3eb09d1d722ad61a",
+      "type": "matrix",
       "kind": "chart",
-      "section": "辩论",
       "span": "wide",
-      "title": "美最大电网PJM 2029/30交付年容量供需缺口",
-      "type": "hbar",
-      "url": "/_blob/043adcdc9674737a8b5aa7e23409d9aa",
-      "verify": "ok(h=366,rects=4)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "headers": [
+          "环节",
+          "跟踪指标",
+          "原始证据"
+        ],
+        "rows": [
+          [
+            "投入",
+            "现金购建额、租赁承诺",
+            "现金流量表、附注"
+          ],
+          [
+            "融资",
+            "同券或可比期限信用利差",
+            "交易记录、债券条款"
+          ],
+          [
+            "交付",
+            "完工、通电、可用容量",
+            "工程交付、测试"
+          ],
+          [
+            "回收",
+            "起租、收现、利用率",
+            "租赁条款与经营数据"
+          ]
+        ]
+      }
     },
     {
-      "alt": "算力重资产自建与轻资产长租模式对比哑铃图",
-      "caption": "自建园区面临电网排期延后，而三净租赁模式将GPU残值与运维风险切分转移，两者度电成本与交付预期显著分化。来源：本刊推算及NUAI租赁公告（2026-12-28）。",
+      "articleNo": 15,
+      "articleTitle": "美光扩产与长约账本",
+      "section": "公司观察",
+      "title": "美光长期履约义务的确认窗口",
+      "caption": "10-Q附注13：剩余履约义务对应交易价格约1,720亿美元，预计约四分之一在未来12个月确认，其余预计七年内确认。按25%近似拆分，非实际收入或单一合同期限。",
+      "sources": [
+        {
+          "label": "财报附注13",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+        }
+      ],
+      "evidenceStatus": "原件复核",
+      "alt": "截至2026年12月3日｜剩余履约义务约1,720亿美元",
       "file": "pre-20270102-12.svg",
+      "url": "/_blob/6dc85013c32ab73ff4584acb3a6ca698",
+      "type": "hbar",
       "kind": "chart",
-      "section": "辩论",
       "span": "wide",
-      "title": "重资产自建与第三方租赁两类算力运营商交付参数对照",
-      "type": "dumbbell",
-      "url": "/_blob/70a4db485e7af413890922813780451b",
-      "verify": "ok(h=338,rects=3)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "rows": [
+          [
+            "未来12个月",
+            430,
+            "约430",
+            "#1c657a"
+          ],
+          [
+            "其余预计七年内",
+            1290,
+            "约1,290",
+            "#a47831"
+          ]
+        ],
+        "unit": "亿美元｜按25%近似推算"
+      }
     },
     {
-      "alt": "AI数据中心并网上电转化漏斗图",
-      "caption": "受变压器交期与高压变电站审批拖累，全球数据中心规划至上电转化率由2024年的81.8%降至2027E的60.2%。来源：本刊推算：AI算力产能扩张与硬件景气拐点模型（2026-12-27）。",
+      "articleNo": 16,
+      "articleTitle": "云厂商要核验哪些客户",
+      "section": "公司观察",
+      "title": "云客户身份与算力访问核验",
+      "caption": "本刊根据现行EAR §744.24和锁定议题构建审查建议。不得把企业倡议视为现行义务；实际许可要求须按物项、已知用途、指定主体、设施及例外判断。",
+      "sources": [
+        {
+          "label": "BIS暂行最终规则 §744.24（Federal Register，2026-11-19）",
+          "level": "第三方可核实",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+        }
+      ],
+      "evidenceStatus": "本刊分析框架",
+      "alt": "建议的操作流，不是某云厂商实际流程",
       "file": "pre-20270102-13.svg",
+      "url": "/_blob/0734b8777b723dc08df858cde31c4236",
+      "type": "matrix",
       "kind": "chart",
-      "section": "行业分析",
       "span": "wide",
-      "title": "全球AI数据中心上电转化漏斗：从纸面规划到物理并网",
-      "type": "funnel_split",
-      "url": "/_blob/b69a2bb131fa1f296776973712afb8fe",
-      "verify": "ok(h=474,rects=16)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "headers": [
+          "场景",
+          "需查材料",
+          "保存记录"
+        ],
+        "rows": [
+          [
+            "申请",
+            "客户身份、总部及最终母公司",
+            "时间戳、声明"
+          ],
+          [
+            "访问",
+            "设施关联、物项与许可范围",
+            "访问权限与用量"
+          ],
+          [
+            "复审",
+            "主体、用途、容量变化",
+            "例外、申诉与复核"
+          ]
+        ]
+      }
     },
     {
-      "alt": "智算中心负载结构堆叠横条图",
-      "caption": "截至2026年11月底，中国日均Token调用量破1,200万亿次，推理负载升至七成，结构向低功耗与高互联演进。来源：国家数据局与中国信通院测算（2026-12-28）。",
+      "articleNo": 17,
+      "articleTitle": "赛富时扫货AI安全之后",
+      "section": "公司观察",
+      "title": "收购之后才是安全整合的检验",
+      "caption": "本刊分析框架：交易须严分洽谈、签约、交割、产品集成。验证客户能否导出审计记录、是否重复采购外部复核；未取得交易原件不标确定阶段和估值倍数。",
+      "sources": [],
+      "evidenceStatus": "本刊分析框架",
+      "alt": "从交易阶段到客户付费｜不填未披露估值",
       "file": "pre-20270102-14.svg",
+      "url": "/_blob/e2f7ee3cb5beea2b93230a7ed5df9bc5",
+      "type": "matrix",
       "kind": "chart",
-      "section": "行业分析",
       "span": "wide",
-      "title": "国内算力中心机架结构与推理Token日均负载演进",
-      "type": "stacked_hbar",
-      "url": "/_blob/3f6c0df2dbad7aa1e71cc568e82d849d",
-      "verify": "ok(h=338,rects=13)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "headers": [
+          "阶段",
+          "产品或交易证据",
+          "现金流检验"
+        ],
+        "rows": [
+          [
+            "签约",
+            "公告及交割条件",
+            "对价与资金来源"
+          ],
+          [
+            "交割",
+            "正式交割披露",
+            "购买价分配"
+          ],
+          [
+            "集成",
+            "权限、审计导出与合规接口",
+            "增购、留存、复核成本"
+          ]
+        ]
+      }
     },
     {
-      "alt": "标普下调英伟达信用评级对照图",
-      "caption": "标普将英伟达长期评级由AA降至AA-，管理与治理修饰因子由中性调至适度负面，短期评级维持A-1+。来源：标普全球评级：NVIDIA Corp. Rating Action Notice（2026-12-22）。",
-      "file": "pre-20270102-15.svg",
-      "kind": "chart",
-      "section": "资本市场",
-      "span": "wide",
-      "title": "标普调降英伟达主体评级与治理因子指标阵列",
-      "type": "dumbbell",
-      "url": "/_blob/bb0b35d5ff251b33e2f186363928d41e",
-      "verify": "ok(h=338,rects=3)"
-    },
-    {
-      "alt": "前三季资本开支首超经营现金流对比柱状图",
-      "caption": "前三季五大云厂资本开支合计达5,569亿美元，历史上首次超过经营现金流合计（5,429亿美元），净缺口达140亿美元。来源：本刊推算：五大云厂现金流量表汇总（2026-12-27）。",
-      "file": "pre-20270102-16.svg",
-      "kind": "chart",
-      "section": "资本市场",
-      "span": "wide",
-      "title": "2026前三季北美五大云厂商资本开支与经营现金流差额",
-      "type": "column",
-      "url": "/_blob/fd757eef1255e2689038ba36a4d7461a",
-      "verify": "ok(h=608,rects=4)"
-    },
-    {
-      "alt": "光模块龙头收现与付现剪刀差信息图",
-      "caption": "2026年前三季度新易盛销售收现同比增加142.45亿元，但采购与营运付款增加169.42亿元，供应链备货资金压力前移。来源：企业披露及本刊核算（2026-12-27）。",
-      "file": "pre-20270102-17.svg",
-      "kind": "chart",
-      "section": "AI算力产业链投资观察",
-      "span": "wide",
-      "title": "光模块头部厂商新易盛前三季度收现与付现增量对比",
-      "type": "infographic",
-      "url": "/_blob/b18f9a31061760decc4af9cd63ff1608",
-      "verify": "ok(h=524,rects=14)"
-    },
-    {
-      "alt": "专用定制ASIC与通用GPU估值与预期差哑铃图",
-      "caption": "华尔街主要投行将2027年半导体首选调换至博通，聚焦超大规模云厂商自研ASIC加速替代与网络互联放量。来源：券商研报汇总与本刊整理（2026-12-26）。",
-      "file": "pre-20270102-18.svg",
-      "kind": "chart",
-      "section": "AI算力产业链投资观察",
-      "span": "wide",
-      "title": "AI半导体选股逻辑迁移：博通ASIC与GPU领军预期差",
-      "type": "dumbbell",
-      "url": "/_blob/d66f1c808f7e36b511533bef28e45818",
-      "verify": "ok(h=338,rects=3)"
-    },
-    {
-      "alt": "英伟达1180亿美元表外担保敞口结构拆解",
-      "caption": "单位：亿美元。数据截至2026年10月25日（FY27 Q3）。软银旗下SB Energy项目占近九成，担保生效挂钩工程与融资前提。来源：英伟达Form 10-Q法定附注与标普全球评级报告。",
-      "file": "pre-20270102-19.svg",
-      "kind": "chart",
-      "section": "公司观察",
-      "span": "wide",
-      "title": "英伟达1180亿美元表外最大担保敞口穿透拆解",
-      "type": "waterfall",
-      "url": "/_blob/041d1916c712b356d413f460d1372ad9",
-      "verify": "ok(h=574,rects=6)"
-    },
-    {
-      "alt": "博通AI半导体收入结构分布",
-      "caption": "单位：亿美元。博通FY26 Q4 AI相关半导体营收达223亿美元，云厂商自研专用ASIC芯片与AI交换网络构成核心支柱。来源：博通财报披露与华尔街机构研报测算。",
-      "file": "pre-20270102-20.svg",
-      "kind": "chart",
-      "section": "公司观察",
-      "span": "wide",
-      "title": "博通2026财年第四季AI半导体业务构成明细",
-      "type": "donut",
-      "url": "/_blob/2a8fb18240a54e6a95ebb468de78af26",
-      "verify": "ok(h=496,rects=3)"
-    },
-    {
-      "alt": "四大科技巨头单季物业及设备资本支出对比",
-      "caption": "单位：亿美元。口径为现金流量表中购建固定资产及设备支出，四家单季合计达2019.23亿美元。来源：各上市公司2026年Q3法定财报汇总。",
-      "file": "pre-20270102-21.svg",
-      "kind": "chart",
-      "section": "公司观察",
-      "span": "wide",
-      "title": "北美四大科技巨头2026年第三季单季物业及设备现金支出",
-      "type": "hbar",
-      "url": "/_blob/02bf3d8e30e74644b3537e4bfa3991ca",
-      "verify": "ok(h=438,rects=5)"
-    },
-    {
-      "alt": "Anthropic合同承诺与现金流动性对比",
-      "caption": "单位：亿美元。Anthropic表外合同义务总额达9009亿美元（含1862亿美元附条件项），IPO备考流动性现金及等价物为2323.5亿美元。来源：SEC 424B4法定招股书附注。",
-      "file": "pre-20270102-22.svg",
-      "kind": "chart",
+      "articleNo": 18,
+      "articleTitle": "PI具身模型的估值依据",
       "section": "本周独角兽",
-      "span": "wide",
-      "title": "Anthropic长期采购承诺与备考流动性储备对照",
+      "title": "π1物理任务时长的测试进展",
+      "caption": "PI官方报告：π0.5为8秒、π0.7为39秒、π1接近7分钟，图中以420秒上界示意。指标对应专家遥操作完成任务耗时的50%进度估计，不是实际无干预运行时长或商业成功率。路透援引知情人士称融资超过15亿美元、估值约206亿美元，未披露估值口径。",
+      "sources": [
+        {
+          "label": "Physical Intelligence · π1 发布页",
+          "level": "企业披露",
+          "url": "https://www.pi.website/blog/pi1"
+        },
+        {
+          "label": "路透 · PI 融资消息",
+          "level": "媒体转述",
+          "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/"
+        }
+      ],
+      "evidenceStatus": "原件复核＋媒体转述",
+      "alt": "Physical Intelligence自有测试｜50%任务进度阈值",
+      "file": "pre-20270102-15.svg",
+      "url": "/_blob/04cbeffe6922a26730cf614098d296c2",
       "type": "hbar",
-      "url": "/_blob/a84be2dbe5c95e878a63d21ded5f8634",
-      "verify": "ok(h=438,rects=5)"
+      "kind": "chart",
+      "span": "wide",
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "rows": [
+          [
+            "π0.5",
+            8,
+            "8秒",
+            "#56656b"
+          ],
+          [
+            "π0.7",
+            39,
+            "39秒",
+            "#a47831"
+          ],
+          [
+            "π1",
+            420,
+            "近7分钟",
+            "#1c657a"
+          ]
+        ],
+        "unit": "秒｜π1取约数上界"
+      }
     },
     {
-      "alt": "英伟达评级下调与财务风险指标卡",
-      "caption": "英伟达被标普下调长期评级至AA-并列入负面展望，表外最大担保1180亿美元受审，市值回落至3.38万亿美元。来源：标普全球评级、SEC报告及彭博二级市场实绩。",
-      "file": "pre-20270102-23.svg",
-      "kind": "chart",
+      "articleNo": 19,
+      "articleTitle": "斯图·布雷斯勒与PJM容量博弈",
       "section": "人物",
+      "title": "PJM调度者面对的三项权衡",
+      "caption": "依据PJM容量拍卖公告：负荷增长、资源减少、价格上限及容量认证等共同影响供给。人物所面临的政策与市场权衡为本刊梳理，不是其个人引语。",
+      "sources": [
+        {
+          "label": "Utility Dive：PJM COO Stu Bresler 评容量拍卖信号（2026-12-14）",
+          "level": "媒体转述",
+          "url": "https://www.utilitydive.com/news/what-pjms-capacity-auction-is-telling-us-about-electricity-market/876787/"
+        },
+        {
+          "label": "PJM 2029/30拍卖公告",
+          "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/",
+          "level": "第三方可核实"
+        }
+      ],
+      "evidenceStatus": "原件复核＋分析框架",
+      "alt": "以容量市场和可靠性为中心",
+      "file": "pre-20270102-16.svg",
+      "url": "/_blob/9bce26607eefa1596c3a59df2f92e568",
+      "type": "matrix",
+      "kind": "chart",
       "span": "wide",
-      "title": "英伟达评级调降与资本市场估值核心监测指标",
-      "type": "bignum",
-      "url": "/_blob/9fda62d86355b82f688c569f8b9da7d2",
-      "verify": "ok(h=314,rects=5)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "headers": [
+          "权衡",
+          "观察信号",
+          "需跟踪"
+        ],
+        "rows": [
+          [
+            "供电可靠性",
+            "需求与储备水平",
+            "新增负荷及可用资源"
+          ],
+          [
+            "新增投资",
+            "价格上限与建设成本",
+            "供给项目融资"
+          ],
+          [
+            "退役与替代",
+            "资源退出及容量认证",
+            "新增资源交付进度"
+          ]
+        ]
+      }
     },
     {
-      "alt": "新易盛前三季销售收款与采购付款同比增量对比",
-      "caption": "单位：亿元人民币。新易盛前三季度销售收现同比增142.45亿元，但采购付款同比扩增169.42亿元，现金流受上游原材料提前备货挤压。来源：公司定期财务报告。",
-      "file": "pre-20270102-24.svg",
-      "kind": "chart",
-      "section": "人物",
-      "span": "wide",
-      "title": "算力光模块龙头新易盛2026前三季收付现剪刀差",
-      "type": "hbar",
-      "url": "/_blob/c8c6a8243f387e470d7b23e66943a290",
-      "verify": "ok(h=366,rects=4)"
-    },
-    {
-      "alt": "海外机房长租合同初期与稳定期单位成本对比",
-      "caption": "单位：美元/千瓦·月。以New Era Energy披露的52亿美元15年机房三净租约为测算基准，初期因自备GPU与电力基建折旧抬高月租，后期运行趋稳。来源：SEC备案及基建测算。",
-      "file": "pre-20270102-25.svg",
-      "kind": "chart",
-      "section": "企业案例",
-      "span": "wide",
-      "title": "海外数据中心15年长租合同期初期末现金成本对照",
-      "type": "dumbbell",
-      "url": "/_blob/4f38e3f823d8f23f64e8f8d084e0b6d0",
-      "verify": "ok(h=402,rects=3)"
-    },
-    {
-      "alt": "金融机构不同架构下大模型落地投资回收期",
-      "caption": "单位：月。对比纯自建私有集群与混合云API调用模式下，核心智能客服、信贷合规质检等四大业务的静态投资回收周期。来源：中国信通院及金融IT实验室调研样本。",
-      "file": "pre-20270102-26.svg",
-      "kind": "chart",
-      "section": "企业案例",
-      "span": "wide",
-      "title": "国内典型金融机构私有化大模型应用ROI回收期对比",
-      "type": "dumbbell",
-      "url": "/_blob/914ddb384e77003af55df0f94d3a3603",
-      "verify": "ok(h=402,rects=3)"
-    },
-    {
-      "alt": "2026年末AI产业宏观与物理链运行指标卡",
-      "caption": "涵盖国内词元日均调用、电网供给缺口、物理交付转化及海关IC逆差四项核心刚性读数。来源：海关总署、国家数据局、PJM公告与本刊产能景气模型。",
-      "file": "pre-20270102-27.svg",
-      "kind": "chart",
+      "articleNo": 20,
+      "articleTitle": "2026岁末硬件与算力五环读数",
       "section": "AI 进程",
+      "title": "硬件至服务的五环核对",
+      "caption": "本刊监测框架。每个环节保留自身单位；不能将芯片供给、设备交付、用电、使用量与现金回收直接相除。",
+      "sources": [],
+      "evidenceStatus": "本刊分析框架",
+      "alt": "岁末运行指标｜五环分别核验，不合成任意指数",
+      "file": "pre-20270102-17.svg",
+      "url": "/_blob/68793427e7544511a9b04de7cac0074d",
+      "type": "matrix",
+      "kind": "chart",
       "span": "wide",
-      "title": "2026年末AI产业宏观与物理链关键运行读数",
-      "type": "bignum",
-      "url": "/_blob/69eb9931ca3476d5fc35b163c20278ef",
-      "verify": "ok(h=338,rects=5)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "headers": [
+          "环节",
+          "物理或经营指标",
+          "证据原件"
+        ],
+        "rows": [
+          [
+            "制造/封装",
+            "投片、良率、交期",
+            "财报及产线披露"
+          ],
+          [
+            "系统交付",
+            "交付、验收，卡或机架",
+            "订单及验收"
+          ],
+          [
+            "供电",
+            "并网MW、用电量",
+            "电力与工程公告"
+          ],
+          [
+            "使用",
+            "词元、利用率",
+            "调用统计"
+          ],
+          [
+            "现金回收",
+            "回款、收入与现金流",
+            "合同、财报"
+          ]
+        ]
+      }
     },
     {
-      "alt": "软件研发人员单周工时在AI引入前后的变动分布",
-      "caption": "单位：小时/周。跟踪500人以上软件研发团队在代码辅助智能体全面铺开前后的核心工时迁移。来源：工程效率协会年度实证跟踪调研。",
-      "file": "pre-20270102-28.svg",
+      "articleNo": 21,
+      "articleTitle": "YC硬件转向：物理AI工具链",
+      "section": "创业观察",
+      "title": "物理AI创业的工具链账本",
+      "caption": "本刊分析框架。YC批次摘要未取得原文，因此不绘制公司数量和精确产业占比；仅说明三类企业应验证的交付和收入结构。",
+      "sources": [],
+      "evidenceStatus": "本刊分析框架",
+      "alt": "整机、仿真、触觉工具的经济性分列",
+      "file": "pre-20270102-18.svg",
+      "url": "/_blob/91a59491dcfc2cbf937c899b7fd10216",
+      "type": "matrix",
       "kind": "chart",
+      "span": "wide",
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "headers": [
+          "商业模式",
+          "重点交付物",
+          "成本与收入"
+        ],
+        "rows": [
+          [
+            "整机",
+            "真实任务运行",
+            "硬件、维护、部署"
+          ],
+          [
+            "仿真",
+            "可复用场景与数据",
+            "训练、仿真订阅"
+          ],
+          [
+            "触觉工具",
+            "数据采集与标注",
+            "传感器、数据许可"
+          ]
+        ]
+      }
+    },
+    {
+      "articleNo": 22,
+      "articleTitle": "管制下的亚洲算力账",
+      "section": "企业案例",
+      "title": "园区从签约到实际用电",
+      "caption": "马来西亚9.7/6.1/1.5GW数据尚未取得国能或投行完整原件，暂不制成定量漏斗。签约、建成、并网和实际负载须在同一项目样本、同一时点与同一容量口径下比较。",
+      "sources": [],
+      "evidenceStatus": "本刊分析框架",
+      "alt": "亚洲算力项目的四道证据｜容量不能混同",
+      "file": "pre-20270102-19.svg",
+      "url": "/_blob/baf53520324c644505ebb22a62cd0f6f",
+      "type": "flow",
+      "kind": "chart",
+      "span": "wide",
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "headers": [
+          "阶段",
+          "取数口径",
+          "验真材料"
+        ],
+        "rows": [
+          [
+            "签约",
+            "签约容量，不是负载",
+            "供电协议、客户合同"
+          ],
+          [
+            "建成",
+            "设施完工容量",
+            "工程、调试记录"
+          ],
+          [
+            "并网",
+            "获准可用容量",
+            "并网与计量记录"
+          ],
+          [
+            "运行",
+            "实际用电/负载",
+            "同窗口电表读数"
+          ]
+        ]
+      }
+    },
+    {
+      "articleNo": 23,
+      "articleTitle": "中国移动超节点集采验真",
+      "section": "企业案例",
+      "title": "移动超节点集采拟中标份额",
+      "caption": "据候选公示转载逐家重算不含税报价×拟中标份额，合计约266.56亿元（媒体报道采购52,160卡）。12月20日中标结果另有公告；本图为12月15日拟中标份额，估算不等同签约总金额或已交付。",
+      "sources": [
+        {
+          "label": "候选公示转载",
+          "level": "第三方可核实",
+          "url": "https://www.arrbid.com/biddetail/2026-CC73B20DD0FB4749AFA90C769B5E78BA.html"
+        },
+        {
+          "label": "12月20日中标结果转载",
+          "level": "第三方可核实",
+          "url": "https://www.arrbid.com/biddetail/2026-93FE3003EE9B4769BC28C789F0A882BE.html"
+        },
+        {
+          "label": "财新 12月16日：中国移动超节点集采",
+          "url": "https://companies.caixin.com/2026-12-16/102516073.html",
+          "level": "媒体转述"
+        }
+      ],
+      "evidenceStatus": "公示转载复核＋本刊推算",
+      "alt": "2026年12月15日候选公示｜七家份额合计100%",
+      "file": "pre-20270102-20.svg",
+      "url": "/_blob/d0b7f814d19964dea829e0cb56eba763",
+      "type": "hbar",
+      "kind": "chart",
+      "span": "wide",
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "rows": [
+          [
+            "河南昆仑",
+            21.05,
+            "21.05%",
+            "#1c657a"
+          ],
+          [
+            "华鲲振宇",
+            17.54,
+            "17.54%",
+            "#1c657a"
+          ],
+          [
+            "宝德计算",
+            15.79,
+            "15.79%",
+            "#1c657a"
+          ],
+          [
+            "百信信息",
+            14.04,
+            "14.04%",
+            "#1c657a"
+          ],
+          [
+            "华启智慧",
+            12.28,
+            "12.28%",
+            "#1c657a"
+          ],
+          [
+            "长江计算",
+            10.53,
+            "10.53%",
+            "#1c657a"
+          ],
+          [
+            "神州鲲泰",
+            8.77,
+            "8.77%",
+            "#1c657a"
+          ]
+        ],
+        "unit": "拟中标份额｜不含税报价加权估算约266.56亿元"
+      }
+    },
+    {
+      "articleNo": 24,
+      "articleTitle": "药企研发评估员的AI账",
       "section": "用 AI 的人",
+      "title": "药企AI提效必须扣除复核成本",
+      "caption": "教学假设：人工原流程10小时，AI流程初筛3小时、证据复核4小时、补充实验核验2小时，总计9小时，净节约1小时；不得作为真实药企调查或实际ROI。",
+      "sources": [],
+      "evidenceStatus": "本刊情景测算",
+      "alt": "假设一组靶点评估工时｜仅作教学演示",
+      "file": "pre-20270102-21.svg",
+      "url": "/_blob/229eae5c02152d882f0a0153131864b7",
+      "type": "workstack",
+      "kind": "chart",
       "span": "wide",
-      "title": "研发团队在AI协作介入前后的单周工时结构变迁",
-      "type": "dumbbell",
-      "url": "/_blob/899d685b03c4bf8ea41cfd21c973c8da",
-      "verify": "ok(h=466,rects=3)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "base": 10,
+        "ai": [
+          3,
+          4,
+          2
+        ]
+      }
     },
     {
-      "alt": "数据中心单MW液冷改造成本增量瀑布拆解",
-      "caption": "单位：百万美元/MW。以单MW高密度算力机柜为基准，拆解冷板、CDU分配单元、一次侧管网及人工溢价构成的成本阶梯。来源：机房工程设计规范与产业访谈测算。",
-      "file": "pre-20270102-29.svg",
-      "kind": "chart",
+      "articleNo": 25,
+      "articleTitle": "客服加上陪伴功能之后",
       "section": "AI 实操",
+      "title": "客服功能升级后的安全评估",
+      "caption": "依据《人工智能拟人化互动服务管理暂行办法》第2、22条：非持续情感互动的智能客服不适用本办法；符合定义者依第22条判断安全评估，包含新增相关功能、重大变化、用户量等触发情形。退款等另核权限与相关法律，不代表豁免其他监管。",
+      "sources": [
+        {
+          "label": "五部门《人工智能拟人化互动服务管理暂行办法》第2、14、16、18、19、22、25、32条（2026-04-10）",
+          "level": "第三方可核实",
+          "url": "https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm"
+        }
+      ],
+      "evidenceStatus": "本刊分析框架",
+      "alt": "是否涉及持续性情感互动，是首要分类条件",
+      "file": "pre-20270102-22.svg",
+      "url": "/_blob/183206440b87a0810b09a9ad793e8e4a",
+      "type": "matrix",
+      "kind": "chart",
       "span": "wide",
-      "title": "单兆瓦AI机房由风冷升级为全液冷改造成本桥",
-      "type": "waterfall",
-      "url": "/_blob/1ad29aaf9099a4a7341eef9eebd04078",
-      "verify": "ok(h=574,rects=8)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "headers": [
+          "服务",
+          "产品核对",
+          "留存证据"
+        ],
+        "rows": [
+          [
+            "普通问答",
+            "是否仅解决客服问题",
+            "隐私、日志"
+          ],
+          [
+            "执行退款",
+            "权限、复核与撤销",
+            "授权、操作日志"
+          ],
+          [
+            "持续陪伴",
+            "第2条范围；第22条评估触发",
+            "安全评估报告及证据"
+          ]
+        ]
+      }
     },
     {
-      "alt": "不同Token吞吐规模下自建与API成本柱状对比",
-      "caption": "单位：美元/百万Token。当月均调用量突破500亿Token时，自建私有轻量集群在连续满载运行下的单Token分摊成本显著低于公有云API调用标价。来源：系统压测与费率测算。",
-      "file": "pre-20270102-30.svg",
-      "kind": "chart",
-      "section": "AI 实操",
-      "span": "wide",
-      "title": "不同月度词元吞吐量下自建集群与公有云API成本对比",
-      "type": "column",
-      "url": "/_blob/e5048dba21af34aac2cfbb8f4d288871",
-      "verify": "ok(h=640,rects=11)"
-    },
-    {
-      "alt": "动画长片后期制作各环节单分钟成本压缩对比",
-      "caption": "单位：万元人民币/分钟。对比传统工业化后期渲染制作与融合生成式AI辅助流水线后的单分钟成本变动。来源：影视行业协会工业化制作调研样本。",
-      "file": "pre-20270102-31.svg",
-      "kind": "chart",
+      "articleNo": 26,
+      "articleTitle": "可编辑动画与三维管线账",
       "section": "文艺与传媒",
+      "title": "可编辑动画如何改变制作管线",
+      "caption": "官方预览说明可创建并细化可编辑动画。本刊以传统流程对照AI辅助编辑流程；不引用未核实的成本降幅、机构采用率或生产效率百分比。",
+      "sources": [
+        {
+          "label": "OpenAI：可编辑世界动画研究预览技术详解（2026-12-23）",
+          "level": "企业披露",
+          "url": "https://openai.com/index/animating-worlds/"
+        }
+      ],
+      "evidenceStatus": "本刊分析框架",
+      "alt": "OpenAI Animating worlds 研究预览｜非正式产品宣布",
+      "file": "pre-20270102-23.svg",
+      "url": "/_blob/44bcdbd1b4601cf1b52a4f5c416be88e",
+      "type": "flow",
+      "kind": "chart",
       "span": "wide",
-      "title": "三维动画长片单分钟后期制作成本拆解与压缩空间",
-      "type": "dumbbell",
-      "url": "/_blob/364b785e0d9ad2485891362faea1e9b7",
-      "verify": "ok(h=466,rects=3)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "headers": [
+          "环节",
+          "传统管线",
+          "AI辅助时仍须核验"
+        ],
+        "rows": [
+          [
+            "场景设计",
+            "模型、材质、灯光",
+            "场景可编辑性、资产授权"
+          ],
+          [
+            "动作制作",
+            "绑定、关键帧、模拟",
+            "动作控制与连续性"
+          ],
+          [
+            "输出与修改",
+            "渲染、合成、返工",
+            "修改权、算力、质量检查"
+          ]
+        ]
+      }
     },
     {
-      "alt": "传媒机构生成式AI采纳深度分布环形图",
-      "caption": "单位：%。对120家主流出版、影视及数字广告机构的调研显示，仅13.3%实现全流程管线深度集成，多半停留在单点提效阶段。来源：数字内容产业生态白皮书问卷核实。",
-      "file": "pre-20270102-32.svg",
+      "articleNo": 27,
+      "articleTitle": "四图看投资、电网与用量",
+      "section": "图表精选",
+      "title": "四大科技集团季度现金购建额",
+      "caption": "逐家核原始现金流量表：亚马逊772.59亿、Alphabet 513.55亿、微软393.67亿、Meta 339.42亿美元；合计2,019.23亿美元。为购建物业及设备现金流出，不扣资产销售或补助，不含融资租赁本金，不是纯AI资本开支。",
+      "sources": [
+        {
+          "label": "亚马逊 10-Q",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        },
+        {
+          "label": "Alphabet 2026 Q3",
+          "level": "企业披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm"
+        },
+        {
+          "label": "微软 FY27 Q1",
+          "level": "企业披露",
+          "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+        },
+        {
+          "label": "Meta 2026 Q3",
+          "level": "企业披露",
+          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+        }
+      ],
+      "evidenceStatus": "原件复核",
+      "alt": "2026年7–9月｜集团全业务现金购建支出",
+      "file": "pre-20270102-24.svg",
+      "url": "/_blob/1f9eea78955e28e32b23ea8e4a271383",
+      "type": "hbar",
       "kind": "chart",
-      "section": "文艺与传媒",
       "span": "wide",
-      "title": "头部传媒机构对生成式AI工具的采纳深度分布",
-      "type": "donut",
-      "url": "/_blob/a802b7caf1c9f3ad784f9da298eef130",
-      "verify": "ok(h=496,rects=5)"
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "rows": [
+          [
+            "亚马逊",
+            772.59,
+            "772.59",
+            "#1c657a"
+          ],
+          [
+            "Alphabet",
+            513.55,
+            "513.55",
+            "#1c657a"
+          ],
+          [
+            "微软",
+            393.67,
+            "393.67",
+            "#1c657a"
+          ],
+          [
+            "Meta",
+            339.42,
+            "339.42",
+            "#1c657a"
+          ]
+        ],
+        "unit": "亿美元｜合计 2,019.23"
+      }
+    },
+    {
+      "articleNo": 27,
+      "articleTitle": "四图看投资、电网与用量",
+      "section": "图表精选",
+      "title": "国内日均词元调用量增长",
+      "caption": "新华社报道：2026年6月日均500万亿词元，截至11月底超过1,200万亿。此为词元数量，不是请求次数；11月底柱按下限绘制，真实水平更高。",
+      "sources": [
+        {
+          "label": "国家数据局转载新华社",
+          "level": "媒体转述",
+          "url": "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205432829562291_pc.html"
+        }
+      ],
+      "evidenceStatus": "原件复核",
+      "alt": "国家数据局经新华社披露｜2026年6月、11月底",
+      "file": "pre-20270102-25.svg",
+      "url": "/_blob/bacf381a4ca82f770fae11d6173dbae7",
+      "type": "hbar",
+      "kind": "chart",
+      "span": "wide",
+      "verify": "ok(editorial-map,xml,nonempty)",
+      "data": {
+        "rows": [
+          [
+            "2026年6月",
+            500,
+            "500",
+            "#56656b"
+          ],
+          [
+            "2026年11月底",
+            1200,
+            ">1,200",
+            "#1c657a"
+          ]
+        ],
+        "unit": "万亿词元/日｜11月底为下限"
+      }
     }
-  ],
-  "generatedAt": "2027-01-02T03:07:13+08:00",
-  "issueDay": "2027-01-02",
-  "total": 32,
-  "weekDchartsCount": 7
+  ]
 }

@@ -104,6 +104,9 @@ def _blob_id(url: str) -> str:
 
 def render_precharts_markdown(pack: dict[str, Any]) -> str:
     """将预制图包确定性渲染为含一页画廊链接、可点击直链与折叠 SVG 预览的 Markdown 清单。"""
+    if pack.get("mappingVersion") == 1 and pack.get("issueDay") == "2027-01-02":
+        from .issue11_charts import render_reviewed_markdown
+        return render_reviewed_markdown(pack)
     sat_iso = str(pack.get("issueDay") or "")
     charts = list(pack.get("charts") or [])
     week_dc_count = int(pack.get("weekDchartsCount") or 0)
@@ -175,6 +178,12 @@ def generate_precharts(
         gallery_path = render_precharts_gallery(sat_iso)
         print(f"[precharts] 已重绘 {out_md} 与 {gallery_path}（共 {len(pack.get('charts') or [])} 张）")
         return pack
+
+    if sat_iso == "2027-01-02" and out_json.exists():
+        reviewed = json.loads(out_json.read_text("utf-8"))
+        if reviewed.get("mappingVersion") == 1:
+            print("[precharts] 第11期编辑复核图包已存在；拒绝自动覆盖，修改需走编辑复核")
+            return reviewed
 
     if out_json.exists() and not force and not dry_run:
         print(f"[precharts] {out_json.name} 已存在，跳过（传 --force 覆盖或 --render-only 重绘预览）")

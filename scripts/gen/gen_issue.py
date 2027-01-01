@@ -18,7 +18,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
-from . import reading_class
+from . import reading_class, precharts_mapping
 from .audit_issue import (
     BANNED_HOSTS,
     BARE_HOMEPAGE_HOSTS,
@@ -1593,6 +1593,7 @@ def _write_one_batch(
     course_outline: str,
     issue_spec: str,
     do_batch_search: bool,
+    reviewed_slots: list[dict[str, Any]] | None = None,
 ) -> tuple[int, list[dict[str, Any]]]:
     print(f"[issue] [{batch_idx + 1}/{len(ARTICLE_BATCHES)}] 正在深搜并撰写：{batch_name}...")
 
@@ -1714,9 +1715,11 @@ def _write_one_batch(
 
     slot_specs = []
     need_charts = False
-    for s, c in sec_pairs:
+    for slot_pos, (s, c) in enumerate(sec_pairs):
         t = SECTION_TARGETS.get(s, {"target_chars": 2200, "min_blocks": 12, "max_blocks": 20, "charts": 0, "sources": 6})
-        if t["charts"] > 0 and s != "图表精选":
+        locked_slot = reviewed_slots[slot_pos] if reviewed_slots else None
+        has_reviewed = bool(locked_slot and locked_slot["charts"])
+        if t["charts"] > 0 and s != "图表精选" and not has_reviewed:
             need_charts = True
         slot_specs.append(
             {
@@ -1724,10 +1727,19 @@ def _write_one_batch(
                 "column": c,
                 "target_chars": t["target_chars"],
                 "blocks_range": f"{t['min_blocks']}–{t['max_blocks']}",
-                "chart_specs_count": 0 if s == "图表精选" else t["charts"],
+                "chart_specs_count": 0 if s == "图表精选" or has_reviewed else t["charts"],
                 "min_sources": t["sources"],
             }
         )
+        if locked_slot:
+            slot_specs[-1].update(
+                articleNo=locked_slot["articleNo"], workingTitle=locked_slot["articleTitle"],
+                approvedFigures=[{"title": ch["title"], "caption": ch["caption"], "sources": ch.get("sources", [])}
+                                 for ch in locked_slot["charts"]])
+    if reviewed_slots:
+        batch_plan_note += ("\n【锁定图表】按每个 slot 的 articleNo 与 workingTitle 写作，不得调换同栏稿件主题。"
+                            "approvedFigures 由程序挂载；正文不得复述冲突的数字，也不要自行生成或描述额外图张数。"
+                            "教学假设和待核数据不得写成企业事实或已发生结果。")
 
     chart_section = f"\n{CHART_SPEC_GUIDE}\n" if need_charts else ""
 
@@ -1906,6 +1918,17 @@ def generate_issue(
         b for b in ARTICLE_BATCHES
         if not (omit_domestic and all(s == "国产替代观察" for s, _ in b[1]))
     ]
+    # Manually reviewed pack binds every figure to a locked plan slot.
+    precharts_path = DATA_DIR / "plans" / f"{day_iso}.charts.json"
+    reviewed_mapping = None
+    if precharts_path.exists():
+        try:
+            reviewed_pack = json.loads(precharts_path.read_text("utf-8"))
+        except (OSError, ValueError) as exc:
+            if day_iso == "2027-01-02":
+                raise ValueError("第11期复核图包不可读取") from exc
+            reviewed_pack = None
+        reviewed_mapping = precharts_mapping.map_pack(reviewed_pack, editorial_plan, active_batches, BLOB_DIR)
     batch_results: dict[int, list[dict[str, Any]]] = {}
     max_workers = 1 if dry_run else 4
     do_batch_search = not dry_run
@@ -1929,6 +1952,7 @@ def generate_issue(
                 course_outline=course_outline,
                 issue_spec=issue_spec,
                 do_batch_search=do_batch_search,
+                **({"reviewed_slots": reviewed_mapping[bidx]} if reviewed_mapping is not None else {}),
             )
             for bidx, (bname, spairs) in enumerate(active_batches)
         ]
@@ -1939,7 +1963,7 @@ def generate_issue(
     # 加载周五提前画好并验收通过的图表包（data/plans/<day>.charts.json）
     precharts_by_sec: dict[str, list[dict[str, Any]]] = {}
     precharts_path = DATA_DIR / "plans" / f"{day_iso}.charts.json"
-    if precharts_path.exists():
+    if precharts_path.exists() and reviewed_mapping is None:
         try:
             pdoc = json.loads(precharts_path.read_text("utf-8"))
             for ch in pdoc.get("charts") or []:
@@ -1950,11 +1974,21 @@ def generate_issue(
             print(f"[issue] 读取周五预绘图表包失败（忽略）：{e}", file=sys.stderr)
 
     articles: list[dict[str, Any]] = []
+    reviewed_expected = {}
     art_idx = 1
     for bidx, (_, spairs) in enumerate(active_batches):
         batch_arts = batch_results.get(bidx) or []
+        if reviewed_mapping is not None and len(batch_arts) != len(spairs):
+            raise ValueError(f"锁定稿件批次 {bidx + 1} 篇数不符，不配发图表")
         for pos, art in enumerate(batch_arts):
             exp_sec, exp_col = spairs[min(pos, len(spairs) - 1)]
+            slot = reviewed_mapping[bidx][pos] if reviewed_mapping is not None else None
+            if slot:
+                if art.get("section") != exp_sec:
+                    raise ValueError(f"锁定稿件 {slot['articleNo']} 栏目不符，不配发图表")
+                if slot["charts"]:
+                    art.pop("chart_specs", None)
+                    art.pop("figures", None)
             sanitized = _sanitize_article(
                 art,
                 art_idx,
@@ -1966,7 +2000,13 @@ def generate_issue(
             )
             if sanitized.get("section") == "读图课":
                 sanitized["section"], sanitized["column"] = exp_sec, exp_col
-            # 优先补充周五提前画好的验收图表
+            # Reviewed packs are never consumed by section FIFO.
+            if slot:
+                precharts_mapping.attach_reviewed(sanitized, slot)
+                reviewed_expected[sanitized["id"]] = [ch["url"] for ch in slot["charts"]]
+                if sanitized.get("title") != slot["articleTitle"]:
+                    print(f"[issue] 图文终校提示：稿号{slot['articleNo']} 工作标题有调整，请核对主题", file=sys.stderr)
+            # Legacy packs only: section-based supplemental charts.
             pool_charts = precharts_by_sec.get(sanitized["section"]) or []
             if pool_charts:
                 existing_figs = list(sanitized.get("figures") or [])
@@ -2075,6 +2115,8 @@ def generate_issue(
 
     # A verified lesson has its own independent review. Do not rewrite its audited text.
     published = content_doc["articles"]
+    if reviewed_mapping is not None:
+        precharts_mapping.verify_attachment(published, reviewed_expected)
     report = reading_class.saturday(editorial_plan, no, day_iso, precharts_path, published, materials, dry_run)
     if report:
         lesson = next((a for a in published if a["section"] == "读图课"), None)
