@@ -76,6 +76,57 @@ class ReviewTests(unittest.TestCase):
         with patch.object(audit, "_warn_overdue"), self.assertRaises(ValueError):
             audit.check_copy(item["approvedHeading"], self.checks)
 
+    def test_verified_platform_paraphrases_and_guards(self):
+        real = audit.read_checks()
+        issue_sentence = (
+            "特拉华州破产法院交割通知确认，Character.AI消费平台资产交易已于2026年12月31日完成交割，"
+            "买方支付2,470万美元现金并承接负债，而迪士尼以2,000万美元另购非独占许可"
+        )
+        weekly_sentence = "平台资产完成交割（12.31）"
+        for ok in (
+            issue_sentence,
+            weekly_sentence,
+            "Character.AI消费平台资产于2026/12/31完成交割。",
+            "2026年12月22日法院签发出售令，Character.AI平台资产于2026年12月31日完成交割。",
+            "Character.AI消费平台，2026年12月31日完成交割。",
+            "Character.AI消费平台资产已于2026年12月31日完成交割，另据公告迪士尼以2,000万美元购买非独占许可。",
+            "Character.AI平台于2026年12月31日完成交割；交易未终止。",
+        ):
+            with self.subTest(ok=ok):
+                audit.check_copy(ok, real)
+
+        for bad in (
+            "Character.AI消费平台资产交易于2026年12月22日完成交割",
+            "平台资产完成交割（12.22）",
+            "平台资产完成交割（2027年1月1日）",
+            "Character.AI消费平台，2026年12月22日完成交割",
+            "平台资产完成交割",
+            "Character.AI消费平台，完成交割",
+            "Character.AI平台于2026年12月31日未完成交割",
+            "平台资产于12月31日延期交割",
+            "Character.AI消费平台于2026年12月31日取消交割",
+            "Character.AI消费平台资产交易已于2026年12月31日完成交割，买方为迪士尼",
+            "迪士尼于2026年12月31日完成收购Character.AI平台资产",
+            "Character.AI消费平台资产已于2026年12月31日售予迪士尼",
+            "Character.AI消费平台资产已于2026年12月31日移交给Disney",
+        ):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                audit.check_copy(bad, real)
+
+        with self.assertRaises(ValueError) as ctx:
+            audit.check_copy("Character.AI平台于2026年12月31日完成交割，仍待签书面令", real)
+        self.assertIn("平台销售令", str(ctx.exception))
+
+        for status in ("pending", "unresolved"):
+            other = audit.read_checks()
+            if status == "pending":
+                other["platform"].update(status="pending", checkedAt=None, evidence=[])
+            else:
+                other["platform"].update(status="unresolved", note="still checking")
+            for text in (issue_sentence, weekly_sentence):
+                with self.subTest(status=status, text=text), patch.object(audit, "_warn_overdue"), self.assertRaises(ValueError):
+                    audit.check_copy(text, other)
+
     def test_verified_platform_does_not_silence_other_deadlines(self):
         checks = audit.read_checks()
         checks["s6088"] = self.checks["s6088"]

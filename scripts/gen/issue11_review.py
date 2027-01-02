@@ -85,6 +85,63 @@ def paragraphs(value):
                 yield from paragraphs(v)
 
 
+_PLAT_SUBJECT_RE = re.compile(
+    r"Character\.?AI|消费平台|平台交易|平台资产|平台出售|2,?470万美元|SmirksandPangs",
+    re.I,
+)
+_PLAT_TERM_RE = re.compile(
+    r"终止|取消|流产|作废|失败|撤回|延期|推迟|延后|未交割|未完成交割|待交割",
+    re.I,
+)
+_PLAT_CONTRADICT_RE = re.compile(
+    r"(?:终止|取消|流产|作废|失败|撤回|延期|推迟|延后|未|尚未|未完成|待).{0,2}(?:交割|完成交割)"
+    r"|(?:交割|交易).{0,2}(?<![未不非无])(?:终止|取消|流产|作废|失败|撤回|延期|推迟|延后)"
+    r"|自动终止",
+    re.I,
+)
+_PLAT_DISNEY_BUYER_RE = re.compile(
+    r"(?:迪士尼|Disney).{0,16}(?:收购|买下|接手|拿下|受让|完成).{0,8}(?:Character\.?AI|消费平台|平台资产|平台)"
+    r"|(?:Character\.?AI|消费平台|平台资产|平台出售).{0,24}(?:售予|出售给|卖给|移交给|交割给).{0,8}(?:迪士尼|Disney)"
+    r"|买方.{0,4}(?:为|是).{0,4}(?:迪士尼|Disney)",
+    re.I,
+)
+_DATE_RE = re.compile(
+    r"(?:(20\d{2})[年./-])?(?<!\d)(\d{1,2})(?:月(\d{1,2})日|[./-](\d{1,2})(?![\d亿万元美%％]))"
+)
+
+
+def _dates_are_dec31(text: str) -> bool:
+    dates = []
+    for m in _DATE_RE.finditer(text):
+        year, month = m.group(1), int(m.group(2))
+        day = int(m.group(3) or m.group(4))
+        if 1 <= month <= 12 and 1 <= day <= 31:
+            dates.append((year, month, day))
+    if not dates:
+        return False
+    return not any((y not in (None, "2026") or mm != 12 or dd != 31) for y, mm, dd in dates)
+
+
+def _verified_platform_clause_ok(clause: str, pattern: str) -> bool:
+    """Allow concise/paraphrased Dec 31 closing mentions when Doc 423 is verified.
+
+    Still blocks wrong dates, termination/delay claims, Disney-as-platform-buyer
+    claims, and undated closing assertions.
+    """
+    if _PLAT_TERM_RE.search(clause) or _PLAT_DISNEY_BUYER_RE.search(clause):
+        return False
+    # Check each comma-delimited sub-clause containing a platform-closing match.
+    matched_sub = False
+    for sub in re.split(r"[，,：:]", clause):
+        if not re.search(pattern, sub, re.I):
+            continue
+        matched_sub = True
+        if not _dates_are_dec31(sub):
+            return False
+    # If subject and verb were separated by a comma, verify dates across the full clause.
+    return True if matched_sub else _dates_are_dec31(clause)
+
+
 def check_copy(doc, checks=None):
     """Reject recurring unsupported claims, including chart captions."""
     checks = read_checks() if checks is None else checks
@@ -102,8 +159,17 @@ def check_copy(doc, checks=None):
     rules["平台交割未核"] = (r"(?:Character\.?AI|消费平台|平台交易|平台资产|平台出售|2,?470万美元|SmirksandPangs)"
                             r"(?:(?!Disney|另案|未|尚|若|是否|如|不).){0,32}(?:已(?:经|正式)?(?:完成)?(?:交割|移交|终止)|"
                             r"完成交割|自动终止|交割完成|正式交割)")
+    plat_approved = re.sub(r"[\s*\x60]", "", checks["platform"]["wording"])
+    plat_verified_dec31 = (
+        checks["platform"]["status"] == "verified"
+        and plat_approved.endswith("于2026年12月31日完成交割。")
+    )
     for s in paragraphs(doc):
         for clause in re.split(r"[。！？；\n]", re.sub(r"[\s*\x60]", "", s)):
+            if plat_verified_dec31 and _PLAT_SUBJECT_RE.search(clause):
+                if clause not in re.split(r"[。！？；]", plat_approved):
+                    if _PLAT_CONTRADICT_RE.search(clause) or _PLAT_DISNEY_BUYER_RE.search(clause):
+                        raise ValueError(f"第11期 平台交割未核，请按核查表修订后重试。{clause[:120]}")
             for label, pattern in rules.items():
                 if not re.search(pattern, clause, re.I):
                     continue
@@ -119,5 +185,7 @@ def check_copy(doc, checks=None):
                     if key == "platform" and approved.endswith("于2026年12月31日完成交割。"):
                         heading = re.sub(r"\s+", "", checks[key].get("approvedHeading", "")).rstrip("？")
                         if heading and re.sub(r"^#{1,6}", "", clause) == heading:
+                            continue
+                        if _verified_platform_clause_ok(clause, pattern):
                             continue
                 raise ValueError(f"第11期 {label}，请按核查表修订后重试。{clause[:120]}")

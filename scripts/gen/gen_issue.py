@@ -2128,9 +2128,25 @@ def generate_issue(
                 proofread_md = re.sub(pattern, lambda m: m[1]+format(int(m[2].replace(",",""))+amount,","), proofread_md)
         proofread_md = "## 读图课 · 出刊复核\n\n" + report + "\n\n" + proofread_md
         print("[issue]",report)
-    conflicts = materials.errors(content_doc)
-    if conflicts:
-        raise RuntimeError("正刊排期冲突 " + " / ".join(conflicts))
+    def _save_failed_draft(reason: str) -> None:
+        if dry_run:
+            return
+        issues_dir = DATA_DIR / "issues"
+        issues_dir.mkdir(parents=True, exist_ok=True)
+        banner = f"> **[校验失败草稿 / 未发布]** 未通过发刊前硬校验：{reason}\n\n"
+        proofread_fail_path = issues_dir / f"{day_iso}.proofread.md"
+        proofread_fail_path.write_text(banner + proofread_md, encoding="utf-8")
+        draft_path = issues_dir / f"{day_iso}.failed-draft.json"
+        draft_path.write_text(json.dumps(content_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"[issue] 校验失败，已保存失败草稿：{proofread_fail_path} / {draft_path}", file=sys.stderr)
+
+    try:
+        conflicts = materials.errors(content_doc)
+        if conflicts:
+            raise RuntimeError("正刊排期冲突 " + " / ".join(conflicts))
+    except Exception as exc:
+        _save_failed_draft(str(exc))
+        raise
 
     # 第四步：生成 A4 PDF 并存入 assets/blob/
     pdf_name = f"AI商业周刊-第{no:02d}期-{day_iso.replace('-', '')}.pdf"

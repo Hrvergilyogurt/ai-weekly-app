@@ -215,10 +215,14 @@ def generate_weekly(day_str: str | None = None, *, force: bool = False, dry_run:
                     if isinstance(s, dict) and s.get("url"):
                         s["url"] = normalize_url_https(s["url"])
 
+        last_errs = []
         if day_iso == "2027-01-02":
             from .issue11_review import check_copy
-            check_copy(doc)
-        last_errs = validate_against_schema("weekly", doc)
+            try:
+                check_copy(doc)
+            except ValueError as e:
+                last_errs.append(f"核查表门禁：{e}")
+        last_errs.extend(validate_against_schema("weekly", doc))
         if not last_errs:
             break
         print(f"[weekly] 第 {attempt + 1} 次校验失败：{last_errs[:4]}", file=sys.stderr)
