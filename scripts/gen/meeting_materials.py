@@ -170,6 +170,28 @@ class Materials:
                 if any(h.matches(t) for t in items(value))]
 
 
+def _meeting_copy(root: Path, brief: dict, full: str) -> str:
+    """Read a public, review-only candidate and its charts without sending binary data."""
+    word = Path(brief["path"]).with_suffix(".docx")
+    paras, meta = _word(root / word)
+    if any(line not in full for line in paras):
+        raise ValueError(f"完整策划书缺少 Word 正文 {word}")
+    links = re.findall(r"!\[[^\]]*\]\(\.\./\.\./(reference/editorial_briefs/figures/[\w-]+\.svg)\)", full)
+    if not links or len(set(links)) != len(links) or len(links) != len(brief["figures"]):
+        raise ValueError(f"完整策划书配图不全 {word}")
+    charts, captions = [], []
+    for rel in links:
+        raw = (root / rel).read_bytes()
+        svg = XML.fromstring(raw)
+        labels = ["".join(node.itertext()).strip() for node in svg.findall(".//{*}text")]
+        if not labels or not svg.tag.endswith("}svg"):
+            raise ValueError(f"图表无可读文字 {rel}")
+        charts.append({"path": rel, "sha256": sha256(raw).hexdigest()})
+        captions.append(f"{rel}　" + " / ".join(labels))
+    brief.update(wordPath=word.as_posix(), wordSha256=meta["sha256"], charts=charts)
+    return full + "\n【配图文字】\n" + "\n".join(captions)
+
+
 def load_materials(issue_no: int, index: str, root: Path = ROOT) -> Materials:
     course, cases = _course(root, index)
     pool = (root / "data/plans/TOPIC_POOL.md").read_bytes()
@@ -183,6 +205,13 @@ def load_materials(issue_no: int, index: str, root: Path = ROOT) -> Materials:
             raise ValueError(f"选题池 #{number} 标题、状态或编号无效")
         seen.add(int(number))
         title, state = heading[1], status[1]
+        # Optional material index. Only TOPIC_POOL supplies the title and scheduling state.
+        card = root / "data/plans" / f"candidate-{number}.md"
+        if card.is_file():
+            details = card.read_text("utf-8")
+            if f"工作题《{title}》" not in details:
+                raise ValueError(f"候选材料与选题池标题不一致 #{number}")
+            entry += "\n" + details
         eligible_from = re.fullmatch(r"candidate_from_issue_([1-9]\d*)", state)
         if state.startswith("candidate_from_issue_") and not eligible_from:
             raise ValueError(f"储备题 #{number} 起始期号无效")
@@ -194,7 +223,9 @@ def load_materials(issue_no: int, index: str, root: Path = ROOT) -> Materials:
             names = tuple(t.strip() for t in aliases[1].split("｜") if t.strip()) if aliases else ()
             brief = _brief(root, link[1], title, names)
             briefs.append(dict(brief, number=int(number), status=state))
-            if state == "research_reference" or eligible_from:
+            review_only = (state == f"candidate_for_issue_{issue_no}"
+                           and "- **全文参会**：" in entry)
+            if state == "research_reference" or eligible_from or review_only:
                 plan = "data/plans/research-" + Path(link[1]).name
                 raw = (root / plan).read_bytes()
                 full = raw.decode("utf-8")
@@ -205,6 +236,11 @@ def load_materials(issue_no: int, index: str, root: Path = ROOT) -> Materials:
                         or Path(plan).name not in entry):
                     raise ValueError(f"完整策划书与摘要不一致 #{number}")
                 briefs[-1].update(planPath=plan, planSha256=sha256(raw).hexdigest())
+                if review_only:
+                    holds.append(Hold(int(number), title, Path(link[1]).stem, names))
+                    current.append(f"#{number} {state} 《{title}》（仅供研读，禁止自动排期）")
+                    references.append(_meeting_copy(root, briefs[-1], full))
+                    continue
                 if eligible_from:
                     # Validate the files for all issues, but only include the pitch from its first eligible meeting.
                     if issue_no >= int(eligible_from[1]):
