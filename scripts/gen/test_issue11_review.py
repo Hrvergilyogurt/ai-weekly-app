@@ -101,6 +101,7 @@ class ReviewTests(unittest.TestCase):
             "2026年12月22日法院签发出售令，Character.AI平台资产于2026年12月31日完成交割。",
             "Character.AI消费平台，2026年12月31日完成交割。",
             "Character.AI消费平台资产已于2026年12月31日完成交割，另据公告迪士尼以2,000万美元购买非独占许可。",
+            "Character.AI消费平台于12月31日以2,470万美元现金交割给买方，迪士尼以2,000万美元买断部分知识产权非独占许可",
             "Character.AI平台于2026年12月31日完成交割；交易未终止。",
             "Character.AI消费平台完成交割，并非所有数据均随平台转让。",
         ):
@@ -118,6 +119,7 @@ class ReviewTests(unittest.TestCase):
             "平台资产于12月31日延期交割",
             "Character.AI消费平台于2026年12月31日取消交割",
             "Character.AI消费平台资产交易已于2026年12月31日完成交割，买方为迪士尼",
+            "Character.AI消费平台已于2026年12月31日交割给迪士尼",
             "迪士尼于2026年12月31日完成收购Character.AI平台资产",
             "Character.AI消费平台资产已于2026年12月31日售予迪士尼",
             "Character.AI消费平台资产已于2026年12月31日移交给Disney",
