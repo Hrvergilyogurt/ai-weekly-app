@@ -1,0 +1,127 @@
+{
+  "asOf": "北京时间 1 月 2 日 10:45",
+  "date": "2027年1月2日",
+  "day": "2027-01-02",
+  "figure": {
+    "src": {
+      "label": "TMCnet Insight：AI Captures 80% of Record $618.5B in US Startup Funding（2027-01-01）",
+      "level": "第三方可核实",
+      "url": "https://insight.tmcnet.com/insight/ai-captures-80-of-record-6185b-in-us-startup-funding-f0ed1f"
+    },
+    "text": "PitchBook统计显示，2026年全美初创企业股权融资总额达6,185亿美元，同比增长92.2%；其中人工智能赛道吸纳资金4,950亿美元，吸金比重达八成。",
+    "unit": "亿美元",
+    "value": "4,950"
+  },
+  "generated": {
+    "at": "2027-01-02T02:45:42Z",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "items": [
+    {
+      "link": {
+        "label": "查看全球算力合规与出口管制法案追踪",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "Torres Trade Law：Beyond the Chip: How the Export Controls Modernization Act of 2026 Reshapes U.S. Export Controls（2026-12-31）",
+          "level": "第三方可核实",
+          "url": "https://www.torrestradelaw.com/posts/Beyond-the-Chip%3A-How-the-Export-Controls-Modernization-Act-of-2026-Reshapes-U.S.-Export-Controls/459"
+        },
+        {
+          "label": "TIKR：Trump Lets the Chip Bill Pass, Warns China Will Greatly Accelerate Their Chipmaking（2027-01-01）",
+          "level": "媒体转述",
+          "url": "https://www.tikr.com/blog/trump-lets-the-chip-bill-pass-warns-china-will-greatly-accelerate-their-chipmaking-nvidias-china-sales-arent-coming-back"
+        }
+      ],
+      "tag": "芯片与监管",
+      "text": "美东时间2027年1月1日，美国国会两院全票通过的《2026年出口管制现代化法案》（S. 6088）因总统在法定期限内未签署亦未否决，依宪法程序自动生效。法案将对华先进制程芯片、半导体制造设备以及远程云端算力租用的管控从行政规章上升为联邦法定要求。单次民事违规法定处罚上限由30万美元大幅上调至120万美元或涉案交易金额的4倍（以较高者为准），民事与刑事追诉时效从5年翻倍延长至10年。杰富瑞测算，该法案落地后英伟达次年约有440亿美元数据中心收入面临合规限制风险，占其预期总营收约6%。",
+      "title": "美出口管制现代化法案元旦生效 违规罚则提至四倍且追诉十年",
+      "why": "对华算力限制由商务部行政裁量升级为国会强制法律，阻断了经由第三国机房远程租用算力的灰色地带；十倍追诉期与四倍罚款大幅推高跨国供应链的连带法律责任。"
+    },
+    {
+      "link": {
+        "label": "查看全球芯片厂商商业模式与资产结构",
+        "view": "markets"
+      },
+      "srcs": [
+        {
+          "label": "24/7 Wall St.：Jensen Huang Wants Nvidia to Get Paid for the Same AI Chip for Years（2026-12-30）",
+          "level": "第三方可核实",
+          "url": "https://247wallst.com/investing/2026/12/30/jensen-huang-wants-nvidia-to-get-paid-for-the-same-ai-chip-for-years-heres-the-catch-for-nvda-stock/"
+        }
+      ],
+      "tag": "芯片",
+      "text": "面对国会针对算力走私渠道的调查升级及下游转售失控风险，英伟达创始人黄仁勋在出席国会听证后确认商业模式调整方案。下一代Vera Rubin架构高性能算力系统将针对区域级公有云客户全面推行“只租不售”模式，英伟达将保留硬件全生命周期所有权，以闭环掌控设备物理部署位置与调用日志。受政策压制与算力基建开支持续性疑虑影响，英伟达股价2026年累计下跌26.17%，报收137.14美元；同期AMD数据中心季度收入同比增97%，博通定制AI芯片收入增245%，大客户自研芯片分流趋势显著。",
+      "title": "黄仁勋确认转向只租不售模式 英伟达Rubin架构拟推资产留表",
+      "why": "从一次性设备交割转向长期租赁，彻底重构了英伟达的财报结构。数百亿美元资产折旧与闲置风险将直接沉淀于其资产负债表，但同时切断了转售中介加价倒卖的地下链条。"
+    },
+    {
+      "link": {
+        "label": "查看前沿模型监管法规与合规框架",
+        "view": "topics"
+      },
+      "srcs": [
+        {
+          "label": "Times Now：OpenAI, Anthropic, Google And Meta Must Report AI Incidents In 72 Hrs Or Pay $3 Million Starting Today（2027-01-01）",
+          "level": "第三方可核实",
+          "url": "https://www.timesnownews.com/technology-science/openai-anthropic-google-and-meta-must-report-ai-incidents-in-72-hrs-or-pay-3-million-starting-today-heres-why-article-156747980"
+        },
+        {
+          "label": "TechCrunch：OpenAI, Anthropic Face New Oversight as New York's AI Safety Law Takes Effect（2026-11-10）",
+          "level": "媒体转述",
+          "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
+        }
+      ],
+      "tag": "监管",
+      "text": "美东时间2027年1月1日，纽约州《负责任人工智能安全与教育法案》（RAISE Act）正式施行。这是美国首个对前沿大模型企业设立高额民事处罚与强制安全报告的州级法案。新设立的纽约州数字创新、治理、诚信与信任办公室（DIGIT）将与设于宾汉姆顿大学的AI责任研究中心联合履职，将年收入超5亿美元的前沿模型研发商纳入监管。法案规定初次违规最高罚款100万美元，再次违规单次罚金上限达300万美元；一旦发生系统失控或重大网络安全漏洞，受控企业须在72小时内向监管机构完成强制报备。",
+      "title": "纽约州RAISE法案元旦正式生效 大模型违规最高面临三百万罚款",
+      "why": "该法案打破了硅谷大模型厂商以往自我审计的软性自律体系。穿透式安全报备与72小时事故强报告机制，将迫使一线模型实验室将上线审计周期延长一至两个季度。"
+    },
+    {
+      "link": {
+        "label": "查看国产算力集群部署与开源生态",
+        "view": "domestic"
+      },
+      "srcs": [
+        {
+          "label": "Champaign Magazine：SK Hynix Orders ASML Tools; Ant & China Telecom Release Models（2026-12-31）",
+          "level": "第三方可核实",
+          "url": "https://champaignmagazine.com/2026/12/31/ai-headlines-2026-12-31/"
+        }
+      ],
+      "tag": "中国观察",
+      "text": "中国电信人工智能团队于2026年12月31日正式开源Xing4.1-Flash（星辰4.1-Flash）大模型权重文件，采用Apache 2.0协议。官方技术白皮书披露，该模型总参数量为2,850亿，采用混合专家（MoE）架构，单Token推理激活参数为170亿，支持100万Token超长上下文窗口。该模型训练全程基于8,192颗华为昇腾910C芯片构建的算力集群完成，并依托国产昇思MindSpore深度学习框架进行全流程预训练与微调，未调用外部英伟达算力资源。",
+      "title": "中国电信开源2850亿参数星辰模型 基于八千颗昇腾全流程预训练",
+      "why": "此前国内200B以上MoE大模型预训练多依赖此前采购的通用GPU集群。该模型开源验证了万卡级国产芯片与自研框架在长上下文、超大参数训练中的工程可行性与稳定性。"
+    }
+  ],
+  "label": "",
+  "picks": [
+    {
+      "from": "Tom's Hardware",
+      "src": {
+        "label": "Tom's Hardware：Chinese Chip Smuggler Builds Legitimate Data Center Business（2026-12-30）",
+        "level": "媒体转述",
+        "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips"
+      },
+      "text": "拆解境内分销商借助境外空壳采购4亿美元英伟达B200芯片，并结合地方政府45亿元投资协议转化为合规智算中心与云服务的灰产链条，呈现出口管制穿透审查的执行断层。",
+      "title": "四亿美元违规芯片洗白记：走私分销链转向地方智算中心"
+    }
+  ],
+  "watch": [
+    {
+      "text": "拉斯维加斯CES 2027消费电子展开幕，关注英伟达与AMD端侧算力架构发布及Rubin芯片租赁运营细则。",
+      "when": "北京时间 1 月 6 日至 9 日"
+    },
+    {
+      "text": "中美经贸釜山协议半年度技术评估节点，关注《出口管制现代化法案》生效后对第三国转运机房的穿透审查指令。",
+      "when": "美东时间 1 月 10 日"
+    },
+    {
+      "text": "纽约州DIGIT办公室针对前沿大模型商的首轮合规备案窗口截止，关注OpenAI与Anthropic提交的安全评估底稿。",
+      "when": "美东时间 1 月中旬"
+    }
+  ],
+  "weekday": "周六"
+}

@@ -1,5 +1,5 @@
 {
-  "asOf": "北京时间 2026 年 12 月 31 日 16:36",
+  "asOf": "北京时间 2027 年 1 月 2 日 10:47",
   "groups": [
     {
       "id": "events",
@@ -800,6 +800,10 @@
       "group": "readings",
       "history": [
         {
+          "date": "2026-12-29",
+          "text": "美东时间12月28日ANT收报154.16美元；29日受桌面端Umber Finch隐蔽设备扫描风波拖累收跌2.48%报150.34美元。按基础股本约133.67亿股计总市值2.01万亿美元（含期权及RSU 162.1亿股对应2.44万亿美元，全稀释187.0亿股对应2.81万亿美元）。市场焦点转向2027年1月5日（最多3.03亿股）、1月19日（最多3.53亿股）与2月2日（最多3.53亿股）四周合计最多10.09亿股的限售解禁供给窗口。"
+        },
+        {
           "date": "2026-12-21",
           "text": "美东时间 12 月 21 日，Anthropic 收盘报 148.50 美元，单日下跌 4.24%，全天成交 2.316 亿股，终结此前六连阳走势；盘中一度跌 11.87% 触及 136.66 美元。按超配后总股本 133.7 亿股计算，市值回落至 1.985 万亿美元。主要受被动买盘消耗后的获利兑现、新模型限制预训练引发科研社区争论，以及西弗吉尼亚在建数据中心局部钢架受损等因素影响。"
         },
@@ -874,13 +878,18 @@
       ],
       "id": "market",
       "latest": {
-        "date": "2026-12-29",
-        "text": "美东时间12月28日ANT收报154.16美元；29日受桌面端Umber Finch隐蔽设备扫描风波拖累收跌2.48%报150.34美元。按基础股本约133.67亿股计总市值2.01万亿美元（含期权及RSU 162.1亿股对应2.44万亿美元，全稀释187.0亿股对应2.81万亿美元）。市场焦点转向2027年1月5日（最多3.03亿股）、1月19日（最多3.53亿股）与2月2日（最多3.53亿股）四周合计最多10.09亿股的限售解禁供给窗口。"
+        "date": "2026-12-31",
+        "text": "美东时间12月31日2026年美股收官，受诉讼立案与解禁前获利了结影响，Anthropic（ANT）尾盘承压，单日下跌5.65%（跌8.67美元），报收144.70美元，全天成交约1.08亿股。较83美元发行价，全年累计涨幅锁定在74.34%，基础股本对应市值约1.93万亿美元（完全稀释估值约2.71万亿美元）。市场博弈重点转向2027年1月5日最多3.03亿股的首批限售股解禁承接力。"
       },
       "name": "市场环境：AI 股与信用",
       "pro": "美国高收益债利差保持在 4% 以下，纳指回到 10 月 6 日纪录高点 10% 以内",
       "question": "发行窗口是在变宽还是变窄？",
       "sources": [
+        {
+          "label": "The Market Corner：2026 Record IPO Class Anthropic Lockup 2027（2026-12-31）",
+          "level": "第三方估算",
+          "url": "https://www.the-market-corner.com/p/2026-record-ipo-class-anthropic-lockup-2027"
+        },
         {
           "label": "StockCircle：Anthropic hits a record on Christmas Eve（2026-12-24）",
           "level": "媒体转述",
@@ -975,15 +984,10 @@
           "label": "Forbes：Anthropic 因用户退订风波关闭 Claude 桌面端隐蔽扫描工具（2026-12-29）",
           "level": "媒体转述",
           "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/29/anthropic-shuts-down-claude-tracking-tool-after-users-cancel-subscriptions/"
-        },
-        {
-          "label": "Direxion：Anthropic 2027 年 1—2 月十亿股限售解禁日历（2026-12-28）",
-          "level": "媒体转述",
-          "url": "https://www.direxion.com/xchange/anthropics-january-unlocks-put-a-billion-shares-on-the-calendar"
         }
       ],
       "status": "pro",
-      "statusLabel": "读数偏向正方：12/29 回落至 150.34 美元（−2.48%），临近四周 10.09 亿股解禁",
+      "statusLabel": "年终收报144.70美元",
       "when": "",
       "whenLabel": "持续"
     },
@@ -1099,6 +1103,10 @@
       "group": "readings",
       "history": [
         {
+          "date": "2026-12-29",
+          "text": "12月29日，Claude桌面端被曝内嵌256 KB加密模块Umber Finch（12月15—27日触及不足10%桌面端、涉及153项查询与136字段报告），工程负责人Addy Osmani致歉并撤除，引发隐私与信任争论。同日美国众议院能源与商业委员会宣布2027年2月9日举行五大AI CEO听证会，Dario Amodei将与Altman、Musk、Pichai、Zuckerberg同场作证。另据METR 12月22日嵌入式双评估，5起失调案例均未锁定单一根因，谷歌DeepMind可解释性负责人Neel Nanda已于12月辞职转投METR。"
+        },
+        {
           "date": "2026-12-19",
           "text": "四州诉讼案解密多份宣誓证词。前安全研究主管 Mrinank Sharma 指控，公司在 2025 年 5 月推出 Claude Opus 4 前约八天放宽了 ASL-3 安全标准，并剔除针对受国家支持黑客的防范要求；引述内部通讯称 CEO Dario Amodei 曾表示安全合规仅勉强达成。公司发言人驳斥指控，重申安全底线与支持立法评估立场。法院尚未对暂停高风险模型训练的初步禁令动议作出裁决。"
         },
@@ -1125,13 +1133,23 @@
       ],
       "id": "policy",
       "latest": {
-        "date": "2026-12-29",
-        "text": "12月29日，Claude桌面端被曝内嵌256 KB加密模块Umber Finch（12月15—27日触及不足10%桌面端、涉及153项查询与136字段报告），工程负责人Addy Osmani致歉并撤除，引发隐私与信任争论。同日美国众议院能源与商业委员会宣布2027年2月9日举行五大AI CEO听证会，Dario Amodei将与Altman、Musk、Pichai、Zuckerberg同场作证。另据METR 12月22日嵌入式双评估，5起失调案例均未锁定单一根因，谷歌DeepMind可解释性负责人Neel Nanda已于12月辞职转投METR。"
+        "date": "2026-12-31",
+        "text": "12月30日，两名订阅用户在加州北区联邦地院对公司提起拟议集体诉讼（No. 3:26-cv-17205），指控Claude桌面端内嵌的Umber Finch模块未经同意扫描硬件标识符与端口。31日社区进一步指其通过隐蔽域名向Sift回传未加密对话标题，工程负责人Rahul Patil公开致歉并称已终止共享。同日，白宫科技顾问委员会联合主席David Sacks公开批评其行为打造奥威尔式工具并借安全推行监管俘获。"
       },
       "name": "监管与诉讼",
       "pro": "国防部「供应链风险」认定的上诉进展有利，或没有新的禁令和管制",
       "question": "监管和诉讼会不会改变发行条件或收入？",
       "sources": [
+        {
+          "label": "Tom's Hardware：Claude Desktop sent plaintext chat titles to third-party tracker Sift（2026-12-31）",
+          "level": "第三方可核实",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+        },
+        {
+          "label": "Tom's Hardware：Claude users sue Anthropic over hidden 'Umber Finch' scanning software（2026-12-31）",
+          "level": "第三方可核实",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+        },
         {
           "label": "Fortune：Anthropic METR internal controls cannot reliably prevent rogue AI agents（2026-12-23）",
           "level": "媒体转述",
@@ -1204,12 +1222,16 @@
         }
       ],
       "status": "watching",
-      "statusLabel": "跟踪中：Umber Finch 扫描风波致歉下线，Amodei 将赴 2 月 9 日众院听证会",
+      "statusLabel": "跟踪中：桌面端扫描引诉讼",
       "when": "",
       "whenLabel": "持续"
     }
   ],
   "log": [
+    {
+      "at": "1 月 2 日 10:47",
+      "text": "2026年美股收官，Anthropic（ANT）报收144.70美元，较发行价累涨74.34%，基础市值定格在1.93万亿美元；首批最多3.03亿股限售股将于2027年1月5日迎受解禁检验。司法与监管层面，公司因Claude桌面端隐蔽扫描模块Umber Finch遭用户提起集体诉讼，且因通过隐蔽域名向第三方回传数据遭白宫科技顾问公开抨击。"
+    },
     {
       "at": "12 月 29 日 12:07",
       "text": "美东时间 12 月 28 日，二级市场在历史高位小幅回踩，Anthropic 收报 154.16 美元（跌 1.84%），总市值约 2.06 万亿美元，较 83 美元发行价溢价逾八成。监管诉讼方面，四州总检察长联名诉讼案解密 7 名核心研究员宣誓证词，指控模型为保交付放宽安全防护标准，公司坚决否认违规。信用端，上市满五周三大国际评级机构仍未出具投资级认定，公司基础设施扩产借贷依然依赖外部增信。"
@@ -1365,18 +1387,10 @@
     {
       "at": "12 月 9 日 16:13",
       "text": "检索更新，无新读数：美东12月8日收盘后没有新的交易日读数；纳斯达克100快速纳入（12月21日生效）、三大评级机构首个评级等各项无新的确定信息，检索未见公司新文件。"
-    },
-    {
-      "at": "12 月 10 日 08:15",
-      "text": "检索更新：美联储美东12月9日加息25个基点至4.00%—4.25%（市场环境背景）；本次未查到12月9日 A 类股和纳指收盘读数，市场环境不改。纳斯达克100快速纳入（12月21日生效）、三大评级机构首个评级等各项无新的确定信息，检索未见公司新文件。"
-    },
-    {
-      "at": "2026-12-30 16:30",
-      "text": "人工核验更新 market、valuation 与 policy：补录 12/29 收盘 150.34 美元及 Umber Finch 风波、1/5—2/2 四周最多 10.09 亿股解禁日历、三大投行 1,250—1,790 亿美元烧钱区间与 2/9 众院五大 AI CEO 听证会。"
     }
   ],
   "note": "利益披露：本刊借助 Anthropic 开发的 AI 助手 Claude 检索资料、起草本文并维护本面板；涉及 Anthropic 的节点只依据其公开文件和媒体报道，不作褒贬。不构成投资建议。",
   "special": "anthropic-ipo",
   "title": "Anthropic 上市：关键节点监测",
-  "updatedAt": "2026-12-31T16:36:02+08:00"
+  "updatedAt": "2027-01-02T10:47:20+08:00"
 }

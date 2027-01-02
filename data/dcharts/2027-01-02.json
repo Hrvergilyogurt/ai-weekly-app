@@ -1,0 +1,80 @@
+{
+  "alt": "柱状图：英伟达数据中心业务季度营收结构变化（FY2026Q3至FY2027Q3）。超大规模云服务商（Hyperscale）营收从351.0亿美元增至601.0亿美元；新兴AI云与企业客户（ACIE）营收从161.0亿美元跃升至475.0亿美元；数据中心单季总营收由512.0亿美元攀升至1,076.0亿美元。",
+  "asOf": "北京时间 1 月 2 日 10:46",
+  "caption": "来源：NVIDIA Corporation 2027财年三季报（Form 10-Q）与SEC财报申报文件（2026-11-17）〔企业披露〕。金额按各季度GAAP准则统计，数据中心业务细分为超大规模云厂商（Hyperscale）与新型算力云及垂直企业（ACIE）两大口径。",
+  "checks": [
+    "1076亿",
+    "475亿",
+    "195%",
+    "44.1%"
+  ],
+  "date": "2027年1月2日",
+  "day": "2027-01-02",
+  "file": "d20270102-nvidia-datacenter-revenue.svg",
+  "generated": {
+    "at": "2027-01-02T10:46:55+08:00",
+    "by": "AI商业周刊（自动采编）"
+  },
+  "link": {
+    "anchor": "nvidia-datacenter",
+    "label": "芯片与硬件 · 算力基建",
+    "view": "chips"
+  },
+  "read": [
+    "截至2026年10月25日的2027财年第三季度，英伟达数据中心单季营收达到1,076亿美元，同比增长110.2%，创下半导体行业单一细分业务单季营收破千亿美元的纪录。分部结构中，面向新兴GPU云服务商与垂直产业客户的ACIE板块录得475亿美元，同比增幅达195.0%，在数据中心总营收中的占比由去年同期的31.4%升至44.1%，增长斜率明显高过头部超大规模云服务商（Hyperscale）同期71.2%的同比增速。",
+    "收入结构倾斜直接改变了算力交付的商业模式。随着头部云厂商加速部署自研ASIC芯片，英伟达将增量计算卡产能向CoreWeave等二级算力云厂商倾斜；由于此类厂商资产负债率高企，英伟达截至季度末承担了约1,050亿美元的表外融资担保与算力兜底协议。为对冲信用违约风险并锁定长周期软件与运维现金流，英伟达在Rubin架构上扩大服务器资产留表比重，推进由单纯硬件直销向算力租赁运营转型。",
+    "后续检验重点集中于资产表变动与信用敞口履约。首先需观察英伟达2027财年年报中自营数据中心重资产转固规模及固定资产折旧计提年限；其次需跟踪下游获担保新兴AI云的租金回款进度，防范模型层降价引发的履约代偿风险；同时需持续观察四大超规模云厂商2027年外采GPU占其总AI资本开支比重的走势拐点。"
+  ],
+  "spec": {
+    "alt": "柱状图：英伟达数据中心业务季度营收结构变化（FY2026Q3至FY2027Q3）。超大规模云服务商（Hyperscale）营收从351.0亿美元增至601.0亿美元；新兴AI云与企业客户（ACIE）营收从161.0亿美元跃升至475.0亿美元；数据中心单季总营收由512.0亿美元攀升至1,076.0亿美元。",
+    "decimals": 1,
+    "file": "d20270102-nvidia-datacenter-revenue.svg",
+    "note": "数据来源为英伟达向美国SEC提交的Form 10-Q与8-K报告，涵盖超大规模云服务商（Hyperscale）与新型算力云及垂直企业（ACIE）两类客户口径，按单季GAAP营收统计。",
+    "series": [
+      {
+        "name": "超大规模云服务商（Hyperscale）",
+        "values": [
+          351,
+          379,
+          487,
+          601
+        ]
+      },
+      {
+        "name": "新兴AI云与企业客户（ACIE）",
+        "values": [
+          161,
+          374,
+          403,
+          475
+        ]
+      }
+    ],
+    "theme": "slate_eng",
+    "type": "column",
+    "unit": "季度营收（亿美元）",
+    "width": "wide",
+    "x": [
+      "FY2026 Q3",
+      "FY2027 Q1",
+      "FY2027 Q2",
+      "FY2027 Q3"
+    ]
+  },
+  "srcs": [
+    {
+      "label": "NVIDIA Corporation：NVIDIA Announces Financial Results for Third Quarter Fiscal 2027（2026-11-17）",
+      "level": "企业披露",
+      "url": "https://investor.nvidia.com/files/doc_financials/2027/Q327/NVDA-F3Q27-Quarterly-Presentation.pdf"
+    },
+    {
+      "label": "SEC：CFO Commentary on Third Quarter Fiscal 2027 Results（2026-11-17）",
+      "level": "企业披露",
+      "url": "https://www.sec.gov/search-filings/edgar-application"
+    }
+  ],
+  "tag": "芯片",
+  "title": "英伟达单季数据中心收入达1076亿美元",
+  "url": "/_blob/4ca44d53c834d72f22eab427ae482f8a",
+  "weekday": "周六"
+}
