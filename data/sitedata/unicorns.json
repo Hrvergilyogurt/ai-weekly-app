@@ -1,6 +1,10 @@
 {
-  "asOf": "2026年12月26日",
+  "asOf": "2027年1月2日",
   "changelog": [
+    {
+      "date": "2027-01-02",
+      "text": "新增 0 家；估值更新 0 家；毕业 0 家；未列入新增 6 家（OpenAI：新一轮投前估值1.25万亿美元融资截至2027年1月2日仍处于份额认购与合同博弈阶段，未达成全额认购且未正式宣布交割，在册估值暂不调整。；Noma Security：传Salesforce拟以最高17亿美元对价全资收购，但双方截至截稿日未签署具有法律约束力的确定性协议，未完成正式交割，属于拟议传闻。；Armis：ServiceNow以77.5亿美元对价完成资产收购已于2026年4月完成交割并表，系年终回顾盘点提及，不属于本周监测期内新增变动。；Zenity：F5拟以约7亿美元对价收购该AI安全初创，估值与收购对价均低于10亿美元独角兽门槛，且处于意向评估阶段。；Databricks：TPG洽谈领投新一轮融资传闻披露时间早于本周监测期，且处于条款磋商阶段，尚未正式签署交割协议。；YC 2026秋季批次物理AI初创（Asim, Axonnic, Outworld Labs等）：入选孵化器批次的早期企业尚处于种子轮产品打样阶段，融资额与估值远低于10亿美元独角兽基准线。）"
+    },
     {
       "date": "2026-12-26",
       "text": "新增 0 家；估值更新 0 家；毕业 0 家；未列入新增 1 家（Nyobolt：属电池储能硬件制造，非核心AI标的）；已收录未重复计入：Plaud（12/23 已入册）"
@@ -132,11 +136,11 @@
   ],
   "count": 382,
   "download": {
-    "at": "2026-12-26T03:51:36Z",
-    "id": "ba83594b47ec8911d9d54925e726720b",
-    "name": "AI独角兽名录-20261226.xlsx",
-    "sizeBytes": 138620,
-    "url": "/_blob/ba83594b47ec8911d9d54925e726720b"
+    "at": "2027-01-02T04:05:55Z",
+    "id": "bc2f7aebff29842b47a9e65a9cf20870",
+    "name": "AI独角兽名录-20270102.xlsx",
+    "sizeBytes": 140277,
+    "url": "/_blob/bc2f7aebff29842b47a9e65a9cf20870"
   },
   "fx": {
     "CAD": 0.702,
@@ -543,33 +547,10 @@
     }
   ],
   "note": "名录汇总 CB Insights、Crunchbase、Dealroom、胡润、维基等榜单与本刊跟踪的融资报道，按最近一轮估值折算美元排序；榜单估值多为最近一轮的旧数，以公司公告和最新报道为准。",
-  "rosterAsset": "6a6f473781f0e85987066032de1ae4f2",
-  "updatedAt": "2026-12-26T03:51:36Z",
+  "rosterAsset": "f8b464c356b80cfd707ca1265ff1b250",
+  "updatedAt": "2027-01-02T04:05:55Z",
   "week": {
-    "items": [
-      {
-        "deal": "完成 7300 万美元 A 轮融资，投后估值超 10 亿美元（12/21）",
-        "name": "Plaud",
-        "src": {
-          "label": "TradedVC：Plaud Secures $73 Million In Series A Funding Round（2026-12-23）",
-          "level": "第三方可核实",
-          "url": "https://traded.co/vc/deal/plaud-secures-73-million-in-series-a-funding-round/"
-        },
-        "tag": "新晋",
-        "what": "AI 录音硬件与语音知识库智能体"
-      },
-      {
-        "deal": "连续完成 A3 轮及 Pre-B 轮（中金资本、优必选领投），公司确认跻身独角兽（12/21）",
-        "name": "中科第五纪",
-        "src": {
-          "label": "澎湃新闻：中科第五纪连续完成 A3 及 Pre-B 轮，跻身独角兽行列（2026-12-22）",
-          "level": "媒体转述",
-          "url": "https://www.thepaper.cn/newsDetail_forward_34752120"
-        },
-        "tag": "新晋",
-        "what": "具身大脑与通用工业机器人"
-      }
-    ],
-    "range": "12月19日—12月26日"
+    "items": [],
+    "range": "12月26日—1月2日"
   }
 }
