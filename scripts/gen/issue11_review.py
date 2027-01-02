@@ -120,17 +120,21 @@ _PLAT_DISNEY_ACQ_RE = re.compile(
 )
 _PLAT_SOLD_TO_DISNEY_RE = re.compile(
     r"(?:Character\.?AI|消费平台|平台资产|平台出售|platform)[^；;。！？]{0,48}?"
-    r"(售予|出售给|卖给|移交给|交割给|转让给|由.{0,6}承接|归.{0,6}所有|soldto)"
+    r"(售予|出售给|卖给|移交给|交割给|转让给|由.{0,6}承接|归.{0,6}所有|soldto|acquiredby|boughtby|purchasedby)"
     r"[^，,；;。！？]{0,12}(迪士尼|Disney)",
     re.I,
 )
 _PLAT_BUYER_IS_DISNEY_RE = re.compile(
-    r"(?:买方|买家|收购方|受让方|buyer)[^；;。！？]{0,6}?(?:为|是|系|[:：]|is)"
-    r"([^；;。！？]{0,12}?)(?:迪士尼|Disney)",
+    r"(?:买方|买家|收购方|受让方|buyer)[^，,；;。！？]{0,6}?(?:为|是|系|[:：]|is|不含|不包括)"
+    r"([^，,；;。！？]{0,24}?)(?:迪士尼|Disney)",
     re.I,
 )
 _PLAT_DISNEY_IS_BUYER_RE = re.compile(
-    r"(?:迪士尼|Disney)([^，,；;。！？]{0,6}?)(?:是|为|成为)[^，,；;。！？]{0,6}(?:平台)?(?:买方|买家|收购方|受让方)",
+    r"(?:迪士尼|Disney)([^，,；;。！？]{0,12}?)(?:是|为|成为)[^，,；;。！？]{0,20}(?:平台)?(?:买方|买家|收购方|受让方)",
+    re.I,
+)
+_PLAT_DISNEY_IS_BUYER_EN_RE = re.compile(
+    r"Disney([^，,；;。！？]{0,12}?)(?:is|was|becomes?)(not|never|no)?(?:the|a)?(?:Character\.?AI|platform)?(?:buyer|acquirer|purchaser)",
     re.I,
 )
 _PLAT_BUYER_NEG_RE = re.compile(r"并非|不是|非|并未|未曾|没有|无|不(?:含|包括|是|为|会)")
@@ -186,8 +190,8 @@ def _is_dec31(date_tuple: tuple[str | None, int, int]) -> bool:
     return year in (None, "2026") and month == 12 and day == 31
 
 
-def _has_unnegated_term(clause: str) -> bool:
-    if _PLAT_UNCLOSED_RE.search(clause):
+def _has_unnegated_term(clause: str, allow_unclosed: bool = False) -> bool:
+    if not allow_unclosed and _PLAT_UNCLOSED_RE.search(clause):
         return True
     for m in _PLAT_TERM_VERB_RE.finditer(clause):
         prefix = clause[max(0, m.start() - 6):m.start()]
@@ -198,24 +202,36 @@ def _has_unnegated_term(clause: str) -> bool:
 
 def _has_disney_buyer_claim(clause: str) -> bool:
     for m in _PLAT_DISNEY_ACQ_RE.finditer(clause):
-        verb_prefix = clause[max(0, m.start(1) - 8):m.start(1)]
-        if not re.search(r"(?:并未|未曾|没有|不是|并非|不会|未能|否认|拒绝|放弃|无意|未|不)$", verb_prefix):
+        verb_prefix = clause[max(0, m.start(1) - 10):m.start(1)]
+        if not re.search(
+            r"(?:并未|未曾|没有|不是|并非|不会|未能|否认|拒绝|放弃|无意|未|不|didnot|wasnot|werenot|not|never|hasnot|havenot|willnot)$",
+            verb_prefix,
+            re.I,
+        ):
             return True
     for m in _PLAT_SOLD_TO_DISNEY_RE.finditer(clause):
-        verb_prefix = clause[max(0, m.start(1) - 6):m.start(1)]
+        verb_prefix = clause[max(0, m.start(1) - 8):m.start(1)]
         buyer_prefix = clause[max(0, m.start(2) - 4):m.start(2)]
-        if re.search(r"(?:并未|未曾|没有|不是|并非|未|不)$", verb_prefix):
+        if re.search(r"(?:并未|未曾|没有|不是|并非|未|不|didnot|wasnot|werenot|not|never)$", verb_prefix, re.I):
             continue
         if re.search(r"(?:非|不是|并非)$", buyer_prefix):
             continue
         return True
     for m in _PLAT_BUYER_IS_DISNEY_RE.finditer(clause):
         full_mid = clause[m.start():m.start(1) + len(m.group(1))]
-        if not _PLAT_BUYER_NEG_RE.search(full_mid):
+        # Contrastive pivots ("不是 X 而是迪士尼") reaffirm Disney as buyer rather than negating it.
+        neg_target = re.split(r"而是|实为|实是|却是|实际为|实际是|butrather", full_mid, flags=re.I)[-1]
+        if not _PLAT_BUYER_NEG_RE.search(neg_target):
             return True
     for m in _PLAT_DISNEY_IS_BUYER_RE.finditer(clause):
         if not _PLAT_BUYER_NEG_RE.search(m.group(1)):
             return True
+    for m in _PLAT_DISNEY_IS_BUYER_EN_RE.finditer(clause):
+        if m.group(2):
+            continue
+        if re.search(r"not|never|no", m.group(1), re.I):
+            continue
+        return True
     return False
 
 
@@ -276,21 +292,22 @@ def check_copy(doc, checks=None):
         "远程门槛归属": r"(?:S\.?6088|送签稿|新法)(?:(?!EAR|现行|既有|另行|尚未|未规定|未设定|不规定|不由|由商务部).){0,30}(?:规定|设定|明确|提出|新增|将|把|远程访问|与)(?:远程)?(?:算力)?(?:门槛)?(?:定在|为)?1,?200万(?:汇总|聚合)?TPP",
         "美光履约窗口": r"(?:7|七)年(?:期)?HBM(?:照付不议)?(?:长约|合同|采购协议|供应协议|订单)|HBM(?:照付不议)?(?:长约|合同|采购协议|供应协议|订单)(?:为期|长达|期为)(?:7|七)年",
         "集采总价": r"266\.56亿(?:元)?(?:为|是|的)?(?:最终成交|合同总价|合同总金额|签约金额|成交)|(?:最终成交价|最终成交金额|合同总价|合同总金额|成交总价)(?:为|达)?266\.56亿|以266\.56亿(?:元)?成交",
-        "平台销售令": r"(?:Character\.?AI|平台|2,?470万美元).{0,35}(?:待签(?:署)?(?:书面|销售)令|等待法院签发销售令|销售令尚未签发)",
+        "平台销售令": r"(?:Character\.?AI|平台|2,?470万美元).{0,35}(?:待签(?:署)?(?:书面销售|书面|销售)令|等待法院签发销售令|销售令尚未签发)",
     }
     rules["法案处置未核"] = (
         r"(?:S\.?6088|该法案|该案|芯片出口管制法案)"
-        r"(?:(?!尚未|未签署|未生效|未通过|并未|未能|不会|不予|不再|如果不|如若|是否|拟(?:签署|否决)|一旦).){0,22}"
-        r"(?:已(?:经|正式|获|经正式|于\d+月\d+日(?:被)?)?(?:签署|成法|生效|被否决|遭否决|成为法律|成为公法|获总统签字)|"
-        r"于\d+月\d+日(?:被)?(?:签署|否决|生效)|"
+        r"(?:(?!尚未|未签署|未生效|未通过|并未|未能|不会|不予|不再|如果|如若|是否|拟(?:签署|否决)|一旦).){0,22}"
+        r"(?:已(?:经|正式|获|经正式|于(?:20\d{2}年)?\d+月\d+日(?:被)?)?(?:总统|特朗普|白宫)?(?:签署|成法|生效|被(?:总统|特朗普|白宫)?(?:否决|签署)|遭(?:总统|特朗普|白宫)?否决|成为法律|成为公法|获总统签字|获白宫签字)|"
+        r"(?:获|经)(?:总统|特朗普|白宫)(?:正式)?(?:签字|签署)|"
+        r"于(?:20\d{2}年)?\d+月\d+日(?:被)?(?:总统|特朗普|白宫)?(?:签署|否决|生效|成法)|"
         r"自动生效|自然生效|无签字成法|正式成法|正式生效|遭口袋否决|获总统签署|签署成法)|"
-        r"(?:总统|特朗普)[^，,；;。！？]{0,12}(?:已|正式|已经|于\d+月\d+日)(?:签署|否决)了?S\.?6088"
+        r"(?:总统|特朗普|白宫)(?:(?!尚未|未|并未|未能|不会|不予|不再|如果|如若|是否|拟|准备|考虑|可能|或将|预计|决定|拒绝|否认|等待).){0,12}(?:(?:已|正式|已经|于(?:20\d{2}年)?\d+月\d+日)?(?:签署|否决))了?S\.?6088"
     )
     rules["平台交割未核"] = (
         r"(?:Character\.?AI|消费平台|平台交易|平台资产|平台出售|2,?470万美元|SmirksandPangs)"
         r"(?:(?!Disney|另案|尚未|尚无|未完成|并未|未能|不再|如果不|如若|是否).){0,32}"
         r"(?:已(?:经|正式)?(?:完成)?(?:交割|移交|终止|中止)|"
-        r"完成交割|自动终止|交割完成|正式交割|closedon)"
+        r"完成交割|自动终止|交割完成|正式交割|closedon|completed(?:the)?closing(?:on)?|closingcompleted)"
     )
     plat_approved = _normalize_text(checks["platform"]["wording"])
     plat_verified_dec31 = (
@@ -299,10 +316,14 @@ def check_copy(doc, checks=None):
     )
     for s in paragraphs(doc):
         for clause in re.split(r"[。！？；\n]", _normalize_text(s)):
-            if plat_verified_dec31 and _PLAT_SUBJECT_RE.search(clause):
-                if clause not in re.split(r"[。！？；]", plat_approved):
+            if _PLAT_SUBJECT_RE.search(clause):
+                is_approved_exact = (
+                    checks["platform"]["status"] == "verified"
+                    and clause in re.split(r"[。！？；]", plat_approved)
+                )
+                if not is_approved_exact:
                     if (
-                        _has_unnegated_term(clause)
+                        _has_unnegated_term(clause, allow_unclosed=not plat_verified_dec31)
                         or _has_disney_buyer_claim(clause)
                         or _has_unnegated_all_data_claim(clause)
                     ):
