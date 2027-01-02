@@ -14,6 +14,8 @@
 
 取舍　若取得一组可核实的前后对照记录和一份独立佐证，提交深度稿评估。向被指涉方核对并保留回应。只有官方文本时保留政策对读，不发布损失估计。未达到取证条件则继续候选，任何情形均不自动排期。
 
+2027-01-02 审稿建议　第 12 期继续研读不排期，建议错峰瞄准第 15–16 期（2027-01-30 / 02-06）以卡位 2/1 中国反间谍条例施行、2/9 众院五大 AI CEO 听证会与 2/17 BIS 90 天过渡期到期；立项时建议按 3+1 瘦身（主攻 02+03+06，01 作引入，剥离 04 敏感题拒答评测并弱化 05），并补齐 12 月下旬 4 项进展（详见完整策划书增补节及 [24]–[29]）。
+
 [完整策划书](../../data/plans/research-us-china-ai-safety-dilemma.md) · [Word 原件](us-china-ai-safety-dilemma.docx)
 
 - [01] [Anthropic，2026 年 2 月 23 日。账户与交互量为公司陈述。](https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks)
@@ -39,3 +41,9 @@
 - [21] [美国财政部，2026 年 11 月贝森特讲稿末段，严重事件沟通渠道。](https://home.treasury.gov/news/press-releases/sb0688)
 - [22] [中国网信办，《国家网络安全事件报告管理办法》第四条及分级指南。](https://www.cac.gov.cn/2025-09/15/c_1759583017717009.htm)
 - [23] [美国商务部 BIS，远程访问规则公布说明及国家安全目标。](https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology)
+- [24] [Anthropic，2026 年 12 月 18 日：扩大 AI 研究安全护栏与预训练限制公告。〔企业披露〕](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- [25] [The Straits Times，2026 年 12 月 31 日：转述《纽约时报》关于 SpaceX 调用 Claude 训练 Grok 的报道。〔媒体转述〕](https://www.straitstimes.com/world/united-states/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports)
+- [26] [美国众议院书记官办公室，2026 年 12 月 21 日：S.6088 唱名表决记录（Roll Call 382，331–0）。〔第三方可核实〕](https://clerk.house.gov/Votes/2026382)
+- [27] [路透社，2026 年 12 月 27 日：特朗普称将不签字令出口管制法案自动成法。〔媒体转述〕](https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/)
+- [28] [MLQ 转述《金融时报》，2026 年 12 月 13 日：中美迈阿密 G20 AI 安全对话筹备受阻。〔媒体转述〕](https://mlq.ai/news/beijing-and-washington-stall-on-miami-g20-ai-safety-dialogue-ft-reports/)
+- [29] [中国生态环境部官网转载，2026 年 12 月 31 日：国务院令第 855 号《中华人民共和国反间谍法实施条例》全文（2027-02-01 施行）。〔第三方可核实〕](https://www.mee.gov.cn/zcwj/gwywj/202612/t20261231_1192726.shtml)
