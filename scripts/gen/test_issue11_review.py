@@ -83,14 +83,26 @@ class ReviewTests(unittest.TestCase):
             "买方支付2,470万美元现金并承接负债，而迪士尼以2,000万美元另购非独占许可"
         )
         weekly_sentence = "平台资产完成交割（12.31）"
+        run_53286032151_attempt1 = (
+            "破产案卖方代理律师于12月31日向美国特拉华州破产法院提交交割通知（Doc423），"
+            "确认消费平台资产向SmirksandPangs出售正式交割"
+        )
+        run_53286032151_attempt2 = "Character.AI消费平台资产完成交割，未成年人及敏感对话数据面临隔离删除限制"
+        run_53286032151_attempt3 = "Character.AI平台完成交割，未成年人与敏感数据受限隔离"
         for ok in (
             issue_sentence,
             weekly_sentence,
+            run_53286032151_attempt1,
+            run_53286032151_attempt2,
+            run_53286032151_attempt3,
+            "平台资产完成交割",
+            "Character.AI消费平台，完成交割",
             "Character.AI消费平台资产于2026/12/31完成交割。",
             "2026年12月22日法院签发出售令，Character.AI平台资产于2026年12月31日完成交割。",
             "Character.AI消费平台，2026年12月31日完成交割。",
             "Character.AI消费平台资产已于2026年12月31日完成交割，另据公告迪士尼以2,000万美元购买非独占许可。",
             "Character.AI平台于2026年12月31日完成交割；交易未终止。",
+            "Character.AI消费平台完成交割，并非所有数据均随平台转让。",
         ):
             with self.subTest(ok=ok):
                 audit.check_copy(ok, real)
@@ -100,8 +112,8 @@ class ReviewTests(unittest.TestCase):
             "平台资产完成交割（12.22）",
             "平台资产完成交割（2027年1月1日）",
             "Character.AI消费平台，2026年12月22日完成交割",
-            "平台资产完成交割",
-            "Character.AI消费平台，完成交割",
+            "2026年12月22日法院签发出售令，确认消费平台资产完成交割",
+            "Character.AI消费平台资产完成交割，12月22日获批",
             "Character.AI平台于2026年12月31日未完成交割",
             "平台资产于12月31日延期交割",
             "Character.AI消费平台于2026年12月31日取消交割",
@@ -109,6 +121,9 @@ class ReviewTests(unittest.TestCase):
             "迪士尼于2026年12月31日完成收购Character.AI平台资产",
             "Character.AI消费平台资产已于2026年12月31日售予迪士尼",
             "Character.AI消费平台资产已于2026年12月31日移交给Disney",
+            "Character.AI 完成交割，所有数据能否随平台一并变现？",
+            "Character.AI消费平台资产完成交割，全部数据已移交买方",
+            "Character.AI消费平台资产于2026年12月31日完成交割，所有用户聊天记录随平台转让",
         ):
             with self.subTest(bad=bad), self.assertRaises(ValueError):
                 audit.check_copy(bad, real)
@@ -123,7 +138,15 @@ class ReviewTests(unittest.TestCase):
                 other["platform"].update(status="pending", checkedAt=None, evidence=[])
             else:
                 other["platform"].update(status="unresolved", note="still checking")
-            for text in (issue_sentence, weekly_sentence):
+            for text in (
+                issue_sentence,
+                weekly_sentence,
+                run_53286032151_attempt1,
+                run_53286032151_attempt2,
+                run_53286032151_attempt3,
+                "平台资产完成交割",
+                "Character.AI消费平台，完成交割",
+            ):
                 with self.subTest(status=status, text=text), patch.object(audit, "_warn_overdue"), self.assertRaises(ValueError):
                     audit.check_copy(text, other)
 

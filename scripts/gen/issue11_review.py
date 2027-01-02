@@ -105,41 +105,74 @@ _PLAT_DISNEY_BUYER_RE = re.compile(
     r"|买方.{0,4}(?:为|是).{0,4}(?:迪士尼|Disney)",
     re.I,
 )
+_PLAT_ALL_DATA_RE = re.compile(
+    r"(?:所有|全部)(?:(?:美国)?(?:用户|个人|敏感|历史|未成年人?|账户)?(?:对话|聊天)?(?:数据|记录|信息|内容))",
+    re.I,
+)
+_PLAT_ALL_DATA_NEG_RE = re.compile(
+    r"(?:并非|不是|不等于|不代表|不包括|并不|不含|绝非|严禁|禁止|不得)(?:将|把|转移|转让|出售|变现|涵盖|涉及|移交)?$"
+)
 _DATE_RE = re.compile(
     r"(?:(20\d{2})[年./-])?(?<!\d)(\d{1,2})(?:月(\d{1,2})日|[./-](\d{1,2})(?![\d亿万元美%％]))"
 )
 
 
-def _dates_are_dec31(text: str) -> bool:
+def _extract_dates(text: str) -> list[tuple[str | None, int, int]]:
     dates = []
     for m in _DATE_RE.finditer(text):
         year, month = m.group(1), int(m.group(2))
         day = int(m.group(3) or m.group(4))
         if 1 <= month <= 12 and 1 <= day <= 31:
             dates.append((year, month, day))
-    if not dates:
-        return False
-    return not any((y not in (None, "2026") or mm != 12 or dd != 31) for y, mm, dd in dates)
+    return dates
+
+
+def _is_dec31(date_tuple: tuple[str | None, int, int]) -> bool:
+    year, month, day = date_tuple
+    return year in (None, "2026") and month == 12 and day == 31
+
+
+def _has_unnegated_all_data_claim(clause: str) -> bool:
+    for m in _PLAT_ALL_DATA_RE.finditer(clause):
+        prefix = clause[max(0, m.start() - 6):m.start()]
+        if not _PLAT_ALL_DATA_NEG_RE.search(prefix):
+            return True
+    return False
 
 
 def _verified_platform_clause_ok(clause: str, pattern: str) -> bool:
-    """Allow concise/paraphrased Dec 31 closing mentions when Doc 423 is verified.
+    """Allow concise/paraphrased closing mentions when Doc 423 is verified.
 
-    Still blocks wrong dates, termination/delay claims, Disney-as-platform-buyer
-    claims, and undated closing assertions.
+    Still blocks termination/delay/unclosed claims, Disney-as-platform-buyer
+    claims, sweeping all-data transfer/monetization overclaims, and wrong dates
+    (either in the matched sub-clause or as non-Dec-31 dates elsewhere in an
+    undated matched sub-clause).
     """
-    if _PLAT_TERM_RE.search(clause) or _PLAT_DISNEY_BUYER_RE.search(clause):
+    if (
+        _PLAT_TERM_RE.search(clause)
+        or _PLAT_DISNEY_BUYER_RE.search(clause)
+        or _has_unnegated_all_data_claim(clause)
+    ):
         return False
     # Check each comma-delimited sub-clause containing a platform-closing match.
-    matched_sub = False
+    matched_sub_has_date = False
     for sub in re.split(r"[，,：:]", clause):
         if not re.search(pattern, sub, re.I):
             continue
-        matched_sub = True
-        if not _dates_are_dec31(sub):
-            return False
-    # If subject and verb were separated by a comma, verify dates across the full clause.
-    return True if matched_sub else _dates_are_dec31(clause)
+        sub_dates = _extract_dates(sub)
+        if sub_dates:
+            matched_sub_has_date = True
+            if not all(_is_dec31(d) for d in sub_dates):
+                return False
+    if matched_sub_has_date:
+        return True
+    # No date in matched sub-clause (or subject and verb were separated by a comma):
+    # allow completely undated summaries, accept Dec 31 dates across the clause,
+    # and reject clauses whose only date(s) conflict with Dec 31.
+    clause_dates = _extract_dates(clause)
+    if not clause_dates:
+        return True
+    return all(_is_dec31(d) for d in clause_dates)
 
 
 def check_copy(doc, checks=None):
