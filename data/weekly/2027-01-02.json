@@ -49,12 +49,12 @@
         "name": "估值",
         "src": [
           {
-            "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令 Doc 405（2026-12-22）",
+            "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令及附件C Doc 405（2026-12-22）",
             "level": "第三方可核实",
             "url": "https://www.doj.state.or.us/wp-content/uploads/2026/12/Character-AI_Sale_Order_with_Exhibits_A-C_12-22-26.pdf"
           },
           {
-            "label": "Databricks：年化收入运行率突破80亿美元并按2360亿美元估值融资公告（2026-12-16）",
+            "label": "Databricks：年化收入运行率突破80亿美元及2,360亿美元估值融资公告（2026-12-16）",
             "level": "企业披露",
             "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
           }
@@ -68,17 +68,17 @@
         "name": "债务与信用",
         "src": [
           {
-            "label": "标普全球评级：英伟达主体评级下调至 AA− 行动报告（2026-12-22）",
+            "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
             "level": "第三方可核实",
             "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
           },
           {
-            "label": "SEC：英伟达季度报告 10-Q 第 19 页（2026-11-20）",
+            "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
           },
           {
-            "label": "彭博新闻社：软银暂缓数据中心开发商 SB Energy 首次公开募股（2026-12-25）",
+            "label": "The Japan Times（转载彭博）：软银因算力重资产审视暂缓 SB Energy 上市（2026-12-25）",
             "level": "媒体转述",
             "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/"
           }
@@ -97,7 +97,7 @@
             "url": "https://ir.nasdaq.com/node/111401"
           },
           {
-            "label": "SEC：Anthropic, PBC 招股说明书 424B4（2026-11-12）",
+            "label": "Anthropic：Form 424B4 招股说明书（2026-11-19 备案）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
           }
@@ -111,17 +111,17 @@
         "name": "现金流与回本",
         "src": [
           {
-            "label": "SEC：亚马逊 2026 年三季度报告 10-Q（2026-10-30）",
+            "label": "亚马逊：2026年第三季度 Form 10-Q 合并现金流量表（2026-10-30）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
           },
           {
-            "label": "SEC：Anthropic, PBC 招股说明书 424B4（2026-11-12）",
+            "label": "Anthropic：Form 424B4 招股说明书（2026-11-19 备案）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
           },
           {
-            "label": "OpenRouter：2026 年人工智能产业现状年度报告 V.2（2026-11-20）",
+            "label": "OpenRouter：2026年人工智能产业现状年度报告（2026-11-20）",
             "level": "第三方可核实",
             "url": "https://openrouter.ai/state-of-ai/2026/"
           }
@@ -140,7 +140,7 @@
         "ref": "融资40亿美元，年化运行收入超80亿美元",
         "src": [
           {
-            "label": "Databricks：年化收入运行率超80亿美元与2360亿美元估值融资公告（2026-12-16）",
+            "label": "Databricks：年化收入运行率突破80亿美元及2,360亿美元估值融资公告（2026-12-16）",
             "level": "企业披露",
             "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
           }
@@ -161,7 +161,7 @@
             "url": "https://cases.stretto.com/f/AXtEUK2tHZhStwB5jQVPsNg9ivxI4LWU8S9N6bUljlSY9diOUJEznSKor_HFt_IQG1dtlGy7gpSPMHYcFPvV0JGOJL-0fyfovpcLXA7SfnOQOjE.pdf"
           },
           {
-            "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令 Doc 405（2026-12-22）",
+            "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令及附件C Doc 405（2026-12-22）",
             "level": "第三方可核实",
             "url": "https://www.doj.state.or.us/wp-content/uploads/2026/12/Character-AI_Sale_Order_with_Exhibits_A-C_12-22-26.pdf"
           }
@@ -177,7 +177,7 @@
         "ref": "占总收入354.42亿美元的62.9%",
         "src": [
           {
-            "label": "博通公司：2026 财年第四季度业绩报告（2026-12-10）",
+            "label": "博通公司：2026财年第四季度业绩报告（2026-12-09）",
             "level": "企业披露",
             "url": "https://investors.broadcom.com/node/64871/pdf#page=1"
           }
@@ -209,7 +209,7 @@
         "ref": "SB Energy约4.25 GW项目1,050亿美元担保随租约起租生效",
         "src": [
           {
-            "label": "SEC：英伟达季度报告 10-Q 第 19 页（2026-11-20）",
+            "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
           }
@@ -225,7 +225,7 @@
         "ref": "原评级为AA，展望置于负面",
         "src": [
           {
-            "label": "标普全球评级：英伟达主体评级下调至 AA− 行动报告（2026-12-22）",
+            "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
             "level": "第三方可核实",
             "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
           }
@@ -241,7 +241,7 @@
         "ref": "另有2.05亿美元备用信用证",
         "src": [
           {
-            "label": "SEC：Anthropic, PBC 招股说明书 424B4（2026-11-12）",
+            "label": "Anthropic：Form 424B4 招股说明书（2026-11-19 备案）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
           }
@@ -257,7 +257,7 @@
         "ref": "剩余履约义务约1720亿美元，约四分之一在12个月内确认",
         "src": [
           {
-            "label": "SEC：美光科技 2027 财年第一季度报告 10-Q 附注 13（2026-12-18）",
+            "label": "美光科技：2027财年第一季度 Form 10-Q 报告附注13（2026-12-17 备案）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
           }
@@ -289,8 +289,8 @@
         "ref": "天数智芯-82.14%、壁仞-76.61%、沐曦-58.57%、摩尔线程-57.82%",
         "src": [
           {
-            "label": "中国移动采购与招标网：第二批超节点设备集中采购中标候选人公示（2026-12-15）",
-            "level": "第三方可核实",
+            "label": "招投标网转载：中国移动第二批超节点设备集采候选人公示（2026-12-15）",
+            "level": "媒体转述",
             "url": "https://www.arrbid.com/biddetail/2026-CC73B20DD0FB4749AFA90C769B5E78BA.html"
           }
         ],
@@ -321,7 +321,7 @@
         "ref": "亚马逊772.59亿、Alphabet 513.55亿、微软393.67亿、Meta 339.42亿",
         "src": [
           {
-            "label": "SEC：亚马逊 2026 年三季度报告 10-Q（2026-10-30）",
+            "label": "亚马逊：2026年第三季度 Form 10-Q 合并现金流量表（2026-10-30）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
           }
@@ -337,7 +337,7 @@
         "ref": "三季度营业亏损5.67亿美元，采购与租赁等承诺合计约9009亿美元",
         "src": [
           {
-            "label": "SEC：Anthropic, PBC 招股说明书 424B4（2026-11-12）",
+            "label": "Anthropic：Form 424B4 招股说明书（2026-11-19 备案）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
           }
@@ -353,7 +353,7 @@
         "ref": "反映Token单价通缩与企业FinOps提示词优化",
         "src": [
           {
-            "label": "OpenRouter：2026 年人工智能产业现状年度报告 V.2（2026-11-20）",
+            "label": "OpenRouter：2026年人工智能产业现状年度报告（2026-11-20）",
             "level": "第三方可核实",
             "url": "https://openrouter.ai/state-of-ai/2026/"
           }
@@ -440,7 +440,7 @@
           "url": "https://cases.stretto.com/f/AXtEUK2tHZhStwB5jQVPsNg9ivxI4LWU8S9N6bUljlSY9diOUJEznSKor_HFt_IQG1dtlGy7gpSPMHYcFPvV0JGOJL-0fyfovpcLXA7SfnOQOjE.pdf"
         },
         {
-          "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令 Doc 405（2026-12-22）",
+          "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令及附件C Doc 405（2026-12-22）",
           "level": "第三方可核实",
           "url": "https://www.doj.state.or.us/wp-content/uploads/2026/12/Character-AI_Sale_Order_with_Exhibits_A-C_12-22-26.pdf"
         }
@@ -456,12 +456,12 @@
       "next": "核查英伟达海外合规计划进展及 2027 年 1 月财季末表外担保实际变动。",
       "sources": [
         {
-          "label": "标普全球评级：英伟达主体评级下调至 AA− 行动报告（2026-12-22）",
+          "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
           "level": "第三方可核实",
           "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
         },
         {
-          "label": "SEC：英伟达季度报告 10-Q 第 19 页（2026-11-20）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "level": "企业披露",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
         }
@@ -493,12 +493,12 @@
       "next": "2027 年 1 月 2 日回查白宫签署或法律状态官方记录。",
       "sources": [
         {
-          "label": "美国国会印刷局：S. 6088 送签稿（2026-12-21）",
+          "label": "美国国会政府出版局：S. 6088 送签稿全文（2026-12-21）",
           "level": "第三方可核实",
           "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
         },
         {
-          "label": "美国众议院书记员室：S. 6088 第 382 号表决记录（2026-12-21）",
+          "label": "美国众议院书记员办公室：S. 6088 第382号表决记录（2026-12-21）",
           "level": "第三方可核实",
           "url": "https://clerk.house.gov/Votes/2026382"
         }
@@ -514,12 +514,12 @@
       "next": "核验美光纽约州马西 250 亿美元先进封装基地前期建设审批。",
       "sources": [
         {
-          "label": "SEC：美光科技 2027 财年第一季度报告 10-Q 附注 13（2026-12-18）",
+          "label": "美光科技：2027财年第一季度 Form 10-Q 报告附注13（2026-12-17 备案）",
           "level": "企业披露",
           "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
         },
         {
-          "label": "美光科技：2027 财年第一季度业绩会发言记录（2026-12-18）",
+          "label": "美光科技：2027财年第一季度业绩会发言稿（2026-12-17）",
           "level": "企业披露",
           "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf#page=7"
         }
@@ -535,8 +535,8 @@
       "next": "关注科创板国产 GPU 企业 2026 年度业绩预告及存货周转效率。",
       "sources": [
         {
-          "label": "中国移动采购与招标网：第二批超节点设备集中采购中标候选人公示（2026-12-15）",
-          "level": "第三方可核实",
+          "label": "招投标网转载：中国移动第二批超节点设备集采候选人公示（2026-12-15）",
+          "level": "媒体转述",
           "url": "https://www.arrbid.com/biddetail/2026-CC73B20DD0FB4749AFA90C769B5E78BA.html"
         },
         {
@@ -571,12 +571,12 @@
       "seg": "计算芯片与制造",
       "sources": [
         {
-          "label": "标普全球评级：英伟达主体评级下调至 AA− 行动报告（2026-12-22）",
+          "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
           "level": "第三方可核实",
           "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
         },
         {
-          "label": "博通公司：2026 财年第四季度业绩报告（2026-12-10）",
+          "label": "博通公司：2026财年第四季度业绩报告（2026-12-09）",
           "level": "企业披露",
           "url": "https://investors.broadcom.com/node/64871/pdf#page=1"
         }
@@ -589,7 +589,7 @@
       "seg": "存储与网络",
       "sources": [
         {
-          "label": "SEC：美光科技 2027 财年第一季度报告 10-Q 附注 13（2026-12-18）",
+          "label": "美光科技：2027财年第一季度 Form 10-Q 报告附注13（2026-12-17 备案）",
           "level": "企业披露",
           "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
         }
@@ -602,12 +602,12 @@
       "seg": "云与新云",
       "sources": [
         {
-          "label": "SEC：亚马逊 2026 年三季度报告 10-Q（2026-10-30）",
+          "label": "亚马逊：2026年第三季度 Form 10-Q 合并现金流量表（2026-10-30）",
           "level": "企业披露",
           "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
         },
         {
-          "label": "彭博新闻社：软银暂缓数据中心开发商 SB Energy 首次公开募股（2026-12-25）",
+          "label": "The Japan Times（转载彭博）：软银因算力重资产审视暂缓 SB Energy 上市（2026-12-25）",
           "level": "媒体转述",
           "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/"
         }
@@ -620,12 +620,12 @@
       "seg": "模型与 Token 经济",
       "sources": [
         {
-          "label": "国家数据局：全国日均词元调用量突破 1200 万亿（2026-12-26）",
-          "level": "第三方可核实",
+          "label": "国家数据局（转载新华社）：全国日均词元调用量超过1,200万亿（2026-12-26）",
+          "level": "媒体转述",
           "url": "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205432829562291_pc.html"
         },
         {
-          "label": "SEC：Anthropic, PBC 招股说明书 424B4（2026-11-12）",
+          "label": "Anthropic：Form 424B4 招股说明书（2026-11-19 备案）",
           "level": "企业披露",
           "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
         }
@@ -643,7 +643,7 @@
           "url": "https://cases.stretto.com/f/AXtEUK2tHZhStwB5jQVPsNg9ivxI4LWU8S9N6bUljlSY9diOUJEznSKor_HFt_IQG1dtlGy7gpSPMHYcFPvV0JGOJL-0fyfovpcLXA7SfnOQOjE.pdf"
         },
         {
-          "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令 Doc 405（2026-12-22）",
+          "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令及附件C Doc 405（2026-12-22）",
           "level": "第三方可核实",
           "url": "https://www.doj.state.or.us/wp-content/uploads/2026/12/Character-AI_Sale_Order_with_Exhibits_A-C_12-22-26.pdf"
         }
@@ -656,8 +656,8 @@
       "seg": "中国 AI 产业链",
       "sources": [
         {
-          "label": "中国移动采购与招标网：第二批超节点设备集中采购中标候选人公示（2026-12-15）",
-          "level": "第三方可核实",
+          "label": "招投标网转载：中国移动第二批超节点设备集采候选人公示（2026-12-15）",
+          "level": "媒体转述",
           "url": "https://www.arrbid.com/biddetail/2026-CC73B20DD0FB4749AFA90C769B5E78BA.html"
         },
         {
@@ -674,7 +674,7 @@
       "seg": "资本市场",
       "sources": [
         {
-          "label": "SEC：英伟达季度报告 10-Q 第 19 页（2026-11-20）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "level": "企业披露",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
         },
@@ -692,12 +692,12 @@
       "seg": "就业与应用",
       "sources": [
         {
-          "label": "德勤：2026 年生命科学行业展望高管调查（2025-10-15）",
+          "label": "德勤：2026年生命科学行业展望高管调查（2025-10-15）",
           "level": "第三方可核实",
           "url": "https://www.deloitte.com/global/en/insights/industry/health-care/life-sciences-and-health-care-industry-outlooks/2026-life-sciences-executive-outlook.html"
         },
         {
-          "label": "路透社：Physical Intelligence 发布新模型并完成逾 15 亿美元融资（2026-12-16）",
+          "label": "路透社：Physical Intelligence 发布新模型并完成逾15亿美元融资（2026-12-16）",
           "level": "媒体转述",
           "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/"
         }
@@ -710,12 +710,12 @@
       "seg": "宏观与政策",
       "sources": [
         {
-          "label": "美国众议院书记员室：S. 6088 第 382 号表决记录（2026-12-21）",
+          "label": "美国众议院书记员办公室：S. 6088 第382号表决记录（2026-12-21）",
           "level": "第三方可核实",
           "url": "https://clerk.house.gov/Votes/2026382"
         },
         {
-          "label": "中国商务部：商务部新闻发言人就中美经贸磋商进展发表声明（2026-12-24）",
+          "label": "中国商务部：新闻发言人就中美经贸磋商进展发表声明（2026-12-24）",
           "level": "第三方可核实",
           "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_53ed777ad568450b8ea17c31a795f9f1.html"
         }

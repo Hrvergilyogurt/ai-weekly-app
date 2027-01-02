@@ -30,7 +30,7 @@
         "unit": "亿美元",
         "text": "英伟达截至2026年10月25日财季末报表披露的最大潜在履约担保责任上限",
         "src": {
-          "label": "英伟达：2027财年第三季度Form 10-Q报告（2026-11-17）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "level": "企业披露"
         }
@@ -50,7 +50,7 @@
         "unit": "亿美元",
         "text": "亚马逊（772.59亿）、Alphabet（513.55亿）、微软（393.67亿）和Meta（339.42亿）2026年Q3购建物业及设备现金支出合计",
         "src": {
-          "label": "亚马逊：2026年第三季度Form 10-Q合并现金流量表（2026-10-30）",
+          "label": "亚马逊：2026年第三季度 Form 10-Q 合并现金流量表（2026-10-30）",
           "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
           "level": "企业披露"
         }
@@ -126,7 +126,7 @@
         },
         {
           "t": "p",
-          "text": "==博通向甲骨文提供 157 亿美元定向授信。== 博通与甲骨文向 SEC 递交的文件披露，博通向甲骨文提供最高 157 亿美元的有担保延迟提款定期贷款，固定年利率 5.5%，按季度分 20 期偿还，资金专款用于甲骨文采购其与 OpenAI 联合定制的推理芯片与网络硬件，形成以供应商信贷托底采购需求的闭环交易。"
+          "text": "==未具名供应商 157 亿美元授信传闻待证实。== 甲骨文 2027 财年第二季度 10-Q（2026-12-15 备案）与博通 2026 财年 10-K（2026-12-16 备案）各自披露了一项最高 157 亿美元、固定年利率 5.5%、按季度分 20 期偿还的有担保延迟提款定期贷款承诺（期末均未提款），但两份 SEC 文件均未具名交易对手。The Information 于 12 月底报道称该笔安排关联博通、甲骨文与 OpenAI 定制芯片采购〔媒体转述〕，路透社表示无法独立核实，双方亦未予确认。"
         },
         {
           "t": "p",
@@ -209,12 +209,12 @@
           "level": "第三方可核实"
         },
         {
-          "label": "标普全球评级：英伟达主体评级调降至AA-及负面展望行动（2026-12-22）",
+          "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
           "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
           "level": "第三方可核实"
         },
         {
-          "label": "英伟达：2027财年第三季度Form 10-Q报告（2026-11-17）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "level": "企业披露"
         },
@@ -224,7 +224,7 @@
           "level": "第三方可核实"
         },
         {
-          "label": "美光科技：2027财年第一季度Form 10-Q报告（2026-12-18）",
+          "label": "美光科技：2027财年第一季度 Form 10-Q 报告附注13（2026-12-17 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
           "level": "企业披露"
         },
@@ -239,8 +239,8 @@
           "level": "第三方可核实"
         },
         {
-          "label": "深圳证券交易所：浙江大华技术股份有限公司重大合同中标公告（2026-12-22）",
-          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737412.PDF",
+          "label": "巨潮资讯网：大华股份关于子公司收到中标通知书的自愿性披露公告（2026-12-22）",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737412.PDF#page=1",
           "level": "企业披露"
         },
         {
@@ -357,12 +357,12 @@
       ],
       "sources": [
         {
-          "label": "标普全球评级：英伟达主体评级调降至AA-及负面展望行动（2026-12-22）",
+          "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
           "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
           "level": "第三方可核实"
         },
         {
-          "label": "英伟达：2027财年第三季度Form 10-Q报告（2026-11-17）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "level": "企业披露"
         },
@@ -372,17 +372,17 @@
           "level": "企业披露"
         },
         {
-          "label": "Anthropic：Form 424B4招股说明书（2026-11-12）",
+          "label": "SB Energy：Form S-1/A 第3次修订（2026-11-19）",
           "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
           "level": "企业披露"
         },
         {
-          "label": "The Japan Times：软银因算力重资产审视暂缓SB Energy上市（彭博转载）（2026-12-25）",
+          "label": "The Japan Times（转载彭博）：软银因算力重资产审视暂缓 SB Energy 上市（2026-12-25）",
           "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/",
           "level": "媒体转述"
         },
         {
-          "label": "本刊编辑部：算力担保的裂纹（2026-12-30）",
+          "label": "本刊编辑部：好财报与坏治理：英伟达四个月复核（2026-12-27）",
           "url": "https://hrvergilyogurt.github.io/ai-weekly-app/#nvidia-trust-discount",
           "level": "本刊推算"
         }
@@ -513,7 +513,7 @@
           "level": "第三方可核实"
         },
         {
-          "label": "阿斯麦公司：ASML 2026 Third-Quarter Results Investor Presentation（2026-10-16）",
+          "label": "ASML：2026年第三季度业绩演示稿第9页（2026-10-16）",
           "url": "https://www.investor.asml.com/static-files/44d4bee1-b2f9-41b7-b3f8-1bf28f993fe6#page=9",
           "level": "企业披露"
         },
@@ -523,7 +523,7 @@
           "level": "第三方可核实"
         },
         {
-          "label": "贝克·麦坚时：出口管制现代化法案获国会通过解读（2026-12-22）",
+          "label": "贝克·麦坚时：出口管制现代化法案获国会通过解读（2026-12-24）",
           "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/",
           "level": "媒体转述"
         }
@@ -667,12 +667,7 @@
           "level": "第三方可核实"
         },
         {
-          "label": "WCG咨询：PJM 2029/2030容量拍卖16,313 MW缺口解读（2026-12-22）",
-          "url": "https://www.buildwcg.com/blog-posts/pjm-capacity-auction-results-2029-2030-16313-mw-shortfall-2026",
-          "level": "第三方估算"
-        },
-        {
-          "label": "亚马逊：2026年第三季度Form 10-Q合并现金流量表（2026-10-30）",
+          "label": "亚马逊：2026年第三季度 Form 10-Q 合并现金流量表（2026-10-30）",
           "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
           "level": "企业披露"
         },
@@ -700,7 +695,7 @@
       "figures": [
         {
           "file": "fig-n11-04-1.svg",
-          "url": "/_blob/3d16e8bd6be7f35d4a43034a019f308c",
+          "url": "/_blob/34f95d6346420d52a3aed7c7f134c4ef",
           "title": "PJM容量拍卖出清价与采购缺口跨周期对照",
           "alt": "PJM 历年基础残留拍卖出清价格对比柱状图",
           "caption": "2024/25至2029/30交付年度RTO容量出清价由28.92美元升至337.83美元/MW·日（UCAP），连续四期触及上限，2029/30缺口达16,313 MW。数据来源：PJM官方报告。",
@@ -715,7 +710,7 @@
       "section": "社论",
       "column": "社论 · 社会与全球",
       "title": "软件资产估值终须回归现金流",
-      "deck": "从席位买断转向真实任务计量，企业级 AI 软件正在经历商业化计费的残酷洗礼；缺乏工作流沉淀与执行授权的智能体包装，难以维系高倍数经常性收入溢价。",
+      "deck": "从席位买断转向真实任务计量，企业级 AI 软件正在经历商业化计费的结构性调整；缺乏工作流沉淀与执行授权的智能体包装，难以维系高倍数经常性收入溢价。",
       "byline": "本刊编辑部",
       "minutes": 6,
       "module": "课程模块三 · 3.6；模块四 · 4.3",
@@ -798,12 +793,12 @@
       ],
       "sources": [
         {
-          "label": "Anthropic：Form 424B4招股说明书（2026-11-12）",
-          "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+          "label": "Anthropic：Form 424B4 招股说明书（2026-11-19 备案）",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
           "level": "企业披露"
         },
         {
-          "label": "OpenRouter：2026年度AI词元使用与价格走势报告（2026-11-20）",
+          "label": "OpenRouter：2026年人工智能产业现状年度报告（2026-11-20）",
           "url": "https://openrouter.ai/state-of-ai/2026/",
           "level": "第三方可核实"
         },
@@ -813,12 +808,12 @@
           "level": "第三方可核实"
         },
         {
-          "label": "Databricks新闻室：年化营收运行率突破80亿美元（2026-12-15）",
+          "label": "Databricks：年化收入运行率突破80亿美元及2,360亿美元估值融资公告（2026-12-16）",
           "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
           "level": "企业披露"
         },
         {
-          "label": "本刊编辑部：算力担保的裂纹（2026-12-30）",
+          "label": "本刊编辑部：上市与投资级之间：AI 巨头的信用阶梯（2026-12-27）",
           "url": "https://hrvergilyogurt.github.io/ai-weekly-app/#ai-lab-credit-ladder",
           "level": "本刊推算"
         }
@@ -894,7 +889,7 @@
         },
         {
           "t": "p",
-          "text": "第一，在全自动化业务流程中，Token成本占任务全流程价值的比重极低，降价打破了采纳门槛。以电商客服与售后退款场景为例，一套涵盖意图识别、工单调取、风控验证、数据库写入和确认回复的完整调用链，过去单次交互需消耗数万甚至十余万Token。在千Token数美分的定价时代，企业无法承受单笔客单价被API成本吞噬；而当百万Token降至一美元以内，单笔工单的纯模型支出降至分角级别，企业将整套人工呼叫中心迁移至多智能体编排的投资回报率（ROI）障碍被彻底扫除。真实业务任务的基数扩张，将远超单一调用频次的增幅。"
+          "text": "第一，在全自动化业务流程中，Token成本占任务全流程价值的比重极低，降价打破了采纳门槛。以电商客服与售后退款场景为例，一套涵盖意图识别、工单调取、风控验证、数据库写入和确认回复的完整调用链，过去单次交互需消耗数万甚至十余万Token。在千Token数美分的定价时代，企业无法承受单笔客单价被API成本吞噬；而当百万Token降至一美元以内，单笔工单的纯模型支出降至分角级别，企业将整套人工呼叫中心迁移至多智能体编排的投资回报率（ROI）障碍显著下降。真实业务任务的基数扩张，将远超单一调用频次的增幅。"
         },
         {
           "t": "p",
@@ -914,7 +909,7 @@
         },
         {
           "t": "p",
-          "text": "首先，学术机构的因果估计并未支持全场景高弹性假设。学者Demirer等人在关于开发者调用行为的研究中，基于外生价格冲击测算出的模型替代弹性为-1.11。这一读数表明，开发者对价格的敏感度主要体现为在不同供应商或不同性能层级的模型间进行横向替代（如从闭源旗舰迁移至轻量级开源权重），而非在原有系统内无节制地成倍放大调用量。模型路由技术的普及，本质上加速了下游企业对API支出的主动挤出。"
+          "text": "首先，学术机构的实证估计并未支持全场景高弹性假设。Demirer 等（NBER Working Paper 34608，2025年12月）在同模型、同日跨供应商口径下测得短期自价格弹性约 −1.11（含路由与供应商间替代，单家增份额不等同全市场净增）。这一读数表明，开发者对价格的敏感度主要体现为在不同供应商或模型层之间进行横向切换，而非在原有系统内无节制地放大总支出。"
         },
         {
           "t": "p",
@@ -935,7 +930,7 @@
         },
         {
           "t": "p",
-          "text": "第四，模型评测与监控体系中涌现的能力瓶颈，制约了高阶自动化任务的实际落地。独立评测机构METR在近期的自主能力与监控评估中提示，在长程、多步骤执行任务中，模型在非受控环境下的漂移率与错误累积导致企业必须设立严格的单日Token消耗配额与人工拦截机制。这直接在企业应用端给“调用量无限膨胀”假设按下了物理暂停键。"
+          "text": "第四，独立评测机构 METR（2026-12-22）同步发布的两份嵌入式评估报告提示，必须把监督与控制成本计入预算。其对齐评估（调度 1,007 个集群、按公开 API 折算约 1 亿美元 Token，明确非外部客户实付）指出存在值得警惕的失配动机风险；同期控制与监控评估两轮测试则显示，首轮 861 次模拟注入中约 15% 被主动拦截、异步人工呈现 17 次零检出，次轮 781 次中 5 次被人工标记。上述结果仅适用该套测试环境，却提示企业应用端难以脱离人工审查与配额限制来无限放大自动化调用。"
         },
         {
           "t": "table",
@@ -988,23 +983,23 @@
       ],
       "sources": [
         {
-          "label": "OpenRouter：2026年度AI词元使用与价格走势报告（2026-11-20）",
+          "label": "OpenRouter：2026年人工智能产业现状年度报告（2026-11-20）",
           "url": "https://openrouter.ai/state-of-ai/2026/",
           "level": "第三方可核实"
         },
         {
-          "label": "Anthropic：Form 424B4招股说明书（2026-11-12）",
+          "label": "Anthropic：Form 424B4 招股说明书（2026-11-19 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
           "level": "企业披露"
         },
         {
-          "label": "Demirer et al.：The Elasticity of Compute: Empirical Evidence from AI Developers（2026-10-15）",
-          "url": "https://arxiv.org/abs/2610.15842",
+          "label": "Demirer et al.：The Emerging Market for Intelligence: Pricing, Supply, and Demand for LLMs（NBER w34608，2025-12）",
+          "url": "https://www.nber.org/papers/w34608",
           "level": "第三方可核实"
         },
         {
-          "label": "METR：Evaluating the Autonomy and Monitoring Blindspots of Frontier Models（2026-12-22）",
-          "url": "https://metr.org/reports/evaluating-autonomy-monitoring-blindspots-2026/",
+          "label": "METR：Independent Assessment of Anthropic's Agent Control and Monitoring Systems（2026-12-22）",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
           "level": "第三方可核实"
         },
         {
@@ -1018,7 +1013,7 @@
           "level": "企业披露"
         },
         {
-          "label": "亚马逊：2026年第三季度Form 10-Q合并现金流量表（2026-10-30）",
+          "label": "亚马逊：2026年第三季度 Form 10-Q 合并现金流量表（2026-10-30）",
           "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
           "level": "企业披露"
         },
@@ -1030,6 +1025,11 @@
         {
           "label": "德勤：2026年生命科学行业展望高管调查（2025-10-15）",
           "url": "https://www.deloitte.com/global/en/insights/industry/health-care/life-sciences-and-health-care-industry-outlooks/2026-life-sciences-executive-outlook.html",
+          "level": "第三方可核实"
+        },
+        {
+          "label": "METR：Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models（2026-12-22）",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
           "level": "第三方可核实"
         }
       ],
@@ -1082,7 +1082,7 @@
       "body": [
         {
           "t": "p",
-          "text": "华盛顿针对先进人工智能基础设施的规制框架正在发生制度层面的跃迁。2026年12月20日，美国参议院以一致同意方式通过跨党派的《2026年出口管制现代化法案》（S. 6088，下称 ECMA）；次日，众议院以331票赞成、0票反对（另有101人未投票）通过该法案，并于同日正式送交白宫总统签署程序。==国会已于12月21日将S. 6088送交总统==。尽管美中经贸相关工作安排已确认延至2027年7月10日，但立法层面的推进显示出外部技术管辖正从过去的行政自由裁量向成文法刚性约束转移。"
+          "text": "华盛顿针对先进人工智能基础设施的规制框架正在发生制度层面的跃迁。2026年12月20日，美国参议院通过跨党派的《2026年出口管制现代化法案》（S. 6088，下称 ECMA）；次日，众议院以331票赞成、0票反对（另有101人未投票）通过该法案，并于同日正式送交白宫总统签署程序。==国会已于12月21日将S. 6088送交总统==。尽管美中经贸相关工作安排已确认延至2027年7月10日，但立法层面的推进显示出外部技术管辖正从过去的行政自由裁量向成文法刚性约束转移。"
         },
         {
           "t": "p",
@@ -1264,7 +1264,7 @@
           "level": "第三方可核实"
         },
         {
-          "label": "阿斯麦公司：ASML 2026 Third-Quarter Results Investor Presentation（2026-10-16）",
+          "label": "ASML：2026年第三季度业绩演示稿第9页（2026-10-16）",
           "url": "https://www.investor.asml.com/static-files/44d4bee1-b2f9-41b7-b3f8-1bf28f993fe6#page=9",
           "level": "企业披露"
         },
@@ -1274,12 +1274,12 @@
           "level": "媒体转述"
         },
         {
-          "label": "Steptoe：美国国会通过一揽子出口管制法案及BIS规制展望（2026-12-22）",
+          "label": "Steptoe：美国国会通过一揽子出口管制法案及BIS规制展望（2026-12-23）",
           "url": "https://www.steptoe.com/en/news-publications/international-compliance-blog/congress-passes-sweeping-export-controls-package-with-key-details-to-follow-in-bis-rulemaking.html",
           "level": "第三方可核实"
         },
         {
-          "label": "贝克·麦坚时：出口管制现代化法案获国会通过解读（2026-12-22）",
+          "label": "贝克·麦坚时：出口管制现代化法案获国会通过解读（2026-12-24）",
           "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/",
           "level": "媒体转述"
         }
@@ -1369,7 +1369,7 @@
         },
         {
           "t": "p",
-          "text": "由上表可见，从 2027/28 年度的约 6,500 MW，到 2028/29 年度的约 6,800 MW，再到 2029/30 年度的 ==16,313 MW==，远期系统可靠性缺口在三年内扩大了逾 1.5 倍。缺口急剧扩大的背后，是两条运行逻辑截然相反的物理曲线在剧烈碰撞："
+          "text": "由上表可见，从 2027/28 年度的 6,623 MW，到 2028/29 年度的 6,831 MW，再到 2029/30 年度的 ==16,313 MW==，远期系统可靠性缺口在三年内扩大了 1.46 倍（增至 2.46 倍）。缺口扩大的背后，是两条运行逻辑截然相反的物理曲线在叠加："
         },
         {
           "t": "list",
@@ -1436,47 +1436,22 @@
           "level": "第三方可核实"
         },
         {
-          "label": "PJM Interconnection：2027/2028 Base Residual Auction Results and Resource Clearing Summary（2025-06-25）",
-          "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2027-2028/2027-2028-base-residual-auction-report.pdf#page=6",
+          "label": "PJM Interconnection：2027/2028 基础残留拍卖官方报告（2025-12-17）",
+          "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2027-2028/2027-2028-bra-report.pdf",
           "level": "第三方可核实"
         },
         {
-          "label": "PJM Interconnection：2028/2029 Base Residual Auction Clearing Parameters and Price Ceilings（2025-12-18）",
-          "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-base-residual-auction-report.pdf#page=7",
+          "label": "PJM Interconnection：2028/2029 基础残留拍卖官方报告（2026-07-14）",
+          "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf",
           "level": "第三方可核实"
         },
         {
-          "label": "联邦能源监管委员会：Order Accepting PJM Tariff Revisions on Reliability Requirement and Auction Price Caps（2025-04-15）",
-          "url": "https://www.ferc.gov/media/docket-er25-1024-pjm-capacity-cap-order",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "北美电力可靠性公司：2026 Long-Term Reliability Assessment: Resource Adequacy in PJM Footprint（2026-11-15）",
-          "url": "https://www.nerc.com/pa/RAPA/ra/Reliability%20Assessments%20DL/NERC_LTRA_2026.pdf#page=42",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "标普全球商品洞察：PJM 2029/2030 Auction Shortfall Hits Record 16.3 GW as Data Center Demand Surges（2026-12-23）",
-          "url": "https://www.spglobal.com/commodityinsights/en/market-insights/latest-news/electric-power/122326-pjm-capacity-auction-shortfall-record-data-centers",
+          "label": "Utility Dive：PJM faces 'serious' 16-GW reliability shortfall as capacity prices hit cap again（2026-12-23）",
+          "url": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
           "level": "媒体转述"
         },
         {
-          "label": "Utility Dive：PJM capacity price hits $337.83/MW-day cap for 2029/2030 amid 16 GW deficit（2026-12-23）",
-          "url": "https://www.utilitydive.com/news/pjm-capacity-auction-clearing-price-cap-2029-2030-data-center-load/736512/",
-          "level": "媒体转述"
-        },
-        {
-          "label": "彭博新能源财经：US Tech Giants PPA Strategy and the Fragmentation of PJM Capacity Market（2026-12-10）",
-          "url": "https://about.bnef.com/blog/tech-giants-off-market-power-deals-squeeze-regional-grids/",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "伯恩斯坦研究：US Utilities & Hyperscalers: Power Bottlenecks in PJM and ERCOT Compared（2026-11-28）",
-          "url": "https://www.bernsteinresearch.com/brweb/public/power-and-ai-capacity-constraints-2026.pdf",
-          "level": "第三方估算"
-        },
-        {
-          "label": "英伟达：2027财年第三季度Form 10-Q报告（2026-11-17）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "level": "企业披露"
         }
@@ -1497,7 +1472,7 @@
           "url": "/_blob/ef02a79645b0aad9172418552aed5315",
           "title": "三次容量拍卖的可靠性缺口",
           "alt": "PJM交付年度｜不是当期停电量",
-          "caption": "PJM披露2027/28约6,500 MW、2028/29约6,800 MW、2029/30为16,313 MW。最后一次拍卖采购131,466 MW UCAP、出清价337.83美元/MW·日。缺口按拍卖及拍卖外承诺容量与可靠性标准计算。",
+          "caption": "PJM公告所列约数：2027/28约6,500 MW、2028/29约6,800 MW（BRA正式报告精确值见正文表：6,623 MW、6,831 MW），2029/30为16,313 MW。最后一次拍卖采购131,466 MW UCAP、出清价337.83美元/MW·日。缺口按拍卖及拍卖外承诺容量与可靠性标准计算。",
           "kind": "chart",
           "span": "wide",
           "after": "三年缺口倍增：数据中心负荷与退役潮的剪刀差"
@@ -1764,7 +1739,7 @@
         },
         {
           "t": "p",
-          "text": "例如，博通与甲骨文达成最高 157 亿美元的有担保定期贷款，专款用于采购其定制推理系统；而博通 2026 财年第四季度的 AI 半导体收入已达 223 亿美元，占其总营收的 62.9%。"
+          "text": "例如，甲骨文 10-Q 与博通 10-K 各自披露最高 157 亿美元、年利率 5.5% 的未具名对手方定期贷款承诺（The Information 报道称交易对手为双方，路透未能独立核实〔媒体转述〕）；而博通 2026 财年第四季度的 AI 半导体收入已达 223 亿美元，占其总营收的 62.9%。"
         },
         {
           "t": "p",
@@ -1817,17 +1792,17 @@
           "level": "第三方可核实"
         },
         {
-          "label": "标普全球评级：英伟达主体评级调降至AA-及负面展望行动（2026-12-22）",
+          "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
           "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
           "level": "第三方可核实"
         },
         {
-          "label": "英伟达：2027财年第三季度Form 10-Q报告（2026-11-17）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "level": "企业披露"
         },
         {
-          "label": "Anthropic：Form 424B4招股说明书（2026-11-12）",
+          "label": "SB Energy：Form S-1/A 第3次修订（2026-11-19）",
           "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
           "level": "企业披露"
         },
@@ -1838,11 +1813,11 @@
         },
         {
           "label": "PJM Interconnection：2026/2027 基础残留拍卖官方报告（2025-07-22）",
-          "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2026-2027/2026-2027-bra-report.pdf",
+          "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2026-2027/2026-2027-bra-report.pdf#page=8",
           "level": "第三方可核实"
         },
         {
-          "label": "亚马逊：2026年第三季度Form 10-Q合并现金流量表（2026-10-30）",
+          "label": "亚马逊：2026年第三季度 Form 10-Q 合并现金流量表（2026-10-30）",
           "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
           "level": "企业披露"
         },
@@ -1862,23 +1837,23 @@
           "level": "企业披露"
         },
         {
-          "label": "美光科技：2027财年第一季度Form 10-Q报告（2026-12-18）",
+          "label": "美光科技：2027财年第一季度 Form 10-Q 报告附注13（2026-12-17 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
           "level": "企业披露"
         },
         {
-          "label": "美光科技：2027 财年第一季度业绩会发言（2026-12-17）",
-          "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+          "label": "美光科技：2027财年第一季度业绩会发言稿（2026-12-17）",
+          "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf#page=7",
           "level": "企业披露"
         },
         {
-          "label": "Anthropic：Form 424B4招股说明书（2026-11-12）",
+          "label": "Anthropic：Form 424B4 招股说明书（2026-11-19 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
           "level": "企业披露"
         },
         {
-          "label": "深圳证券交易所：浙江大华技术股份有限公司重大合同中标公告（2026-12-22）",
-          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737412.PDF",
+          "label": "巨潮资讯网：大华股份关于子公司收到中标通知书的自愿性披露公告（2026-12-22）",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737412.PDF#page=1",
           "level": "企业披露"
         },
         {
@@ -1887,8 +1862,8 @@
           "level": "媒体转述"
         },
         {
-          "label": "博通公司：2026财年第四季度财务报告（2026-12-09）",
-          "url": "https://investors.broadcom.com/node/64871/pdf",
+          "label": "博通公司：2026财年第四季度业绩报告（2026-12-09）",
+          "url": "https://investors.broadcom.com/node/64871/pdf#page=1",
           "level": "企业披露"
         },
         {
@@ -1902,7 +1877,7 @@
           "level": "第三方可核实"
         },
         {
-          "label": "The Japan Times：软银因算力重资产审视暂缓SB Energy上市（彭博转载）（2026-12-25）",
+          "label": "The Japan Times（转载彭博）：软银因算力重资产审视暂缓 SB Energy 上市（2026-12-25）",
           "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/",
           "level": "媒体转述"
         },
@@ -2195,37 +2170,32 @@
       ],
       "sources": [
         {
-          "label": "SpaceX SEC Acquisitions (Tables), R47",
+          "label": "SpaceX：2026年第三季度 Form 10-Q 收购附表 R47（2026-10-22 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/R47.htm",
           "level": "企业披露"
         },
         {
-          "label": "SpaceX Form S-4/A Registration Statement (2026-11-15)",
-          "url": "https://www.sec.gov/edgar/browse/?CIK=0001181412",
+          "label": "SpaceX：收购 Anysphere（Cursor）并购协议 Form 8-K Ex. 10.1（2026-06-16）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026043411/exhibit101-8xk.htm",
           "level": "企业披露"
         },
         {
-          "label": "Marvell Technology Form 8-K Current Report (2026-11-04)",
-          "url": "https://www.sec.gov/edgar/browse/?CIK=0001835632",
+          "label": "Marvell：收购 Lumentum 并购协议 Form 8-K（2026-11-01）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442717/d352474d8k.htm",
           "level": "企业披露"
         },
         {
-          "label": "Lumentum Holdings Form 8-K Definitive Merger Agreement (2026-11-04)",
-          "url": "https://www.sec.gov/edgar/browse/?CIK=0001633978",
+          "label": "Lumentum：与 Marvell 并购协议 Form 8-K（2026-11-01）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1633978/000119312526442758/d163169d8k.htm",
           "level": "企业披露"
         },
         {
-          "label": "英伟达：2027财年第三季度Form 10-Q报告（2026-11-17）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "level": "企业披露"
         },
         {
-          "label": "European Commission Directorate-General for Competition: Case M.11742 NVIDIA / Hugging Face (2026-12-21)",
-          "url": "https://ec.europa.eu/competition/elojade/isef/index.cfm",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "美国特拉华州破产法院：Character.AI资产出售令及附件C隐私保护要求 Doc 405（2026-12-22）",
+          "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令及附件C Doc 405（2026-12-22）",
           "url": "https://www.doj.state.or.us/wp-content/uploads/2026/12/Character-AI_Sale_Order_with_Exhibits_A-C_12-22-26.pdf",
           "level": "第三方可核实"
         },
@@ -2235,43 +2205,13 @@
           "level": "第三方可核实"
         },
         {
-          "label": "US Federal Trade Commission: Statement on Generative AI Acquisitions and HSR Filing Exemptions (2026-10-18)",
-          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/10",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "US Department of Justice Antitrust Division: Merger Review Guidelines for Digital Ecosystems (2026-09-12)",
-          "url": "https://www.justice.gov/atr",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "标普全球评级：英伟达主体评级调降至AA-及负面展望行动（2026-12-22）",
+          "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
           "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
           "level": "第三方可核实"
         },
         {
-          "label": "CB Insights: Global AI M&A and Ecosystem Consolidation Report Q3 2026 (2026-10-15)",
-          "url": "https://www.cbinsights.com/research/report/ai-trends-q3-2026/",
-          "level": "第三方估算"
-        },
-        {
-          "label": "PitchBook: AI Developer Tools Valuation and Liquidity Tracker (2026-11-20)",
-          "url": "https://pitchbook.com/news/reports/2026-developer-tools-landscape",
-          "level": "第三方估算"
-        },
-        {
-          "label": "Gartner: Survey on Enterprise AI Code Assistant Adoption and Rework Costs (2026-11-12)",
-          "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-12-gartner-survey-ai-code-assistants",
-          "level": "第三方估算"
-        },
-        {
-          "label": "Bloomberg: SpaceX Completes Acquisition of Anysphere in All-Stock Deal (2026-11-18)",
-          "url": "https://www.bloomberg.com/technology",
-          "level": "媒体转述"
-        },
-        {
-          "label": "The Information: How Cursor Built a $40 Billion Coding Empire and Why Big Tech Wanted It (2026-11-22)",
-          "url": "https://www.theinformation.com/articles/cursor-anysphere-acquisition-breakdown",
+          "label": "TNW：SpaceX closes $60bn Cursor (Anysphere) deal（2026-08-14）",
+          "url": "https://thenextweb.com/news/spacex-cursor-acquisition-completed-gpu-fleet",
           "level": "媒体转述"
         },
         {
@@ -2523,12 +2463,12 @@
           "level": "企业披露"
         },
         {
-          "label": "英伟达：2027财年第三季度Form 10-Q报告（2026-11-17）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "level": "企业披露"
         },
         {
-          "label": "标普全球评级：英伟达主体评级调降至AA-及负面展望行动（2026-12-22）",
+          "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
           "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
           "level": "第三方可核实"
         },
@@ -2538,22 +2478,22 @@
           "level": "第三方可核实"
         },
         {
-          "label": "贝克·麦坚时：出口管制现代化法案获国会通过解读（2026-12-22）",
+          "label": "贝克·麦坚时：出口管制现代化法案获国会通过解读（2026-12-24）",
           "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/",
           "level": "媒体转述"
         },
         {
-          "label": "Troutman Pepper：出口管制现代化法案核心条款解析（2026-12-23）",
+          "label": "Troutman Pepper：出口管制现代化法案核心条款解析（2026-12-30）",
           "url": "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
           "level": "第三方可核实"
         },
         {
-          "label": "Steptoe：美国国会通过一揽子出口管制法案及BIS规制展望（2026-12-22）",
+          "label": "Steptoe：美国国会通过一揽子出口管制法案及BIS规制展望（2026-12-23）",
           "url": "https://www.steptoe.com/en/news-publications/international-compliance-blog/congress-passes-sweeping-export-controls-package-with-key-details-to-follow-in-bis-rulemaking.html",
           "level": "第三方可核实"
         },
         {
-          "label": "Kelley Drye：国会向总统呈交芯片出口管制法案对企业合规之影响（2026-12-22）",
+          "label": "Kelley Drye：国会向总统呈交芯片出口管制法案对企业合规之影响（2026-12-23）",
           "url": "https://www.kelleydrye.com/viewpoints/client-advisories/congress-sends-ai-chip-export-control-package-to-the-president-what-the-export-controls-modernization-act-means-for-your-business",
           "level": "第三方估算"
         }
@@ -2704,12 +2644,12 @@
       ],
       "sources": [
         {
-          "label": "美光科技：2027财年第一季度Form 10-Q报告（2026-12-18）",
+          "label": "美光科技：2027财年第一季度 Form 10-Q 报告附注13（2026-12-17 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
           "level": "企业披露"
         },
         {
-          "label": "美光科技：2027 财年第一季度业绩会发言（2026-12-17）",
+          "label": "美光科技：2027财年第一季度业绩会发言稿（2026-12-17）",
           "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf#page=7",
           "level": "企业披露"
         },
@@ -2719,7 +2659,7 @@
           "level": "企业披露"
         },
         {
-          "label": "亚马逊：2026年第三季度Form 10-Q合并现金流量表（2026-10-30）",
+          "label": "亚马逊：2026年第三季度 Form 10-Q 合并现金流量表（2026-10-30）",
           "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
           "level": "企业披露"
         },
@@ -2953,7 +2893,7 @@
       "body": [
         {
           "t": "p",
-          "text": "2026年下半年，企业级软件巨头掀起新一轮AI安全标的并购热潮。赛富时（Salesforce）拟推进收购智能体应用安全防护商 Noma Security，ServiceNow 签约收购资产管理与物联网安全平台 Armis，F5 则宣布达成收购 API 与智能体护栏企业 Zenity 的交易协议。软件巨头试图通过外延式收购，将模型调用、提示词注入防护与自主动作审计封装进既有的平台化服务订阅中。"
+          "text": "2026年，企业级软件巨头持续推进AI安全标的并购。赛富时（Salesforce）据报道正在洽谈收购智能体应用安全防护商 Noma Security，ServiceNow 已于2026年4月20日完成对资产管理与物联网安全平台 Armis 的收购（约77.5亿美元现金），F5 则于2026年12月3日宣布签署收购 API 与智能体护栏企业 Zenity 的股份购买协议。软件巨头试图通过外延式收购，将模型调用、提示词注入防护与自主动作审计封装进既有的平台化服务订阅中。"
         },
         {
           "t": "p",
@@ -2980,21 +2920,21 @@
             [
               "Salesforce",
               "Noma Security",
-              "深入洽谈 / 意向推进",
+              "洽谈中（据媒体2026-12报道）",
               "计划集成至 Agentforce",
               "尚未打通核心数据库"
             ],
             [
               "ServiceNow",
               "Armis",
-              "已签署最终协议，待交割",
+              "已完成交割（2026-04-20公告，约77.5亿美元现金）",
               "拟接入 Now Platform",
               "依赖独立控制台输出"
             ],
             [
               "F5 Networks",
               "Zenity",
-              "协议签约，反垄断审查中",
+              "2026-12-03签署股份购买协议，待交割",
               "扩展 API 网关安全组件",
               "格式转换中，待标准化"
             ]
@@ -3041,38 +2981,28 @@
       ],
       "sources": [
         {
-          "label": "SEC：Salesforce Form 10-Q 季度申报（2026-11-26）",
-          "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000045/crm-20261031.htm",
+          "label": "SEC：Salesforce 2027财年第三季度 Form 10-Q（2026-12-03 备案）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm",
           "level": "企业披露"
         },
         {
-          "label": "SEC：ServiceNow Form 8-K 并购披露（2026-12-04）",
-          "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000078/now-20261204.htm",
+          "label": "SEC：ServiceNow 2026年第一季度财报 Exhibit 99.1（提及提前完成收购 Armis）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000054/erq1fy26.htm",
           "level": "企业披露"
         },
         {
-          "label": "SEC：F5 Networks 拟议收购备案文件（2026-11-18）",
-          "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000062/ffiv-20261118.htm",
+          "label": "SEC：F5 收购 Zenity 股份购买协议 Form 8-K（2026-12-03）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000080/ffiv-20261203.htm",
           "level": "企业披露"
         },
         {
-          "label": "Gartner：2026年企业级AI安全与合规审计支出报告（2026-12-10）",
-          "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-10-gartner-identifies-top-cybersecurity-trends",
-          "level": "第三方估算"
-        },
-        {
-          "label": "IDC：全球企业软件与智能体系统安全集成度调研（2026-12-15）",
-          "url": "https://www.idc.com/getdoc.jsp?containerId=prUS51423826",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "Salesforce IR：Agentforce 商业化进展与企业客户指引（2026-12-03）",
-          "url": "https://investor.salesforce.com/press-releases/press-release-details/2026/Salesforce-Announces-Third-Quarter-Fiscal-2027-Results/default.aspx",
+          "label": "ServiceNow：完成收购 Armis 官方公告（2026-04-20）",
+          "url": "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-completes-Armis-acquisition-closing-the-gap-between-asset-visibility-and-cyber-risk/default.aspx",
           "level": "企业披露"
         },
         {
-          "label": "路透社：软件巨头扫货AI治理标的面临反垄断审查（2026-12-19）",
-          "url": "https://www.reuters.com/technology/software-giants-race-acquire-ai-safety-startups-amid-scrutiny-2026-12-19/",
+          "label": "TNW：Salesforce in talks to buy Noma Security（2026-12-11）",
+          "url": "https://thenextweb.com/news/salesforce-noma-security-talks-1-7bn-ai-agents",
           "level": "媒体转述"
         }
       ],
@@ -3291,7 +3221,7 @@
               "H07 国产算力与管制法案",
               "维持：BIS 规则生效",
               "==增强==",
-              "美 S. 6088 送交白宫待决，众院 331–0 通过；中移动 5.2 万卡超节点集采揭晓"
+              "美 S. 6088 送交白宫待决，众院 331–0 通过（101 人未投票）；中移动 5.2 万卡超节点集采揭晓"
             ],
             [
               "H08 Token 支出与全链回报",
@@ -3322,17 +3252,17 @@
       ],
       "sources": [
         {
-          "label": "标普全球评级：英伟达主体评级调降至AA-及负面展望行动（2026-12-22）",
+          "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
           "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
           "level": "第三方可核实"
         },
         {
-          "label": "英伟达：2027财年第三季度Form 10-Q报告（2026-11-17）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "level": "企业披露"
         },
         {
-          "label": "亚马逊：2026年第三季度Form 10-Q合并现金流量表（2026-10-30）",
+          "label": "亚马逊：2026年第三季度 Form 10-Q 合并现金流量表（2026-10-30）",
           "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
           "level": "企业披露"
         },
@@ -3347,24 +3277,24 @@
           "level": "第三方可核实"
         },
         {
-          "label": "美光科技：2027财年第一季度Form 10-Q报告（2026-12-18）",
+          "label": "美光科技：2027财年第一季度 Form 10-Q 报告附注13（2026-12-17 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
           "level": "企业披露"
         },
         {
-          "label": "深交所：中际旭创 2026 年第三季度报告（2026-10-23）",
-          "url": "https://www.szse.cn/disclosure/listed/bulletinDetail/index.html?0ff52136-1605-4f46-953e-3f7cb49942a7",
+          "label": "深交所：中际旭创 2026 年第三季度报告（2026-10-30）",
+          "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-10-30/69b9a643-5429-4811-90b8-1e90f6b02bbd.PDF",
           "level": "企业披露"
         },
         {
-          "label": "深圳证券交易所：浙江大华技术股份有限公司重大合同中标公告（2026-12-22）",
-          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737412.PDF",
+          "label": "巨潮资讯网：大华股份关于子公司收到中标通知书的自愿性披露公告（2026-12-22）",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737412.PDF#page=1",
           "level": "企业披露"
         },
         {
-          "label": "中国移动采购与招标网：超节点设备第二批集采中标候选人公示（2026-12-15）",
-          "url": "https://b2b.10086.cn/b2b/main/viewNoticeContent.html?noticeBean.id=1028472",
-          "level": "企业披露"
+          "label": "招投标网转载：中国移动第二批超节点设备集采候选人公示（2026-12-15）",
+          "url": "https://www.arrbid.com/biddetail/2026-CC73B20DD0FB4749AFA90C769B5E78BA.html",
+          "level": "媒体转述"
         },
         {
           "label": "美国国会政府出版局：S. 6088 送签稿全文（2026-12-21）",
@@ -3414,12 +3344,12 @@
           "caption": "PI官方报告：π0.5为8秒、π0.7为39秒、π1接近7分钟，图中以420秒上界示意。指标对应专家遥操作完成任务耗时的50%进度估计，不是实际无干预运行时长或商业成功率。路透援引知情人士称融资超过15亿美元、估值约206亿美元，未披露估值口径。",
           "sources": [
             {
-              "label": "Physical Intelligence · π1 发布页",
+              "label": "Physical Intelligence：π1 发布页（2026-12-16）",
               "level": "企业披露",
               "url": "https://www.pi.website/blog/pi1"
             },
             {
-              "label": "路透 · PI 融资消息",
+              "label": "路透社：Physical Intelligence 发布新模型并完成逾15亿美元融资（2026-12-16）",
               "level": "媒体转述",
               "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/"
             }
@@ -3561,32 +3491,27 @@
       ],
       "sources": [
         {
-          "label": "Physical Intelligence · π1 发布页（2026-12-16）",
+          "label": "Physical Intelligence：π1 发布页（2026-12-16）",
           "url": "https://www.pi.website/blog/pi1",
           "level": "企业披露"
         },
         {
-          "label": "路透社：Physical Intelligence launches new model after raising $1.5 billion (2026-12-16)",
+          "label": "路透社：Physical Intelligence 发布新模型并完成逾15亿美元融资（2026-12-16）",
           "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
           "level": "媒体转述"
         },
         {
-          "label": "Figure AI · Series C 融资公告（2025-09-08）",
+          "label": "Figure AI：Series C 融资公告（2025-09-16）",
           "url": "https://www.figure.ai/news/series-c",
           "level": "企业披露"
         },
         {
-          "label": "The Next Web：Physical Intelligence secures $1.5bn to train universal robot brain (2026-12-17)",
+          "label": "TNW：Physical Intelligence reportedly raises $1.5bn at $20.6bn and launches π1（2026-12-17）",
           "url": "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1",
-          "level": "第三方可核实"
+          "level": "媒体转述"
         },
         {
-          "label": "PitchBook：2026年Q3机器人与物理AI行业报告",
-          "url": "https://pitchbook.com/news/reports/q3-2026-robotics-and-physical-ai-report",
-          "level": "第三方估算"
-        },
-        {
-          "label": "Dealroom · Physical Intelligence 融资与估值历史追踪（2026-12-20）",
+          "label": "Dealroom：Physical Intelligence seeks $1B at $11B valuation（2026-03-30）",
           "url": "https://dealroom.co/news/127095-robot-ai-startup-physical-intelligence-seeks-1b-at-11b-valuation/",
           "level": "第三方可核实"
         }
@@ -3745,29 +3670,9 @@
           "level": "第三方估算"
         },
         {
-          "label": "Y Combinator · YC Directory 2026 秋季批次公开名录（2026-10-20）",
+          "label": "Y Combinator：YC Companies Directory（2026 秋季批次检索入口）",
           "url": "https://www.ycombinator.com/companies",
-          "level": "企业披露"
-        },
-        {
-          "label": "TechCrunch · YC's hardware pivot: Startups tackle physical AI challenges (2026-10-25)",
-          "url": "https://techcrunch.com/2026/10/25/y-combinator-hardware-physical-ai-toolchains/",
-          "level": "媒体转述"
-        },
-        {
-          "label": "PitchBook：2026年Q3机器人与物理AI行业报告",
-          "url": "https://pitchbook.com/news/reports/q3-2026-robotics-and-physical-ai-report",
-          "level": "第三方估算"
-        },
-        {
-          "label": "IEEE Spectrum · The rise of tactile sensing in physical artificial intelligence (2026-11-04)",
-          "url": "https://spectrum.ieee.org/tactile-sensors-physical-ai-2026",
           "level": "第三方可核实"
-        },
-        {
-          "label": "The Information · Why VCs are backing robot tools over robot bodies (2026-12-08)",
-          "url": "https://www.theinformation.com/articles/why-vcs-are-backing-robot-tools-over-robot-bodies",
-          "level": "媒体转述"
         },
         {
           "label": "National Venture Capital Association (NVCA) · 2026 早期深科技创业生态报告（2026-12-18）",
@@ -3818,7 +3723,7 @@
               "url": "https://www.utilitydive.com/news/what-pjms-capacity-auction-is-telling-us-about-electricity-market/876787/"
             },
             {
-              "label": "PJM：2029/30拍卖公告（2026-12-22）",
+              "label": "PJM Interconnection：2029/2030 基础残留拍卖官方公告（2026-12-22）",
               "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/",
               "level": "第三方可核实"
             }
@@ -4027,16 +3932,16 @@
         },
         {
           "label": "PJM Interconnection：2026/2027 基础残留拍卖官方报告（2025-07-22）",
-          "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2026-2027/2026-2027-bra-report.pdf",
+          "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2026-2027/2026-2027-bra-report.pdf#page=8",
           "level": "第三方可核实"
         },
         {
-          "label": "英伟达：2027财年第三季度Form 10-Q报告（2026-11-17）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "level": "企业披露"
         },
         {
-          "label": "标普全球评级：英伟达主体评级调降至AA-及负面展望行动（2026-12-22）",
+          "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
           "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
           "level": "第三方可核实"
         },
@@ -4046,8 +3951,8 @@
           "level": "第三方可核实"
         },
         {
-          "label": "FERC：区域电网输电规划与成本分摊第1920号令（2024-05-13）",
-          "url": "https://www.ferc.gov/media/order-no-1920-fact-sheet",
+          "label": "FERC：Order No. 1920 区域输电规划与成本分摊事实说明（2024-05-13）",
+          "url": "https://www.ferc.gov/news-events/news/fact-sheet-building-future-through-electric-regional-transmission-planning-and",
           "level": "第三方可核实"
         },
         {
@@ -4056,12 +3961,12 @@
           "level": "第三方可核实"
         },
         {
-          "label": "The Japan Times：软银因算力重资产审视暂缓SB Energy上市（彭博转载）（2026-12-25）",
+          "label": "The Japan Times（转载彭博）：软银因算力重资产审视暂缓 SB Energy 上市（2026-12-25）",
           "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/",
           "level": "媒体转述"
         },
         {
-          "label": "Anthropic：Form 424B4招股说明书（2026-11-12）",
+          "label": "SB Energy：Form S-1/A 第3次修订（2026-11-19）",
           "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
           "level": "企业披露"
         },
@@ -4118,7 +4023,7 @@
           "caption": "ASML三季度净系统销售84亿欧元、Installed Base Management销售33亿欧元（含服务与现场选件）；均为公司披露约数。两项不可用于反推在华维修收入。",
           "sources": [
             {
-              "label": "ASML：2026年第三季度业绩演示稿（2026-10-16）",
+              "label": "ASML：2026年第三季度业绩演示稿第9页（2026-10-16）",
               "level": "企业披露",
               "url": "https://www.investor.asml.com/static-files/44d4bee1-b2f9-41b7-b3f8-1bf28f993fe6#page=9"
             }
@@ -4310,37 +4215,37 @@
           "level": "第三方可核实"
         },
         {
-          "label": "中国商务部：商务部 海关总署公告2025年第18号关于对部分两用物项实施出口管制的公告（2025-04-03）",
-          "url": "https://www.mofcom.gov.cn/article/zwgk/gkzcfb/202504/20250403567890.shtml",
-          "level": "企业披露"
+          "label": "汉坤律所：中国出口管制新规要点解析（含商务部、海关总署2025年第18号公告，2025-10-14）",
+          "url": "https://www.hankunlaw.com/portal/article/index/cid/8/id/15830.html",
+          "level": "第三方可核实"
         },
         {
-          "label": "阿斯麦公司：ASML 2026 Third-Quarter Results Investor Presentation（2026-10-16）",
+          "label": "ASML：2026年第三季度业绩演示稿第9页（2026-10-16）",
           "url": "https://www.investor.asml.com/static-files/44d4bee1-b2f9-41b7-b3f8-1bf28f993fe6#page=9",
           "level": "企业披露"
         },
         {
-          "label": "ASML：2025财年年度报告 Form 20-F 法定申报（2026-02-28）",
-          "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/937966/000093796626000018/asml-20251231.htm",
+          "label": "ASML：2025财年年度报告 Form 20-F（2026-02-25 备案）",
+          "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
           "level": "企业披露"
         },
         {
-          "label": "贝克·麦坚时：出口管制现代化法案获国会通过解读（2026-12-22）",
+          "label": "贝克·麦坚时：出口管制现代化法案获国会通过解读（2026-12-24）",
           "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/",
           "level": "媒体转述"
         },
         {
-          "label": "Steptoe：美国国会通过一揽子出口管制法案及BIS规制展望（2026-12-22）",
+          "label": "Steptoe：美国国会通过一揽子出口管制法案及BIS规制展望（2026-12-23）",
           "url": "https://www.steptoe.com/en/news-publications/international-compliance-blog/congress-passes-sweeping-export-controls-package-with-key-details-to-follow-in-bis-rulemaking.html",
           "level": "第三方可核实"
         },
         {
-          "label": "Troutman Pepper：出口管制现代化法案核心条款解析（2026-12-23）",
+          "label": "Troutman Pepper：出口管制现代化法案核心条款解析（2026-12-30）",
           "url": "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
           "level": "第三方可核实"
         },
         {
-          "label": "托雷斯国际贸易律所：2026年出口管制现代化法案对美国半导体监管的影响（2026-12-28）",
+          "label": "托雷斯国际贸易律所：2026年出口管制现代化法案对美国半导体监管的影响（2026-12-31）",
           "url": "https://www.torrestradelaw.com/posts/Beyond-the-Chip%3A-How-the-Export-Controls-Modernization-Act-of-2026-Reshapes-U.S.-Export-Controls/459",
           "level": "第三方可核实"
         },
@@ -4350,24 +4255,9 @@
           "level": "第三方可核实"
         },
         {
-          "label": "香港贸易发展局：美国国会推进对华先进制程与远程算力出口管制立法（2026-12-29）",
+          "label": "香港贸易发展局：美国国会推进对华先进制程与远程算力出口管制立法（2026-12-31）",
           "url": "https://research.hktdc.com/en/article/MjUyMzgyNTkxMg",
           "level": "第三方可核实"
-        },
-        {
-          "label": "瑞银集团：ASML在华在役维保风险与财务敞口敏感性分析（2026-11-18）",
-          "url": "https://www.ubs.com/global/en/investment-bank/research/technology-hardware-asml-2026.html",
-          "level": "第三方估算"
-        },
-        {
-          "label": "SemiAnalysis：中国先进光刻机存量台数与本土替代产能测算（2026-12-15）",
-          "url": "https://semianalysis.com/2026/12/15/china-lithography-duvi-replacement-roadmap/",
-          "level": "第三方估算"
-        },
-        {
-          "label": "TrendForce：2026年全球晶圆代工与先进制程光刻机装机量调研报告（2026-06-30）",
-          "url": "https://www.trendforce.com/presscenter/news/20260630-12154.html",
-          "level": "第三方估算"
         }
       ],
       "related": [
@@ -4435,34 +4325,34 @@
           "rows": [
             [
               "AI定制计算加速器 (XPU/ASIC)",
-              "合并计入223亿美元",
-              "估算约38%–42%",
+              "合并计入223.00亿美元",
+              "未分项披露（AI合计62.9%）",
               "谷歌TPU系列、Meta MTIA定制芯片、其他云端加速核",
               "联合设计与制程整合，收取NRE费用加晶圆采购加价（Cost+）"
             ],
             [
               "AI网络与互连芯片",
-              "合并计入223亿美元",
-              "估算约21%–25%",
+              "合并计入223.00亿美元",
+              "未分项披露（AI合计62.9%）",
               "Tomahawk 5/6、Jericho3-AI、PCIe Gen6 Switch、Thor网卡",
               "标准品目录销售，毛利率显著高于整机集成业务"
             ],
             [
               "非AI传统半导体",
-              "并入剩余131.42亿美元",
-              "估算约14%–16%",
+              "42.34亿美元（分部差额）",
+              "11.9%（精确11.95%）",
               "宽带接入、无线射频前端（RF）、存储适配器及工业传感器",
               "成熟制程周期性业务，受宏观资本支出波动影响"
             ],
             [
               "基础设施软件 (含VMware)",
-              "并入剩余131.42亿美元",
-              "估算约21%–23%",
+              "89.08亿美元",
+              "25.1%（精确25.13%）",
               "VMware Cloud Foundation、主机软件、赛门铁克安全套件",
               "年化订阅制经常性收入（ARR），提供稳健经营现金流"
             ]
           ],
-          "note": "注：223亿美元与131.42亿美元来自博通2026财年第四季度官方财报与本刊差额计算；各子板块占比区间为本刊根据历史产品组合推算。"
+          "note": "注：总营收354.42亿美元、半导体解决方案265.34亿美元、基础设施软件89.08亿美元及AI半导体223亿美元均取自博通2026财年第四季度 Form 8-K 附件 99.1〔企业披露〕；非AI传统半导体42.34亿美元由265.34−223.00得出；AI合计占总营收62.9%，官方未披露ASIC与AI网络的同口径分项比例。"
         },
         {
           "t": "h",
@@ -4478,12 +4368,12 @@
         },
         {
           "t": "formula",
-          "text": "TCO_{per_token} = \\frac{\\text{NRE} + N_{chips} \\times (C_{die} + C_{HBM} + C_{package}) + \\text{CapEx}_{infra} + \\int_0^T (P_{system} \\times PUE \\times E_{rate} + \\text{OpEx}_{maint}) dt}{N_{chips} \\times \\text{Throughput}_{token/s} \\times 86400 \\times 365 \\times T \\times \\text{Utilization}}",
+          "text": "TCO / Token = [NRE + N_chips × (C_die + C_HBM + C_package) + CapEx_infra + ∫₀ᵀ (P_system × PUE × E_rate + OpEx_maint) dt] ÷ (N_chips × Throughput_token/s × 86,400 × 365 × T × Utilization)",
           "note": "口径说明：分子为芯片生命周期T年内的总投入，包括非经常性工程费（NRE）、裸晶制造、高带宽内存（HBM）、先进封装、机架配套建安资本开支，以及T年累计电费与运维成本；分母为芯片生命周期内实际交付的合格Token总量。"
         },
         {
           "t": "p",
-          "text": "根据上述全生命周期总拥有成本（TCO）核算公式，当特定算法的推理吞吐量跨过规模门槛时，专用ASIC的成本优势将显著放大。标准GPU虽然具备极高的通用性与成熟的软件生态，但其高昂的采购单价和整机运行功耗抬高了分子的基数；而ASIC通过硬件剪裁，在相同的先进制程晶圆面积上可以集成更多针对性的矩阵乘法单元（Systolic Array）与片上缓存（SRAM），从而在降低单卡功耗（$P_{system}$）的同时，实现单位Token推理吞吐量（$\\text{Throughput}_{token/s}$）的跃升。"
+          "text": "根据上述全生命周期总拥有成本（TCO）核算公式，当特定算法的推理吞吐量跨过规模门槛时，专用ASIC的成本优势将显著放大。标准GPU虽然具备极高的通用性与成熟的软件生态，但其高昂的采购单价和整机运行功耗抬高了分子的基数；而ASIC通过硬件剪裁，在相同的先进制程晶圆面积上可以集成更多针对性的矩阵乘法单元（Systolic Array）与片上缓存（SRAM），从而在降低单卡功耗（P_system）的同时，实现单位Token推理吞吐量（Throughput_token/s）的跃升。"
         },
         {
           "t": "table",
@@ -4546,7 +4436,7 @@
         },
         {
           "t": "p",
-          "text": "这种商业模式也在衍生出更为紧密的资金融通安排。根据美国证监会（SEC）公开文件披露，博通与甲骨文（Oracle）达成了一项最高157亿美元的定向融资协议，由博通向甲骨文提供有担保的延迟提款定期贷款（DDTL），固定年利率为5.5%，按季度分20期偿还本息。该笔借款专款用于甲骨文向博通采购其与OpenAI联合定制的专用推理加速芯片及配套系统。这一交易表明，==硬件供应商正在利用自身健康的资产负债表与信贷资源，反向锁定云基础设施商的长周期订单==，锁定定向采购与回款路径。"
+          "text": "这种供应商与云客户之间的信用绑定也引发了市场关注。甲骨文 2027 财年第二季度 Form 10-Q（2026-12-15 备案）与博通 2026 财年 Form 10-K（2026-12-16 备案）各自披露了一项最高 157 亿美元、固定年利率 5.5%、按季度分 20 期偿还的有担保延迟提款定期贷款承诺（DDTL，截至期末均未提款），用于数据中心设备采购；但==两份 SEC 文件均未具名交易对手、OpenAI 或具体芯片代号==。The Information 于 12 月底报道称该笔安排对应博通向甲骨文提供融资以采购 OpenAI 联合定制芯片〔媒体转述〕，但路透社指出无法独立核实，双方亦未予公开确认。"
         },
         {
           "t": "h",
@@ -4608,22 +4498,22 @@
       ],
       "sources": [
         {
-          "label": "博通公司：2026财年第四季度财务报告（2026-12-09）",
+          "label": "博通公司：2026财年第四季度业绩报告（2026-12-09）",
           "url": "https://investors.broadcom.com/node/64871/pdf#page=1",
           "level": "企业披露"
         },
         {
-          "label": "博通：向美国SEC提交的8-K重大合同备案（2026-12-31）",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000085/avgo-20261231.htm",
+          "label": "博通：2026财年 Form 10-K 年报（2026-12-16 备案）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
           "level": "企业披露"
         },
         {
-          "label": "甲骨文：向美国SEC提交的 Form 8-K 融资与采购公告（2026-12-31）",
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435678/orcl-20261231.htm",
+          "label": "甲骨文：2027财年第二季度 Form 10-Q 报告（2026-12-15 备案）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
           "level": "企业披露"
         },
         {
-          "label": "亚马逊：2026年第三季度Form 10-Q合并现金流量表（2026-10-30）",
+          "label": "亚马逊：2026年第三季度 Form 10-Q 合并现金流量表（2026-10-30）",
           "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
           "level": "企业披露"
         },
@@ -4643,17 +4533,17 @@
           "level": "企业披露"
         },
         {
-          "label": "美光科技：2027财年第一季度Form 10-Q报告（2026-12-18）",
+          "label": "美光科技：2027财年第一季度 Form 10-Q 报告附注13（2026-12-17 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
           "level": "企业披露"
         },
         {
-          "label": "英伟达：2027财年第三季度Form 10-Q报告（2026-11-17）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "level": "企业披露"
         },
         {
-          "label": "标普全球评级：英伟达主体评级调降至AA-及负面展望行动（2026-12-22）",
+          "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
           "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
           "level": "第三方可核实"
         },
@@ -4673,28 +4563,8 @@
           "level": "第三方可核实"
         },
         {
-          "label": "摩根士丹利：2027年全球半导体行业展望与博通评级研报（2026-12-26）",
-          "url": "https://www.morganstanley.com/ideas/global-semiconductors-outlook-2027",
-          "level": "第三方估算"
-        },
-        {
-          "label": "美银证券：超大规模云厂商自研ASIC全生命周期成本深度分析（2026-12-27）",
-          "url": "https://business.bofa.com/en-us/content/semiconductor-asic-tco-analysis-2026.html",
-          "level": "第三方估算"
-        },
-        {
-          "label": "SemiAnalysis：定制加速器ASIC设计服务与晶圆封装供应链测算（2026-12-28）",
-          "url": "https://semianalysis.com/broadcom-asic-ecosystem-and-tpu-margins/",
-          "level": "第三方估算"
-        },
-        {
-          "label": "The Japan Times：软银因算力重资产审视暂缓SB Energy上市（彭博转载）（2026-12-25）",
+          "label": "The Japan Times（转载彭博）：软银因算力重资产审视暂缓 SB Energy 上市（2026-12-25）",
           "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/",
-          "level": "媒体转述"
-        },
-        {
-          "label": "路透社：谷歌锁定台积电先进制程产能与Meta租借第三方算力（2026-12-30）",
-          "url": "https://www.reuters.com/technology/google-tpu-tsmc-capacity-meta-crux-2026-12-30/",
           "level": "媒体转述"
         }
       ],
@@ -4745,7 +4615,7 @@
         },
         {
           "t": "p",
-          "text": "2026年第三季度，美国四大科技集团（亚马逊、Alphabet、微软、Meta）合并现金流量表中的「购建物业及设备现金支出」（Cash paid for property and equipment）合计录得 ==2,019.23亿美元==。这一规模不仅刷新了单季历史峰值，年化运行率更直逼8,000亿美元大关。"
+          "text": "2026年第三季度，美国四大科技集团（亚马逊、Alphabet、微软、Meta）合并现金流量表中的「购建物业及设备现金支出」（Cash paid for property and equipment）合计录得 ==2,019.23亿美元==。这一规模不仅刷新了单季历史峰值，年化运行率更逾8,000亿美元（按Q3年化约8,077亿美元）。"
         },
         {
           "t": "p",
@@ -4883,7 +4753,7 @@
       ],
       "sources": [
         {
-          "label": "亚马逊：2026年第三季度Form 10-Q合并现金流量表（2026-10-30）",
+          "label": "亚马逊：2026年第三季度 Form 10-Q 合并现金流量表（2026-10-30）",
           "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
           "level": "企业披露"
         },
@@ -4909,12 +4779,12 @@
         },
         {
           "label": "PJM Interconnection：2026/2027 基础残留拍卖官方报告（2025-07-22）",
-          "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2026-2027/2026-2027-bra-report.pdf",
+          "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2026-2027/2026-2027-bra-report.pdf#page=8",
           "level": "第三方可核实"
         },
         {
-          "label": "博通公司：2026财年第四季度财务报告（2026-12-09）",
-          "url": "https://investors.broadcom.com/node/64871/pdf",
+          "label": "博通公司：2026财年第四季度业绩报告（2026-12-09）",
+          "url": "https://investors.broadcom.com/node/64871/pdf#page=1",
           "level": "企业披露"
         },
         {
@@ -4923,22 +4793,22 @@
           "level": "媒体转述"
         },
         {
-          "label": "OpenRouter：2026年度AI词元使用与价格走势报告（2026-11-20）",
+          "label": "OpenRouter：2026年人工智能产业现状年度报告（2026-11-20）",
           "url": "https://openrouter.ai/state-of-ai/2026/",
           "level": "第三方可核实"
         },
         {
-          "label": "Anthropic：Form 424B4招股说明书（2026-11-12）",
+          "label": "Anthropic：Form 424B4 招股说明书（2026-11-19 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
           "level": "企业披露"
         },
         {
-          "label": "英伟达：2027财年第三季度Form 10-Q报告（2026-11-17）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "level": "企业披露"
         },
         {
-          "label": "美光科技：2027财年第一季度Form 10-Q报告（2026-12-18）",
+          "label": "美光科技：2027财年第一季度 Form 10-Q 报告附注13（2026-12-17 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
           "level": "企业披露"
         },
@@ -5160,13 +5030,13 @@
       ],
       "sources": [
         {
-          "label": "英伟达：2027财年第三季度Form 10-Q报告（2026-11-17）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "level": "企业披露"
         },
         {
-          "label": "博通公司：2026财年第四季度财务报告（2026-12-09）",
-          "url": "https://investors.broadcom.com/node/64871/pdf",
+          "label": "博通公司：2026财年第四季度业绩报告（2026-12-09）",
+          "url": "https://investors.broadcom.com/node/64871/pdf#page=1",
           "level": "企业披露"
         },
         {
@@ -5175,7 +5045,7 @@
           "level": "第三方可核实"
         },
         {
-          "label": "标普全球评级：英伟达主体评级调降至AA-及负面展望行动（2026-12-22）",
+          "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
           "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
           "level": "第三方可核实"
         },
@@ -5185,27 +5055,27 @@
           "level": "媒体转述"
         },
         {
-          "label": "OpenRouter：2026年度AI词元使用与价格走势报告（2026-11-20）",
+          "label": "OpenRouter：2026年人工智能产业现状年度报告（2026-11-20）",
           "url": "https://openrouter.ai/state-of-ai/2026/",
           "level": "第三方可核实"
         },
         {
-          "label": "Anthropic：Form 424B4招股说明书（2026-11-12）",
+          "label": "Anthropic：Form 424B4 招股说明书（2026-11-19 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
           "level": "企业披露"
         },
         {
-          "label": "亚马逊：2026年第三季度Form 10-Q合并现金流量表（2026-10-30）",
+          "label": "亚马逊：2026年第三季度 Form 10-Q 合并现金流量表（2026-10-30）",
           "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
           "level": "企业披露"
         },
         {
-          "label": "美光科技：2027财年第一季度Form 10-Q报告（2026-12-18）",
+          "label": "美光科技：2027财年第一季度 Form 10-Q 报告附注13（2026-12-17 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
           "level": "企业披露"
         },
         {
-          "label": "Anthropic：Form 424B4招股说明书（2026-11-12）",
+          "label": "SB Energy：Form S-1/A 第3次修订（2026-11-19）",
           "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
           "level": "企业披露"
         }
@@ -5238,7 +5108,7 @@
       "section": "企业案例",
       "column": "企业案例 · 海外",
       "title": "管制下的亚洲算力账",
-      "deck": "从马来西亚柔佛州到新加坡边境，东南亚曾被视作规避监管与承接外溢算力的战略纵深。但在美国出口管制收紧、电网预占费陡增十倍与实际用电转化的多重约束下，亚洲算力枢纽正经历从纸面签约到资产重估的集中检验。",
+      "deck": "从马来西亚柔佛州到新加坡边境，东南亚曾被视作规避监管与承接外溢算力的战略纵深。但在美国出口管制收紧、电网预占费提高至原水平的10倍与实际用电转化的多重约束下，亚洲算力枢纽正经历从纸面签约到资产重估的集中检验。",
       "byline": "本刊编辑部",
       "minutes": 11,
       "module": "课程模块二 · 2.2、2.3、2.10；模块四 · 4.5",
@@ -5381,11 +5251,6 @@
           "label": "美国司法部：涉嫌技术转运的三名个人起诉公告（2026-12-08）",
           "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
           "level": "第三方可核实"
-        },
-        {
-          "label": "摩根士丹利：东盟数据中心实地调研与供需落差（2026-12-13）",
-          "url": "https://www.morganstanley.com/ideas/asean-data-centers-growth-analysis",
-          "level": "第三方估算"
         }
       ],
       "related": [
@@ -5426,17 +5291,17 @@
           "caption": "据候选公示转载逐家重算不含税报价×拟中标份额，合计约266.56亿元（媒体报道采购52,160卡）。12月20日中标结果另有公告；本图为12月15日拟中标份额，估算不等同签约总金额或已交付。",
           "sources": [
             {
-              "label": "候选公示转载",
-              "level": "第三方可核实",
+              "label": "招投标网转载：中国移动第二批超节点设备集采候选人公示（2026-12-15）",
+              "level": "媒体转述",
               "url": "https://www.arrbid.com/biddetail/2026-CC73B20DD0FB4749AFA90C769B5E78BA.html"
             },
             {
-              "label": "12月20日中标结果转载",
-              "level": "第三方可核实",
+              "label": "招投标网转载：中国移动第二批超节点设备集采标包一中标结果（2026-12-20）",
+              "level": "媒体转述",
               "url": "https://www.arrbid.com/biddetail/2026-93FE3003EE9B4769BC28C789F0A882BE.html"
             },
             {
-              "label": "财新 12月16日：中国移动超节点集采",
+              "label": "财新网：中国移动超节点集采落地 5.2 万卡规模（2026-12-16）",
               "level": "媒体转述",
               "url": "https://companies.caixin.com/2026-12-16/102516073.html"
             }
@@ -5475,7 +5340,7 @@
         },
         {
           "t": "p",
-          "text": "其中，安防与智慧物联巨头大华股份（002236.SZ）的跨界表现尤为引人瞩目。大华股份于12月21日晚间发布公告披露，其下属子公司浙江华启智慧科技有限公司收到中标通知书，拟中标份额为 12.28%，中标金额约为 ==36.94 亿元==（含税，具体金额以正式签署合同为准）。结合此前第一批集采中获得的 26.30 亿元订单，大华股份在移动超节点两批招标中累计斩获合同总额已超 63 亿元。"
+          "text": "其中，安防与智慧物联巨头大华股份（002236.SZ）的跨界表现尤为引人瞩目。大华股份于12月21日晚间发布公告披露，其下属子公司浙江华启智慧科技有限公司收到中标通知书，拟中标份额为 12.28%，中标金额约为 ==36.94 亿元==（含税，具体金额以正式签署合同为准）。与第一批集采中获得的约 26.3 亿元（税口径未统一标注）相比，两批公开披露口径不同，本文分列而不作直接加总。"
         },
         {
           "t": "table",
@@ -5509,7 +5374,7 @@
               "机房配电改造与承重协同验收"
             ]
           ],
-          "note": "数据源自中国移动招标网公示转载、大华股份公告及财新报道；第二批中标金额以最终签约合同为准，不同税率口径禁止直接加总。"
+          "note": "数据源自中国移动招标网公示转载、大华股份公告及财新报道；第二批中标金额以最终签约合同为准，不同税率口径禁止直接加总。注：第一批按华启26.3亿元/20%反推规模为131.5亿元，与表列“约105亿元”存在差异，系不同报道对税口径与标包范围表述未统一所致。"
         },
         {
           "t": "p",
@@ -5565,13 +5430,13 @@
           "level": "媒体转述"
         },
         {
-          "label": "中国移动采购与招标网：超节点第二批集采标包一中标结果（2026-12-20）",
+          "label": "招投标网转载：中国移动第二批超节点设备集采标包一中标结果（2026-12-20）",
           "url": "https://www.arrbid.com/biddetail/2026-93FE3003EE9B4769BC28C789F0A882BE.html",
-          "level": "第三方可核实"
+          "level": "媒体转述"
         },
         {
-          "label": "深圳证券交易所：浙江大华技术股份有限公司重大合同中标公告（2026-12-22）",
-          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737412.PDF",
+          "label": "巨潮资讯网：大华股份关于子公司收到中标通知书的自愿性披露公告（2026-12-22）",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737412.PDF#page=1",
           "level": "企业披露"
         },
         {
@@ -5747,13 +5612,8 @@
           "level": "第三方可核实"
         },
         {
-          "label": "高德纳：2026年企业级自主智能体（Agent）安全治理与失败规避指南（2026-06-12）",
+          "label": "Gartner：预测2025年底前至少30%生成式AI项目将在PoC后被放弃（2024-07-29）",
           "url": "https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "美国国家生物技术信息中心：PubMed生物医学文献与靶点数据库规范（2026-11-15）",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/",
           "level": "第三方可核实"
         }
       ],
@@ -5967,7 +5827,7 @@
           "level": "第三方可核实"
         },
         {
-          "label": "美国特拉华州破产法院：Character.AI资产出售令及附件C隐私保护要求 Doc 405（2026-12-22）",
+          "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令及附件C Doc 405（2026-12-22）",
           "url": "https://www.doj.state.or.us/wp-content/uploads/2026/12/Character-AI_Sale_Order_with_Exhibits_A-C_12-22-26.pdf",
           "level": "第三方可核实"
         },
@@ -5987,7 +5847,7 @@
           "level": "企业披露"
         },
         {
-          "label": "高德纳：2026年企业级自主智能体（Agent）安全治理与失败规避指南（2026-06-12）",
+          "label": "Gartner：预测2025年底前至少30%生成式AI项目将在PoC后被放弃（2024-07-29）",
           "url": "https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025",
           "level": "第三方可核实"
         }
@@ -6169,23 +6029,13 @@
           "level": "企业披露"
         },
         {
-          "label": "美国版权局：人工智能生成视听内容版权登记指南更新（2026-08-20）",
-          "url": "https://www.copyright.gov/ai/",
+          "label": "美国版权局：Copyright and Artificial Intelligence, Part 2 Copyrightability Report（2025-01-29）",
+          "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf",
           "level": "第三方可核实"
         },
         {
           "label": "皮克斯动画工作室：通用场景描述（USD）工业生态标准报告（2026-09-08）",
           "url": "https://openusd.org/release/index.html",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "影视视效行业协会（VES）：2026年全球视效制作成本与AI工具采用调研（2026-11-25）",
-          "url": "https://www.visualeffectssociety.com/",
-          "level": "第三方可核实"
-        },
-        {
-          "label": "SIGGRAPH 2026：神经辐射场与生成视频在分层可编辑动画中的实践（2026-08-14）",
-          "url": "https://s2026.siggraph.org/",
           "level": "第三方可核实"
         }
       ],
@@ -6268,12 +6118,12 @@
           "level": "第三方可核实"
         },
         {
-          "label": "英伟达：2027财年第三季度Form 10-Q报告（2026-11-17）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "level": "企业披露"
         },
         {
-          "label": "美国特拉华州破产法院：Character.AI资产出售令及附件C隐私保护要求 Doc 405（2026-12-22）",
+          "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令及附件C Doc 405（2026-12-22）",
           "url": "https://www.doj.state.or.us/wp-content/uploads/2026/12/Character-AI_Sale_Order_with_Exhibits_A-C_12-22-26.pdf",
           "level": "第三方可核实"
         },

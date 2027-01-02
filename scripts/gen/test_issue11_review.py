@@ -51,10 +51,20 @@ class ReviewTests(unittest.TestCase):
         for now, count in [("2026-12-31T21:59:59Z", 0), ("2026-12-31T22:00:00Z", 1),
                            ("2027-01-02T04:59:59Z", 1), ("2027-01-02T05:00:00Z", 2)]:
             out = io.StringIO()
-            with contextlib.redirect_stdout(out):
+            with patch.object(audit, "_WARNED_KEYS", set()), contextlib.redirect_stdout(out):
                 audit.review(self.checks, dt.datetime.fromisoformat(now.replace("Z", "+00:00")))
             self.assertEqual(out.getvalue().count("::warning::"), count)
             self.assertEqual([x["status"] for x in self.checks.values()], ["pending", "pending"])
+
+    def test_warn_overdue_deduplicated_per_key(self):
+        now = dt.datetime.fromisoformat("2027-01-02T13:05:00+08:00")
+        out = io.StringIO()
+        with patch.object(audit, "_WARNED_KEYS", set()), contextlib.redirect_stdout(out):
+            audit.review(self.checks, now)
+            audit.review(self.checks, now)
+            audit.review(self.checks, now)
+        self.assertEqual(out.getvalue().count("::warning::Character.AI"), 1)
+        self.assertEqual(out.getvalue().count("::warning::S. 6088"), 1)
 
     def test_verified_platform_copy(self):
         real = audit.read_checks()
@@ -103,7 +113,14 @@ class ReviewTests(unittest.TestCase):
             "Character.AI消费平台资产已于2026年12月31日完成交割，另据公告迪士尼以2,000万美元购买非独占许可。",
             "Character.AI消费平台于12月31日以2,470万美元现金交割给买方，迪士尼以2,000万美元买断部分知识产权非独占许可",
             "Character.AI平台于2026年12月31日完成交割；交易未终止。",
+            "Character.AI消费平台于12月31日完成交割，交易未终止。",
             "Character.AI消费平台完成交割，并非所有数据均随平台转让。",
+            "Character.AI消费平台于12月31日交割，买方不是迪士尼。",
+            "Character.AI消费平台售予非迪士尼买家。",
+            "Character.AI消费平台完成交割，迪士尼并未收购该平台。",
+            "迪士尼完成对Character.AI部分IP的2,000万美元非独占许可交易。",
+            "Character.AI消费平台完成交割，并非待签销售令。",
+            "Character.AI消费平台完成交割，不涉及所有数据转让。",
         ):
             with self.subTest(ok=ok):
                 audit.check_copy(ok, real)
@@ -115,10 +132,21 @@ class ReviewTests(unittest.TestCase):
             "Character.AI消费平台，2026年12月22日完成交割",
             "2026年12月22日法院签发出售令，确认消费平台资产完成交割",
             "Character.AI消费平台资产完成交割，12月22日获批",
+            "Character.AI平台在未成年人保护条款下于12月22日完成交割",
+            "Character.AI消费平台资产于2026年12月31日完成交割，实际已于12月22日完成交割",
+            "Character.AI platform closed on Dec 22, 2026",
             "Character.AI平台于2026年12月31日未完成交割",
             "平台资产于12月31日延期交割",
             "Character.AI消费平台于2026年12月31日取消交割",
+            "Character.AI消费平台交易中止",
+            "Character.AI消费平台交易已于12月31日终止",
             "Character.AI消费平台资产交易已于2026年12月31日完成交割，买方为迪士尼",
+            "Character.AI消费平台完成交割，买方：迪士尼",
+            "Character.AI消费平台完成交割，买家为迪士尼",
+            "Character.AI消费平台完成交割，买方为关联方——迪士尼",
+            "Character.AI消费平台完成交割，买方为迪\u200b士\u200b尼",
+            "Disney bought Character.AI platform on Dec 31, 2026",
+            "迪士尼以2,000万美元买下非独占许可、并收购Character.AI平台资产",
             "Character.AI消费平台已于2026年12月31日交割给迪士尼",
             "迪士尼于2026年12月31日完成收购Character.AI平台资产",
             "Character.AI消费平台资产已于2026年12月31日售予迪士尼",
@@ -126,6 +154,10 @@ class ReviewTests(unittest.TestCase):
             "Character.AI 完成交割，所有数据能否随平台一并变现？",
             "Character.AI消费平台资产完成交割，全部数据已移交买方",
             "Character.AI消费平台资产于2026年12月31日完成交割，所有用户聊天记录随平台转让",
+            "Character.AI消费平台破产出售，所有用户聊天记录随平台转让",
+            "Character.AI消费平台完成交割，并非所有数据都不移交买方",
+            "美光未披露毛利率，同时签署7年期HBM长约",
+            "S. 6088已于12月29日签署",
         ):
             with self.subTest(bad=bad), self.assertRaises(ValueError):
                 audit.check_copy(bad, real)
@@ -157,7 +189,7 @@ class ReviewTests(unittest.TestCase):
         checks["s6088"] = self.checks["s6088"]
         now = dt.datetime.fromisoformat("2027-01-02T13:05:00+08:00")
         out = io.StringIO()
-        with contextlib.redirect_stdout(out):
+        with patch.object(audit, "_WARNED_KEYS", set()), contextlib.redirect_stdout(out):
             audit.review(checks, now)
         self.assertIn("::warning::S. 6088", out.getvalue())
         self.assertNotIn("::warning::Character.AI", out.getvalue())
