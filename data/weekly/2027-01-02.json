@@ -2,8 +2,8 @@
   "ahead": [
     {
       "date": "1.02",
-      "event": "美出口管制法案 S. 6088 总统签署最终法定状态复核及壁仞科创板限售股解禁",
-      "watch": "查验国会法案官方状态是否生效，观察壁仞 33.47% 大额限售股解禁承接力。"
+      "event": "美出口管制法案 S. 6088 正式处置状态复核及壁仞科创板限售股解禁",
+      "watch": "查验国会行动记录与白宫处置官方文件，观察壁仞 33.47% 限售股解禁承接力。"
     },
     {
       "date": "1.04",
@@ -49,18 +49,18 @@
         "name": "估值",
         "src": [
           {
-            "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令 Doc 405（2026-12-22）",
-            "level": "企业披露",
+            "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令及附件C Doc 405（2026-12-22）",
+            "level": "第三方可核实",
             "url": "https://www.doj.state.or.us/wp-content/uploads/2026/12/Character-AI_Sale_Order_with_Exhibits_A-C_12-22-26.pdf"
           },
           {
-            "label": "Databricks：年化收入运行率突破80亿美元并按2360亿美元估值融资公告（2026-12-16）",
+            "label": "Databricks：年化收入运行率突破80亿美元及2,360亿美元估值融资公告（2026-12-16）",
             "level": "企业披露",
             "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
           }
         ],
         "status": "警示",
-        "text": "Character.AI 平台资产现金对价仅 2,470 万美元交割，未成年人数据与敏感记录面临强制剥离；二级市场与一级资本对缺乏自由现金流的 AI 标的开展深度重估，Databricks 按 2,360 亿美元估值完成融资依赖 80 亿美元年化运行收入背书。"
+        "text": "Character.AI 平台资产现金对价 2,470 万美元交割，已知未满 18 岁账户不得转让、成年人聊天未确认则 36 个月后删除；二级市场与一级资本对缺乏自由现金流的 AI 标的开展深度重估，Databricks 按 2,360 亿美元估值完成融资依赖 80 亿美元年化运行收入背书。"
       },
       {
         "id": "debt",
@@ -68,42 +68,42 @@
         "name": "债务与信用",
         "src": [
           {
-            "label": "标普全球评级：英伟达主体评级下调至 AA− 行动报告（2026-12-22）",
+            "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
             "level": "第三方可核实",
             "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
           },
           {
-            "label": "SEC：英伟达季度报告 10-Q 第 19 页（2026-11-20）",
+            "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
           },
           {
-            "label": "彭博新闻社：软银暂缓数据中心开发商 SB Energy 首次公开募股（2026-12-25）",
+            "label": "The Japan Times（转载彭博）：软银因算力重资产审视暂缓 SB Energy 上市（2026-12-25）",
             "level": "媒体转述",
             "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/"
           }
         ],
         "status": "警示",
-        "text": "标普因治理与内控风险调降英伟达长期评级至 AA−，负面展望反映其 1,180 亿美元最大表外担保敞口审视；SB Energy 上市暂缓使得 1,050 亿美元起租项目担保与前期 15 亿美元预付款面临延误履约考验。"
+        "text": "标普因管理与治理风险调降英伟达长期评级至 AA−，展望负面（标普公告未直接引用表外担保数字）；英伟达季报披露最大担保敞口 1,180 亿美元（季末尚未实际付款）。据彭博报道软银暂缓 SB Energy 上市计划；其约 4.25 GW 项目的 1,050 亿美元担保须待项目融资落实、建筑和电力设施完工并调试且租约起租后方生效，英伟达 8 月已预付 15 亿美元，另 15 亿美元 N 类股私募以 IPO 交割等条件为前提。"
       },
       {
         "id": "crowd",
-        "key": "Anthropic 纳指 100 被动调仓完成 / 二级市场分化加剧",
+        "key": "Anthropic 纳入纳指 100 生效 / 二级市场分化",
         "name": "拥挤与杠杆",
         "src": [
           {
-            "label": "纳斯达克：Anthropic 纳入纳斯达克 100 指数公告（2026-12-14）",
+            "label": "纳斯达克：Anthropic 纳入纳斯达克 100 指数公告（2026-12-03）",
             "level": "企业披露",
             "url": "https://ir.nasdaq.com/node/111401"
           },
           {
-            "label": "SEC：Anthropic, PBC 招股说明书 424B4（2026-11-12）",
+            "label": "Anthropic：Form 424B4 招股说明书（2026-11-19 备案）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
           }
         ],
         "status": "观察",
-        "text": "Anthropic 调入纳斯达克 100 后被动配置盘建仓完毕，换手率自高点回落；科创板国产 GPU 次新股平均较高点回撤超 50%，密集解禁期与存货消化对市场流动性形成压制。"
+        "text": "纳斯达克 12 月 3 日公告将 Anthropic 纳入纳斯达克 100 指数，调整定于 12 月 21 日开盘前生效（被动买入规模及交易归因未独立核实）；科创板国产 GPU 次新股波动加大，密集解禁期与存货消化对流动性构成检验。"
       },
       {
         "id": "cash",
@@ -111,17 +111,17 @@
         "name": "现金流与回本",
         "src": [
           {
-            "label": "SEC：亚马逊 2026 年三季度报告 10-Q（2026-10-30）",
+            "label": "亚马逊：2026年第三季度 Form 10-Q 合并现金流量表（2026-10-30）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
           },
           {
-            "label": "SEC：Anthropic, PBC 招股说明书 424B4（2026-11-12）",
+            "label": "Anthropic：Form 424B4 招股说明书（2026-11-19 备案）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
           },
           {
-            "label": "OpenRouter：2026 年人工智能产业现状年度报告 V.2（2026-11-20）",
+            "label": "OpenRouter：2026年人工智能产业现状年度报告（2026-11-20）",
             "level": "第三方可核实",
             "url": "https://openrouter.ai/state-of-ai/2026/"
           }
@@ -140,7 +140,7 @@
         "ref": "融资40亿美元，年化运行收入超80亿美元",
         "src": [
           {
-            "label": "Databricks：年化收入运行率超80亿美元与2360亿美元估值融资公告（2026-12-16）",
+            "label": "Databricks：年化收入运行率突破80亿美元及2,360亿美元估值融资公告（2026-12-16）",
             "level": "企业披露",
             "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
           }
@@ -151,18 +151,18 @@
         "date": "2026.12.31",
         "dim": "val",
         "name": "Character.AI 资产购买现金对价",
-        "note": "消费平台资产破产出售交割完成，现金对价仅 2,470 万美元，承接指定负债；迪士尼另以 2,000 万美元单列购买部分许可。",
+        "note": "消费平台资产破产出售交割完成，现金对价2,470 万美元，承接指定负债；迪士尼另以 2,000 万美元单列购买部分许可。",
         "reading": "2470万美元",
         "ref": "出售令Doc 405附件A §3.1(a)及交割通知Doc 423",
         "src": [
           {
-            "label": "美国特拉华州破产法院：Character.AI 平台资产交割通知 Doc 423（2026-12-31）",
-            "level": "企业披露",
+            "label": "卖方提交的交割通知 Doc 423（特拉华州破产案卷 26-11603，2026-12-31）",
+            "level": "第三方可核实",
             "url": "https://cases.stretto.com/f/AXtEUK2tHZhStwB5jQVPsNg9ivxI4LWU8S9N6bUljlSY9diOUJEznSKor_HFt_IQG1dtlGy7gpSPMHYcFPvV0JGOJL-0fyfovpcLXA7SfnOQOjE.pdf"
           },
           {
-            "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令 Doc 405（2026-12-22）",
-            "level": "企业披露",
+            "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令及附件C Doc 405（2026-12-22）",
+            "level": "第三方可核实",
             "url": "https://www.doj.state.or.us/wp-content/uploads/2026/12/Character-AI_Sale_Order_with_Exhibits_A-C_12-22-26.pdf"
           }
         ],
@@ -177,7 +177,7 @@
         "ref": "占总收入354.42亿美元的62.9%",
         "src": [
           {
-            "label": "博通公司：2026 财年第四季度业绩报告（2026-12-10）",
+            "label": "博通公司：2026财年第四季度业绩报告（2026-12-09）",
             "level": "企业披露",
             "url": "https://investors.broadcom.com/node/64871/pdf#page=1"
           }
@@ -206,10 +206,10 @@
         "name": "英伟达金融担保最大潜在敞口",
         "note": "截至 10 月 25 日，最大担保敞口为 1,180 亿美元（新云 35 亿、SB Energy 1,050 亿、电力和系统 95 亿），公司季末尚未实际付款。",
         "reading": "1180亿美元",
-        "ref": "单项最大为SB Energy约4.25 GW项目的1,050亿美元租约担保",
+        "ref": "SB Energy约4.25 GW项目1,050亿美元担保随租约起租生效",
         "src": [
           {
-            "label": "SEC：英伟达季度报告 10-Q 第 19 页（2026-11-20）",
+            "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
           }
@@ -225,7 +225,7 @@
         "ref": "原评级为AA，展望置于负面",
         "src": [
           {
-            "label": "标普全球评级：英伟达主体评级下调至 AA− 行动报告（2026-12-22）",
+            "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
             "level": "第三方可核实",
             "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
           }
@@ -241,7 +241,7 @@
         "ref": "另有2.05亿美元备用信用证",
         "src": [
           {
-            "label": "SEC：Anthropic, PBC 招股说明书 424B4（2026-11-12）",
+            "label": "Anthropic：Form 424B4 招股说明书（2026-11-19 备案）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
           }
@@ -252,12 +252,12 @@
         "date": "2026.12.18",
         "dim": "debt",
         "name": "美光科技期末合同负债",
-        "note": "首财季末合同负债达 266.9 亿美元，在手照付不议长约剩余履约义务约 1,720 亿美元，锁期最长至七年。",
+        "note": "首财季末合同负债达 266.9 亿美元，在手照付不议长约剩余履约义务约 1,720 亿美元，预计七年内确认（约四分之一预计 12 个月内确认）。",
         "reading": "266.9亿美元",
         "ref": "剩余履约义务约1720亿美元，约四分之一在12个月内确认",
         "src": [
           {
-            "label": "SEC：美光科技 2027 财年第一季度报告 10-Q 附注 13（2026-12-18）",
+            "label": "美光科技：2027财年第一季度 Form 10-Q 报告附注13（2026-12-17 备案）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
           }
@@ -265,15 +265,15 @@
         "status": "平稳"
       },
       {
-        "date": "2026.12.14",
+        "date": "2026.12.03",
         "dim": "crowd",
         "name": "Anthropic 纳入纳斯达克 100 指数",
-        "note": "纳斯达克于 12 月 14 日宣布将 Anthropic 纳入纳指 100，调整于 12 月 21 日开盘前生效，被动配置完成建仓。",
+        "note": "纳斯达克于 12 月 3 日宣布将 Anthropic 纳入纳指 100，调整定于 12 月 21 日开盘前生效（被动买入数量及归因未独立核实）。",
         "reading": "纳指100成分股",
         "ref": "年度权重审查调整定于12月21日开盘前生效",
         "src": [
           {
-            "label": "纳斯达克：Anthropic 纳入纳斯达克 100 指数公告（2026-12-14）",
+            "label": "纳斯达克：Anthropic 纳入纳斯达克 100 指数公告（2026-12-03）",
             "level": "企业披露",
             "url": "https://ir.nasdaq.com/node/111401"
           }
@@ -289,8 +289,8 @@
         "ref": "天数智芯-82.14%、壁仞-76.61%、沐曦-58.57%、摩尔线程-57.82%",
         "src": [
           {
-            "label": "中国移动采购与招标网：第二批超节点设备集中采购中标候选人公示（2026-12-15）",
-            "level": "第三方可核实",
+            "label": "招投标网转载：中国移动第二批超节点设备集采候选人公示（2026-12-15）",
+            "level": "媒体转述",
             "url": "https://www.arrbid.com/biddetail/2026-CC73B20DD0FB4749AFA90C769B5E78BA.html"
           }
         ],
@@ -300,13 +300,13 @@
         "date": "2026.12.22",
         "dim": "crowd",
         "name": "PJM 远期容量采购缺口",
-        "note": "2029/30 交付年度实际采购 131,466 MW，较可靠性要求产生逾 1.6 万兆瓦缺口，出清价顶格封死于 337.83 美元/MW·日。",
+        "note": "2029/30 交付年度实际采购 131,466 MW，较可靠性要求存在 16,313 MW 采购缺口，出清价达 337.83 美元/MW·日（触及价格上限）。",
         "reading": "16313 MW",
         "ref": "采购缺口衡量未来交付年度相对可靠性要求的差额",
         "src": [
           {
             "label": "PJM Interconnection：2029/2030 基础残留拍卖官方公告（2026-12-22）",
-            "level": "企业披露",
+            "level": "第三方可核实",
             "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
           }
         ],
@@ -321,7 +321,7 @@
         "ref": "亚马逊772.59亿、Alphabet 513.55亿、微软393.67亿、Meta 339.42亿",
         "src": [
           {
-            "label": "SEC：亚马逊 2026 年三季度报告 10-Q（2026-10-30）",
+            "label": "亚马逊：2026年第三季度 Form 10-Q 合并现金流量表（2026-10-30）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
           }
@@ -337,7 +337,7 @@
         "ref": "三季度营业亏损5.67亿美元，采购与租赁等承诺合计约9009亿美元",
         "src": [
           {
-            "label": "SEC：Anthropic, PBC 招股说明书 424B4（2026-11-12）",
+            "label": "Anthropic：Form 424B4 招股说明书（2026-11-19 备案）",
             "level": "企业披露",
             "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
           }
@@ -353,7 +353,7 @@
         "ref": "反映Token单价通缩与企业FinOps提示词优化",
         "src": [
           {
-            "label": "OpenRouter：2026 年人工智能产业现状年度报告 V.2（2026-11-20）",
+            "label": "OpenRouter：2026年人工智能产业现状年度报告（2026-11-20）",
             "level": "第三方可核实",
             "url": "https://openrouter.ai/state-of-ai/2026/"
           }
@@ -374,7 +374,7 @@
         "anchor": "m-second",
         "lab": "二级市场 · 芯片与云",
         "n": 4,
-        "text": "年末纳斯达克 100 指数微跌 1.42%，费城半导体指数收跌 2.15%。博通凭借单季 AI 收入占比升至 62.9% 并向甲骨文提供 157 亿美元授信支持逆势上涨 2.40%；英伟达受标普评级下调及 1,180 亿美元表外担保审查拖累下跌 3.85%；超大规模云厂商因资本支出折旧周期拉长普遍震荡整固。",
+        "text": "年末纳斯达克 100 指数微跌 1.42%，费城半导体指数收跌 2.15%。博通凭借单季 AI 收入占比升至 62.9% （含定制加速器与网络芯片）逆势上涨 2.40%；英伟达受标普评级下调及 1,180 亿美元表外担保审查拖累下跌 3.85%；超大规模云厂商因资本支出折旧周期拉长普遍震荡整固。",
         "view": "markets"
       },
       {
@@ -388,7 +388,7 @@
         "anchor": "m-primary",
         "lab": "一级市场 · 独角兽与破产重组",
         "n": 4,
-        "text": "Character.AI 消费资产以 2,470 万美元现金交割并附加未成年人数据隔离与三年销毁限制，凸显消费端变现泡沫出清；具身智能研发商 Physical Intelligence 获逾 15 亿美元融资，Databricks 年化收入运行水平超 80 亿美元估值达 2,360 亿美元，一级资本全面向垂直落地与具备报表收入的企业收敛。",
+        "text": "Character.AI 消费平台资产以 2,470 万美元现金完成交割，出售令附件C规定已知未满 18 岁账户不得转让，成年人历史聊天须隔离保存、拒绝或交割后 36 个月内未确认则永久删除；具身智能研发商 Physical Intelligence 获逾 15 亿美元融资，Databricks 年化收入运行水平超 80 亿美元、估值 2,360 亿美元。",
         "view": "markets"
       }
     ],
@@ -397,7 +397,7 @@
         "date": "2026.12.18",
         "label": "美光科技首季合同负债",
         "level": "企业披露",
-        "sub": "29份战略客户长约锁至七年，剩余履约义务1720亿美元",
+        "sub": "29份战略客户协议；RPO 1720亿美元预计七年内确认",
         "unit": "亿美元",
         "value": "266.9"
       },
@@ -412,8 +412,8 @@
       {
         "date": "2026.12.22",
         "label": "PJM 2029/30 容量缺口",
-        "level": "企业披露",
-        "sub": "实际采购131466 MW，出清价顶格封死于337.83美元/MW·日",
+        "level": "第三方可核实",
+        "sub": "实际采购131466 MW，出清价达337.83美元/MW·日（触及价格上限）",
         "unit": "MW",
         "value": "16313"
       },
@@ -431,22 +431,22 @@
     {
       "date": "12.31",
       "field": "模型公司",
-      "level": "企业披露",
+      "level": "第三方可核实",
       "next": "跟踪 2027 年 1 月 4 日特拉华州破产法院索赔申报异议截止进展。",
       "sources": [
         {
-          "label": "美国特拉华州破产法院：Character.AI 平台资产交割通知 Doc 423（2026-12-31）",
-          "level": "企业披露",
+          "label": "卖方提交的交割通知 Doc 423（特拉华州破产案卷 26-11603，2026-12-31）",
+          "level": "第三方可核实",
           "url": "https://cases.stretto.com/f/AXtEUK2tHZhStwB5jQVPsNg9ivxI4LWU8S9N6bUljlSY9diOUJEznSKor_HFt_IQG1dtlGy7gpSPMHYcFPvV0JGOJL-0fyfovpcLXA7SfnOQOjE.pdf"
         },
         {
-          "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令 Doc 405（2026-12-22）",
-          "level": "企业披露",
+          "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令及附件C Doc 405（2026-12-22）",
+          "level": "第三方可核实",
           "url": "https://www.doj.state.or.us/wp-content/uploads/2026/12/Character-AI_Sale_Order_with_Exhibits_A-C_12-22-26.pdf"
         }
       ],
       "title": "Character.AI 消费资产完成交割，未成年人数据全面剥离",
-      "what": "破产法院案卷 Doc 423 显示，Character.AI 消费平台资产出售给买方 Smirks and Pangs Acquisition LLC 的交易于 2026 年 12 月 31 日正式完成交割。根据此前 Doc 405 出售令附件，买方支付 2,470 万美元现金并承接指定负债；迪士尼另以 2,000 万美元单列购买部分知识产权非独占许可。涉及隐私保护的约 2,100 万个美国账户中，210 万个未成年人账户不得转让，成年人历史记录若在 36 个月内未经明确授权必须永久销毁。",
+      "what": "卖方提交的交割通知（Doc 423，案号 26-11603）确认，Character.AI 消费平台资产出售给买方 Smirks and Pangs Acquisition LLC 的交易于 2026 年 12 月 31 日完成交割。根据此前 Doc 405 出售令附件，买方支付 2,470 万美元现金并承接指定负债；迪士尼旗下实体另以 2,000 万美元取得部分知识产权非独占永久许可。据康涅狄格州总检察长办公室披露，隐私保护安排涉及约 2,100 万个美国账户（其中约 210 万个登记在未成年人名下）；出售令附件C规定已知未满 18 岁账户不得转让，成年用户拒绝保留或交割后 36 个月内未确认的历史聊天须永久删除。",
       "why": "消费级陪伴 AI 在缺乏稳定现金流转化的背景下估值大幅缩水，司法与合规约束进一步限制了其历史用户数据的直接变现空间。"
     },
     {
@@ -456,33 +456,33 @@
       "next": "核查英伟达海外合规计划进展及 2027 年 1 月财季末表外担保实际变动。",
       "sources": [
         {
-          "label": "标普全球评级：英伟达主体评级下调至 AA− 行动报告（2026-12-22）",
+          "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
           "level": "第三方可核实",
           "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
         },
         {
-          "label": "SEC：英伟达季度报告 10-Q 第 19 页（2026-11-20）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "level": "企业披露",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
         }
       ],
       "title": "标普调降英伟达主体评级至 AA−，审视 1,180 亿美元表外担保",
-      "what": "标普全球评级 12 月 22 日因管理与治理风险，将英伟达长期主体信用评级由 AA 调降至 AA−，评级展望为负面。英伟达此前季报显示，其最大潜在金融担保敞口达 1,180 亿美元，其中包括针对 SB Energy 约 4.25 GW 项目的 1,050 亿美元起租履约担保，以及新云土地电力 35 亿美元。公司虽披露尚未就担保实际付款，但软银已暂缓 SB Energy 上市，各方对建设期资金链约束审视趋紧。",
+      "what": "标普全球评级 12 月 22 日因管理与治理风险，将英伟达长期主体信用评级由 AA 调降至 AA−，评级展望为负面，短期评级维持 A-1+（公告未直接引用表外担保数字）。英伟达 10-Q 第 19 页披露截至 10 月 25 日最大潜在金融担保敞口为 1,180 亿美元，其中 SB Energy 约 4.25 GW 项目 1,050 亿美元担保随租约起租而生效（前提含融资落实、完工调试），电力与系统 95 亿美元，新云土地电力 35 亿美元。截至期末尚未实际付款。据彭博报道软银暂缓 SB Energy 上市。",
       "why": "算力硬件巨头为拉动下游集群建设介入深层表外信用背书，在电网并网放缓和外部监管审查加剧时，治理风险逐步向主体评级传导。"
     },
     {
       "date": "12.22",
       "field": "能源",
-      "level": "企业披露",
+      "level": "第三方可核实",
       "next": "关注 2027 年初得州及 PJM 新增燃机核准排期与大客户直供合同落地。",
       "sources": [
         {
           "label": "PJM Interconnection：2029/2030 基础残留拍卖官方公告（2026-12-22）",
-          "level": "企业披露",
+          "level": "第三方可核实",
           "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
         }
       ],
-      "title": "PJM 2029/30 容量拍卖缺口 16.3 吉瓦，出清价触及顶格红线",
+      "title": "PJM 2029/30 容量拍卖缺口 16.3 吉瓦，出清价触及上限",
       "what": "PJM 互联电网 12 月 22 日公布 2029/2030 交付年度基础残留拍卖结果，全网实际采购 131,466 MW，较可靠性要求出现 16,313 MW 的远期容量采购缺口。全网非受限出清价触及 337.83 美元/MW·日（UCAP）的价格上限。PJM 首席执行官强调该结果反映了数据中心负荷激增与老旧传统机组加速退役之间的硬性错配，采购缺口衡量未来交付年度相对可靠性要求的差额。",
       "why": "大型数据中心向公网大规模排队申装，但输电走廊扩容与新增电源投产受制于供应链瓶颈，远期容量稀缺溢价开始全面显现。"
     },
@@ -493,19 +493,19 @@
       "next": "2027 年 1 月 2 日回查白宫签署或法律状态官方记录。",
       "sources": [
         {
-          "label": "美国国会印刷局：S. 6088 送签稿（2026-12-21）",
+          "label": "美国国会政府出版局：S. 6088 送签稿全文（2026-12-21）",
           "level": "第三方可核实",
           "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
         },
         {
-          "label": "美国众议院书记员室：S. 6088 第 382 号表决记录（2026-12-21）",
+          "label": "美国众议院书记员办公室：S. 6088 第382号表决记录（2026-12-21）",
           "level": "第三方可核实",
           "url": "https://clerk.house.gov/Votes/2026382"
         }
       ],
       "title": "美出口管制法案 S. 6088 送交总统，收紧先进制程与远程算力",
-      "what": "美国众议院 12 月 21 日以 331 票全票赞成通过国会两院一致审议的跨党派出口管制法案 S. 6088，并于当天正式送交总统签署。送签法案设定两项择一指标：总处理性能（TPP）达到或超过 21,000，或总 DRAM 带宽达 6,500 GB/s 以上。法案同时要求成法后 60 日内发布远程访问许可最终规则，并为部分半导体制造设备限制设定了 150 日发规期。",
-      "why": "美国技术管制正从商务部规章升级为具有强约束力的国会成文法，先进制程流片、跨境算力租赁与设备在华维保面临体系化重构。"
+      "what": "美国参议院于 12 月 20 日通过、众议院于 12 月 21 日以 331 票赞成、0 票反对（101 人未投票）通过跨党派出口管制法案 S. 6088，并于当天正式送交总统。送签稿设定两项择一指标：总处理性能（TPP）达到或超过 21,000，或总 DRAM 带宽达 6,500 GB/s 以上。法案同时要求成法后 60 日内发布远程访问许可最终规则，并为部分半导体制造设备限制设定了 150 日发规期。",
+      "why": "美国技术管制正尝试从商务部行政规章上升为国会成文法；在正式处置文件公布前，仍须核验法案状态与后续规则实施日期。"
     },
     {
       "date": "12.18",
@@ -514,17 +514,17 @@
       "next": "核验美光纽约州马西 250 亿美元先进封装基地前期建设审批。",
       "sources": [
         {
-          "label": "SEC：美光科技 2027 财年第一季度报告 10-Q 附注 13（2026-12-18）",
+          "label": "美光科技：2027财年第一季度 Form 10-Q 报告附注13（2026-12-17 备案）",
           "level": "企业披露",
           "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
         },
         {
-          "label": "美光科技：2027 财年第一季度业绩会发言记录（2026-12-18）",
+          "label": "美光科技：2027财年第一季度业绩会发言稿（2026-12-17）",
           "level": "企业披露",
           "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf#page=7"
         }
       ],
-      "title": "美光首季合同负债达 266.9 亿美元，在手长约锁至七年",
+      "title": "美光首季合同负债达 266.9 亿美元，RPO 预计七年内确认",
       "what": "美光科技截至 12 月 3 日的 2027 财年第一季度财报披露，单季实现营收 636.13 亿美元，期末合同负债升至 266.9 亿美元。公司已与 29 家核心战略客户签订长周期照付不议供货协议，剩余履约义务约为 1,720 亿美元。其中约四分之一预计在 12 个月内确认，其余履约期拉长至七年内。公司称 2027 自然年 HBM 产能与价格已被全部预订锁定。",
       "why": "下游超大规模云厂商为避免高带宽内存成为算力集群交付卡点，选择通过高比例预付款和长周期锁定条款固化产能分配。"
     },
@@ -535,8 +535,8 @@
       "next": "关注科创板国产 GPU 企业 2026 年度业绩预告及存货周转效率。",
       "sources": [
         {
-          "label": "中国移动采购与招标网：第二批超节点设备集中采购中标候选人公示（2026-12-15）",
-          "level": "第三方可核实",
+          "label": "招投标网转载：中国移动第二批超节点设备集采候选人公示（2026-12-15）",
+          "level": "媒体转述",
           "url": "https://www.arrbid.com/biddetail/2026-CC73B20DD0FB4749AFA90C769B5E78BA.html"
         },
         {
@@ -553,13 +553,13 @@
   "no": 11,
   "overview": [
     {
-      "headline": "PJM 2029/30 年度容量采购缺口达 16,313 MW，出清价触及 337.83 美元/MW·日顶格红线",
+      "headline": "PJM 2029/30 年度容量采购缺口达 16,313 MW，出清价达 337.83 美元/MW·日（价格上限）",
       "reading": "远期采购缺口逾16吉瓦（12.22）",
       "seg": "能源与数据中心",
       "sources": [
         {
           "label": "PJM Interconnection：2029/2030 基础残留拍卖官方公告（2026-12-22）",
-          "level": "企业披露",
+          "level": "第三方可核实",
           "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
         }
       ],
@@ -571,12 +571,12 @@
       "seg": "计算芯片与制造",
       "sources": [
         {
-          "label": "标普全球评级：英伟达主体评级下调至 AA− 行动报告（2026-12-22）",
+          "label": "标普全球评级：英伟达主体评级调降至 AA− 及负面展望行动（2026-12-22）",
           "level": "第三方可核实",
           "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
         },
         {
-          "label": "博通公司：2026 财年第四季度业绩报告（2026-12-10）",
+          "label": "博通公司：2026财年第四季度业绩报告（2026-12-09）",
           "level": "企业披露",
           "url": "https://investors.broadcom.com/node/64871/pdf#page=1"
         }
@@ -584,12 +584,12 @@
       "temp": "分化"
     },
     {
-      "headline": "美光首财季合同负债达 266.9 亿美元，在手照付不议长约剩余履约义务确认期拉长至七年",
+      "headline": "美光首财季合同负债达 266.9 亿美元，RPO 1,720 亿美元预计七年内确认",
       "reading": "剩余履约义务1720亿美元（12.18）",
       "seg": "存储与网络",
       "sources": [
         {
-          "label": "SEC：美光科技 2027 财年第一季度报告 10-Q 附注 13（2026-12-18）",
+          "label": "美光科技：2027财年第一季度 Form 10-Q 报告附注13（2026-12-17 备案）",
           "level": "企业披露",
           "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
         }
@@ -602,12 +602,12 @@
       "seg": "云与新云",
       "sources": [
         {
-          "label": "SEC：亚马逊 2026 年三季度报告 10-Q（2026-10-30）",
+          "label": "亚马逊：2026年第三季度 Form 10-Q 合并现金流量表（2026-10-30）",
           "level": "企业披露",
           "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
         },
         {
-          "label": "彭博新闻社：软银暂缓数据中心开发商 SB Energy 首次公开募股（2026-12-25）",
+          "label": "The Japan Times（转载彭博）：软银因算力重资产审视暂缓 SB Energy 上市（2026-12-25）",
           "level": "媒体转述",
           "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/"
         }
@@ -620,12 +620,12 @@
       "seg": "模型与 Token 经济",
       "sources": [
         {
-          "label": "国家数据局：全国日均词元调用量突破 1200 万亿（2026-12-26）",
-          "level": "第三方可核实",
+          "label": "国家数据局（转载新华社）：全国日均词元调用量超过1,200万亿（2026-12-26）",
+          "level": "媒体转述",
           "url": "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205432829562291_pc.html"
         },
         {
-          "label": "SEC：Anthropic, PBC 招股说明书 424B4（2026-11-12）",
+          "label": "Anthropic：Form 424B4 招股说明书（2026-11-19 备案）",
           "level": "企业披露",
           "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
         }
@@ -633,18 +633,18 @@
       "temp": "降温"
     },
     {
-      "headline": "Character.AI 资产交易完成交割，破产法院设定未成年人数据剥离与三年删除限制",
+      "headline": "Character.AI 平台交割完成，已知未满 18 岁账户禁转、成年人历史聊天未确认则 36 个月后删除",
       "reading": "消费平台资产交割完成（12.31）",
       "seg": "应用、软件与入口",
       "sources": [
         {
-          "label": "美国特拉华州破产法院：Character.AI 平台资产交割通知 Doc 423（2026-12-31）",
-          "level": "企业披露",
+          "label": "卖方提交的交割通知 Doc 423（特拉华州破产案卷 26-11603，2026-12-31）",
+          "level": "第三方可核实",
           "url": "https://cases.stretto.com/f/AXtEUK2tHZhStwB5jQVPsNg9ivxI4LWU8S9N6bUljlSY9diOUJEznSKor_HFt_IQG1dtlGy7gpSPMHYcFPvV0JGOJL-0fyfovpcLXA7SfnOQOjE.pdf"
         },
         {
-          "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令 Doc 405（2026-12-22）",
-          "level": "企业披露",
+          "label": "美国特拉华州破产法院：Character Technologies, Inc. 平台资产出售令及附件C Doc 405（2026-12-22）",
+          "level": "第三方可核实",
           "url": "https://www.doj.state.or.us/wp-content/uploads/2026/12/Character-AI_Sale_Order_with_Exhibits_A-C_12-22-26.pdf"
         }
       ],
@@ -656,8 +656,8 @@
       "seg": "中国 AI 产业链",
       "sources": [
         {
-          "label": "中国移动采购与招标网：第二批超节点设备集中采购中标候选人公示（2026-12-15）",
-          "level": "第三方可核实",
+          "label": "招投标网转载：中国移动第二批超节点设备集采候选人公示（2026-12-15）",
+          "level": "媒体转述",
           "url": "https://www.arrbid.com/biddetail/2026-CC73B20DD0FB4749AFA90C769B5E78BA.html"
         },
         {
@@ -674,12 +674,12 @@
       "seg": "资本市场",
       "sources": [
         {
-          "label": "SEC：英伟达季度报告 10-Q 第 19 页（2026-11-20）",
+          "label": "英伟达：2027财年第三季度 Form 10-Q 报告（2026-12-09 备案）",
           "level": "企业披露",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
         },
         {
-          "label": "纳斯达克：Anthropic 纳入纳斯达克 100 指数公告（2026-12-14）",
+          "label": "纳斯达克：Anthropic 纳入纳斯达克 100 指数公告（2026-12-03）",
           "level": "企业披露",
           "url": "https://ir.nasdaq.com/node/111401"
         }
@@ -692,12 +692,12 @@
       "seg": "就业与应用",
       "sources": [
         {
-          "label": "德勤：2026 年生命科学行业展望高管调查（2025-10-15）",
-          "level": "第三方估算",
+          "label": "德勤：2026年生命科学行业展望高管调查（2025-10-15）",
+          "level": "第三方可核实",
           "url": "https://www.deloitte.com/global/en/insights/industry/health-care/life-sciences-and-health-care-industry-outlooks/2026-life-sciences-executive-outlook.html"
         },
         {
-          "label": "路透社：Physical Intelligence 发布新模型并完成逾 15 亿美元融资（2026-12-16）",
+          "label": "路透社：Physical Intelligence 发布新模型并完成逾15亿美元融资（2026-12-16）",
           "level": "媒体转述",
           "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/"
         }
@@ -705,17 +705,17 @@
       "temp": "持平"
     },
     {
-      "headline": "美出口管制法案 S. 6088 送交总统，中美人事磋商同意相关经贸安排延至 2027 年 7 月",
+      "headline": "美出口管制法案 S. 6088 送交总统，中方称双方同意相关经贸安排延至 2027 年 7 月",
       "reading": "出口管制法案送交总统（12.21）",
       "seg": "宏观与政策",
       "sources": [
         {
-          "label": "美国众议院书记员室：S. 6088 第 382 号表决记录（2026-12-21）",
+          "label": "美国众议院书记员办公室：S. 6088 第382号表决记录（2026-12-21）",
           "level": "第三方可核实",
           "url": "https://clerk.house.gov/Votes/2026382"
         },
         {
-          "label": "中国商务部：商务部新闻发言人就中美经贸磋商进展发表声明（2026-12-24）",
+          "label": "中国商务部：新闻发言人就中美经贸磋商进展发表声明（2026-12-24）",
           "level": "第三方可核实",
           "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_53ed777ad568450b8ea17c31a795f9f1.html"
         }
