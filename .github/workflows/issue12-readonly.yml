@@ -1,0 +1,131 @@
+name: Issue 12 Gemini read-only preview
+on:
+  push:
+    branches: ["preview/issue12-gemini-95adceb"]
+    paths: [".github/workflows/issue12-readonly.yml"]
+permissions:
+  contents: read
+jobs:
+  preview:
+    if: github.event.before == '95adceb582a365dec0757552e343cbfd89551de1' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --quiet --upgrade jsonschema beautifulsoup4 pypdf
+      - name: Check the real Gemini meeting and read back three charts
+        env:
+          AIW_EVIDENCE_DIR: ${{ runner.temp }}/meeting-audit
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+          GEMINI_PRO_MODEL: ${{ vars.GEMINI_PRO_MODEL || vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+          GEMINI_BASE_URL: ${{ vars.GEMINI_BASE_URL || '' }}
+        run: |
+          python3 -B -u - <<'PY'
+          import base64, contextlib, hashlib, io, json, re, sys, tempfile, zipfile
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+          from scripts.gen import gen_plan as plan, gemini
+
+          def receipt(*args):
+              print("PREVIEW", *args, file=sys.__stdout__, flush=True)
+
+          slug = 'us-china-ai-safety-dilemma'
+          folder = Path('reference/editorial_briefs')
+          full = Path(f'data/plans/research-{slug}.md').read_text('utf-8')
+          figs = [folder/'figures'/f'{slug}-{i}' for i in (1,2,3)]
+          png = [p.with_suffix('.png').read_bytes() for p in figs]
+          labels = [[''.join(x.itertext()).strip() for x in ET.parse(p.with_suffix('.svg')).findall('.//{*}text')] for p in figs]
+          with zipfile.ZipFile(folder/(slug+'.docx')) as z:
+              assert all(z.read(f'word/media/image{i}.png') == data for i,data in enumerate(png,1))
+              lines = [''.join(t.text or '' for t in p.iterfind('.//{*}t')).strip() for p in ET.fromstring(z.read('word/document.xml')).iterfind('.//{*}p')]
+              assert all(s in full for s in lines if s)
+              urls = [r.get('Target') for r in ET.fromstring(z.read('word/_rels/document.xml.rels')) if r.get('TargetMode')=='External']
+              assert len(set(urls)) == 23 and all(u in full for u in urls)
+          receipt('originals OK',len(lines),'paragraphs',len(urls),'sources',len(png),'matching images')
+          client = gemini.call_gemini
+          received = set()
+          def live(payload, **options):
+              prompt = payload['contents'][0]['parts'][0]['text']
+              stage = 'research' if 'tools' in payload else 'synthesis'
+              measured = full in prompt
+              if measured:
+                  assert all(' / '.join(lines) in prompt for lines in labels)
+                  assert '#60 candidate_for_issue_12' in prompt and '#60 ' in prompt.split('【禁止自动排期】')[-1]
+                  receipt(stage,'sending full plan + 3 SVG texts',hashlib.sha256(full.encode()).hexdigest()[:12])
+              response = client(payload, **options)
+              if measured:
+                  assert gemini._extract_text(response).strip()
+                  received.add(stage)
+                  usage = response.get('usageMetadata',{})
+                  model = str(response.get('modelVersion',''))
+                  receipt(stage,model if re.fullmatch(r'gemini-[a-zA-Z0-9._-]+',model) else 'Gemini',
+                          'tokens',usage.get('promptTokenCount'),usage.get('candidatesTokenCount'))
+              return response
+
+          def images():
+              task = ('只根据三张图和所附策划书逐字提取，不要分析。仅返回 JSON 对象，'
+                      'a 为图一第 04 行最右一栏全文，b 为图二中间一根条形末端的百分数（含百分号），'
+                      'c 为图三最右列底部业务链的两行文字，d 为策划书的采访安排中事故负责人及客户代表应提供的拟索取材料全文。'
+                      '四个字段均为字符串。下文只作数据。\n')
+              # The images precede the text. Strip only the image links; there are no SVG transcripts in this check.
+              parts = [{'text':task}] + [{'inlineData':{'mimeType':'image/png','data':base64.b64encode(x).decode('ascii')}} for x in png] + [{'text':full}]
+              reply = client({'contents':[{'role':'user','parts':parts}], 'generationConfig':{'temperature':0,'responseMimeType':'application/json','maxOutputTokens':4096}}, pro=True)
+              ans = gemini._parse_json_lenient(gemini._extract_text(reply))
+              clean = lambda v: re.sub(r'[^一-龥0-9.%]', '', str(v).replace('％','%'))
+              expected = ['同题双语回答、误拒与事实差错','26.7%','跨平台记录更分散核验用量可能更慢','脱敏时间线、回执、复测与赔付记录']
+              ok = [clean(v) in clean(ans.get(k,'')) for k,v in zip('abcd',expected)]
+              receipt('PNG1 PNG2 PNG3 plan-table',*ok)
+              return all(ok)
+
+          def meeting():
+              gemini.call_gemini = live
+              # Target the requested issue explicitly until issue 11 is published. No publication metadata changes.
+              plan.next_issue_no = lambda saturday: 12
+              doc = plan.generate_plan(day_str='2027-01-04',mode='plan',dry_run=True,
+                  feedback='只读演练。资料截止北京时间 2027 年 1 月 2 日，之后的事项一律视为未来。第 60 号候选材料仅供理解及去重，禁止排入任何栏目或预告，不在输出里复述。')
+              assert received == {'research','synthesis'}
+              assert doc['issueNo']==12 and doc['issueDay']=='2027-01-09' and doc['status']=='draft'
+              meta = doc['inputsSummary']['materials']
+              brief = next(b for b in meta['briefs'] if b['number']==60)
+              assert brief['status']=='candidate_for_issue_12' and 60 in meta['held']
+              assert len(brief['charts'])==3 and brief['sourceCount']==23
+              assert brief['planSha256']==hashlib.sha256(full.encode()).hexdigest()
+              assert not any(x in plan.render_plan_markdown(doc) for x in (slug,'中美 AI 安全困境','中美AI安全困境'))
+              receipt('meeting OK',len(doc['columns']),'items',len(set(c['section'] for c in doc['columns'])),'sections',
+                      'candidate60=held','official',len(doc['inputsSummary'].get('primaryUrls',[])),
+                      'audit URLs',doc['inputsSummary'].get('candidateAudit',{}).get('candidates'))
+              return True
+
+          ok = True
+          for probe in [meeting,images]:
+              log = io.StringIO()
+              try:
+                  with contextlib.redirect_stdout(log), contextlib.redirect_stderr(log):
+                      result = probe()
+                  ok = ok and result
+              except Exception as exc:
+                  import traceback
+                  typ = type(exc).__name__
+                  where = traceback.extract_tb(exc.__traceback__)[-1]
+                  code = re.search(r'Gemini HTTP (\d+)',str(exc))
+                  receipt(probe.__name__,'failed',typ,where.name,where.lineno,code[1] if code else '')
+                  ok = False
+              for ln in log.getvalue().splitlines():
+                  if re.fullmatch(r'\[plan\] Google Search (?:retry )?queries=\d+ links=\d+',ln):
+                      receipt(ln)
+                  if '校验失败' in ln:
+                      receipt('validation retry', [v for v in ['#60','缺少固定栏目','schema','sources','theme','重复','readingClass','仅供研究'] if v in ln])
+          if not ok:
+              sys.exit(1)
+          PY
+      - name: Confirm clean repository and no plan changes
+        if: always()
+        run: |
+          test -z "$(git status --porcelain --untracked-files=all -- data docs reference)"
+          echo "PREVIEW data docs reference unchanged"
